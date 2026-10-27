@@ -8,3 +8,10 @@ clean/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Học sâu: môi trường, theo dõi thí nghiệm, checkpoint
+.venv/
+mlruns/
+ket_qua/Quyen/_cache/
+ket_qua/Quyen/_smoke/
+lightning_logs/

@@ -1,0 +1,544 @@
+W1027 16:15:49.557000 37736 Lib\site-packages\torch\utils\flop_counter.py:113] triton not found; flop counting will not work for triton kernels
+dữ liệu: 1,551,109 dòng chuỗi-tuần, 15,053 chuỗi; thiết bị: gpu (NVIDIA GeForce GTX 1660 Ti)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p0  mốc 79: huấn luyện 27s, dự báo 0s, 1199 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p0  mốc 92: huấn luyện 26s, dự báo 1s, 1299 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p0  mốc 105: huấn luyện 33s, dự báo 1s, 1599 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p0  mốc 118: huấn luyện 27s, dự báo 1s, 1199 bước, 664,197 tham số
+[chọn cấu hình] tide mae_p0: điểm VN1 xác thực 0.8423
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p1  mốc 79: huấn luyện 42s, dự báo 0s, 1999 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p1  mốc 92: huấn luyện 35s, dự báo 1s, 1599 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p1  mốc 105: huấn luyện 44s, dự báo 1s, 1699 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mae_p1  mốc 118: huấn luyện 51s, dự báo 1s, 1999 bước, 664,197 tham số
+[chọn cấu hình] tide mae_p1: điểm VN1 xác thực 0.7884
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p0  mốc 79: huấn luyện 21s, dự báo 0s, 999 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p0  mốc 92: huấn luyện 26s, dự báo 1s, 1299 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p0  mốc 105: huấn luyện 35s, dự báo 1s, 1599 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p0  mốc 118: huấn luyện 37s, dự báo 1s, 1299 bước, 664,197 tham số
+[chọn cấu hình] tide mse_p0: điểm VN1 xác thực 0.8523
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p1  mốc 79: huấn luyện 29s, dự báo 1s, 1399 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p1  mốc 92: huấn luyện 34s, dự báo 1s, 1599 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p1  mốc 105: huấn luyện 48s, dự báo 3s, 1699 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[chon_cau_hinh] tide          mse_p1  mốc 118: huấn luyện 38s, dự báo 1s, 1299 bước, 664,197 tham số
+[chọn cấu hình] tide mse_p1: điểm VN1 xác thực 0.8417
+cấu hình huấn luyện dùng chung: mae_p1 (hàm mất mát MAE, mũ trọng số 1.0)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] xlstm         mae_p1  mốc 79: huấn luyện 279s, dự báo 1s, 1099 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] xlstm         mae_p1  mốc 92: huấn luyện 412s, dự báo 1s, 1599 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] xlstm         mae_p1  mốc 105: huấn luyện 439s, dự báo 1s, 1699 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] xlstm         mae_p1  mốc 118: huấn luyện 516s, dự báo 1s, 1999 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] xlstm         mae_p1  mốc 131: huấn luyện 390s, dự báo 2s, 1499 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] xlstm         mae_p1  mốc 144: huấn luyện 341s, dự báo 2s, 1299 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] xlstm         mae_p1  mốc 157: huấn luyện 537s, dự báo 2s, 1999 bước, 239,426 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] xlstm         mae_p1  mốc 170: huấn luyện 382s, dự báo 2s, 1399 bước, 239,426 tham số
+==> xlstm: điểm VN1 xác thực 0.8240, kiểm tra 0.6668 (MAE% 0.5404, Bias% -0.1283)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] moderntcn     mae_p1  mốc 79: huấn luyện 58s, dự báo 1s, 1399 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] moderntcn     mae_p1  mốc 92: huấn luyện 25s, dự báo 1s, 599 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] moderntcn     mae_p1  mốc 105: huấn luyện 31s, dự báo 1s, 699 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] moderntcn     mae_p1  mốc 118: huấn luyện 81s, dự báo 1s, 1999 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] moderntcn     mae_p1  mốc 131: huấn luyện 44s, dự báo 1s, 1099 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] moderntcn     mae_p1  mốc 144: huấn luyện 71s, dự báo 1s, 1699 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] moderntcn     mae_p1  mốc 157: huấn luyện 61s, dự báo 2s, 1299 bước, 48,525 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] moderntcn     mae_p1  mốc 170: huấn luyện 99s, dự báo 2s, 1999 bước, 48,525 tham số
+==> moderntcn: điểm VN1 xác thực 0.7543, kiểm tra 0.6935 (MAE% 0.5415, Bias% -0.1523)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide          mae_p1  mốc 131: huấn luyện 44s, dự báo 1s, 1999 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide          mae_p1  mốc 144: huấn luyện 48s, dự báo 1s, 1999 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide          mae_p1  mốc 157: huấn luyện 57s, dự báo 1s, 1999 bước, 664,197 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide          mae_p1  mốc 170: huấn luyện 45s, dự báo 1s, 1499 bước, 664,197 tham số
+==> tide: điểm VN1 xác thực 0.7884, kiểm tra 0.6701 (MAE% 0.5756, Bias% -0.0963)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] tide_gia      mae_p1  mốc 79: huấn luyện 47s, dự báo 1s, 1999 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] tide_gia      mae_p1  mốc 92: huấn luyện 36s, dự báo 1s, 1499 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] tide_gia      mae_p1  mốc 105: huấn luyện 47s, dự báo 1s, 1899 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] tide_gia      mae_p1  mốc 118: huấn luyện 51s, dự báo 1s, 1999 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide_gia      mae_p1  mốc 131: huấn luyện 52s, dự báo 1s, 1999 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide_gia      mae_p1  mốc 144: huấn luyện 45s, dự báo 1s, 1599 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide_gia      mae_p1  mốc 157: huấn luyện 49s, dự báo 1s, 1499 bước, 772,249 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] tide_gia      mae_p1  mốc 170: huấn luyện 69s, dự báo 1s, 1999 bước, 772,249 tham số
+==> tide_gia: điểm VN1 xác thực 0.7859, kiểm tra 0.6742 (MAE% 0.5773, Bias% -0.0987)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer       mae_p1  mốc 79: huấn luyện 71s, dự báo 1s, 1299 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer       mae_p1  mốc 92: huấn luyện 46s, dự báo 1s, 799 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer       mae_p1  mốc 105: huấn luyện 72s, dự báo 1s, 1199 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer       mae_p1  mốc 118: huấn luyện 118s, dự báo 1s, 1999 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer       mae_p1  mốc 131: huấn luyện 125s, dự báo 1s, 1999 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer       mae_p1  mốc 144: huấn luyện 92s, dự báo 1s, 1499 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer       mae_p1  mốc 157: huấn luyện 99s, dự báo 1s, 1499 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer       mae_p1  mốc 170: huấn luyện 145s, dự báo 1s, 1999 bước, 428,557 tham số
+==> timexer: điểm VN1 xác thực 0.7692, kiểm tra 0.6238 (MAE% 0.5497, Bias% -0.0756)
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer_gia   mae_p1  mốc 79: huấn luyện 82s, dự báo 1s, 1399 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer_gia   mae_p1  mốc 92: huấn luyện 46s, dự báo 1s, 799 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer_gia   mae_p1  mốc 105: huấn luyện 56s, dự báo 1s, 899 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[val] timexer_gia   mae_p1  mốc 118: huấn luyện 116s, dự báo 1s, 1899 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer_gia   mae_p1  mốc 131: huấn luyện 85s, dự báo 1s, 1399 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer_gia   mae_p1  mốc 144: huấn luyện 50s, dự báo 1s, 799 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer_gia   mae_p1  mốc 157: huấn luyện 135s, dự báo 2s, 1999 bước, 428,557 tham số
+Seed set to 0
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+`Trainer.fit` stopped: `max_steps=2000` reached.
+GPU available: True (cuda), used: True
+TPU available: False, using: 0 TPU cores
+LOCAL_RANK: 0 - CUDA_VISIBLE_DEVICES: [0]
+[test] timexer_gia   mae_p1  mốc 170: huấn luyện 139s, dự báo 4s, 1999 bước, 428,557 tham số
+==> timexer_gia: điểm VN1 xác thực 0.7970, kiểm tra 0.6571 (MAE% 0.5468, Bias% -0.1120)
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]Loading weights:  13%|█▎        | 22/170 [00:00<00:00, 214.85it/s]Loading weights:  28%|██▊       | 48/170 [00:00<00:00, 222.50it/s]Loading weights:  43%|████▎     | 73/170 [00:00<00:00, 221.56it/s]Loading weights:  57%|█████▋    | 97/170 [00:00<00:00, 223.91it/s]Loading weights:  73%|███████▎  | 124/170 [00:00<00:00, 238.05it/s]Loading weights:  87%|████████▋ | 148/170 [00:00<00:00, 232.46it/s]Loading weights: 100%|██████████| 170/170 [00:00<00:00, 236.31it/s]
+[val] chronos2      zero_shot mốc 79: huấn luyện 0s, dự báo 9s, 0 bước, 119,477,664 tham số
+[val] chronos2      zero_shot mốc 92: huấn luyện 0s, dự báo 11s, 0 bước, 119,477,664 tham số
+[val] chronos2      zero_shot mốc 105: huấn luyện 0s, dự báo 14s, 0 bước, 119,477,664 tham số
+[val] chronos2      zero_shot mốc 118: huấn luyện 0s, dự báo 15s, 0 bước, 119,477,664 tham số
+[test] chronos2      zero_shot mốc 131: huấn luyện 0s, dự báo 18s, 0 bước, 119,477,664 tham số
+[test] chronos2      zero_shot mốc 144: huấn luyện 0s, dự báo 20s, 0 bước, 119,477,664 tham số
+[test] chronos2      zero_shot mốc 157: huấn luyện 0s, dự báo 24s, 0 bước, 119,477,664 tham số
+[test] chronos2      zero_shot mốc 170: huấn luyện 0s, dự báo 28s, 0 bước, 119,477,664 tham số
+==> chronos2: điểm VN1 xác thực 0.7000, kiểm tra 0.5784 (MAE% 0.5310, Bias% +0.0188)
+[val] chronos2_gia  zero_shot mốc 79: huấn luyện 0s, dự báo 15s, 0 bước, 119,477,664 tham số
+[val] chronos2_gia  zero_shot mốc 92: huấn luyện 0s, dự báo 18s, 0 bước, 119,477,664 tham số
+[val] chronos2_gia  zero_shot mốc 105: huấn luyện 0s, dự báo 23s, 0 bước, 119,477,664 tham số
+[val] chronos2_gia  zero_shot mốc 118: huấn luyện 0s, dự báo 26s, 0 bước, 119,477,664 tham số
+[test] chronos2_gia  zero_shot mốc 131: huấn luyện 0s, dự báo 32s, 0 bước, 119,477,664 tham số
+[test] chronos2_gia  zero_shot mốc 144: huấn luyện 0s, dự báo 36s, 0 bước, 119,477,664 tham số
+[test] chronos2_gia  zero_shot mốc 157: huấn luyện 0s, dự báo 44s, 0 bước, 119,477,664 tham số
+[test] chronos2_gia  zero_shot mốc 170: huấn luyện 0s, dự báo 51s, 0 bước, 119,477,664 tham số
+==> chronos2_gia: điểm VN1 xác thực 0.6914, kiểm tra 0.5650 (MAE% 0.4888, Bias% -0.0788)
+              mo_hinh                  nhanh bien_gia  diem_vn1_val  diem_vn1_test  mae_pct_test  bias_pct_test  diem_vn1_intermittent
+    v2_tron_theo_nhom            Cây / cơ sở       có           NaN       0.556208      0.503851       0.034983               0.773554
+         chronos2_gia Nền tảng (Transformer)       có      0.691446       0.564991      0.488771      -0.078826               0.875236
+             chronos2 Nền tảng (Transformer)    không      0.700030       0.578351      0.531002       0.018832               0.764860
+v2_mo_hinh_trung_binh            Cây / cơ sở       có           NaN       0.592469      0.519755       0.057701               0.843826
+              timexer            Transformer    không      0.769154       0.623778      0.549696      -0.075561               0.907189
+                naive            Cây / cơ sở    không           NaN       0.653783      0.557224      -0.009480               0.847664
+          timexer_gia            Transformer       có      0.796983       0.657118      0.546813      -0.112025               0.949691
+                xlstm                    RNN    không      0.824033       0.666834      0.540371      -0.128284               0.967616
+                 tide                    MLP    không      0.788421       0.670130      0.575592      -0.096268               1.007621
+             tide_gia                    MLP       có      0.785948       0.674171      0.577297      -0.098728               1.013745
+            moderntcn                    CNN    không      0.754271       0.693500      0.541486      -0.152311               0.997896
+xong sau 115.9 phút; mô hình tốt nhất theo xác thực: moderntcn

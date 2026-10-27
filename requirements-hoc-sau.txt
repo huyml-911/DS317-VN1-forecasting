@@ -1,0 +1,19 @@
+# Môi trường cho scripts/10_hoc_sau.py (Python 3.12). Đã kiểm tra trên Windows 11 + GTX 1660 Ti (CUDA 12.6).
+# torch cài riêng theo GPU:  pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cu126
+# (Kaggle/Linux đã có sẵn torch CUDA thì bỏ dòng torch.)
+torch==2.14.1
+neuralforecast==3.3.0
+pytorch-lightning==2.6.6
+xlstm==2.0.6
+chronos-forecasting==2.3.2
+transformers==5.21.0
+accelerate==1.15.0
+mlflow==3.17.2
+pandas==3.1.0
+numpy==2.5.4
+pyarrow==25.0.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+utilsforecast==0.2.17
+coreforecast==0.0.19
+kaggle==2.2.5

@@ -39,6 +39,8 @@ Cần Python với pandas, numpy, scikit-learn, matplotlib, pyarrow. Chạy theo
 | Mô hình cuối cùng | `python scripts/07_forecast_v2.py` | `reports/forecast_v2/` |
 | Cấp tổng hợp và bài toán cuộc thi | `python scripts/08_danh_gia_bo_sung.py` | `reports/danh_gia_bo_sung/` |
 | Phân tích sai số | `python scripts/09_phan_tich_sai_so.py` | `reports/phan_tich_sai_so/` |
+| Họ học sâu (cần GPU, môi trường riêng: `ket_qua/Quyen/HUONG_DAN.md`) | `python scripts/10_hoc_sau.py` | `ket_qua/Quyen/` |
+| Hình cho báo cáo học sâu | `python scripts/11_bao_cao_hoc_sau.py` | `ket_qua/Quyen/` |
 
 Các file `.parquet` (dữ liệu sạch và dự báo từng chuỗi) không được đưa lên vì dung lượng; chạy lại các script trên để tạo chúng.
 

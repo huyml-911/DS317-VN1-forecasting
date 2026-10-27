@@ -1,0 +1,29 @@
+{
+ "chosen_protocol": "mae_p1",
+ "pilot_val_scores": {
+  "mae_p0": 0.8423356632058352,
+  "mae_p1": 0.7884210704089243,
+  "mse_p0": 0.8523225442807323,
+  "mse_p1": 0.8416532805599785
+ },
+ "best_by_val": "moderntcn",
+ "env": {
+  "git_commit": "8752062bb083c892a4546b51ef9daef08aade1e4+sua_doi_chua_commit",
+  "data_md5": "b0bf6d7ef96a2310646521578f3da1f1",
+  "code_md5": "092104a1390df31cf9c9b9850427171a",
+  "python": "3.12.9",
+  "torch": "2.14.1+cu126",
+  "cuda": "NVIDIA GeForce GTX 1660 Ti",
+  "neuralforecast": "3.3.0",
+  "chronos": "2.3.2",
+  "mlflow": "3.17.2",
+  "pandas": "3.1.0",
+  "numpy": "2.5.4"
+ },
+ "minutes": 115.8681408127149,
+ "figures": [
+  "ket_qua\\Quyen\\hinh_intermittent_1.png",
+  "ket_qua\\Quyen\\hinh_intermittent_2.png",
+  "ket_qua\\Quyen\\hinh_intermittent_3.png"
+ ]
+}
