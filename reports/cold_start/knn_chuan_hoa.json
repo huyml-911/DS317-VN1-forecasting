@@ -1,0 +1,227 @@
+{
+ "chon": {
+  "metric": "log",
+  "anchor": "ca_doan",
+  "season": true,
+  "weight": "deu",
+  "K": 300,
+  "lam": 0.9,
+  "diem_xac_thuc": 0.7698910181346431
+ },
+ "top10_xac_thuc": [
+  {
+   "metric": "log",
+   "anchor": "ca_doan",
+   "season": true,
+   "weight": "deu",
+   "K": 300,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7698910181346431
+  },
+  {
+   "metric": "log",
+   "anchor": "ca_doan",
+   "season": true,
+   "weight": "raft",
+   "K": 300,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.771107005605756
+  },
+  {
+   "metric": "log",
+   "anchor": "gan_day",
+   "season": true,
+   "weight": "deu",
+   "K": 300,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7735716815658212
+  },
+  {
+   "metric": "log",
+   "anchor": "gan_day",
+   "season": true,
+   "weight": "raft",
+   "K": 300,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7740974624175825
+  },
+  {
+   "metric": "log",
+   "anchor": "ca_doan",
+   "season": true,
+   "weight": "deu",
+   "K": 100,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7742000896208612
+  },
+  {
+   "metric": "log",
+   "anchor": "ca_doan",
+   "season": true,
+   "weight": "raft",
+   "K": 100,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7746755669148756
+  },
+  {
+   "metric": "log",
+   "anchor": "gan_day",
+   "season": true,
+   "weight": "raft",
+   "K": 100,
+   "lam": 0.75,
+   "diem_xac_thuc": 0.7749011157325659
+  },
+  {
+   "metric": "log",
+   "anchor": "gan_day",
+   "season": true,
+   "weight": "deu",
+   "K": 100,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7751840086312217
+  },
+  {
+   "metric": "log",
+   "anchor": "gan_day",
+   "season": true,
+   "weight": "raft",
+   "K": 100,
+   "lam": 0.9,
+   "diem_xac_thuc": 0.7754326720682028
+  },
+  {
+   "metric": "log",
+   "anchor": "ca_doan",
+   "season": true,
+   "weight": "deu",
+   "K": 30,
+   "lam": 0.75,
+   "diem_xac_thuc": 0.7755648837252831
+  }
+ ],
+ "chi_knn_tot_nhat_xac_thuc": {
+  "metric": "log",
+  "anchor": "gan_day",
+  "season": true,
+  "weight": "deu",
+  "K": 30,
+  "lam": 0.0,
+  "diem_xac_thuc": 0.8566300261647948
+ },
+ "xac_thuc_co_so": {
+  "cay_tron": 0.7794827409373218,
+  "naive": 0.8654187448802424
+ },
+ "knn_cu_tot_nhat": 0.7923570084108831,
+ "tai_lap": {
+  "scripts_14": 0.7923570084108831,
+  "chay_lai": 0.7923570084108831
+ },
+ "dong_gop_tron_cay": {
+  "so_hinh_dang": [
+   0.7698910181346431,
+   0.7818673711928639
+  ],
+  "muc_gan_day": [
+   0.7698910181346431,
+   0.7735716815658212
+  ],
+  "mua_vu": [
+   0.7829001778038893,
+   0.7698910181346431
+  ],
+  "trong_so_raft": [
+   0.7698910181346431,
+   0.771107005605756
+  ]
+ },
+ "dong_gop_mot_minh": {
+  "so_hinh_dang": [
+   0.8566300261647948,
+   1.2549961307782942
+  ],
+  "muc_gan_day": [
+   0.8889358785701893,
+   0.8566300261647948
+  ],
+  "mua_vu": [
+   0.9148554780736782,
+   0.8566300261647948
+  ],
+  "trong_so_raft": [
+   0.8566300261647948,
+   0.8579179044482049
+  ]
+ },
+ "theo_moc_xac_thuc": [
+  {
+   "moc": "2022-01-10",
+   "so_chuoi": 1923,
+   "cay_tron": {
+    "vn1": 0.6793974713683666,
+    "bias": 0.03505041284346077
+   },
+   "knn_mot_minh": {
+    "vn1": 0.8235095995357392,
+    "bias": -0.06856706939385936
+   },
+   "ket_hop": {
+    "vn1": 0.6399068311277889,
+    "bias": 0.0021638149190768377
+   }
+  },
+  {
+   "moc": "2022-04-11",
+   "so_chuoi": 1548,
+   "cay_tron": {
+    "vn1": 0.718581998997216,
+    "bias": 0.0028806735905824777
+   },
+   "knn_mot_minh": {
+    "vn1": 0.7921792242160867,
+    "bias": 0.013226282883581292
+   },
+   "ket_hop": {
+    "vn1": 0.714065330183493,
+    "bias": 0.002326206872231231
+   }
+  },
+  {
+   "moc": "2022-07-11",
+   "so_chuoi": 1279,
+   "cay_tron": {
+    "vn1": 0.6834752926269181,
+    "bias": -0.1458279557929904
+   },
+   "knn_mot_minh": {
+    "vn1": 0.8346249640655389,
+    "bias": -0.20307293019435482
+   },
+   "ket_hop": {
+    "vn1": 0.696820707644616,
+    "bias": -0.15383910372568566
+   }
+  },
+  {
+   "moc": "2022-10-10",
+   "so_chuoi": 1331,
+   "cay_tron": {
+    "vn1": 1.0364762007567867,
+    "bias": -0.2657996777532494
+   },
+   "knn_mot_minh": {
+    "vn1": 0.9762063168418142,
+    "bias": -0.14578279075778655
+   },
+   "ket_hop": {
+    "vn1": 1.0287712035826746,
+    "bias": -0.25551862941509507
+   }
+  }
+ ],
+ "so_cau_hinh": 320,
+ "chenh_voi_cay_xac_thuc": 0.009591722802678726,
+ "dat_dieu_kien": false,
+ "da_cham_kiem_tra": false
+}

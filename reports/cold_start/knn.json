@@ -1,0 +1,53 @@
+{
+ "chon": {
+  "K": 300,
+  "nhan_ty_le": true,
+  "lam_cay": 0.75,
+  "diem_xac_thuc": 0.7923570084108831
+ },
+ "top5_xac_thuc": [
+  {
+   "K": 300,
+   "nhan_ty_le": true,
+   "lam_cay": 0.75,
+   "diem_xac_thuc": 0.7923570084108831
+  },
+  {
+   "K": 100,
+   "nhan_ty_le": false,
+   "lam_cay": 0.75,
+   "diem_xac_thuc": 0.8003999354278839
+  },
+  {
+   "K": 30,
+   "nhan_ty_le": false,
+   "lam_cay": 0.75,
+   "diem_xac_thuc": 0.8033424156737943
+  },
+  {
+   "K": 100,
+   "nhan_ty_le": true,
+   "lam_cay": 0.75,
+   "diem_xac_thuc": 0.8078959236405083
+  },
+  {
+   "K": 300,
+   "nhan_ty_le": false,
+   "lam_cay": 0.75,
+   "diem_xac_thuc": 0.8115917596518095
+  }
+ ],
+ "chi_knn_tot_nhat_xac_thuc": {
+  "K": 300,
+  "nhan_ty_le": true,
+  "lam_cay": 0.0,
+  "diem_xac_thuc": 0.9270437689979567
+ },
+ "xac_thuc_co_so": {
+  "cay_tron": 0.7794827409373218,
+  "naive": 0.8654187448802424
+ },
+ "chenh_voi_cay_xac_thuc": -0.01287426747356124,
+ "dat_dieu_kien": false,
+ "da_cham_kiem_tra": false
+}

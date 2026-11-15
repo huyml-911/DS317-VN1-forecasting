@@ -1,0 +1,53 @@
+{
+ "xac_thuc_co_so": {
+  "cay_tron": 0.7794827409373218,
+  "naive": 0.8654187448802424
+ },
+ "xac_thuc_chi_chronos": {
+  "c2_trung_vi_gia": 0.8755323764208761,
+  "c2_trung_binh": 0.9825213577465626,
+  "cl_trung_vi": 0.8745529637203238,
+  "cl_trung_binh": 0.9543224463775752
+ },
+ "bias_xac_thuc_chi_chronos": {
+  "c2_trung_vi_gia": -0.1754485505257003,
+  "c2_trung_binh": 0.01981186585702338,
+  "cl_trung_vi": -0.15931473904086757,
+  "cl_trung_binh": 0.021235389190327227
+ },
+ "chon": {
+  "bien_the": "c2_trung_vi_gia",
+  "lam_chronos": 0.25,
+  "diem_xac_thuc": 0.7876415815301252
+ },
+ "top5": [
+  {
+   "bien_the": "c2_trung_vi_gia",
+   "lam_chronos": 0.25,
+   "diem_xac_thuc": 0.7876415815301252
+  },
+  {
+   "bien_the": "cl_trung_vi",
+   "lam_chronos": 0.25,
+   "diem_xac_thuc": 0.7909171557484785
+  },
+  {
+   "bien_the": "c2_trung_vi_gia",
+   "lam_chronos": 0.5,
+   "diem_xac_thuc": 0.8078159206046381
+  },
+  {
+   "bien_the": "cl_trung_binh",
+   "lam_chronos": 0.25,
+   "diem_xac_thuc": 0.8106044986602421
+  },
+  {
+   "bien_the": "cl_trung_vi",
+   "lam_chronos": 0.5,
+   "diem_xac_thuc": 0.8119268844385996
+  }
+ ],
+ "chenh_voi_cay_xac_thuc": -0.008158840592803362,
+ "dat_dieu_kien": false,
+ "da_cham_kiem_tra": false
+}
