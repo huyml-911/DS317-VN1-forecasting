@@ -67,12 +67,13 @@ Script của thí nghiệm này chưa đưa vào kho.
 | 5 | Hiệu chỉnh mùa vụ là bước duy nhất có ích trong kNN; so hình dạng (kiểu RAFT) hại nặng với chuỗi ngắn | kNN một mình 91,5 xuống 85,7 khi có mùa vụ; 125,5 khi so hình dạng |
 | 6 | Cây dự báo thấp chuỗi non ở nửa sau 2022 | Bias -15% (mốc 2022-07) và -27% (mốc 2022-10); chưa điều tra |
 | 7 | Mốc dự báo thật không có cold-start | Ở 2024-01-08 không còn chuỗi chưa ra mắt, không chuỗi nào dưới 13 tuần tuổi |
+| 8 | Obsolescence (chuỗi đang bán rồi tắt hẳn trong 13 tuần tới) có trần 1,25 điểm, nhưng không đoán trước được | Mỗi mốc 2023 có 1.424-2.164 chuỗi như vậy; nếu biết trước và dự báo 0 thì điểm tổng 54,45 xuống 53,20. Quy tắc "k tuần liên tiếp không bán thì giảm dự báo" chỉ cải thiện 0,03 điểm trên xác thực 2022 (cần 0,3), nên không chấm 2023. Ngay cả chuỗi đã 13-25 tuần không bán vẫn có 35% bán lại. Bộ phân loại (cây phân loại, thêm tín hiệu cùng sản phẩm ở kho khác và xu hướng nhà bán hàng-kho) có AUC 0,89-0,90, chỉ hơn số tuần không bán một mình (0,875); áp vào dự báo chỉ tốt hơn 0,02 điểm. Trần trên xác thực 2022 (biết trước) cũng chỉ 0,32 điểm |
 
 ## 6. Việc còn mở (giao lại cho nhóm)
 
 | Việc | Vì sao | Người phù hợp |
 |---|---|---|
-| Tìm nguyên nhân chạy lại cây lệch `results.json` 1,2-1,7 điểm (54,45 so với 55,62), trong khi naive khớp đúng | Mức lệch này lớn hơn mọi cải thiện cold-start; cần biết số nào là số chính thức | Người làm cây |
+| Tìm nguyên nhân chạy lại cây lệch `results.json` 1,2-1,7 điểm (54,45 so với 55,62), trong khi naive khớp đúng | Mức lệch này lớn hơn mọi cải thiện cold-start; cần biết số nào là số chính thức. Đã khoanh vùng: lệch dồn vào mốc 2023-01-09 và nhà bán hàng 0 (60,4 so với 53,8); các mốc và nhóm khác khớp trong khoảng ±1. Chạy lại mốc này khi không cắt giai đoạn phẳng của nhà bán hàng 0 cho 59,6, gần với 58,7 của `results.json`, nên nhiều khả năng `results.json` được tạo trước khi thêm bước cắt giai đoạn phẳng. Chưa khớp tuyệt đối | Người làm cây |
 | Tìm nguyên nhân bias âm lớn của cây với chuỗi non ở mốc 2022-07 và 2022-10 | Có thể là lỗi chung của cây, không riêng cold-start | Người làm cây |
 | Báo cáo nhóm chưa ra mắt và ngủ đông bằng phần đóng góp vào điểm tổng, không bằng điểm nhóm | Điểm nhóm luôn là 200 theo cách tính, dễ gây hiểu nhầm | Người viết báo cáo chung |
 
