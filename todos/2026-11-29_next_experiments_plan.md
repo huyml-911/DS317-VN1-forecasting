@@ -34,6 +34,10 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 
 ## Phase 1: Read-only EDA
 
+> Status note (2026-11-29): the Phase 1 status lines below come from a run that peeked at holdout data when making gate decisions, so they are superseded.
+> The blind redo using only the 29 selection origins is in [reports/2026-11-29_phase1_selection_only.md](../reports/2026-11-29_phase1_selection_only.md).
+> Redo outcome: E2.3 unlocked; E2.1 and E2.2 blocked; E2.4 not unlocked by the gate (one weak origin-level pass for WH177).
+
 ### E1.1 WH177 forecastability (read-only)
 
 - [ ] Hypothesis: WH177 2023 overforecast follows a regime shift that no pre-origin signal anticipated, so WH177 is near-unforecastable beyond a level.

@@ -1,0 +1,4 @@
+scope,blend,median13,median13_gap,median13_wins,median13_beats,mean13,mean13_gap,mean13_wins,mean13_beats,mean52,mean52_gap,mean52_wins,mean52_beats,seasonal52,seasonal52_gap,seasonal52_wins,seasonal52_beats
+C14,109.58 (+3.96),105.69 (-11.57),3.89,10,False,111.78 (+7.88),-2.2,14,False,112.75 (-4.89),-3.17,9,False,130.59 (-18.76),-21.01,7,False
+C18_exWH177,94.68 (-13.88),101.19 (-23.16),-6.51,11,False,104.14 (-4.33),-9.47,13,False,100.62 (-0.95),-5.94,9,False,147.85 (+6.42),-53.17,0,False
+WH177,72.40 (-18.04),80.94 (-17.54),-8.54,9,False,94.05 (-0.23),-21.66,10,False,81.74 (-5.14),-9.34,10,False,100.41 (-11.41),-28.02,5,False
