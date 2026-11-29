@@ -4,9 +4,9 @@ Companion checklist: [todos/2026-11-29_next_experiments_plan.md](../todos/2026-1
 
 ## Scope
 
-This is a planning document only.
+This is a planning document.
 No experiment, training job, or data change was made while writing it.
-Every experiment below has status `planned` or `blocked`.
+Phase 1 (E1.1 to E1.3) was later completed read-only; its statuses below point to the Phase 1 report.
 
 ## Strategy
 
@@ -109,7 +109,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Changed factor.** None; read-only analysis.
 **Method.** Test whether lags, level trend, active-series count, inter-peak gaps, or product-group mix anticipate the 2022 to 2023 bias flip, and compare saved blend error with pre-origin level forecasts (median13, mean13, seasonal level) on all four partitions.
 **Decision.** "Forecastable" only if a signal beats chance on selection and replicates on old validation; otherwise use the E2.4 fallback.
-**Status.** Planned.
+**Status.** Done (read-only, tested): noise beyond a level, unlocks E2.4 ([2026-11-29_phase1_signal_eda.md](2026-11-29_phase1_signal_eda.md)).
 
 ### E1.2 Client 18 non-WH177 leading signals (Phase 1, read-only)
 
@@ -117,7 +117,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Rationale.** They carry about 29% of Client 18 revenue with near-zero long-lead bias, so they look more forecastable than WH177.
 **Changed factor.** None; read-only analysis.
 **Decision.** Go to E2.2 only if a signal shows on selection and replicates on old validation.
-**Status.** Planned.
+**Status.** Done (read-only, tested): `weeks_since_peak` passes, unlocks E2.2 ([2026-11-29_phase1_signal_eda.md](2026-11-29_phase1_signal_eda.md)).
 
 ### E1.3 Client 14 leading signals (Phase 1, read-only)
 
@@ -125,7 +125,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Rationale.** Client 14 error is already about 132% at H1 and spread across 286 products, so a missing timing signal is more plausible than a level problem (F5).
 **Changed factor.** None; read-only analysis.
 **Decision.** Go to E2.1 if a signal exists, otherwise go to E2.3.
-**Status.** Planned.
+**Status.** Done (read-only, tested): no signal, unlocks E2.3; E2.1 stays blocked ([2026-11-29_phase1_signal_eda.md](2026-11-29_phase1_signal_eda.md)).
 
 ### E2.1 Client 14 order-cycle feature in the global GBM (Phase 2)
 
@@ -133,7 +133,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Changed factor.** Add exactly that feature family to the global GBM.
 **Control.** Same-run final group blend with the unchanged GBM.
 **Gate.** G.
-**Status.** Planned, blocked by E1.3.
+**Status.** Blocked: E1.3 found no signal.
 
 ### E2.2 Client 18 non-WH177 feature in the global GBM (Phase 2)
 
@@ -141,7 +141,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Changed factor.** Add exactly that feature family to the global GBM.
 **Control.** Same-run final group blend with the unchanged GBM.
 **Gate.** G on Client 18 excluding WH177, with WH177 not worse by more than 2 pp.
-**Status.** Planned, blocked by E1.2.
+**Status.** Planned, unlocked by E1.2 (feature family: weeks since last history peak).
 
 ### E2.3 Client 14 shrinkage toward a pre-origin level (Phase 2 fallback)
 
@@ -149,7 +149,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Changed factor.** Client 14 forecast becomes `lambda * blend + (1 - lambda) * median13`, with lambda fit on fit origins over 0.00 to 1.00 in steps of 0.05.
 **Control.** Unchanged final group blend.
 **Gate.** G, plus full VN1 must not worsen on the fit set.
-**Status.** Planned, blocked by E1.3.
+**Status.** Planned, unlocked by E1.3.
 
 ### E2.4 WH177 robust fallback (Phase 2 fallback)
 
@@ -157,7 +157,7 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Changed factor.** WH177 forecast becomes `lambda * blend + (1 - lambda) * median13`, with lambda fit on fit origins; other warehouses unchanged.
 **Control.** Unchanged final group blend.
 **Gate.** G on WH177 scope and full VN1; stop if old and new fits pick lambda on opposite sides of 1.
-**Status.** Planned, blocked by E1.1.
+**Status.** Planned, unlocked by E1.1.
 
 ### E3.1 Client 14 client-specific blend weights (Phase 3)
 

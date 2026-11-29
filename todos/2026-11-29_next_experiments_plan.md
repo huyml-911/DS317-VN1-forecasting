@@ -43,7 +43,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Decision rule: "forecastable" only if a pre-origin signal ranks jump weeks better than chance on selection origins and the same direction replicates on old validation; otherwise "noise, use fallback (E2.4)".
 - [ ] Protocol coverage: all four partitions, quarterly table, WH177 scope.
 - [ ] Gate: decision written before any WH177 run.
-- [ ] Status: planned.
+- [x] Status: done (read-only, tested): noise beyond a level, because no pre-origin signal anticipates the 2022 to 2023 bias flip and on 2023 the blend does not beat median13, so E2.4 is unlocked ([reports/2026-11-29_phase1_signal_eda.md](../reports/2026-11-29_phase1_signal_eda.md)).
 
 ### E1.2 Client 18 non-WH177 warehouses leading signals (read-only)
 
@@ -52,7 +52,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Checks: lag autocorrelation of jumps, weeks since last peak, inter-peak gap regularity, product-group co-movement, share of error by warehouse and horizon.
 - [ ] Protocol coverage: all four partitions, quarterly table, Client 18 excluding WH177.
 - [ ] Gate: go to E2.2 only if a signal is visible on selection and replicates on old validation.
-- [ ] Status: planned.
+- [x] Status: done (read-only, tested): `weeks_since_peak` passes the beyond-blend test on selection and replicates on old validation, so E2.2 is unlocked with that one feature family, with a small expected gain ([reports/2026-11-29_phase1_signal_eda.md](../reports/2026-11-29_phase1_signal_eda.md)).
 
 ### E1.3 Client 14 (WH198) leading signals (read-only)
 
@@ -61,7 +61,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Checks: inter-peak gap distribution, weeks since last peak versus next-week jump probability, client-level aggregate lags versus series-level lags, product-group co-movement, H1 error decomposition (H1 VN1 is already about 132%).
 - [ ] Protocol coverage: all four partitions, quarterly table, Client 14 scope.
 - [ ] Gate: go to E2.1 if a signal exists; otherwise go to E2.3.
-- [ ] Status: planned.
+- [x] Status: done (read-only, tested): no order-cycle or co-movement signal, so E2.1 stays blocked and E2.3 is unlocked ([reports/2026-11-29_phase1_signal_eda.md](../reports/2026-11-29_phase1_signal_eda.md)).
 
 ## Phase 2: Targeted change in the global model or fallback
 
@@ -72,7 +72,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Control: final group blend with the unchanged GBM, retrained per origin in the same Kaggle run.
 - [ ] Protocol coverage: old split (4 + 4), new split (29 + 22), full, trusted Client 0, other 45, Client 14, quarterly.
 - [ ] Gate: G.
-- [ ] Status: planned, blocked by E1.3.
+- [ ] Status: blocked; E1.3 found no signal, so E2.1 does not run.
 
 ### E2.2 Client 18 non-WH177 signal feature in the global GBM (conditional on E1.2)
 
@@ -81,7 +81,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Control: same-run final group blend with the unchanged GBM.
 - [ ] Protocol coverage: both splits, all scopes, Client 18 excluding WH177 as treatment scope, quarterly.
 - [ ] Gate: G on Client 18 excluding WH177, and WH177 scope must not worsen by more than 2 pp.
-- [ ] Status: planned, blocked by E1.2.
+- [ ] Status: planned, unlocked by E1.2 (feature family: weeks since last history peak).
 
 ### E2.3 Client 14 shrinkage toward pre-origin level (conditional on E1.3 showing no signal)
 
@@ -90,7 +90,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Control: unchanged final group blend.
 - [ ] Protocol coverage: both splits, all scopes, quarterly.
 - [ ] Gate: G, plus full VN1 must not worsen on the fit set (the scalar shrink worsened selection full VN1 by +0.75 pp).
-- [ ] Status: planned, blocked by E1.3.
+- [ ] Status: planned, unlocked by E1.3 (no signal).
 
 ### E2.4 WH177 robust fallback: shrinkage toward pre-origin median (conditional on E1.1 = noise)
 
@@ -99,7 +99,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Control: unchanged final group blend.
 - [ ] Protocol coverage: both splits, all scopes, Client 18 including and excluding WH177, WH177 scope, quarterly.
 - [ ] Gate: G on WH177 scope and full VN1; also stop if the selected lambda flips direction between old and new fits.
-- [ ] Status: planned, blocked by E1.1.
+- [ ] Status: planned, unlocked by E1.1 (noise beyond a level).
 
 ## Phase 3: Light per-client branch (only if it wins on selection and holds on confirmation)
 
