@@ -43,3 +43,10 @@
   Stage only the files belonging to that task, and never include unrelated workspace changes in its commit.
 
 - For tasks that prepare multiple experiments, create one dedicated dated TODO file in `todos/` and a separate dated report file in `reports/`; document each experiment independently in both files, including its hypothesis, one-factor comparison, protocol coverage, and conclusion or execution status.
+
+- No data leakage, including leakage through experiment selection.
+  Error EDA, signal searches, gate decisions, hyperparameter or blend-weight choices, and hypothesis selection may use only training and selection data (the 29 selection origins in the new split, the four 2022 validation origins in the old split).
+  Never load, print, or inspect holdout results (the 22 confirmation origins or the four 2023 test origins) before a paired Before/After experiment is final.
+  Pre-register tests and gate thresholds before looking at results, and do not switch tests after seeing them.
+  Holdout is scored once, at the end of each paired comparison, and must not feed back into the next experiment's design.
+  Mark any analysis that has already seen holdout as contaminated and do not use it as evidence.
