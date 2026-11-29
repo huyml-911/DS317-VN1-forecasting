@@ -257,6 +257,13 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 **Status.** Done on Kaggle, did not help, confirmation-informed (idea from the E6.5 confirmation look, so confirmation and old test are not independent evidence). Client 14 VN1 improved on all four partitions, but full VN1 worsened on selection (+0.87) and old validation (+0.96) because the shift of Client 14 bias to negative adds to an already negative full bias; the pre-registered gate failed. Confirmation look 7.
 **Details.** [2026-11-29_e6_6_client14_median13.md](2026-11-29_e6_6_client14_median13.md).
 
+### E7.1 Event-week flag for the global GBM (Phase 7)
+
+**Changed factor.** Adding four causal warehouse event-week features to the global GBM column list; control recomputed in the same kernel.
+**Control.** Final group blend with the unchanged GBM; reproduced 58.12 (old validation) and 64.05 (selection).
+**Status.** Done on Kaggle, did not help. Selection: full VN1 -0.53 pp, Client 18 -0.96 pp, other 45 clients -0.49 pp. Old validation: Client 18 +2.14 pp, full VN1 -0.17 pp. Gate failed on G1 (old validation) and on G4 (without 2021 Q4 the Client 18 delta is +0.15 pp). Confirmation and old test were not scored and remain untouched.
+**Details.** [2026-11-29_e7_1_event_week_flag.md](2026-11-29_e7_1_event_week_flag.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).

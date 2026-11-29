@@ -210,6 +210,13 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Protocol coverage: both splits (selection, old validation, confirmation, old test), Client 14 and full VN1, quarterly on selection and confirmation.
 - [x] Status: done on Kaggle, did not help, confirmation-informed (idea from the E6.5 confirmation look). Client 14 VN1 improved on all four partitions, but full VN1 worsened on selection (+0.87) and old validation (+0.96), so the pre-registered gate failed. Look 7. Report: [reports/2026-11-29_e6_6_client14_median13.md](../reports/2026-11-29_e6_6_client14_median13.md).
 
+### E7.1 Event-week flag for the global GBM
+
+- [x] Hypothesis: a causal warehouse event-week feature group (4 columns) lets the global GBM forecast the lumpy WH177 and Client 18 events.
+- [x] Changed factor: the GBM column list only; control recomputed in the same kernel and reproduced 58.12 (old validation) and 64.05 (selection).
+- [x] Protocol coverage: selection (29 origins) and old validation (4 origins) only, plus two leave-one-season-out runs; confirmation and old test were not scored and stay untouched.
+- [x] Status: done on Kaggle, did not help. Selection: full VN1 -0.53 pp, Client 18 -0.96 pp, other 45 clients -0.49 pp. Old validation: Client 18 +2.14 pp. Gate failed on G1 (old validation) and G4 (no 2021 Q4: +0.15 pp). Report: [reports/2026-11-29_e7_1_event_week_flag.md](../reports/2026-11-29_e7_1_event_week_flag.md).
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.
