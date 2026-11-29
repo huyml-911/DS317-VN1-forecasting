@@ -1,0 +1,165 @@
+
+VN1 THEO QUÝ ĐÍCH
+  old_validation_2022:
+    Client 18: 2022Q1 MAE 52.9% / VN1 56.6% (1 mốc); 2022Q2 MAE 50.1% / VN1 60.2% (2 mốc); 2022Q3 MAE 50.6% / VN1 71.3% (2 mốc); 2022Q4 MAE 61.4% / VN1 81.2% (2 mốc); 2023Q1 MAE 66.3% / VN1 113.7% (1 mốc)
+    Client 14: 2022Q1 MAE 64.8% / VN1 89.1% (1 mốc); 2022Q2 MAE 70.0% / VN1 90.5% (2 mốc); 2022Q3 MAE 87.7% / VN1 117.1% (2 mốc); 2022Q4 MAE 123.7% / VN1 169.1% (2 mốc); 2023Q1 MAE 101.7% / VN1 115.9% (1 mốc)
+    Client 21: 2022Q1 MAE 25.5% / VN1 32.6% (1 mốc); 2022Q2 MAE 30.5% / VN1 53.5% (2 mốc); 2022Q3 MAE 35.8% / VN1 61.3% (2 mốc); 2022Q4 MAE 47.8% / VN1 78.5% (2 mốc); 2023Q1 MAE 73.0% / VN1 114.0% (1 mốc)
+    Client 5: 2022Q1 MAE 64.6% / VN1 73.8% (1 mốc); 2022Q2 MAE 65.5% / VN1 85.0% (2 mốc); 2022Q3 MAE 62.2% / VN1 66.9% (2 mốc); 2022Q4 MAE 60.8% / VN1 63.9% (2 mốc); 2023Q1 MAE 57.7% / VN1 66.3% (1 mốc)
+  old_test_2023:
+    Client 18: 2023Q1 MAE 65.5% / VN1 74.7% (1 mốc); 2023Q2 MAE 97.1% / VN1 132.8% (2 mốc); 2023Q3 MAE 100.9% / VN1 144.9% (2 mốc); 2023Q4 MAE 93.9% / VN1 123.4% (2 mốc); 2024Q1 MAE 106.9% / VN1 133.2% (1 mốc)
+    Client 14: 2023Q1 MAE 102.7% / VN1 114.9% (1 mốc); 2023Q2 MAE 118.3% / VN1 144.1% (2 mốc); 2023Q3 MAE 108.7% / VN1 133.0% (2 mốc); 2023Q4 MAE 149.8% / VN1 231.6% (2 mốc); 2024Q1 MAE 113.3% / VN1 117.8% (1 mốc)
+    Client 21: 2023Q1 MAE 71.9% / VN1 73.9% (1 mốc); 2023Q2 MAE 93.2% / VN1 129.2% (2 mốc); 2023Q3 MAE 57.9% / VN1 74.7% (2 mốc); 2023Q4 MAE 58.0% / VN1 93.0% (2 mốc); 2024Q1 MAE 52.1% / VN1 79.2% (1 mốc)
+    Client 5: 2023Q1 MAE 45.8% / VN1 56.5% (1 mốc); 2023Q2 MAE 57.6% / VN1 70.2% (2 mốc); 2023Q3 MAE 48.0% / VN1 60.9% (2 mốc); 2023Q4 MAE 56.6% / VN1 72.0% (2 mốc); 2024Q1 MAE 62.7% / VN1 68.9% (1 mốc)
+  new_selection:
+    Client 18: 2021Q4 MAE 64.6% / VN1 112.9% (6 mốc); 2022Q1 MAE 56.6% / VN1 75.1% (13 mốc); 2022Q2 MAE 49.3% / VN1 57.9% (13 mốc); 2022Q3 MAE 48.7% / VN1 70.1% (13 mốc); 2022Q4 MAE 59.3% / VN1 84.3% (8 mốc); 2023Q1 MAE 66.3% / VN1 113.7% (1 mốc)
+    Client 14: 2021Q4 MAE 77.4% / VN1 99.3% (6 mốc); 2022Q1 MAE 65.3% / VN1 83.5% (13 mốc); 2022Q2 MAE 67.6% / VN1 89.2% (13 mốc); 2022Q3 MAE 97.9% / VN1 119.9% (13 mốc); 2022Q4 MAE 128.7% / VN1 180.9% (8 mốc); 2023Q1 MAE 101.7% / VN1 115.9% (1 mốc)
+    Client 21: 2021Q4 MAE 35.8% / VN1 52.7% (6 mốc); 2022Q1 MAE 30.9% / VN1 49.0% (13 mốc); 2022Q2 MAE 26.2% / VN1 44.7% (13 mốc); 2022Q3 MAE 33.1% / VN1 55.3% (13 mốc); 2022Q4 MAE 56.3% / VN1 87.6% (8 mốc); 2023Q1 MAE 73.0% / VN1 114.0% (1 mốc)
+    Client 5: 2021Q4 MAE 91.9% / VN1 146.4% (6 mốc); 2022Q1 MAE 70.8% / VN1 93.6% (13 mốc); 2022Q2 MAE 55.6% / VN1 73.2% (13 mốc); 2022Q3 MAE 52.9% / VN1 57.5% (13 mốc); 2022Q4 MAE 62.2% / VN1 67.9% (8 mốc); 2023Q1 MAE 57.7% / VN1 66.3% (1 mốc)
+  new_confirmation:
+    Client 18: 2023Q1 MAE 56.9% / VN1 61.6% (6 mốc); 2023Q2 MAE 85.1% / VN1 116.8% (13 mốc); 2023Q3 MAE 78.6% / VN1 91.5% (13 mốc); 2023Q4 MAE 102.5% / VN1 137.7% (8 mốc); 2024Q1 MAE 106.9% / VN1 133.2% (1 mốc)
+    Client 14: 2023Q1 MAE 109.5% / VN1 130.4% (6 mốc); 2023Q2 MAE 116.8% / VN1 143.4% (13 mốc); 2023Q3 MAE 119.7% / VN1 139.5% (13 mốc); 2023Q4 MAE 125.8% / VN1 165.1% (8 mốc); 2024Q1 MAE 113.3% / VN1 117.8% (1 mốc)
+    Client 21: 2023Q1 MAE 60.2% / VN1 74.8% (6 mốc); 2023Q2 MAE 73.4% / VN1 89.4% (13 mốc); 2023Q3 MAE 53.0% / VN1 68.1% (13 mốc); 2023Q4 MAE 62.2% / VN1 89.6% (8 mốc); 2024Q1 MAE 52.1% / VN1 79.2% (1 mốc)
+    Client 5: 2023Q1 MAE 38.7% / VN1 47.3% (6 mốc); 2023Q2 MAE 46.0% / VN1 58.4% (13 mốc); 2023Q3 MAE 44.2% / VN1 52.0% (13 mốc); 2023Q4 MAE 57.7% / VN1 71.8% (8 mốc); 2024Q1 MAE 62.7% / VN1 68.9% (1 mốc)
+KIỂM ĐỊNH GIẢ THUYẾT LỖI - DỰ BÁO ĐÓNG BĂNG, KHÔNG TRAIN
+Các tỷ lệ lỗi/VN1 là trung bình theo mốc; bias được giữ có dấu để thấy triệt tiêu.
+Các mốc chồng lấp, nên không diễn giải như các quan sát độc lập.
+Client 18, old_validation_2022: MAE 52.77%, bias -16.24%, VN1 71.19% (4 mốc)
+Client 18, old_test_2023: MAE 81.61%, bias +14.76%, VN1 103.62% (4 mốc)
+Client 18, new_selection: MAE 54.51%, bias -17.46%, VN1 75.89% (29 mốc)
+Client 18, new_confirmation: MAE 81.79%, bias +16.62%, VN1 101.86% (22 mốc)
+Client 14, old_validation_2022: MAE 93.33%, bias +10.39%, VN1 125.23% (4 mốc)
+Client 14, old_test_2023: MAE 111.75%, bias +9.72%, VN1 135.04% (4 mốc)
+Client 14, new_selection: MAE 85.70%, bias +3.96%, VN1 109.58% (29 mốc)
+Client 14, new_confirmation: MAE 115.15%, bias +15.45%, VN1 136.21% (22 mốc)
+Client 21, old_validation_2022: MAE 39.38%, bias -13.56%, VN1 64.96% (4 mốc)
+Client 21, old_test_2023: MAE 62.74%, bias +0.74%, VN1 82.95% (4 mốc)
+Client 21, new_selection: MAE 36.46%, bias -12.14%, VN1 56.96% (29 mốc)
+Client 21, new_confirmation: MAE 61.61%, bias +0.80%, VN1 77.82% (22 mốc)
+Client 5, old_validation_2022: MAE 59.02%, bias -8.63%, VN1 67.65% (4 mốc)
+Client 5, old_test_2023: MAE 48.97%, bias -12.06%, VN1 61.43% (4 mốc)
+Client 5, new_selection: MAE 63.02%, bias -12.58%, VN1 80.09% (29 mốc)
+Client 5, new_confirmation: MAE 47.16%, bias -10.93%, VN1 58.17% (22 mốc)
+
+WAREHOUSE | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 18: 177 MAE 48.9% bias -16.8% VN1 66.6% (lỗi 77.1%, doanh thu 83.1%, dự báo 83.0%); not_177 MAE 72.6% bias -13.0% VN1 94.4% (lỗi 22.9%, doanh thu 16.9%, dự báo 17.0%)
+  old_test_2023:
+    Client 18: 177 MAE 88.1% bias +29.8% VN1 126.8% (lỗi 74.2%, doanh thu 71.2%, dự báo 77.4%); not_177 MAE 72.9% bias -10.4% VN1 83.3% (lỗi 25.8%, doanh thu 28.8%, dự báo 22.6%)
+  new_selection:
+    Client 18: 177 MAE 51.1% bias -18.0% VN1 72.4% (lỗi 78.0%, doanh thu 83.5%, dự báo 82.9%); not_177 MAE 71.9% bias -13.9% VN1 94.7% (lỗi 22.0%, doanh thu 16.5%, dự báo 17.1%)
+  new_confirmation:
+    Client 18: 177 MAE 85.8% bias +29.1% VN1 118.8% (lỗi 73.2%, doanh thu 71.4%, dự báo 77.3%); not_177 MAE 76.5% bias -7.8% VN1 87.7% (lỗi 26.8%, doanh thu 28.6%, dự báo 22.7%)
+
+WAREHOUSE | H1 | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 18: 177 MAE 51.7% bias -34.7% VN1 86.7% (lỗi 79.1%, doanh thu 83.8%, dự báo 83.2%); not_177 MAE 62.7% bias -32.1% VN1 100.1% (lỗi 20.9%, doanh thu 16.2%, dự báo 16.8%)
+  old_test_2023:
+    Client 18: 177 MAE 58.3% bias +0.6% VN1 88.5% (lỗi 71.6%, doanh thu 72.7%, dự báo 77.0%); not_177 MAE 57.5% bias -25.3% VN1 91.8% (lỗi 28.4%, doanh thu 27.3%, dự báo 23.0%)
+  new_selection:
+    Client 18: 177 MAE 37.5% bias -8.0% VN1 56.5% (lỗi 74.8%, doanh thu 83.4%, dự báo 83.5%); not_177 MAE 57.5% bias -8.4% VN1 81.6% (lỗi 25.2%, doanh thu 16.6%, dự báo 16.5%)
+  new_confirmation:
+    Client 18: 177 MAE 50.3% bias +1.5% VN1 68.0% (lỗi 73.3%, doanh thu 76.1%, dự báo 76.7%); not_177 MAE 55.2% bias -5.4% VN1 72.7% (lỗi 26.7%, doanh thu 23.9%, dự báo 23.3%)
+
+WAREHOUSE | H10_13 | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 18: 177 MAE 53.7% bias -13.3% VN1 67.4% (lỗi 77.4%, doanh thu 84.5%, dự báo 82.8%); not_177 MAE 85.2% bias -0.9% VN1 104.2% (lỗi 22.6%, doanh thu 15.5%, dự báo 17.2%)
+  old_test_2023:
+    Client 18: 177 MAE 103.8% bias +45.2% VN1 149.0% (lỗi 73.7%, doanh thu 69.7%, dự báo 77.8%); not_177 MAE 89.9% bias +2.4% VN1 110.4% (lỗi 26.3%, doanh thu 30.3%, dự báo 22.2%)
+  new_selection:
+    Client 18: 177 MAE 55.3% bias -16.8% VN1 75.6% (lỗi 77.5%, doanh thu 83.3%, dự báo 82.6%); not_177 MAE 79.4% bias -11.1% VN1 103.0% (lỗi 22.5%, doanh thu 16.7%, dự báo 17.4%)
+  new_confirmation:
+    Client 18: 177 MAE 109.4% bias +51.8% VN1 161.5% (lỗi 73.1%, doanh thu 67.7%, dự báo 77.6%); not_177 MAE 87.7% bias -3.1% VN1 105.4% (lỗi 26.9%, doanh thu 32.3%, dự báo 22.4%)
+
+ACTIVITY | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 18: active MAE 51.1% bias -13.9% VN1 68.2% (lỗi 93.9%, doanh thu 97.4%, dự báo 99.7%); dormant MAE 441.4% bias +254.6% VN1 758.8% (lỗi 1.3%, doanh thu 0.4%, dự báo 0.3%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 4.9%, doanh thu 2.3%, dự báo 0.0%)
+  old_test_2023:
+    Client 18: active MAE 80.3% bias +19.1% VN1 105.1% (lỗi 94.5%, doanh thu 96.2%, dự báo 99.7%); dormant MAE 283.5% bias +92.6% VN1 419.5% (lỗi 0.7%, doanh thu 0.2%, dự báo 0.3%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 4.9%, doanh thu 3.6%, dự báo 0.0%)
+  new_selection:
+    Client 18: active MAE 52.5% bias -14.5% VN1 71.7% (lỗi 92.4%, doanh thu 96.0%, dự báo 99.7%); dormant MAE 359.5% bias +176.2% VN1 607.6% (lỗi 1.3%, doanh thu 0.6%, dự báo 0.3%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 6.3%, doanh thu 3.5%, dự báo 0.0%)
+  new_confirmation:
+    Client 18: active MAE 80.4% bias +21.9% VN1 104.1% (lỗi 93.6%, doanh thu 95.3%, dự báo 99.7%); dormant MAE 276.6% bias +90.5% VN1 400.1% (lỗi 0.7%, doanh thu 0.3%, dự báo 0.3%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 5.7%, doanh thu 4.4%, dự báo 0.0%)
+
+OUTCOME | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 14: positive MAE 60.7% bias -22.2% VN1 82.9% (lỗi 69.3%, doanh thu 100.0%, dự báo 73.9%); zero MAE N/A bias N/A VN1 N/A (lỗi 30.7%, doanh thu 0.0%, dự báo 26.1%)
+    Client 5: positive MAE 53.7% bias -14.0% VN1 67.7% (lỗi 91.2%, doanh thu 100.0%, dự báo 94.0%); zero MAE N/A bias N/A VN1 N/A (lỗi 8.8%, doanh thu 0.0%, dự báo 6.0%)
+  old_test_2023:
+    Client 14: positive MAE 61.5% bias -40.5% VN1 102.0% (lỗi 55.5%, doanh thu 100.0%, dự báo 54.1%); zero MAE N/A bias N/A VN1 N/A (lỗi 44.5%, doanh thu 0.0%, dự báo 45.9%)
+    Client 5: positive MAE 44.7% bias -16.3% VN1 61.0% (lỗi 91.2%, doanh thu 100.0%, dự báo 95.3%); zero MAE N/A bias N/A VN1 N/A (lỗi 8.8%, doanh thu 0.0%, dự báo 4.7%)
+  new_selection:
+    Client 14: positive MAE 59.1% bias -22.7% VN1 81.7% (lỗi 72.0%, doanh thu 100.0%, dự báo 76.8%); zero MAE N/A bias N/A VN1 N/A (lỗi 28.0%, doanh thu 0.0%, dự báo 23.2%)
+    Client 5: positive MAE 56.9% bias -18.7% VN1 77.8% (lỗi 91.0%, doanh thu 100.0%, dự báo 92.8%); zero MAE N/A bias N/A VN1 N/A (lỗi 9.0%, doanh thu 0.0%, dự báo 7.2%)
+  new_confirmation:
+    Client 14: positive MAE 60.4% bias -39.3% VN1 99.7% (lỗi 52.7%, doanh thu 100.0%, dự báo 52.5%); zero MAE N/A bias N/A VN1 N/A (lỗi 47.3%, doanh thu 0.0%, dự báo 47.5%)
+    Client 5: positive MAE 43.3% bias -14.8% VN1 58.1% (lỗi 91.7%, doanh thu 100.0%, dự báo 95.7%); zero MAE N/A bias N/A VN1 N/A (lỗi 8.3%, doanh thu 0.0%, dự báo 4.3%)
+
+WAREHOUSE | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 21: 136 MAE 213.6% bias +84.1% VN1 392.3% (lỗi 5.9%, doanh thu 1.8%, dự báo 0.9%); not_136 MAE 38.0% bias -13.0% VN1 62.9% (lỗi 94.1%, doanh thu 98.2%, dự báo 99.1%)
+  old_test_2023:
+    Client 21: 136 MAE 188.4% bias +39.3% VN1 306.5% (lỗi 17.0%, doanh thu 7.8%, dự báo 5.7%); not_136 MAE 56.7% bias +2.6% VN1 78.4% (lỗi 83.0%, doanh thu 92.2%, dự báo 94.3%)
+  new_selection:
+    Client 21: 136 MAE 191.6% bias +59.9% VN1 333.6% (lỗi 5.6%, doanh thu 1.8%, dự báo 0.9%); not_136 MAE 35.1% bias -11.7% VN1 54.6% (lỗi 94.4%, doanh thu 98.2%, dự báo 99.1%)
+  new_confirmation:
+    Client 21: 136 MAE 222.9% bias +84.5% VN1 380.4% (lỗi 22.7%, doanh thu 9.1%, dự báo 8.6%); not_136 MAE 52.4% bias +1.4% VN1 70.6% (lỗi 77.3%, doanh thu 90.9%, dự báo 91.4%)
+
+WAREHOUSE136_EX_TOP_PRODUCTS | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 21: 136_without_7572_11751 MAE 213.6% bias +84.1% VN1 392.3% (lỗi 5.9%, doanh thu 1.8%, dự báo 0.9%)
+  old_test_2023:
+    Client 21: 136_without_7572_11751 MAE 155.4% bias -5.1% VN1 228.9% (lỗi 7.2%, doanh thu 3.4%, dự báo 2.2%)
+  new_selection:
+    Client 21: 136_without_7572_11751 MAE 191.6% bias +59.9% VN1 333.6% (lỗi 5.6%, doanh thu 1.8%, dự báo 0.9%)
+  new_confirmation:
+    Client 21: 136_without_7572_11751 MAE 217.2% bias +81.9% VN1 364.1% (lỗi 10.1%, doanh thu 3.9%, dự báo 4.1%)
+
+AGE_SINCE_FIRST_SALE | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 21: 26_51w MAE 45.9% bias -1.9% VN1 86.4% (lỗi 6.3%, doanh thu 5.9%, dự báo 6.3%); 52w_plus MAE 34.3% bias -1.8% VN1 50.6% (lỗi 68.0%, doanh thu 69.4%, dự báo 83.5%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 16.2%, doanh thu 14.0%, dự báo 0.0%); under_26w MAE 33.8% bias -18.2% VN1 52.0% (lỗi 9.5%, doanh thu 10.6%, dự báo 10.2%)
+  old_test_2023:
+    Client 21: 26_51w MAE 46.7% bias +11.9% VN1 74.3% (lỗi 38.2%, doanh thu 46.1%, dự báo 42.6%); 52w_plus MAE 80.8% bias +56.5% VN1 138.3% (lỗi 18.9%, doanh thu 15.0%, dự báo 24.1%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 5.6%, doanh thu 3.8%, dự báo 0.0%); under_26w MAE 78.2% bias +4.0% VN1 115.1% (lỗi 37.2%, doanh thu 35.1%, dự báo 33.3%)
+  new_selection:
+    Client 21: 26_51w MAE 40.1% bias +0.2% VN1 69.6% (lỗi 5.0%, doanh thu 5.6%, dự báo 5.8%); 52w_plus MAE 31.6% bias -3.0% VN1 47.4% (lỗi 70.4%, doanh thu 75.2%, dự báo 85.3%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 15.1%, doanh thu 9.6%, dự báo 0.0%); under_26w MAE 36.0% bias -17.6% VN1 58.1% (lỗi 9.5%, doanh thu 9.6%, dự báo 8.8%)
+  new_confirmation:
+    Client 21: 26_51w MAE 49.3% bias +12.1% VN1 78.5% (lỗi 37.1%, doanh thu 46.6%, dự báo 42.1%); 52w_plus MAE 78.1% bias +58.3% VN1 136.6% (lỗi 16.9%, doanh thu 13.1%, dự báo 21.6%); no_prior_sale MAE 100.0% bias -100.0% VN1 200.0% (lỗi 6.9%, doanh thu 4.3%, dự báo 0.0%); under_26w MAE 74.8% bias +3.5% VN1 102.1% (lỗi 39.1%, doanh thu 36.0%, dự báo 36.3%)
+
+GROWTH | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 5: emerging_or_restart MAE 91.1% bias +10.0% VN1 134.3% (lỗi 10.5%, doanh thu 7.0%, dự báo 7.3%); falling_le20pct MAE 58.2% bias -9.8% VN1 74.1% (lỗi 25.8%, doanh thu 26.7%, dự báo 26.3%); rising_ge20pct MAE 59.5% bias -11.2% VN1 71.9% (lỗi 46.1%, doanh thu 44.7%, dự báo 44.8%); stable MAE 43.8% bias -3.2% VN1 52.0% (lỗi 14.8%, doanh thu 20.2%, dự báo 21.1%)
+  old_test_2023:
+    Client 5: emerging_or_restart MAE 88.9% bias -8.3% VN1 117.4% (lỗi 6.8%, doanh thu 4.9%, dự báo 3.3%); falling_le20pct MAE 47.9% bias -11.1% VN1 59.0% (lỗi 22.9%, doanh thu 23.8%, dự báo 24.2%); rising_ge20pct MAE 52.7% bias -11.3% VN1 65.9% (lỗi 47.3%, doanh thu 43.9%, dự báo 44.9%); stable MAE 36.4% bias -8.2% VN1 44.6% (lỗi 19.5%, doanh thu 25.8%, dự báo 27.3%)
+  new_selection:
+    Client 5: emerging_or_restart MAE 100.1% bias -4.6% VN1 153.3% (lỗi 11.7%, doanh thu 7.9%, dự báo 8.7%); falling_le20pct MAE 57.6% bias -13.4% VN1 74.9% (lỗi 22.7%, doanh thu 24.4%, dự báo 24.4%); rising_ge20pct MAE 61.8% bias -12.5% VN1 79.0% (lỗi 44.8%, doanh thu 44.5%, dự báo 45.8%); stable MAE 49.9% bias -9.7% VN1 64.3% (lỗi 15.6%, doanh thu 19.6%, dự báo 20.5%)
+  new_confirmation:
+    Client 5: emerging_or_restart MAE 83.4% bias -12.8% VN1 106.7% (lỗi 6.2%, doanh thu 4.0%, dự báo 3.1%); falling_le20pct MAE 48.1% bias -9.5% VN1 57.6% (lỗi 21.3%, doanh thu 21.0%, dự báo 21.5%); rising_ge20pct MAE 48.4% bias -8.8% VN1 58.0% (lỗi 44.6%, doanh thu 43.7%, dự báo 44.9%); stable MAE 37.0% bias -7.6% VN1 45.5% (lỗi 23.1%, doanh thu 29.0%, dự báo 30.2%)
+
+WAREHOUSE | all | MAE / bias / VN1; tỷ trọng lỗi/doanh thu/dự báo trên client
+  old_validation_2022:
+    Client 5: 56 MAE 55.0% bias -3.5% VN1 69.6% (lỗi 25.5%, doanh thu 26.5%, dự báo 28.1%); 58 MAE 52.4% bias -10.4% VN1 66.9% (lỗi 35.0%, doanh thu 38.1%, dự báo 37.7%); not_58_or_56 MAE 68.7% bias -5.7% VN1 80.4% (lỗi 39.5%, doanh thu 35.4%, dự báo 34.3%)
+  old_test_2023:
+    Client 5: 56 MAE 44.0% bias -5.7% VN1 50.0% (lỗi 21.8%, doanh thu 23.4%, dự báo 25.3%); 58 MAE 39.5% bias -8.4% VN1 48.8% (lỗi 32.2%, doanh thu 38.9%, dự báo 41.5%); not_58_or_56 MAE 62.9% bias -17.7% VN1 80.7% (lỗi 46.0%, doanh thu 37.6%, dự báo 33.1%)
+  new_selection:
+    Client 5: 56 MAE 57.3% bias -9.2% VN1 76.8% (lỗi 25.2%, doanh thu 26.7%, dự báo 27.9%); 58 MAE 56.0% bias -12.7% VN1 77.9% (lỗi 34.2%, doanh thu 37.3%, dự báo 37.5%); not_58_or_56 MAE 73.7% bias -10.3% VN1 94.3% (lỗi 40.6%, doanh thu 35.9%, dự báo 34.6%)
+  new_confirmation:
+    Client 5: 56 MAE 43.8% bias -8.1% VN1 53.8% (lỗi 23.4%, doanh thu 24.6%, dự báo 25.3%); 58 MAE 38.0% bias -6.8% VN1 45.4% (lỗi 32.6%, doanh thu 39.6%, dự báo 41.9%); not_58_or_56 MAE 59.6% bias -14.3% VN1 73.8% (lỗi 43.9%, doanh thu 35.8%, dự báo 32.8%)
+
+HORIZON SO SÁNH CÙNG TUẦN ĐÍCH VÀ CÙNG CHUỖI (H1-4 so với H10-13)
+new_selection, Client 18, short_H1_4: VN1 55.12%, MAE 41.57%, bias -3.59%, 47 tuần đích ghép
+new_selection, Client 18, long_H10_13: VN1 76.15%, MAE 57.74%, bias -10.41%, 47 tuần đích ghép
+new_selection, Client 14, short_H1_4: VN1 106.27%, MAE 79.98%, bias +7.22%, 47 tuần đích ghép
+new_selection, Client 14, long_H10_13: VN1 120.49%, MAE 87.48%, bias +5.07%, 47 tuần đích ghép
+new_selection, Client 21, short_H1_4: VN1 40.54%, MAE 25.27%, bias -5.64%, 47 tuần đích ghép
+new_selection, Client 21, long_H10_13: VN1 64.54%, MAE 37.28%, bias -9.63%, 47 tuần đích ghép
+new_selection, Client 5, short_H1_4: VN1 61.55%, MAE 48.39%, bias -0.22%, 47 tuần đích ghép
+new_selection, Client 5, long_H10_13: VN1 88.36%, MAE 70.01%, bias -15.15%, 47 tuần đích ghép
+new_confirmation, Client 18, short_H1_4: VN1 82.91%, MAE 64.06%, bias +10.58%, 34 tuần đích ghép
+new_confirmation, Client 18, long_H10_13: VN1 135.12%, MAE 97.72%, bias +33.77%, 34 tuần đích ghép
+new_confirmation, Client 14, short_H1_4: VN1 142.68%, MAE 114.99%, bias +17.30%, 34 tuần đích ghép
+new_confirmation, Client 14, long_H10_13: VN1 187.46%, MAE 137.05%, bias +48.38%, 34 tuần đích ghép
+new_confirmation, Client 21, short_H1_4: VN1 64.58%, MAE 47.97%, bias +2.16%, 34 tuần đích ghép
+new_confirmation, Client 21, long_H10_13: VN1 93.50%, MAE 73.44%, bias -4.14%, 34 tuần đích ghép
+new_confirmation, Client 5, short_H1_4: VN1 44.89%, MAE 36.24%, bias -4.21%, 34 tuần đích ghép
+new_confirmation, Client 5, long_H10_13: VN1 64.27%, MAE 51.57%, bias -11.37%, 34 tuần đích ghép
+
+CSV chi tiết: reports\client_hypotheses_eda\validation
