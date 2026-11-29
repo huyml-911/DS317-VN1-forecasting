@@ -40,3 +40,5 @@
   Show the number of contributing origins; flag quarters with fewer than three origins and distinguish partial horizons that cross a quarter boundary.
 - Commit the files for each completed experiment or other substantial task after verification.
   Stage only the files belonging to that task, and never include unrelated workspace changes in its commit.
+
+- For tasks that prepare multiple experiments, create one dedicated dated TODO file in `todos/` and a separate dated report file in `reports/`; document each experiment independently in both files, including its hypothesis, one-factor comparison, protocol coverage, and conclusion or execution status.
