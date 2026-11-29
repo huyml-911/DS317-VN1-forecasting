@@ -1,113 +1,121 @@
-# Top-Client Follow-Up Experiment Plan and Readiness Report (2026-11-29)
+# Top-Client Independent Follow-Up Experiments (2026-11-29)
 
-## Scope and execution status
+## Execution and verification
 
-This report converts the existing diagnosis evidence into independent follow-up plans for Clients 18, 14, 21, and 5.
+Kaggle kernel `quyenuit24/vn1-top-client-independent-follow-up-20261129` completed successfully.
+The final output was downloaded to `kaggle_top_client_followup/pulled-complete/`.
+The machine-readable results are in `top_client_followup/results.json` and quarterly metrics are in `top_client_followup/quarter_metrics.csv`.
+The kernel log is `vn1-top-client-independent-follow-up-20261129.log`.
+The first three kernel versions failed during input discovery or pandas column access; version 4 completed after the corrections.
+The result JSON reports 10 arms: five independent treatments under each split protocol.
+The job verified 57 forecast origins, 15,053 series, a 13-week horizon, seed 0, and scikit-learn 1.8.0.
+Baseline reproduction was 52.14% on the old 2023 test set and 50.47% on the new confirmation set.
+Both scores were recomputed from the same saved forecasts for each Before/After pair.
 
-No model was trained, tuned, or changed, and no forecasts were scored during this task.
+## Evaluation protocol
 
-No experiment was requested for execution, so no Kaggle job was created or submitted.
+The old protocol fits on four 2022 validation origins and evaluates on four 2023 test origins.
+The new protocol fits on 29 selection origins and evaluates on 22 confirmation origins.
+Fit-set metrics are not held-out evidence.
+The old test and new confirmation periods overlap, so these results are retrospective rather than independent future holdouts.
+Client 0 metrics are reported only on trusted origins; the runner uses origins 138 onward.
+All treatments are isolated by client and do not change any other client forecasts.
 
-## Evidence reviewed
+## Fitted treatment settings
 
-The review used `reports/client_hypotheses_eda/client_specific_hypotheses.md`, `reports/client_hypotheses_eda/hypothesis_validation.md`, `reports/top_contributor_error_diagnosis.md`, `reports/experiment_top_contributor_calibration.md`, `reports/baseline_tron_nhom_hai_cach_chia.md`, `scripts/42_inspect_top_contributor_errors.py`, `scripts/39_top_contributor_calibration.py`, `scripts/31_baseline_tron_nhom.py`, and the synchronized baseline bundle and archived forecasts.
+Client 18 uses warehouse 177 horizon-bucket scales H1-H4/H5-H9/H10-H13 of 1.12/1.05/1.05 when fit on the old validation set and 1.06/1.05/1.06 when fit on the new selection set.
+Client 14 occurrence thresholds are 2,688.55 for the old fit and 469.23 for the new fit.
+The subsequent Client 14 positive-magnitude scales are 0.65 and 0.82, respectively, with occurrence decisions frozen.
+Client 21 warehouse 136 scales are 0.16 for the old fit and 0.14 for the new fit.
+Client 5 uses the identity treatment as a negative control.
 
-The baseline report defines 4 old 2022 validation origins, 4 old 2023 test origins, 29 new selection origins, and 22 new confirmation origins.
+## Held-out results
 
-The local baseline archive contains 57 forecast files, and its completed metadata records seed 0, scikit-learn 1.8.0, both old split groups, and both new split groups.
+Each table compares the matched baseline and treatment fitted under the corresponding split protocol.
+A positive VN1 change means the treatment worsened the score.
 
-The baseline report states that each archived origin file contains component forecasts, actuals, a valid-cell mask, and Client 0 trust flags, so the available local evidence supports scoring both protocols when running an authorized experiment.
+### Client 18 - warehouse 177 horizon buckets
 
-The prescribed comparison baseline is the synchronized `results/goi_demo_VN1.zip` source, seed 0, scikit-learn 1.8.0, and the per-origin GBM training protocol documented in `reports/baseline_tron_nhom_hai_cach_chia.md`.
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Old test 2023 - Full VN1 | 52.14% | 52.75% |
+| Old test 2023 - Target-client VN1 | 126.82% | 137.43% |
+| Old test 2023 - Trusted Client 0 VN1 | 50.19% | 50.19% |
+| Old test 2023 - Other 45 clients VN1 | 52.89% | 53.66% |
+| New confirmation - Full VN1 | 50.47% | 50.68% |
+| New confirmation - Target-client VN1 | 118.79% | 127.97% |
+| New confirmation - Trusted Client 0 VN1 | 55.92% | 55.92% |
+| New confirmation - Other 45 clients VN1 | 50.92% | 51.33% |
 
-The published 52.14% score is only a reproduction check; every future paired comparison must recompute its baseline from the same forecasts, labels, origins, scorer, and environment as its variant.
+### Client 14 - occurrence threshold only
 
-## Independent client decisions
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Old test 2023 - Full VN1 | 52.14% | 51.72% |
+| Old test 2023 - Target-client VN1 | 135.04% | 158.02% |
+| Old test 2023 - Trusted Client 0 VN1 | 50.19% | 50.19% |
+| Old test 2023 - Other 45 clients VN1 | 52.89% | 52.37% |
+| New confirmation - Full VN1 | 50.47% | 50.39% |
+| New confirmation - Target-client VN1 | 136.21% | 128.27% |
+| New confirmation - Trusted Client 0 VN1 | 55.92% | 55.92% |
+| New confirmation - Other 45 clients VN1 | 50.92% | 50.69% |
 
-### Client 18
+### Client 14 - positive magnitude after frozen occurrence
 
-The matched-target diagnosis found Client 18 VN1 of 82.91% at H1-H4 and 135.12% at H10-H13.
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Old test 2023 - Full VN1 | 52.14% | 51.68% |
+| Old test 2023 - Target-client VN1 | 135.04% | 168.58% |
+| Old test 2023 - Trusted Client 0 VN1 | 50.19% | 50.19% |
+| Old test 2023 - Other 45 clients VN1 | 52.89% | 52.77% |
+| New confirmation - Full VN1 | 50.47% | 50.41% |
+| New confirmation - Target-client VN1 | 136.21% | 118.53% |
+| New confirmation - Trusted Client 0 VN1 | 55.92% | 55.92% |
+| New confirmation - Other 45 clients VN1 | 50.92% | 50.38% |
 
-Warehouse 177 has H10-H13 VN1 of 161.5% with +51.8% bias, compared with 105.4% and -3.1% bias in other warehouses.
+### Client 21 - warehouse 136 scalar
 
-Dormant series contributed less than 1% of absolute error, so the follow-up must not special-handle dormant series.
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Old test 2023 - Full VN1 | 52.14% | 51.99% |
+| Old test 2023 - Target-client VN1 | 306.47% | 189.44% |
+| Old test 2023 - Trusted Client 0 VN1 | 50.19% | 50.19% |
+| Old test 2023 - Other 45 clients VN1 | 52.89% | 52.69% |
+| New confirmation - Full VN1 | 50.47% | 50.37% |
+| New confirmation - Target-client VN1 | 380.41% | 192.87% |
+| New confirmation - Trusted Client 0 VN1 | 55.92% | 55.92% |
+| New confirmation - Other 45 clients VN1 | 50.92% | 50.64% |
 
-Plan a single horizon-aware calibration restricted to Client 18 warehouse 177 and compare it with the unchanged blend.
+### Client 5 - identity negative control
 
-Choose the calibration parameterization using only the relevant selection partition, freeze it before confirmation, and report the old protocol as a separate historical paired evaluation.
+| Metric | Before | After |
+| --- | ---: | ---: |
+| Old test 2023 - Full VN1 | 52.14% | 52.14% |
+| Old test 2023 - Target-client VN1 | 61.43% | 61.43% |
+| Old test 2023 - Trusted Client 0 VN1 | 50.19% | 50.19% |
+| Old test 2023 - Other 45 clients VN1 | 52.89% | 52.89% |
+| New confirmation - Full VN1 | 50.47% | 50.47% |
+| New confirmation - Target-client VN1 | 58.17% | 58.17% |
+| New confirmation - Trusted Client 0 VN1 | 55.92% | 55.92% |
+| New confirmation - Other 45 clients VN1 | 50.92% | 50.92% |
 
-### Client 14
+## Conclusions
 
-Actual-zero cells account for 47.3% of confirmation absolute error, while underforecasting on positive actual cells has -39.3% signed bias.
+Client 18 horizon-bucket scaling did not generalize: target-client VN1 worsened by 10.61 pp on old test and 9.18 pp on new confirmation.
+Client 14 occurrence thresholding alone was split-sensitive: it worsened target VN1 by 22.99 pp on old test, but improved it by 7.94 pp on new confirmation.
+Client 14 positive-magnitude scaling after frozen occurrence decisions also disagreed across protocols: it worsened target VN1 by 33.55 pp on old test and improved it by 17.68 pp on new confirmation.
+Neither Client 14 arm is robust across both protocols; treat them as exploratory signals only.
+Client 21 warehouse 136 scaling was the most consistent positive result: target VN1 improved by 117.03 pp on old test and 187.53 pp on new confirmation.
+The full VN1 score improved by 0.15 pp on old test and 0.10 pp on new confirmation for Client 21, while the other 45 clients also improved slightly.
+Client 5 identity control was unchanged, as expected, and confirms no accidental cross-client modification.
+Do not combine treatments from different clients based on these separate results.
 
-The zero-cell error share is 30.7% on old validation, 44.5% on old test, 28.0% on new selection, and 47.3% on new confirmation, so both error mechanisms matter across protocols.
+## Quarter metrics and limitations
 
-First compare an occurrence-stage correction with the unchanged baseline while keeping positive-size forecasts fixed.
-
-Only after reporting that stage, run a separate sequential pair for positive-magnitude calibration, holding the occurrence-stage decision fixed and changing only the magnitude factor.
-
-Report the stages separately and do not describe a combined result as evidence for either factor alone.
-
-### Client 21
-
-Warehouse 136 accounts for 22.7% of confirmation absolute error against 9.1% of revenue and remains disproportionate after excluding the two largest products.
-
-The apparent age effect shifts between selection and confirmation, so age-based routing is not supported.
-
-Plan one calibration restricted to warehouse 136 and compare it with the unchanged blend.
-
-Do not add age routing to this follow-up.
-
-### Client 5
-
-Positive actual cells account for 91.7% of confirmation error, and underforecasting appears across growth, stable, and declining series and across warehouses.
-
-The growth group is not disproportionately responsible for error, and prior scalar calibration barely changed full VN1 while worsening old-test full VN1 slightly.
-
-Keep Client 5 unchanged as a negative/control case, with no zero-cell or growth-targeted intervention and no repeated scalar calibration.
-
-Reconsider only if later local evidence identifies a distinct, pre-stated one-factor intervention.
-
-## Required protocol and reporting for any later experiment
-
-For the old protocol, report 4 origins in 2022 validation and 4 origins in 2023 test.
-
-For the new protocol, report 29 selection origins and 22 confirmation origins.
-
-Use each validation or selection partition only for fitting or selecting its corresponding treatment, and report confirmation/test as held-out results; identify fit-set metrics as in-sample.
-
-For every split, report full VN1, the target client VN1, Client 0 when trusted, and the other 45 clients.
-
-Client 0 must be marked unavailable where labels are untrusted; the baseline metadata indicates 3 trusted old-test origins and 18 trusted new-confirmation origins.
-
-Recompute both `Before` and `After` from the same data, forecast archive, origins, scorer, environment, seed, and protocol.
-
-Each paired comparison may change exactly one factor, stated before execution; Client 14 occurrence and positive-magnitude stages are separate sequential pairs.
-
-For weekly forecasts that map to dates, assign each target week to its calendar quarter, aggregate errors within each origin-quarter using actual-revenue weights, calculate quarterly VN1 as MAE plus the absolute signed bias, then average origin-quarter scores.
-
-Report MAE, VN1, and contributing-origin counts by target quarter, flag quarters with fewer than three origins, and identify partial horizons that cross quarter boundaries.
-
-If forecasts or labels are missing for either protocol, state the exact missing input and do not call the experiment complete.
-
-For final-group-blend comparisons, follow the synchronized bundle and per-origin GBM requirements stated above, and treat 52.14% only as a reproduction check.
-
-## Kaggle readiness
-
-The Kaggle CLI is installed locally as version 2.2.5, and an authenticated read-only kernel listing succeeded; the access token was not displayed.
-
-Existing private kernel metadata shows the repository's prior source and forecast inputs.
-
-No job was submitted because this task requests plans and a report only, and the Client 14 occurrence-stage rule still needs a pre-registered executable specification.
-
-The local archived data, labels, valid masks, and forecasts cover the required 57 origins, but the Client 14 occurrence-stage implementation remains a plan rather than an executable, pre-registered treatment specification.
-
-Accordingly, no experiment is reported as run or complete, and no Kaggle job ID exists.
-
-## Conclusion
-
-The evidence supports distinct follow-ups for Clients 18, 14, and 21, while Client 5 remains an unchanged negative/control case.
-
-The old and new scoring protocols are represented in the local frozen forecast archive, but this planning task does not authorize execution.
-
-The Client 14 occurrence-stage method must be specified before any later job is prepared, and all results must retain the split, client, and quarter reporting requirements above.
+Per-quarter MAE and VN1, origin counts, fewer-than-three-origin flags, and partial-horizon counts are in `top_client_followup/quarter_metrics.csv`.
+Q1 2024 has one contributing origin and is unstable.
+The downloaded quarter CSV omits split and client-group columns, so duplicate quarter rows cannot be assigned unambiguously to the old/new split or to individual client groups from that file alone.
+The headline before/after scores above retain explicit split and group labels in `results.json`.
+This output does not establish a distinct occurrence-probability model for Client 14; Pair 1 is a thresholded point-forecast rule.
+Client 21 uses only eight warehouse-136 series, so its large client-level VN1 movement should be interpreted together with full VN1 impact and the small sample size.
+No forecast model retraining was performed; these are output-level calibration and gating tests.
