@@ -1,6 +1,12 @@
 # Project Working Rules
 
-- Whenever the user requests research, assign one `gpt-6-sol` agent with `medium` reasoning effort to independently review it; the agent must not run experiments or modify data unless requested.
+- For every task that requires work, delegate the work to exactly one agent.
+  If the user specifies an agent/model and reasoning level, use that choice.
+  Otherwise use `gpt-6-luna` with `high` reasoning effort.
+  For research, the agent independently reviews the question and must not run experiments or modify data unless requested.
+- The delegated agent must run its assigned work through `codex exec` and redirect the complete process output to a task-specific `.log` file (for example, `codex exec "<task>" > <task>.log 2>&1`).
+  Keep the log as an execution artifact and report only the verified final result to the user, without forwarding agent progress or intermediate messages.
+  The coordinating agent may inspect the log when needed to verify completion, errors, and final artifacts.
 - When the user asks to inspect or explain data, create a read-only script and present its results directly in the terminal.
 - Every experiment must be fair and evaluated on both dataset splits.
 - Run data-inspection scripts from the project root using Git Bash.
