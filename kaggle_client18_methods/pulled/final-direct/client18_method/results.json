@@ -1,0 +1,2284 @@
+{
+  "status": "complete",
+  "method": "client18_direct",
+  "seed": 0,
+  "python": "3.13.18",
+  "sklearn": "1.8.0",
+  "baseline_seed": 0,
+  "baseline_sklearn": "1.8.0",
+  "origins": {
+    "old_validation_2022": [
+      79,
+      92,
+      105,
+      118
+    ],
+    "old_test_2023": [
+      131,
+      144,
+      157,
+      170
+    ],
+    "new_selection": [
+      66,
+      68,
+      70,
+      72,
+      74,
+      76,
+      78,
+      79,
+      81,
+      83,
+      85,
+      87,
+      89,
+      91,
+      92,
+      94,
+      96,
+      98,
+      100,
+      102,
+      104,
+      105,
+      107,
+      109,
+      111,
+      113,
+      115,
+      117,
+      118
+    ],
+    "new_confirmation": [
+      131,
+      133,
+      135,
+      137,
+      139,
+      141,
+      143,
+      144,
+      146,
+      148,
+      150,
+      152,
+      154,
+      156,
+      157,
+      159,
+      161,
+      163,
+      165,
+      167,
+      169,
+      170
+    ]
+  },
+  "arms": {
+    "rolling_direct_multi_horizon": {
+      "origins": {
+        "66": {
+          "training_rows": 154128
+        },
+        "68": {
+          "training_rows": 160797
+        },
+        "70": {
+          "training_rows": 166725
+        },
+        "72": {
+          "training_rows": 173394
+        },
+        "74": {
+          "training_rows": 180063
+        },
+        "76": {
+          "training_rows": 185991
+        },
+        "78": {
+          "training_rows": 192660
+        },
+        "79": {
+          "training_rows": 195624
+        },
+        "81": {
+          "training_rows": 202293
+        },
+        "83": {
+          "training_rows": 208962
+        },
+        "85": {
+          "training_rows": 214890
+        },
+        "87": {
+          "training_rows": 221559
+        },
+        "89": {
+          "training_rows": 228228
+        },
+        "91": {
+          "training_rows": 234156
+        },
+        "92": {
+          "training_rows": 237861
+        },
+        "94": {
+          "training_rows": 243789
+        },
+        "96": {
+          "training_rows": 250458
+        },
+        "98": {
+          "training_rows": 257127
+        },
+        "100": {
+          "training_rows": 263055
+        },
+        "102": {
+          "training_rows": 269724
+        },
+        "104": {
+          "training_rows": 276393
+        },
+        "105": {
+          "training_rows": 279357
+        },
+        "107": {
+          "training_rows": 286026
+        },
+        "109": {
+          "training_rows": 291954
+        },
+        "111": {
+          "training_rows": 298623
+        },
+        "113": {
+          "training_rows": 305292
+        },
+        "115": {
+          "training_rows": 311220
+        },
+        "117": {
+          "training_rows": 317889
+        },
+        "118": {
+          "training_rows": 320853
+        },
+        "120": {
+          "training_rows": 327522
+        },
+        "122": {
+          "training_rows": 334191
+        },
+        "124": {
+          "training_rows": 340119
+        },
+        "126": {
+          "training_rows": 346788
+        },
+        "128": {
+          "training_rows": 353457
+        },
+        "130": {
+          "training_rows": 359385
+        },
+        "131": {
+          "training_rows": 363090
+        },
+        "133": {
+          "training_rows": 369018
+        },
+        "135": {
+          "training_rows": 375687
+        },
+        "137": {
+          "training_rows": 382356
+        },
+        "139": {
+          "training_rows": 388284
+        },
+        "141": {
+          "training_rows": 394953
+        },
+        "143": {
+          "training_rows": 401622
+        },
+        "144": {
+          "training_rows": 404586
+        },
+        "146": {
+          "training_rows": 411255
+        },
+        "148": {
+          "training_rows": 417183
+        },
+        "150": {
+          "training_rows": 423852
+        },
+        "152": {
+          "training_rows": 430521
+        },
+        "154": {
+          "training_rows": 436449
+        },
+        "156": {
+          "training_rows": 443118
+        },
+        "157": {
+          "training_rows": 446082
+        },
+        "159": {
+          "training_rows": 452751
+        },
+        "161": {
+          "training_rows": 459420
+        },
+        "163": {
+          "training_rows": 465348
+        },
+        "165": {
+          "training_rows": 472017
+        },
+        "167": {
+          "training_rows": 478686
+        },
+        "169": {
+          "training_rows": 484614
+        },
+        "170": {
+          "training_rows": 488319
+        }
+      },
+      "splits": {
+        "old_validation_2022": {
+          "split": "old_validation_2022",
+          "evaluation_role": "selection",
+          "origins": [
+            79,
+            92,
+            105,
+            118
+          ],
+          "metrics": {
+            "full": {
+              "before": {
+                "mae": 51.627399696114495,
+                "bias": -5.648961304904541,
+                "vn1": 58.12006867500806
+              },
+              "after": {
+                "mae": 51.63556316773685,
+                "bias": -5.3622815875913625,
+                "vn1": 57.878085744577476
+              },
+              "origins": 4
+            },
+            "client18": {
+              "before": {
+                "mae": 52.77480359260951,
+                "bias": -16.237705314684064,
+                "vn1": 71.19082722881464
+              },
+              "after": {
+                "mae": 52.92917175133006,
+                "bias": -14.536961380056187,
+                "vn1": 69.8648378436566
+              },
+              "origins": 4
+            },
+            "client0_trusted": {
+              "status": "unavailable",
+              "reason": "Client 0 labels are not trusted before origin 138",
+              "origins": 0
+            },
+            "other45": {
+              "before": {
+                "mae": 50.79276381315868,
+                "bias": -8.710589548875083,
+                "vn1": 60.34706103602278
+              },
+              "after": {
+                "mae": 50.76606391249051,
+                "bias": -8.367505307153417,
+                "vn1": 60.01381020889319
+              },
+              "origins": 4
+            }
+          },
+          "quarters": [
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q1",
+              "arm": "before",
+              "mae": 48.917271970695694,
+              "vn1": 50.52722192908947,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q1",
+              "arm": "after",
+              "mae": 48.77724926105393,
+              "vn1": 50.59595062892764,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q2",
+              "arm": "before",
+              "mae": 52.03329273153447,
+              "vn1": 56.499318391272205,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q2",
+              "arm": "after",
+              "mae": 52.116006044473835,
+              "vn1": 55.44420704743048,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q3",
+              "arm": "before",
+              "mae": 53.66411827055103,
+              "vn1": 61.40478152394161,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q3",
+              "arm": "after",
+              "mae": 53.57597300064168,
+              "vn1": 62.76079969710487,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q4",
+              "arm": "before",
+              "mae": 55.758644444173825,
+              "vn1": 63.726443047829406,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q4",
+              "arm": "after",
+              "mae": 55.4872009129421,
+              "vn1": 62.90930833976101,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 57.17214949571813,
+              "vn1": 81.72015980152509,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 56.27875359872211,
+              "vn1": 78.7276159340334,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q1",
+              "arm": "before",
+              "mae": 52.911297243742275,
+              "vn1": 56.6119677373585,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q1",
+              "arm": "after",
+              "mae": 52.07324699016437,
+              "vn1": 57.0233160427499,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q2",
+              "arm": "before",
+              "mae": 50.054242852973694,
+              "vn1": 60.16145827115605,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q2",
+              "arm": "after",
+              "mae": 50.716729496081754,
+              "vn1": 53.13470139813933,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q3",
+              "arm": "before",
+              "mae": 50.62701740731417,
+              "vn1": 71.32580697722369,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q3",
+              "arm": "after",
+              "mae": 50.013598989693314,
+              "vn1": 80.7737837813882,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q4",
+              "arm": "before",
+              "mae": 61.422647379412865,
+              "vn1": 81.24537009110006,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q4",
+              "arm": "after",
+              "mae": 59.59036160435775,
+              "vn1": 75.86056696346333,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 66.2901378864765,
+              "vn1": 113.68520284924315,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 59.68383749849765,
+              "vn1": 91.55655441988705,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q1",
+              "arm": "before",
+              "mae": 48.917271970695694,
+              "vn1": 50.52722192908947,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q1",
+              "arm": "after",
+              "mae": 48.77724926105393,
+              "vn1": 50.59595062892764,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q2",
+              "arm": "before",
+              "mae": 52.03329273153447,
+              "vn1": 56.499318391272205,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q2",
+              "arm": "after",
+              "mae": 52.116006044473835,
+              "vn1": 55.44420704743048,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q3",
+              "arm": "before",
+              "mae": 52.7319728679426,
+              "vn1": 62.547259777616276,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q3",
+              "arm": "after",
+              "mae": 52.640252933862826,
+              "vn1": 63.97128502603106,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q4",
+              "arm": "before",
+              "mae": 56.6183971466899,
+              "vn1": 68.93852196931248,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q4",
+              "arm": "after",
+              "mae": 56.27687904797786,
+              "vn1": 67.96282512412022,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 59.48784384271936,
+              "vn1": 91.07372008845437,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_validation_2022",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 58.37248377042241,
+              "vn1": 87.33767881535209,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            }
+          ]
+        },
+        "old_test_2023": {
+          "split": "old_test_2023",
+          "evaluation_role": "held_out",
+          "origins": [
+            131,
+            144,
+            157,
+            170
+          ],
+          "metrics": {
+            "full": {
+              "before": {
+                "mae": 48.60904519916075,
+                "bias": 0.4760416960216526,
+                "vn1": 52.13752920864289
+              },
+              "after": {
+                "mae": 48.5223207901542,
+                "bias": -0.16595134320493155,
+                "vn1": 52.39670178141344
+              },
+              "origins": 4
+            },
+            "client18": {
+              "before": {
+                "mae": 81.61217692042365,
+                "bias": 14.763921158562049,
+                "vn1": 103.61822821486098
+              },
+              "after": {
+                "mae": 80.1454699204962,
+                "bias": 6.268188894050848,
+                "vn1": 100.9871182558012
+              },
+              "origins": 4
+            },
+            "client0_trusted": {
+              "before": {
+                "mae": 45.042600504462825,
+                "bias": -5.14282507982734,
+                "vn1": 50.185425584290165
+              },
+              "after": {
+                "mae": 45.042600504462825,
+                "bias": -5.14282507982734,
+                "vn1": 50.185425584290165
+              },
+              "origins": 3
+            },
+            "other45": {
+              "before": {
+                "mae": 49.29077225446936,
+                "bias": 1.286577130972459,
+                "vn1": 52.88585651866281
+              },
+              "after": {
+                "mae": 49.17696611032126,
+                "bias": 0.4632747947658131,
+                "vn1": 52.96797595699532
+              },
+              "origins": 4
+            }
+          },
+          "quarters": [
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 49.16817051001004,
+              "vn1": 52.24807203829211,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 49.309225404192574,
+              "vn1": 51.85774888565216,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 51.86278953126363,
+              "vn1": 55.711434888140545,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 51.331807476710324,
+              "vn1": 54.49110385909023,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 48.18757810697943,
+              "vn1": 54.38525147873467,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 47.36507102882763,
+              "vn1": 54.84206841372737,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 51.825697532720326,
+              "vn1": 55.494971287990005,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 51.78231257307874,
+              "vn1": 54.66183201926154,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 62.16594877249815,
+              "vn1": 85.8424493216266,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 62.28896720808099,
+              "vn1": 85.96043548368087,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 65.45728874126175,
+              "vn1": 74.71949738676994,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 66.73866739412858,
+              "vn1": 71.17370226628776,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 97.08732672946488,
+              "vn1": 132.76789059529546,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 90.14726465728481,
+              "vn1": 111.83380740256644,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 100.86563252197557,
+              "vn1": 144.87619348478148,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 85.79181107343028,
+              "vn1": 121.76749643337112,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 93.94376154399498,
+              "vn1": 123.38613909065268,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 91.71328132964013,
+              "vn1": 108.31205106265926,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 106.88020055931582,
+              "vn1": 133.19139372244365,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 108.65653315326766,
+              "vn1": 134.89506247988882,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 44.00466996405631,
+              "vn1": 44.474361757529394,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 44.00466996405631,
+              "vn1": 44.474361757529394,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 41.272296129957496,
+              "vn1": 59.401281995577534,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 41.272296129957496,
+              "vn1": 59.401281995577534,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 44.984091309345956,
+              "vn1": 53.09353712185735,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 44.984091309345956,
+              "vn1": 53.09353712185735,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 43.40257177542171,
+              "vn1": 60.943544492476306,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 43.40257177542171,
+              "vn1": 60.943544492476306,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 48.911806462923494,
+              "vn1": 51.2972562140727,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 49.091447549939346,
+              "vn1": 50.80015842931261,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 56.012117630012995,
+              "vn1": 61.28901169752964,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 55.32319554061154,
+              "vn1": 59.815759709822586,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 50.507599696528146,
+              "vn1": 53.330760842095984,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 49.41244853484979,
+              "vn1": 53.41835372906259,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 53.51026921533982,
+              "vn1": 56.981710076689446,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 53.45647728345328,
+              "vn1": 55.987771561003406,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 66.32284682082971,
+              "vn1": 91.35863166481649,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "old_test_2023",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 66.47311915078686,
+              "vn1": 91.50275685540758,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            }
+          ]
+        },
+        "new_selection": {
+          "split": "new_selection",
+          "evaluation_role": "selection",
+          "origins": [
+            66,
+            68,
+            70,
+            72,
+            74,
+            76,
+            78,
+            79,
+            81,
+            83,
+            85,
+            87,
+            89,
+            91,
+            92,
+            94,
+            96,
+            98,
+            100,
+            102,
+            104,
+            105,
+            107,
+            109,
+            111,
+            113,
+            115,
+            117,
+            118
+          ],
+          "metrics": {
+            "full": {
+              "before": {
+                "mae": 53.101746628415086,
+                "bias": -8.171189221475096,
+                "vn1": 64.04674236955255
+              },
+              "after": {
+                "mae": 53.228738053055,
+                "bias": -8.305269004744991,
+                "vn1": 63.90114400618512
+              },
+              "origins": 29
+            },
+            "client18": {
+              "before": {
+                "mae": 54.505205609373384,
+                "bias": -17.457606690469582,
+                "vn1": 75.88595194020915
+              },
+              "after": {
+                "mae": 55.39891682301294,
+                "bias": -18.401754939563254,
+                "vn1": 75.86768766952285
+              },
+              "origins": 29
+            },
+            "client0_trusted": {
+              "status": "unavailable",
+              "reason": "Client 0 labels are not trusted before origin 138",
+              "origins": 0
+            },
+            "other45": {
+              "before": {
+                "mae": 52.40285226486231,
+                "bias": -9.92274291131492,
+                "vn1": 64.94055464576998
+              },
+              "after": {
+                "mae": 52.53058702522626,
+                "bias": -10.033338087181646,
+                "vn1": 64.85649015150778
+              },
+              "origins": 29
+            }
+          },
+          "quarters": [
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2021Q4",
+              "arm": "before",
+              "mae": 63.47888298284886,
+              "vn1": 102.89557056922501,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2021Q4",
+              "arm": "after",
+              "mae": 62.96662947161084,
+              "vn1": 100.29789242906621,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q1",
+              "arm": "before",
+              "mae": 51.651557396482865,
+              "vn1": 64.73736461487297,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q1",
+              "arm": "after",
+              "mae": 51.5141674297065,
+              "vn1": 64.3719401338138,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q2",
+              "arm": "before",
+              "mae": 47.53908542832778,
+              "vn1": 52.04008649623022,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q2",
+              "arm": "after",
+              "mae": 48.33846693325717,
+              "vn1": 53.19827725381898,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q3",
+              "arm": "before",
+              "mae": 52.248991357058756,
+              "vn1": 59.31686819135258,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q3",
+              "arm": "after",
+              "mae": 52.45785802326656,
+              "vn1": 60.44466136861541,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q4",
+              "arm": "before",
+              "mae": 56.48189009508914,
+              "vn1": 63.78998961420825,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2022Q4",
+              "arm": "after",
+              "mae": 56.429270063498286,
+              "vn1": 63.183040091492494,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 57.17214949571813,
+              "vn1": 81.72015980152509,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 56.27875359872211,
+              "vn1": 78.7276159340334,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2021Q4",
+              "arm": "before",
+              "mae": 64.57287055035395,
+              "vn1": 112.88602376919464,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2021Q4",
+              "arm": "after",
+              "mae": 62.05651960148202,
+              "vn1": 101.24420209119944,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q1",
+              "arm": "before",
+              "mae": 56.59414043332523,
+              "vn1": 75.1060195946711,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q1",
+              "arm": "after",
+              "mae": 55.75667560545165,
+              "vn1": 72.85995643711817,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q2",
+              "arm": "before",
+              "mae": 49.280422037159724,
+              "vn1": 57.85949146539181,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q2",
+              "arm": "after",
+              "mae": 54.884201744346015,
+              "vn1": 68.00755970410765,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q3",
+              "arm": "before",
+              "mae": 48.73812662955084,
+              "vn1": 70.08676983720362,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q3",
+              "arm": "after",
+              "mae": 50.31528482064213,
+              "vn1": 80.4685759192749,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q4",
+              "arm": "before",
+              "mae": 59.25421208048992,
+              "vn1": 84.318830086238,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2022Q4",
+              "arm": "after",
+              "mae": 58.919673866274124,
+              "vn1": 80.730878021903,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 66.2901378864765,
+              "vn1": 113.68520284924315,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 59.68383749849765,
+              "vn1": 91.55655441988705,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2021Q4",
+              "arm": "before",
+              "mae": 63.47888298284886,
+              "vn1": 102.89557056922501,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2021Q4",
+              "arm": "after",
+              "mae": 62.96662947161084,
+              "vn1": 100.29789242906621,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q1",
+              "arm": "before",
+              "mae": 51.651557396482865,
+              "vn1": 64.73736461487297,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q1",
+              "arm": "after",
+              "mae": 51.5141674297065,
+              "vn1": 64.3719401338138,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q2",
+              "arm": "before",
+              "mae": 47.53908542832778,
+              "vn1": 52.04008649623022,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q2",
+              "arm": "after",
+              "mae": 48.33846693325717,
+              "vn1": 53.19827725381898,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q3",
+              "arm": "before",
+              "mae": 49.668200775960365,
+              "vn1": 57.449701134317216,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q3",
+              "arm": "after",
+              "mae": 49.91217651161279,
+              "vn1": 59.196162509793254,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q4",
+              "arm": "before",
+              "mae": 56.16857384078878,
+              "vn1": 68.80602434398375,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2022Q4",
+              "arm": "after",
+              "mae": 56.103821202560084,
+              "vn1": 68.06137912518064,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 59.48784384271936,
+              "vn1": 91.07372008845437,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_selection",
+              "evaluation_role": "selection",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 58.37248377042241,
+              "vn1": 87.33767881535209,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            }
+          ]
+        },
+        "new_confirmation": {
+          "split": "new_confirmation",
+          "evaluation_role": "held_out",
+          "origins": [
+            131,
+            133,
+            135,
+            137,
+            139,
+            141,
+            143,
+            144,
+            146,
+            148,
+            150,
+            152,
+            154,
+            156,
+            157,
+            159,
+            161,
+            163,
+            165,
+            167,
+            169,
+            170
+          ],
+          "metrics": {
+            "full": {
+              "before": {
+                "mae": 47.17263192895816,
+                "bias": -0.7088711579960115,
+                "vn1": 50.46792073273714
+              },
+              "after": {
+                "mae": 47.07326724413554,
+                "bias": -1.1154274934280184,
+                "vn1": 50.56780104468978
+              },
+              "origins": 22
+            },
+            "client18": {
+              "before": {
+                "mae": 81.79152577896896,
+                "bias": 16.61915059041888,
+                "vn1": 101.85725763180984
+              },
+              "after": {
+                "mae": 80.53288818729662,
+                "bias": 11.587481341004437,
+                "vn1": 100.67516155848311
+              },
+              "origins": 22
+            },
+            "client0_trusted": {
+              "before": {
+                "mae": 45.21731753489777,
+                "bias": -9.577042321200235,
+                "vn1": 55.923166258428346
+              },
+              "after": {
+                "mae": 45.21731753489777,
+                "bias": -9.577042321200235,
+                "vn1": 55.923166258428346
+              },
+              "origins": 18
+            },
+            "other45": {
+              "before": {
+                "mae": 47.70273502806277,
+                "bias": 1.393509269543742,
+                "vn1": 50.922310249238144
+              },
+              "after": {
+                "mae": 47.574380690282325,
+                "bias": 0.8712776255628095,
+                "vn1": 51.00746107591799
+              },
+              "origins": 22
+            }
+          },
+          "quarters": [
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 42.337706260643266,
+              "vn1": 46.407567776707474,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 42.48315962639722,
+              "vn1": 46.5363276470727,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 47.05095809969795,
+              "vn1": 50.474078019286786,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 46.66524185103457,
+              "vn1": 49.76691976531216,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 45.1969600142991,
+              "vn1": 51.25564351238651,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 44.9889640743542,
+              "vn1": 51.60248775950413,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 52.178648399605635,
+              "vn1": 55.33170359046423,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 52.329063247627005,
+              "vn1": 55.29794797467591,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 62.16594877249815,
+              "vn1": 85.8424493216266,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "full",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 62.28896720808099,
+              "vn1": 85.96043548368087,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 56.91930456552313,
+              "vn1": 61.58067468443343,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 58.25682890752227,
+              "vn1": 63.44959412552168,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 85.05122918047958,
+              "vn1": 116.82167053300603,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 79.65067771518017,
+              "vn1": 100.36522409823414,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 78.59373131550068,
+              "vn1": 91.51970528113527,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 75.79835456874856,
+              "vn1": 93.83966512446635,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 102.50604828121763,
+              "vn1": 137.67085086763632,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 104.26893399009158,
+              "vn1": 142.12012198862553,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 106.88020055931582,
+              "vn1": 133.19139372244365,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client18",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 108.65653315326766,
+              "vn1": 134.89506247988882,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 37.7395095816817,
+              "vn1": 56.95431579339956,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 37.7395095816817,
+              "vn1": 56.95431579339956,
+              "origins": 2,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 2
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 42.74111766257169,
+              "vn1": 51.44505456464344,
+              "origins": 9,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 8
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 42.74111766257169,
+              "vn1": 51.44505456464344,
+              "origins": 9,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 8
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 44.853716361192795,
+              "vn1": 62.34829180395954,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 44.853716361192795,
+              "vn1": 62.34829180395954,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 47.84825792631091,
+              "vn1": 58.6417495277541,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 47.84825792631091,
+              "vn1": 58.6417495277541,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 43.40257177542171,
+              "vn1": 60.943544492476306,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "client0_trusted",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 43.40257177542171,
+              "vn1": 60.943544492476306,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "before",
+              "mae": 42.15122351361885,
+              "vn1": 43.86797957042344,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q1",
+              "arm": "after",
+              "mae": 42.340701263065476,
+              "vn1": 44.20574077209508,
+              "origins": 6,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 6
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q2",
+              "arm": "before",
+              "mae": 48.345583072084956,
+              "vn1": 51.48179870758619,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q2",
+              "arm": "after",
+              "mae": 47.851470028074466,
+              "vn1": 50.44647319190132,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q3",
+              "arm": "before",
+              "mae": 45.30113272877396,
+              "vn1": 48.41109142309152,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q3",
+              "arm": "after",
+              "mae": 45.026825736606256,
+              "vn1": 48.92032972091193,
+              "origins": 13,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 12
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q4",
+              "arm": "before",
+              "mae": 53.33521580545322,
+              "vn1": 58.33781754880334,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2023Q4",
+              "arm": "after",
+              "mae": 53.52538503911549,
+              "vn1": 58.76667864636919,
+              "origins": 8,
+              "fewer_than_3_origins": false,
+              "partial_horizon_origins": 7
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2024Q1",
+              "arm": "before",
+              "mae": 66.32284682082971,
+              "vn1": 91.35863166481649,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            },
+            {
+              "split": "new_confirmation",
+              "evaluation_role": "held_out",
+              "group": "other45",
+              "quarter": "2024Q1",
+              "arm": "after",
+              "mae": 66.47311915078686,
+              "vn1": 91.50275685540758,
+              "origins": 1,
+              "fewer_than_3_origins": true,
+              "partial_horizon_origins": 1
+            }
+          ]
+        }
+      }
+    }
+  },
+  "input_checks": {
+    "series": 15053,
+    "weeks": 183,
+    "client18_series": 741,
+    "warehouse177_client18_series": 238,
+    "baseline_origins": 57,
+    "synchronized_model": "GBM toàn cục (HistGradientBoostingRegressor), lịch sử từ tuần bán đầu tiên"
+  }
+}

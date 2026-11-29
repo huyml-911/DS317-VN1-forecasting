@@ -1,0 +1,17 @@
+[{"stream_name":"stdout","time":3.295802092,"data":"Processing /kaggle/input/datasets/quyenuit24/vn1-final-baseline-source-20261128/scikit_learn-1.8.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl\n"}
+,{"stream_name":"stdout","time":3.582252925,"data":"Installing collected packages: scikit-learn\n"}
+,{"stream_name":"stdout","time":3.582705489,"data":"  Attempting uninstall: scikit-learn\n"}
+,{"stream_name":"stdout","time":3.613351931,"data":"    Found existing installation: scikit-learn 1.6.1\n"}
+,{"stream_name":"stdout","time":3.7839533359999997,"data":"    Uninstalling scikit-learn-1.6.1:\n"}
+,{"stream_name":"stdout","time":4.979187867,"data":"      Successfully uninstalled scikit-learn-1.6.1\n"}
+,{"stream_name":"stdout","time":8.028274066,"data":"Successfully installed scikit-learn-1.8.0\n"}
+,{"stream_name":"stderr","time":18.498162569,"data":"/kaggle/input/datasets/quyenuit24/vn1-client18-methods-code-20261129/client18_experiments.py:114: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":18.498204989,"data":"  .reindex(index=ids, columns=weeks).fillna(False).to_numpy(dtype=bool))\n"}
+,{"stream_name":"stdout","time":659.540641259,"data":"{\"status\": \"complete\", \"method\": \"client18_direct\", \"arms\": 1, \"output\": \"/kaggle/working/client18_method\", \"baseline\": \"official synchronized saved predictions\"}\n"}
+,{"stream_name":"stderr","time":662.688122105,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":662.688178795,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":663.040356402,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":663.040400942,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":664.974520655,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":666.312276405,"data":"[NbConvertApp] Writing 277396 bytes to __results__.html\n"}
+]
