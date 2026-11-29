@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":1.188976116,"data":"Mounted input directories: ['notebooks', 'datasets']\n"}
+,{"stream_name":"stdout","time":5.657550239,"data":"Config: {'stage': 'final', 'choice': {'R-always': 'N3', 'R-drift': 'N1'}, 'tag': ''}\n"}
+,{"stream_name":"stdout","time":8.205981804,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":8.260134353,"data":"selftest e6_34 ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":8.261027774,"data":"selftest e6_5 ok: naive uses weeks \u003c t only, non-target series untouched\n"}
+,{"stream_name":"stdout","time":17.203084821,"data":"control reproduces published full VN1 on ['selection', 'old_val', 'confirmation', 'old_test']\n"}
+,{"stream_name":"stdout","time":18.017660619,"data":"detector repro WH177 (V3) first alarm origin 146\n"}
+,{"stream_name":"stdout","time":18.017700502,"data":"detector repro Client 14 (V2) first alarm origin 154\n"}
+,{"stream_name":"stdout","time":26.013987523,"data":"final scored once for {'R-always': 'N3', 'R-drift': 'N1'}\n"}
+,{"stream_name":"stdout","time":26.014041984,"data":"R-always selection target before 79.87 after 87.139 full before 64.047 after 65.072\n"}
+,{"stream_name":"stdout","time":26.01404875,"data":"R-always old_val target before 76.389 after 86.559 full before 58.12 after 60.463\n"}
+,{"stream_name":"stdout","time":26.01405364,"data":"R-always confirmation target before 108.317 after 108.483 full before 50.468 after 50.815\n"}
+,{"stream_name":"stdout","time":26.014082817,"data":"R-always old_test target before 103.63 after 111.274 full before 52.138 after 51.181\n"}
+,{"stream_name":"stdout","time":26.014088566,"data":"R-drift selection target before 79.87 after 80.355 full before 64.047 after 64.045\n"}
+,{"stream_name":"stdout","time":26.014122262,"data":"R-drift old_val target before 76.389 after 75.355 full before 58.12 after 58.404\n"}
+,{"stream_name":"stdout","time":26.014216452,"data":"R-drift confirmation target before 108.317 after 109.452 full before 50.468 after 50.456\n"}
+,{"stream_name":"stdout","time":26.014316603,"data":"R-drift old_test target before 103.63 after 103.63 full before 52.138 after 52.138\n"}
+,{"stream_name":"stderr","time":29.236423435,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":29.236461293,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":29.591229624,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":29.59126092,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":31.471940535,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":32.810528953,"data":"[NbConvertApp] Writing 284404 bytes to __results__.html\n"}
+]

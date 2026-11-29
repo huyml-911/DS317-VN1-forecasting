@@ -241,6 +241,14 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 **Status.** Done on Kaggle, did not help: Stage A failed on selection, detected on the holdout (WH177 in 3 weeks, Client 14 in 2 weeks), and the confirmation-informed Stage B revision did not improve full VN1 or the target scopes.
 **Details.** [2026-11-29_e6_34_drift.md](2026-11-29_e6_34_drift.md).
 
+### E6.5 Naive forecast instead of the blend for Client 18 and Client 14 (Phase 6)
+
+**Hypothesis.** Replacing the blend by a trailing mean or median of the last 8 or 13 known weeks for Client 18 and Client 14 (always, or only when the E6.4 BOCPD detector alarms) lowers MAE and VN1 on the confirmation origins.
+**Changed factor.** Replacing the blend forecast by the naive forecast under the stated rule; two rules and three naive variants, each pair compared against the unchanged blend.
+**Control.** Unchanged final group blend.
+**Status.** Done on Kaggle, did not help, confirmation-informed: no variant passed the selection gate; R-always N3 left target VN1 flat on confirmation (+0.17) and worse on old test (+7.64) with full VN1 +0.35 on confirmation; R-drift N1 was worse on confirmation (+1.13) and unchanged on old test because the detector never fired. Client 14 alone improved under R-always on all four partitions (post-hoc observation, not a gate result).
+**Details.** [2026-11-29_e6_5_naive_on_drift.md](2026-11-29_e6_5_naive_on_drift.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).

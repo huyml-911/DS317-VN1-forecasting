@@ -1,0 +1,21 @@
+[{"stream_name":"stdout","time":0.821155994,"data":"Mounted input directories: ['notebooks', 'datasets']\n"}
+,{"stream_name":"stdout","time":4.949709221,"data":"Config: {'stage': 'select', 'choice': {}, 'tag': ''}\n"}
+,{"stream_name":"stdout","time":6.949561603,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":7.001343999,"data":"selftest e6_34 ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":7.002193959,"data":"selftest e6_5 ok: naive uses weeks \u003c t only, non-target series untouched\n"}
+,{"stream_name":"stdout","time":10.976447247,"data":"control reproduces published full VN1 on ['selection', 'old_val']\n"}
+,{"stream_name":"stdout","time":10.976488384,"data":"control target selection/old_val 79.87 76.389\n"}
+,{"stream_name":"stdout","time":12.201657902,"data":"R-always N1 target VN1 {'selection': 89.322, 'old_val': 89.682} full {'selection': 65.789, 'old_val': 61.528} naive share C18/C14 (sel) 1.0 1.0\n"}
+,{"stream_name":"stdout","time":12.201706202,"data":"R-always N2 target VN1 {'selection': 91.838, 'old_val': 101.544} full {'selection': 66.516, 'old_val': 64.603} naive share C18/C14 (sel) 1.0 1.0\n"}
+,{"stream_name":"stdout","time":12.201712714,"data":"R-always N3 target VN1 {'selection': 87.139, 'old_val': 86.559} full {'selection': 65.072, 'old_val': 60.463} naive share C18/C14 (sel) 1.0 1.0\n"}
+,{"stream_name":"stdout","time":13.861464471,"data":"R-drift N1 target VN1 {'selection': 80.355, 'old_val': 75.355} full {'selection': 64.045, 'old_val': 58.404} naive share C18/C14 (sel) 0.08 0.14\n"}
+,{"stream_name":"stdout","time":13.861507943,"data":"R-drift N2 target VN1 {'selection': 81.937, 'old_val': 75.069} full {'selection': 64.487, 'old_val': 58.553} naive share C18/C14 (sel) 0.08 0.14\n"}
+,{"stream_name":"stdout","time":13.861514177,"data":"R-drift N3 target VN1 {'selection': 80.954, 'old_val': 77.228} full {'selection': 63.744, 'old_val': 57.893} naive share C18/C14 (sel) 0.08 0.14\n"}
+,{"stream_name":"stdout","time":13.862366799,"data":"CHOSEN {\"R-always\": {\"variant\": \"N3\", \"passed_selection_gate\": false, \"candidates\": []}, \"R-drift\": {\"variant\": \"N1\", \"passed_selection_gate\": false, \"candidates\": []}}\n"}
+,{"stream_name":"stderr","time":16.839064037,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":16.839100072,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":17.130868468,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":17.130896715,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":18.720806664,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":19.888266746,"data":"[NbConvertApp] Writing 284404 bytes to __results__.html\n"}
+]

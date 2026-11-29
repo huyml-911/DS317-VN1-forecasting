@@ -196,6 +196,13 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Protocol coverage: Stage A on selection then holdout; Stage B both splits, all scopes, quarterly.
 - [x] Status: done on Kaggle, did not help. Stage A failed on selection (Client 14 has no change, WH177 change at the last origin, untestable); on the holdout V3 detects WH177 in 3 weeks and V2 detects Client 14 in 2 weeks. Stage B (one confirmation-informed design revision, V3): full VN1 -0.01 confirmation, +0.05 old test, +1.34 selection; other 45 +0.13 on confirmation; gate failed. Three confirmation looks in total across E6.3 and E6.4. Report: [reports/2026-11-29_e6_34_drift.md](../reports/2026-11-29_e6_34_drift.md).
 
+### E6.5 Naive forecast instead of the blend for Client 18 and Client 14
+
+- [x] Hypothesis: a trailing mean or median of the last 8 or 13 known weeks beats the blend for Client 18 and Client 14, always or only when the E6.4 BOCPD detector alarms.
+- [x] Changed factor: replacing the blend with the naive forecast under the stated rule; 2 rules x 3 naive variants, each pair against the unchanged blend.
+- [x] Protocol coverage: both splits, all scopes, quarterly on confirmation; selection and old validation first, then one confirmation look for the chosen variant per rule.
+- [x] Status: done on Kaggle, did not help, confirmation-informed. No variant passed the selection gate. R-always N3: target VN1 +0.17 confirmation, +7.64 old test, full VN1 +0.35 confirmation. R-drift N1: target +1.13 confirmation, 0.00 old test (no alarm). Client 14 alone improved under R-always on all four partitions (post-hoc, would need its own pre-registration). One new confirmation look. Report: [reports/2026-11-29_e6_5_naive_on_drift.md](../reports/2026-11-29_e6_5_naive_on_drift.md).
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.
