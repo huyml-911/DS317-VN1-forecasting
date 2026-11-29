@@ -15,6 +15,7 @@
 - Experiment reports and project documents must be written in English.
 - Code comments, hints, and user-facing messages inside code must be written in English.
 - Direct replies to the user and summary tables or commentary printed in the terminal must be written in Vietnamese.
+- Keep replies concise, polished, and data-driven; acknowledge receipt of a task with “Ok đội trưởng”.
 - Conserve tokens: prefer concise tables and direct conclusions, adding only details needed to reproduce or understand results.
 - Always report experiment results as before versus after, with evaluation metrics.
   Every VN1 forecasting experiment must score both split protocols: the old split with four 2022 validation origins and four 2023 test origins; and the new split with 29 selection origins and 22 confirmation origins.
