@@ -1,0 +1,15 @@
+{
+  "id": "quyenuit24/vn1-underfit-top10-insample",
+  "title": "VN1 Underfit Top10 Insample",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "machine_shape": "",
+  "dataset_sources": ["quyenuit24/vn1-underfit-top10-source-20261130"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
