@@ -217,6 +217,13 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Protocol coverage: selection (29 origins) and old validation (4 origins) only, plus two leave-one-season-out runs; confirmation and old test were not scored and stay untouched.
 - [x] Status: done on Kaggle, did not help. Selection: full VN1 -0.53 pp, Client 18 -0.96 pp, other 45 clients -0.49 pp. Old validation: Client 18 +2.14 pp. Gate failed on G1 (old validation) and G4 (no 2021 Q4: +0.15 pp). Report: [reports/2026-11-29_e7_1_event_week_flag.md](../reports/2026-11-29_e7_1_event_week_flag.md).
 
+### E8.1 Momentum 13/52 feature for the global GBM (Client 22 and Client 30)
+
+- [x] Hypothesis: the global GBM misses level drift that a 13-week versus 52-week level ratio can signal (source: selection-era signal test O2 in `reports/2026-11-29_underfit_top10_analysis.md`).
+- [x] Changed factor: one added column `momentum_13_52` in the GBM column list; control recomputed in the same kernel and must reproduce 58.12 (old validation) and 64.05 (selection).
+- [x] Protocol coverage: selection (29 origins) and old validation (4 origins) only, plus two leave-one-season-out runs and a leave-one-year-of-origins check; confirmation and old test are not scored and stay untouched.
+- [ ] Status: pre-registered and committed; Kaggle kernel `quyenuit24/vn1-e8-1-momentum-cpu` started, results pending. Report: [reports/2026-11-29_e8_1_momentum_feature.md](../reports/2026-11-29_e8_1_momentum_feature.md).
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.

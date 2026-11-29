@@ -264,6 +264,13 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 **Status.** Done on Kaggle, did not help. Selection: full VN1 -0.53 pp, Client 18 -0.96 pp, other 45 clients -0.49 pp. Old validation: Client 18 +2.14 pp, full VN1 -0.17 pp. Gate failed on G1 (old validation) and on G4 (without 2021 Q4 the Client 18 delta is +0.15 pp). Confirmation and old test were not scored and remain untouched.
 **Details.** [2026-11-29_e7_1_event_week_flag.md](2026-11-29_e7_1_event_week_flag.md).
 
+### E8.1 Momentum 13/52 feature for the global GBM (Phase 8)
+
+**Changed factor.** Adding one column, `momentum_13_52` (log1p of the clipped ratio of the 13-week to the 52-week mean revenue), to the global GBM column list; target scope Client 22 and Client 30.
+**Control.** Final group blend with the unchanged GBM, recomputed in the same kernel; must reproduce 58.12 (old validation) and 64.05 (selection).
+**Status.** Pre-registered and committed; Kaggle run pending. The pre-registration states a known redundancy risk (the series-level ratio is already encoded by `m52`, `trend_13_52` and `client_mom_13_52`), so a near-zero effect is the registered prediction. Confirmation and old test are not scored and remain untouched.
+**Details.** [2026-11-29_e8_1_momentum_feature.md](2026-11-29_e8_1_momentum_feature.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).
