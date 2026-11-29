@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":1.352080878,"data":"Mounted input directories: ['datasets', 'notebooks']\n"}
+,{"stream_name":"stdout","time":5.78222591,"data":"Config: {'stage': 'select', 'choice': {}}\n"}
+,{"stream_name":"stdout","time":7.875324774,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":13.606367593,"data":"control reproduces published full VN1 on ['selection', 'old_val']\n"}
+,{"stream_name":"stdout","time":15.180956469,"data":"== e61 (selection / old_val full VN1; control 64.047 / 58.120)\n"}
+,{"stream_name":"stdout","time":15.180988936,"data":"V1 {'selection': 66.44, 'old_val': 61.482} bias {'selection': -2.05, 'old_val': 0.12} other45 66.456 fired 46.45\n"}
+,{"stream_name":"stdout","time":15.180994671,"data":"V2 {'selection': 66.477, 'old_val': 61.895} bias {'selection': -2.69, 'old_val': -0.48} other45 66.482 fired 46.45\n"}
+,{"stream_name":"stdout","time":15.180999816,"data":"V3 {'selection': 73.127, 'old_val': 67.64} bias {'selection': 4.08, 'old_val': 5.89} other45 72.468 fired 46.45\n"}
+,{"stream_name":"stdout","time":15.181004102,"data":"== e62 (selection / old_val full VN1; control 64.047 / 58.120)\n"}
+,{"stream_name":"stdout","time":15.181008397,"data":"V1 {'selection': 65.111, 'old_val': 60.419} bias {'selection': -7.91, 'old_val': -4.84} other45 65.871 fired 9.45\n"}
+,{"stream_name":"stdout","time":15.18101233,"data":"V2 {'selection': 65.997, 'old_val': 63.696} bias {'selection': -8.61, 'old_val': -5.52} other45 66.697 fired 13.21\n"}
+,{"stream_name":"stdout","time":15.181016475,"data":"V3 {'selection': 65.075, 'old_val': 60.585} bias {'selection': -8.19, 'old_val': -4.99} other45 65.912 fired 11.41\n"}
+,{"stream_name":"stdout","time":15.181080622,"data":"CHOSEN {\"e61\": {\"variant\": \"V1\", \"passed_selection_gate\": false, \"candidates\": []}, \"e62\": {\"variant\": \"V1\", \"passed_selection_gate\": false, \"candidates\": []}}\n"}
+,{"stream_name":"stderr","time":18.294405225,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":18.294442412,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":18.69650318,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":18.696565986,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":20.863813612,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":22.286160584,"data":"[NbConvertApp] Writing 284178 bytes to __results__.html\n"}
+]

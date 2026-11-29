@@ -164,6 +164,24 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Gate: open an experiment only for a client with at least 1% of full absolute error on both holdouts.
 - [ ] Status: planned.
 
+## Phase 6: Drift adaptation (post-processing of saved forecasts)
+
+Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adaptation.md](../reports/2026-11-29_e6_drift_adaptation.md).
+
+### E6.1 Adaptive bias correction
+
+- [x] Hypothesis: a per-group (client, Client 18 by warehouse) multiplicative correction from recently realised bias reduces VN1 under drift.
+- [x] Changed factor: applying the correction (EWMA-style recency weights, clip 0.7 to 1.4, shrink toward 1); three variants pre-registered.
+- [x] Protocol coverage: both splits, all scopes, quarterly, per-client; selection stage on selection and old validation only, then one confirmation look.
+- [x] Status: done on Kaggle, did not help. Full VN1 worse on all four partitions (+2.39 selection, +3.36 old validation, +1.86 confirmation, +3.55 old test); no variant passed the selection gate. One confirmation look, no design revision.
+
+### E6.2 Drift detection and fallback
+
+- [x] Hypothesis: when a CUSUM on recent signed bias fires for a group, replacing the blend with the median of the last 8 known weeks reduces VN1.
+- [x] Changed factor: the fallback switch (CUSUM k and h, three variants pre-registered); compared against control only.
+- [x] Protocol coverage: same as E6.1.
+- [x] Status: done on Kaggle, did not help. Full VN1 worse on all four partitions (+1.06, +2.30, +0.15, +0.38 pp); no variant passed the selection gate. One confirmation look, no design revision.
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.

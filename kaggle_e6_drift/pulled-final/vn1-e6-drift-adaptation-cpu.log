@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":1.4373235580000001,"data":"Mounted input directories: ['notebooks', 'datasets']\n"}
+,{"stream_name":"stdout","time":5.54778815,"data":"Config: {'stage': 'final', 'choice': {'e61': 'V1', 'e62': 'V1'}}\n"}
+,{"stream_name":"stdout","time":7.983025497,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":16.654156538,"data":"control reproduces published full VN1 on ['selection', 'old_val', 'confirmation', 'old_test']\n"}
+,{"stream_name":"stdout","time":21.495327124,"data":"final scored once for {'e61': 'V1', 'e62': 'V1'}\n"}
+,{"stream_name":"stdout","time":21.495363606,"data":"e61 selection before 64.047 after 66.44\n"}
+,{"stream_name":"stdout","time":21.495369488,"data":"e61 old_val before 58.12 after 61.482\n"}
+,{"stream_name":"stdout","time":21.495373146,"data":"e61 confirmation before 50.468 after 52.33\n"}
+,{"stream_name":"stdout","time":21.495377179,"data":"e61 old_test before 52.138 after 55.692\n"}
+,{"stream_name":"stdout","time":21.495382706,"data":"e62 selection before 64.047 after 65.111\n"}
+,{"stream_name":"stdout","time":21.495386958,"data":"e62 old_val before 58.12 after 60.419\n"}
+,{"stream_name":"stdout","time":21.49540783,"data":"e62 confirmation before 50.468 after 50.616\n"}
+,{"stream_name":"stdout","time":21.495459814,"data":"e62 old_test before 52.138 after 52.52\n"}
+,{"stream_name":"stderr","time":24.589175769,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":24.589213026,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":24.981990353,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":24.982020965,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":27.385548574,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":28.763385166,"data":"[NbConvertApp] Writing 284178 bytes to __results__.html\n"}
+]

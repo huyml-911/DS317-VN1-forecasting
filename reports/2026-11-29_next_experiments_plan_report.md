@@ -205,6 +205,22 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Decision.** Open an experiment only for a client with at least 1% of full absolute error on both holdouts.
 **Status.** Planned.
 
+### E6.1 Adaptive bias correction (Phase 6)
+
+**Hypothesis.** A per-group multiplicative correction from recently realised bias reduces VN1 under drift.
+**Changed factor.** Applying the correction; three pre-registered variants, chosen on selection only.
+**Control.** Unchanged final group blend.
+**Status.** Done on Kaggle, did not help: full VN1 worse on all four partitions and no variant passed the selection gate.
+**Details.** [2026-11-29_e6_drift_adaptation.md](2026-11-29_e6_drift_adaptation.md).
+
+### E6.2 Drift detection and fallback (Phase 6)
+
+**Hypothesis.** A CUSUM alarm on recent signed bias, followed by a median-of-last-8-weeks fallback, reduces VN1.
+**Changed factor.** The fallback switch; three pre-registered variants; compared against the control blend only.
+**Control.** Unchanged final group blend.
+**Status.** Done on Kaggle, did not help: full VN1 worse on all four partitions and no variant passed the selection gate.
+**Details.** [2026-11-29_e6_drift_adaptation.md](2026-11-29_e6_drift_adaptation.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).
