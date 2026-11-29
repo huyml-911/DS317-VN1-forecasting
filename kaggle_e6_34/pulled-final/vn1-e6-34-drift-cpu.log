@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":1.000378173,"data":"Mounted input directories: ['datasets', 'notebooks']\n"}
+,{"stream_name":"stdout","time":5.383027857,"data":"Config: {'stage': 'final', 'choice': {'e63': 'V1', 'e64': None}}\n"}
+,{"stream_name":"stdout","time":7.803219238,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":7.855621308,"data":"selftest e6_34 ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":14.616691377,"data":"control reproduces published full VN1 on ['selection', 'old_val', 'confirmation', 'old_test']\n"}
+,{"stream_name":"stdout","time":20.061896474,"data":"StageA-holdout V1 fired/origin 1.23 {'WH177': (143, None, None, 0.0, False), 'C14': (152, None, None, 0.0, False)}\n"}
+,{"stream_name":"stdout","time":20.061983177,"data":"StageA-holdout V2 fired/origin 4.36 {'WH177': (143, 146, 3, 0.42857142857142855, False), 'C14': (152, 154, 2, 0.0, True)}\n"}
+,{"stream_name":"stdout","time":20.062174429,"data":"StageA-holdout V3 fired/origin 1.55 {'WH177': (143, 146, 3, 0.0, True), 'C14': (152, None, None, 0.0, False)}\n"}
+,{"stream_name":"stdout","time":39.769244809,"data":"final scored once for {'e63': 'V1', 'e64': None}\n"}
+,{"stream_name":"stdout","time":39.769281177,"data":"e63 selection before 64.047 after 68.423\n"}
+,{"stream_name":"stdout","time":39.769286989,"data":"e63 old_val before 58.12 after 62.771\n"}
+,{"stream_name":"stdout","time":39.76929206,"data":"e63 confirmation before 50.468 after 50.904\n"}
+,{"stream_name":"stdout","time":39.769296982,"data":"e63 old_test before 52.138 after 53.366\n"}
+,{"stream_name":"stderr","time":42.863512467,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":42.863550076,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":43.185508073,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":43.185543557,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":45.066523897,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":46.315246779,"data":"[NbConvertApp] Writing 284177 bytes to __results__.html\n"}
+]

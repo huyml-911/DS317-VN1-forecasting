@@ -1,0 +1,23 @@
+[{"stream_name":"stdout","time":1.023022646,"data":"Mounted input directories: ['datasets', 'notebooks']\n"}
+,{"stream_name":"stdout","time":6.238610693,"data":"Config: {'stage': 'select', 'choice': {}, 'force_e64': 'V2,V3', 'tag': '_revise'}\n"}
+,{"stream_name":"stdout","time":8.918649218,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":8.969167713000001,"data":"selftest e6_34 ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":13.204613789,"data":"control reproduces published full VN1 on ['selection', 'old_val']\n"}
+,{"stream_name":"stdout","time":33.056173692,"data":"== e63 control selection/old_val 64.047/58.120\n"}
+,{"stream_name":"stdout","time":33.056236416,"data":"V1 {'selection': 68.423, 'old_val': 62.771} bias {'selection': -2.97, 'old_val': 0.95} other45 69.176 fired 8.0\n"}
+,{"stream_name":"stdout","time":33.056243866,"data":"V2 {'selection': 68.448, 'old_val': 62.228} bias {'selection': -2.43, 'old_val': 1.72} other45 68.582 fired 13.55\n"}
+,{"stream_name":"stdout","time":33.056248494,"data":"V3 {'selection': 72.255, 'old_val': 66.277} bias {'selection': 1.79, 'old_val': 4.57} other45 72.389 fired 24.48\n"}
+,{"stream_name":"stdout","time":34.803487626,"data":"StageA V1 fired/origin 2.76 {'WH177': (118, None, None, 0.13793103448275862, False), 'C14': (None, None, None, None, False)}\n"}
+,{"stream_name":"stdout","time":34.803527893,"data":"StageA V2 fired/origin 7.48 {'WH177': (118, None, None, 0.3448275862068966, False), 'C14': (None, None, None, None, False)}\n"}
+,{"stream_name":"stdout","time":34.803534291,"data":"StageA V3 fired/origin 3.0 {'WH177': (118, None, None, 0.13793103448275862, False), 'C14': (None, None, None, None, False)}\n"}
+,{"stream_name":"stdout","time":35.361713277,"data":"== e64 control selection/old_val 64.047/58.120\n"}
+,{"stream_name":"stdout","time":35.361751049,"data":"V2 {'selection': 67.432, 'old_val': 64.97} bias {'selection': -5.29, 'old_val': -1.19} other45 67.845 fired 7.48\n"}
+,{"stream_name":"stdout","time":35.361757078,"data":"V3 {'selection': 65.385, 'old_val': 58.024} bias {'selection': -7.17, 'old_val': -5.91} other45 65.91 fired 3.0\n"}
+,{"stream_name":"stdout","time":35.362562206,"data":"CHOSEN {\"e63\": {\"variant\": \"V1\", \"passed_selection_gate\": false, \"candidates\": []}, \"e64\": {\"variant\": \"V3\", \"passed_selection_gate\": false, \"candidates\": []}}\n"}
+,{"stream_name":"stderr","time":38.444550992,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":38.444586385,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":38.856318913,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":38.856353479,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":40.713501084,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":41.988628307,"data":"[NbConvertApp] Writing 284900 bytes to __results__.html\n"}
+]

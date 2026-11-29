@@ -1,0 +1,20 @@
+[{"stream_name":"stdout","time":1.124869679,"data":"Mounted input directories: ['notebooks', 'datasets']\n"}
+,{"stream_name":"stdout","time":5.594164963,"data":"Config: {'stage': 'select', 'choice': {}}\n"}
+,{"stream_name":"stdout","time":8.074276277,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":8.125926959,"data":"selftest e6_34 ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":12.512681005,"data":"control reproduces published full VN1 on ['selection', 'old_val']\n"}
+,{"stream_name":"stdout","time":31.984797278,"data":"== e63 control selection/old_val 64.047/58.120\n"}
+,{"stream_name":"stdout","time":31.984845679,"data":"V1 {'selection': 68.423, 'old_val': 62.771} bias {'selection': -2.97, 'old_val': 0.95} other45 69.176 fired 8.0\n"}
+,{"stream_name":"stdout","time":31.984853883,"data":"V2 {'selection': 68.448, 'old_val': 62.228} bias {'selection': -2.43, 'old_val': 1.72} other45 68.582 fired 13.55\n"}
+,{"stream_name":"stdout","time":31.984874728,"data":"V3 {'selection': 72.255, 'old_val': 66.277} bias {'selection': 1.79, 'old_val': 4.57} other45 72.389 fired 24.48\n"}
+,{"stream_name":"stdout","time":33.983410326,"data":"StageA V1 fired/origin 2.76 {'WH177': (118, None, None, 0.13793103448275862, False), 'C14': (None, None, None, None, False)}\n"}
+,{"stream_name":"stdout","time":33.983462089,"data":"StageA V2 fired/origin 7.48 {'WH177': (118, None, None, 0.3448275862068966, False), 'C14': (None, None, None, None, False)}\n"}
+,{"stream_name":"stdout","time":33.983471386,"data":"StageA V3 fired/origin 3.0 {'WH177': (118, None, None, 0.13793103448275862, False), 'C14': (None, None, None, None, False)}\n"}
+,{"stream_name":"stdout","time":33.984379069,"data":"CHOSEN {\"e63\": {\"variant\": \"V1\", \"passed_selection_gate\": false, \"candidates\": []}, \"e64\": {\"variant\": null, \"passed_selection_gate\": false, \"candidates\": [], \"note\": \"Stage A: no variant detected WH177 or Client 14 within the pre-registered delay on selection\"}}\n"}
+,{"stream_name":"stderr","time":37.085158192,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":37.085196936,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":37.429090637,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":37.429144563,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":39.378017037,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":40.657362937,"data":"[NbConvertApp] Writing 284177 bytes to __results__.html\n"}
+]

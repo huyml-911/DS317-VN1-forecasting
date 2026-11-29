@@ -221,6 +221,22 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Status.** Done on Kaggle, did not help: full VN1 worse on all four partitions and no variant passed the selection gate.
 **Details.** [2026-11-29_e6_drift_adaptation.md](2026-11-29_e6_drift_adaptation.md).
 
+### E6.3 Selective VN1-optimal correction (Phase 6)
+
+**Hypothesis.** Correcting only groups whose recent errors share a sign, with a factor that minimizes VN1 on the recent known window, reduces VN1 without the E6.1 MAE increase.
+**Changed factor.** Applying this correction; three pre-registered variants, chosen on selection only.
+**Control.** Unchanged final group blend.
+**Status.** Done on Kaggle, did not help: full VN1 worse on all four partitions and no variant passed the selection gate.
+**Details.** [2026-11-29_e6_34_drift.md](2026-11-29_e6_34_drift.md).
+
+### E6.4 BOCPD on the actual level (Phase 6)
+
+**Hypothesis.** Bayesian online changepoint detection on the actual level detects WH177 and Client 14 regime changes earlier than the E6.2 CUSUM.
+**Changed factor.** Stage A diagnostic, then (conditional) the fallback switch that scales the blend to the post-change level.
+**Control.** Unchanged final group blend.
+**Status.** Done on Kaggle, did not help: Stage A failed on selection, detected on the holdout (WH177 in 3 weeks, Client 14 in 2 weeks), and the confirmation-informed Stage B revision did not improve full VN1 or the target scopes.
+**Details.** [2026-11-29_e6_34_drift.md](2026-11-29_e6_34_drift.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).

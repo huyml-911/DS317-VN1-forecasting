@@ -182,6 +182,20 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Protocol coverage: same as E6.1.
 - [x] Status: done on Kaggle, did not help. Full VN1 worse on all four partitions (+1.06, +2.30, +0.15, +0.38 pp); no variant passed the selection gate. One confirmation look, no design revision.
 
+### E6.3 Selective VN1-optimal correction
+
+- [x] Hypothesis: correcting only groups with a consistent recent error sign, with a factor minimizing VN1 on the recent known window (default 1), reduces VN1 without the E6.1 MAE increase.
+- [x] Changed factor: applying this correction; three variants pre-registered (window and consistency share), chosen on selection only.
+- [x] Protocol coverage: both splits, all scopes, quarterly, per-client; one confirmation look.
+- [x] Status: done on Kaggle, did not help. Full VN1 worse on all four partitions (+4.38 selection, +4.65 old validation, +0.44 confirmation, +1.23 old test); other 45 clients +1.01 and +1.57 pp on holdouts. Report: [reports/2026-11-29_e6_34_drift.md](../reports/2026-11-29_e6_34_drift.md).
+
+### E6.4 BOCPD on the actual level
+
+- [x] Hypothesis: BOCPD on the actual revenue level detects WH177 and Client 14 regime changes earlier than the E6.2 bias CUSUM.
+- [x] Changed factor: Stage A diagnostic; Stage B (scale blend to the post-change level on alarm) only if Stage A detects WH177 or Client 14 in time.
+- [x] Protocol coverage: Stage A on selection then holdout; Stage B both splits, all scopes, quarterly.
+- [x] Status: done on Kaggle, did not help. Stage A failed on selection (Client 14 has no change, WH177 change at the last origin, untestable); on the holdout V3 detects WH177 in 3 weeks and V2 detects Client 14 in 2 weeks. Stage B (one confirmation-informed design revision, V3): full VN1 -0.01 confirmation, +0.05 old test, +1.34 selection; other 45 +0.13 on confirmation; gate failed. Three confirmation looks in total across E6.3 and E6.4. Report: [reports/2026-11-29_e6_34_drift.md](../reports/2026-11-29_e6_34_drift.md).
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.
