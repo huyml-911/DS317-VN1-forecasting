@@ -1,0 +1,18 @@
+{
+  "id": "quyenuit24/vn1-client18-wh177-horizon-feature-cpu-20261129",
+  "title": "VN1 Client18 WH177 Horizon Feature CPU 20261129",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "machine_shape": "",
+  "dataset_sources": [
+    "quyenuit24/vn1-final-baseline-source-20261128",
+    "quyenuit24/vn1-client18-wh177-horizon-code-20261129"
+  ],
+  "competition_sources": [],
+  "kernel_sources": ["quyenuit24/vn1-final-group-baseline-both-splits"],
+  "model_sources": []
+}
