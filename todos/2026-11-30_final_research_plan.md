@@ -52,7 +52,7 @@ Every experiment below is planned only; nothing has been run.
 - Outputs on selection and old validation only (target weeks at most 130): share of blend absolute error and bias from cells whose blend forecast is exactly 0 and below 5 percent of the series scale; zero-actual and lump shares by horizon bucket; count of extra training rows E9.1 would add per origin; in-sample revenue-weighted Tweedie dispersion per demand class is not computed here (needs a fit, done inside E9.6).
 - Rules: Vietnamese terminal output with diacritics, data units and one real record printed, read-only script, Git Bash from the project root.
 - Kill criterion: none (diagnostic); if exact-zero blend cells carry under 1 percent of error, E9.2 and E9.6 keep their priority but their bound is reduced accordingly in their pre-registration.
-- [ ] Status: planned.
+- [x] Status: done (selection and old validation only). Ranked conclusions: E9.2 candidate with reduced bound (check c failed, plan rule), E9.7 fails the pre-registered mechanism check narrowly, E9.6 fails its structural check. Report: [reports/2026-11-30_e9_0_horizon_zero_diagnostic.md](../reports/2026-11-30_e9_0_horizon_zero_diagnostic.md).
 
 ## E9.1 Fresh partial-horizon training rows
 
@@ -64,7 +64,7 @@ Every experiment below is planned only; nothing has been run.
 - Leakage unit test: the training matrix at origins 66, 100, 118 is unchanged when every label at weeks at or after the origin is replaced by random values.
 - Expected gain: 0 to 1 pp full; train-side support is indirect (the Client 18 direct learner, which has fresh rows among other differences, improved Client 18 by 1.33 on old validation and was flat on selection).
 - Kill criteria: gate failure; or the mechanism check fails (no bias reduction in h1-6), in which case E9.4 is also downgraded to P3.
-- [ ] Status: planned.
+- [ ] Status: pre-registered and committed; Kaggle kernel `quyenuit24/vn1-e9-1-fresh-rows-cpu` running, not yet pulled or scored. Report: [reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md](../reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md).
 
 ## E9.2 Global hurdle component
 
