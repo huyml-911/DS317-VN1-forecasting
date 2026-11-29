@@ -1,0 +1,14 @@
+[{"stream_name":"stderr","time":9.136117237,"data":"/kaggle/input/datasets/quyenuit24/vn1-top-client-followup-code-20261129/top_client_followup.py:38: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":9.136194084,"data":"  flat_matrix = frame.pivot(index=\"unique_id\", columns=\"week\", values=\"is_flat_period\").reindex(index=ids, columns=weeks).fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stdout","time":312.24264426,"data":"{\n"}
+,{"stream_name":"stdout","time":312.242684918,"data":"  \"status\": \"complete\",\n"}
+,{"stream_name":"stdout","time":312.242692443,"data":"  \"arm_count\": 10,\n"}
+,{"stream_name":"stdout","time":312.242698183,"data":"  \"output\": \"/kaggle/working/top_client_followup\"\n"}
+,{"stream_name":"stdout","time":312.242704215,"data":"}\n"}
+,{"stream_name":"stderr","time":315.457699362,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":315.457736643,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":315.789913086,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":315.789943013,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":317.576744524,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":318.798072362,"data":"[NbConvertApp] Writing 284457 bytes to __results__.html\n"}
+]
