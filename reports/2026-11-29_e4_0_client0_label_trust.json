@@ -1,0 +1,134 @@
+{
+  "B": 112,
+  "B_date": "2022-08-29",
+  "artifact_weeks": [
+    0,
+    111
+  ],
+  "tests": {
+    "T1": false,
+    "T2a_ratio": 0.7524960775260459,
+    "T2b_ratio": 0.8444372432034417,
+    "T2b": true,
+    "T3_diff": 0.05372640477331675,
+    "T3": true,
+    "T4_share": 0.12048192771084337,
+    "T4": false,
+    "T5": true
+  },
+  "trust_confirmed": false,
+  "coverage": {
+    "chọn (29)": {
+      "n": 29,
+      "L_hind (o>=B)": 4,
+      "L_real (o>=B+8)": 0,
+      "P (o>=B+26)": 0
+    },
+    "xác thực cũ (4)": {
+      "n": 4,
+      "L_hind (o>=B)": 1,
+      "L_real (o>=B+8)": 0,
+      "P (o>=B+26)": 0
+    },
+    "đệm (6)": {
+      "n": 6,
+      "L_hind (o>=B)": 6,
+      "L_real (o>=B+8)": 6,
+      "P (o>=B+26)": 0
+    },
+    "xác nhận (22)": {
+      "n": 22,
+      "L_hind (o>=B)": 22,
+      "L_real (o>=B+8)": 22,
+      "P (o>=B+26)": 18
+    },
+    "kiểm tra cũ (4)": {
+      "n": 4,
+      "L_hind (o>=B)": 4,
+      "L_real (o>=B+8)": 4,
+      "P (o>=B+26)": 3
+    }
+  },
+  "partial_window_origins": [
+    100,
+    102,
+    104,
+    105,
+    107,
+    109,
+    111
+  ],
+  "gate": {
+    "L_hind (o>=B)": {
+      "selection_trusted_fit_origins": 4,
+      "pass": false
+    },
+    "L_real (o>=B+8)": {
+      "selection_trusted_fit_origins": 0,
+      "pass": false
+    },
+    "P (o>=B+26)": {
+      "selection_trusted_fit_origins": 0,
+      "pass": false
+    }
+  },
+  "walk_forward": {
+    "L_hind (o>=B)": {
+      "first_eval_origin": 139,
+      "eval_origins_confirmation": 18,
+      "eval_origins_old_test": 3,
+      "eval_origin_list": [
+        139,
+        141,
+        143,
+        144,
+        146,
+        148,
+        150,
+        152,
+        154,
+        156,
+        157,
+        159,
+        161,
+        163,
+        165,
+        167,
+        169,
+        170
+      ]
+    },
+    "L_real (o>=B+8)": {
+      "first_eval_origin": 146,
+      "eval_origins_confirmation": 14,
+      "eval_origins_old_test": 2,
+      "eval_origin_list": [
+        146,
+        148,
+        150,
+        152,
+        154,
+        156,
+        157,
+        159,
+        161,
+        163,
+        165,
+        167,
+        169,
+        170
+      ]
+    },
+    "P (o>=B+26)": {
+      "first_eval_origin": 165,
+      "eval_origins_confirmation": 4,
+      "eval_origins_old_test": 1,
+      "eval_origin_list": [
+        165,
+        167,
+        169,
+        170
+      ]
+    }
+  }
+}

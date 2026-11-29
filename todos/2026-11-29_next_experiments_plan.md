@@ -143,7 +143,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Changed factor: none (read-only).
 - [ ] Checks: flat-period boundary, revenue continuity across the boundary, warehouse 3 and product 1154 behaviour, origins with a full trusted 13-week window.
 - [ ] Gate: E4.1 runs only if trust is confirmed and at least eight trusted fit origins exist before the evaluated origins.
-- [ ] Status: planned.
+- [x] Status: done (read-only, 2026-11-29). Boundary B = week 112 (2022-08-29) confirmed from weeks <= 130; 138 = 112 + 26 is a forecast-input maturity rule and not holdout-derived. Pre-registered trust not confirmed (T1 literal contiguity and T4 series-entry burst failed). Trusted origins under the primary rule (o >= 138): selection 0, old validation 0, confirmation 18, old test 3. Gate failed. Report: [reports/2026-11-29_e4_0_client0_label_trust.md](../reports/2026-11-29_e4_0_client0_label_trust.md).
 
 ### E4.1 Client 0 level calibration (blocked)
 
@@ -152,7 +152,7 @@ Companion report: [reports/2026-11-29_next_experiments_plan_report.md](../report
 - [ ] Control: unchanged final group blend.
 - [ ] Protocol coverage: old split and new selection have no trusted Client 0 labels, so the fit cannot follow the standard split; report this coverage gap explicitly and do not call the experiment complete under the standard protocol.
 - [ ] Gate: G on trusted Client 0 and full VN1; also stop if confirmation bias keeps reversing sign.
-- [ ] Status: blocked by E4.0 and by missing trusted labels in fit partitions.
+- [ ] Status: stays blocked after E4.0 (0 trusted selection fit origins under the primary rule, at most 4 under the most lenient; 8 required). Least-bad alternative is a non-standard confirmation-informed walk-forward (E4.1-WF, 14 evaluated origins from origin 146); it cannot pass G and is not scheduled.
 
 ## Phase 5: Error-contribution check
 

@@ -188,7 +188,10 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Hypothesis.** Labels are trustworthy from origin 138 and enough trusted origins exist for a level calibration.
 **Changed factor.** None; read-only analysis.
 **Decision.** E4.1 runs only if trust is confirmed and at least eight trusted fit origins exist.
-**Status.** Planned.
+**Status.** Done (read-only), see `reports/2026-11-29_e4_0_client0_label_trust.md`.
+**Result.** The flat period ends at week 112 (2022-08-29) and 138 equals 112 + 26 (not holdout-derived).
+Pre-registered trust was not confirmed (T1 literal contiguity and T4 series-entry burst failed).
+Trusted origins under the primary rule: selection 0, old validation 0, confirmation 18, old test 3; gate failed.
 
 ### E4.1 Client 0 level calibration (Phase 4)
 
@@ -196,7 +199,8 @@ Gate G3 (Phase 3): G plus improvement of target-scope VN1 on the 29 selection or
 **Changed factor.** One Client 0 level scalar, fit only on strictly earlier trusted origins.
 **Control.** Unchanged final group blend.
 **Coverage gap.** Old validation and new selection have no trusted Client 0 labels (F8), so this cannot follow the standard fit protocol and must not be called complete under it.
-**Status.** Blocked by E4.0 and the missing trusted labels.
+**Status.** Stays blocked after E4.0: 0 trusted selection fit origins under the primary rule (at most 4 under the most lenient), 8 required.
+**Alternative.** A non-standard, confirmation-informed walk-forward (E4.1-WF, evaluated from origin 146, 14 origins) is possible but cannot pass G and is not scheduled.
 
 ### E5.1 Clients 21, 8, 46 contribution check (Phase 5, read-only)
 
