@@ -87,7 +87,3 @@ Every quarter with fewer than three contributing origins is flagged in that file
 - Kaggle CPU runner and metadata: `kaggle_client18_methods/kernel_wh177_horizon_feature/`.
 - Machine-readable scores and quarter table: `kaggle_client18_methods/pulled/wh177_horizon_feature/client18_method/`.
 - Full Codex execution log: `task_2026-11-29_client18_wh177_horizon_feature.log`.
-
-## Results
-
-Pending.
