@@ -27,24 +27,24 @@ Every experiment below is planned only; nothing has been run.
 
 | Order | ID | Short name | Priority | Depends on | Effort | Kaggle |
 | ---: | --- | --- | --- | --- | --- | --- |
-| 0 | E8.1 | Momentum 13/52 feature (already running) | P1 | none | finish and report | CPU, running |
+| 0 | E8.1 | Momentum 13/52 feature (closed unscored) | closed | none | none | cancelled |
 | 1 | E9.0 | Read-only zero-cell and horizon diagnostics | P1 | none | 0.5 day | none (local read-only) |
 | 2 | E9.1 | Fresh partial-horizon training rows | P1 | none | 1 day + about 1.5 h CPU | CPU |
 | 3 | E9.2 | Global hurdle component | P1 | E9.0 | 1.5 days + about 3 h CPU | CPU |
 | 4 | E9.3 | Stronger leaf regularization | P2 | none | 1 day + about 1.5 h CPU | CPU |
 | 5 | E9.4 | Recency-decay sample weight | P2 | E9.1 report | 1 day + about 1.5 h CPU | CPU |
-| 6 | E9.5 | Seasonally aligned growth features | P2 | E8.1 report | 1 day + about 4 h CPU (3 runs) | CPU |
+| 6 | E9.5 | Seasonally aligned growth features | P2 | none (E8.1 closed unscored) | 1 day + about 4 h CPU (3 runs) | CPU |
 | 7 | E9.6 | Common-quantile decision layer | P2 | E9.0 | 1.5 days + about 2 h CPU | CPU |
 | 8 | E9.7 | Cold-start allowance | P2 | E9.0 | 1 day, post-processing | CPU |
 | 9 | E9.8 | Client 18 client-specific branch | P3 | E9.1, E9.4 | 1.5 days + about 1 h CPU | CPU |
 | 10 | E9.9 | Tweedie loss via LightGBM (two pairs) | P3 | none | 2 days + about 3 h CPU | CPU |
 | 11 | F | Stack passing factors, then one holdout scoring | P1 when reached | all above | 1 day + holdout run | CPU |
 
-## E8.1 Momentum 13/52 feature (running)
+## E8.1 Momentum 13/52 feature (closed unscored)
 
-- [ ] Status: running on Kaggle (`quyenuit24/vn1-e8-1-momentum-cpu`); pre-registered prediction is no effect (redundant with `m52`, `trend_13_52`, `client_mom_13_52`).
-- Next action: pull, report against its own pre-registered gate, no redesign.
-- If null: confirms redundancy; E9.5 proceeds with seasonally aligned growth, which is not a monotone function of any existing column.
+- [x] Status: stopped by the user before completion; kernel quyenuit24/vn1-e8-1-momentum-cpu cancelled; not scored. E8.1 is closed unscored (predicted redundant with `trend_13_52` and `client_mom_13_52`).
+- Next action: none; the experiment is closed and is not called complete under AGENTS.md because it was never scored.
+- E9.5 does not wait for an E8.1 result; it proceeds with seasonally aligned growth, which is not a monotone function of any existing column.
 
 ## E9.0 Read-only diagnostics (no model)
 
@@ -109,7 +109,7 @@ Every experiment below is planned only; nothing has been run.
 - Gate: G1, G2, G3, G4, G5 (the columns use last-year windows, so leave-one-season-out applies: columns set to NaN for target weeks in the removed season).
 - Expected gain: 0 to 0.5 pp full; the older post-hoc version gave -0.29 full on selection with 3 of 5 blocks worse.
 - Kill criteria: gate failure; or the gain is confined to one client.
-- [ ] Status: planned, after E8.1 is reported.
+- [ ] Status: planned.
 
 ## E9.6 Common-quantile decision layer
 

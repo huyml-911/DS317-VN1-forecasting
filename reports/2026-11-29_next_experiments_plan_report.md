@@ -268,7 +268,7 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 
 **Changed factor.** Adding one column, `momentum_13_52` (log1p of the clipped ratio of the 13-week to the 52-week mean revenue), to the global GBM column list; target scope Client 22 and Client 30.
 **Control.** Final group blend with the unchanged GBM, recomputed in the same kernel; must reproduce 58.12 (old validation) and 64.05 (selection).
-**Status.** Pre-registered and committed; Kaggle run pending. The pre-registration states a known redundancy risk (the series-level ratio is already encoded by `m52`, `trend_13_52` and `client_mom_13_52`), so a near-zero effect is the registered prediction. Confirmation and old test are not scored and remain untouched.
+**Status.** stopped by the user before completion; kernel quyenuit24/vn1-e8-1-momentum-cpu cancelled; not scored. The pre-registration had predicted a near-zero effect (redundant with `m52`, `trend_13_52` and `client_mom_13_52`). Confirmation and old test were not scored and remain untouched.
 **Details.** [2026-11-29_e8_1_momentum_feature.md](2026-11-29_e8_1_momentum_feature.md).
 
 ## Execution order

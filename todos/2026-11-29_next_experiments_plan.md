@@ -222,7 +222,7 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Hypothesis: the global GBM misses level drift that a 13-week versus 52-week level ratio can signal (source: selection-era signal test O2 in `reports/2026-11-29_underfit_top10_analysis.md`).
 - [x] Changed factor: one added column `momentum_13_52` in the GBM column list; control recomputed in the same kernel and must reproduce 58.12 (old validation) and 64.05 (selection).
 - [x] Protocol coverage: selection (29 origins) and old validation (4 origins) only, plus two leave-one-season-out runs and a leave-one-year-of-origins check; confirmation and old test are not scored and stay untouched.
-- [ ] Status: pre-registered and committed; Kaggle kernel `quyenuit24/vn1-e8-1-momentum-cpu` started, results pending. Report: [reports/2026-11-29_e8_1_momentum_feature.md](../reports/2026-11-29_e8_1_momentum_feature.md).
+- [ ] Status: stopped by the user before completion; kernel quyenuit24/vn1-e8-1-momentum-cpu cancelled; not scored. Report: [reports/2026-11-29_e8_1_momentum_feature.md](../reports/2026-11-29_e8_1_momentum_feature.md).
 
 ## Completion
 
