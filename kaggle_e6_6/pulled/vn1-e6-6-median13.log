@@ -1,0 +1,17 @@
+[{"stream_name":"stdout","time":1.203827502,"data":"Mounted input directories: ['notebooks', 'datasets']\n"}
+,{"stream_name":"stdout","time":8.439969416,"data":"selftest ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":8.493650268,"data":"selftest e6_34 ok: no-lookahead checks passed\n"}
+,{"stream_name":"stdout","time":8.4943428,"data":"selftest e6_6 ok: median13 uses weeks \u003c t only\n"}
+,{"stream_name":"stdout","time":16.969010216,"data":"control reproduces published full VN1 on all four partitions\n"}
+,{"stream_name":"stdout","time":16.969076618,"data":"selection C14 VN1 109.582 -\u003e 105.689 full 64.047 -\u003e 64.912 {'c14_improves': True, 'full_not_worse': False}\n"}
+,{"stream_name":"stdout","time":16.969085441,"data":"old_val C14 VN1 125.232 -\u003e 116.608 full 58.12 -\u003e 59.082 {'c14_improves': True, 'full_not_worse': False}\n"}
+,{"stream_name":"stdout","time":16.969091522,"data":"confirmation C14 VN1 136.211 -\u003e 124.646 full 50.468 -\u003e 50.307 {'c14_improves': True, 'full_not_worse': True}\n"}
+,{"stream_name":"stdout","time":16.969102369,"data":"old_test C14 VN1 135.035 -\u003e 129.36 full 52.138 -\u003e 51.151 {'c14_improves': True, 'full_not_worse': True}\n"}
+,{"stream_name":"stdout","time":16.97009424,"data":"GATE PASS False\n"}
+,{"stream_name":"stderr","time":20.447616087,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":20.447688689,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":20.868144759,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":20.868193685,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23.130422181,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":24.566693993,"data":"[NbConvertApp] Writing 281841 bytes to __results__.html\n"}
+]

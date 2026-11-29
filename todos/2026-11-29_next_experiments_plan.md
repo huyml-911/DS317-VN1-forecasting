@@ -203,6 +203,13 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Protocol coverage: both splits, all scopes, quarterly on confirmation; selection and old validation first, then one confirmation look for the chosen variant per rule.
 - [x] Status: done on Kaggle, did not help, confirmation-informed. No variant passed the selection gate. R-always N3: target VN1 +0.17 confirmation, +7.64 old test, full VN1 +0.35 confirmation. R-drift N1: target +1.13 confirmation, 0.00 old test (no alarm). Client 14 alone improved under R-always on all four partitions (post-hoc, would need its own pre-registration). One new confirmation look. Report: [reports/2026-11-29_e6_5_naive_on_drift.md](../reports/2026-11-29_e6_5_naive_on_drift.md).
 
+### E6.6 Client 14 dedicated median13
+
+- [x] Hypothesis: for Client 14 only, the median of the last 13 known weekly revenues per series (constant over 13 horizons) lowers VN1 versus the blend.
+- [x] Changed factor: forecast source for Client 14 only (blend versus median13); single variant, no tuning; all other series asserted unchanged.
+- [x] Protocol coverage: both splits (selection, old validation, confirmation, old test), Client 14 and full VN1, quarterly on selection and confirmation.
+- [x] Status: done on Kaggle, did not help, confirmation-informed (idea from the E6.5 confirmation look). Client 14 VN1 improved on all four partitions, but full VN1 worsened on selection (+0.87) and old validation (+0.96), so the pre-registered gate failed. Look 7. Report: [reports/2026-11-29_e6_6_client14_median13.md](../reports/2026-11-29_e6_6_client14_median13.md).
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.

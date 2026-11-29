@@ -249,6 +249,14 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 **Status.** Done on Kaggle, did not help, confirmation-informed: no variant passed the selection gate; R-always N3 left target VN1 flat on confirmation (+0.17) and worse on old test (+7.64) with full VN1 +0.35 on confirmation; R-drift N1 was worse on confirmation (+1.13) and unchanged on old test because the detector never fired. Client 14 alone improved under R-always on all four partitions (post-hoc observation, not a gate result).
 **Details.** [2026-11-29_e6_5_naive_on_drift.md](2026-11-29_e6_5_naive_on_drift.md).
 
+### E6.6 Client 14 dedicated median13 (Phase 6)
+
+**Hypothesis.** For Client 14 only, the median of the last 13 known weekly revenues per series (constant over 13 horizons) lowers VN1 versus the blend.
+**Changed factor.** Forecast source for Client 14 only; single variant, no tuning; all other series asserted unchanged.
+**Control.** Unchanged final group blend.
+**Status.** Done on Kaggle, did not help, confirmation-informed (idea from the E6.5 confirmation look, so confirmation and old test are not independent evidence). Client 14 VN1 improved on all four partitions, but full VN1 worsened on selection (+0.87) and old validation (+0.96) because the shift of Client 14 bias to negative adds to an already negative full bias; the pre-registered gate failed. Confirmation look 7.
+**Details.** [2026-11-29_e6_6_client14_median13.md](2026-11-29_e6_6_client14_median13.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).
