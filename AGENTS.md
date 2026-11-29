@@ -50,5 +50,6 @@
   Pre-register tests and gate thresholds before looking at results, and do not switch tests after seeing them.
   Holdout is scored once, at the end of each paired comparison, and must not feed back into the next experiment's design.
   Mark any analysis that has already seen holdout as contaminated and do not use it as evidence.
-  Exception approved by the project owner on 2026-11-29: confirmation findings may be used to upgrade the project, under anti-overfitting limits.
-  Tune all parameters on selection first, pre-register a small variant set (at most three variants per experiment), allow at most one design revision after seeing confirmation, log every confirmation look, prefer the simplest variant within 0.5 pp, and label such results as confirmation-informed.
+  The earlier confirmation exception was withdrawn by the project owner on 2026-11-29.
+  Do not look at confirmation or 2023 test labels, forecasts or errors for any reason until the final paired comparison.
+  Results from analyses that already looked at confirmation (E6.1 to E6.6 and the first Phase 1 run) are contaminated and must not be used as evidence or as design input.

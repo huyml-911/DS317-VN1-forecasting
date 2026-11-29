@@ -214,3 +214,11 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.
 - [ ] Commit each completed experiment separately, staging only its files.
+
+## Contamination notice (2026-11-29)
+
+The project owner withdrew the confirmation exception and asked to discard every finding that came from looking at confirmation.
+E6.1, E6.2, E6.3, E6.4 Stage B, E6.5 and E6.6 all scored confirmation, and the ideas behind E6.5 and E6.6 came from confirmation looks.
+Treat all of them as contaminated: do not use their numbers as evidence and do not design new experiments from them.
+E4.1-WF was stopped before completion and its draft files were deleted, because it needed confirmation labels to fit.
+Only selection-era evidence (weeks 0 to 130) may drive new designs.

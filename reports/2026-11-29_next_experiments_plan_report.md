@@ -266,3 +266,10 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 5. E4.1 only if unblocked.
 
 Clients 38, 41, 22, 42, 5, and 26 are near their ceiling and stay as unchanged guardrails.
+
+## Contamination notice (2026-11-29)
+
+The project owner withdrew the confirmation exception.
+E6.1 to E6.6 and the first Phase 1 run looked at confirmation and are marked contaminated.
+Their reports stay in the repository as a record of what was run, not as evidence.
+E4.1-WF was stopped and its drafts deleted.
