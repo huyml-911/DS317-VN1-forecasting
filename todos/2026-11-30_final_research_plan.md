@@ -76,7 +76,7 @@ Every experiment below is planned only; nothing has been run.
 - Gate: G1, G2, G3, G4, plus G6: full MAE on selection does not worsen, so that a pure level lift does not pass (the older-protocol two-stage gained through bias while MAE rose).
 - Expected gain: the older block-protocol run gave selection -0.72 with MAE +0.25 and old validation +1.40; under G6 the prior probability of passing is low to medium.
 - Kill criteria: gate failure; or the zero-actual error share does not fall on selection.
-- [ ] Status: planned.
+- [x] Status: done on Kaggle (selection and old validation only), did not help: control reproduced; full VN1 -0.16 pp on selection but +0.11 pp on old validation (G1 failed), G4 failed (dropping 2022 origins gives +1.18 pp), G6 failed (selection MAE +0.07 pp), and the mechanism check failed (zero-actual error share 11.37 to 11.55 percent); Client 30 worsened by +4.69 pp. The gain is a bias lift, not better zero allocation. Report: [reports/2026-11-30_e9_2_hurdle_component.md](../reports/2026-11-30_e9_2_hurdle_component.md).
 
 ## E9.3 Stronger leaf regularization
 

@@ -303,3 +303,4 @@ E9.3 (min_samples_leaf 400) did not help and failed its mechanism check.
 E9.4 (recency-decay weight) did not help because G4 failed; its gain comes from the 2021 origins only.
 E10 (XGBoost GPU engine and time-split tuning) is added to the final plan as conditional and is deferred after E9.3.
 Details are in todos/2026-11-30_final_research_plan.md and the per-experiment reports.
+E9.2 (global hurdle component) did not help: G1 failed on old validation, G4, G6 and the zero-cell mechanism check also failed.
