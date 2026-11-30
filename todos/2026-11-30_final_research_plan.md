@@ -233,3 +233,10 @@ Every experiment below is planned only; nothing has been run.
 
 - Each experiment gets its own pre-registration section in a dated report before its Kaggle run, and results are appended in a later commit.
 - An experiment is complete only when both protocols are scored; train-side rejections are recorded as such with the reason the holdout was not scored.
+
+## Update 2026-12-01 (E9.1 seed robustness, E9.8, E12)
+
+- E9.1-S: E9.1 is seed-stable by the frozen rule. Full VN1 gain over seeds 0, 1, 2: selection -1.14, -0.61, -0.75 (mean -0.83); old validation -0.89, -1.19, -0.38 (mean -0.82). The realistic size of the gain is about 0.8 pp, not 1.14 pp. Report: [reports/2026-11-30_e9_1_seed_robustness.md](../reports/2026-11-30_e9_1_seed_robustness.md).
+- E9.8-POP: did not help (see the E9.8 section).
+- E12-TL (Client 0 trusted-label training branch): train-side stop criteria all passed, so it goes to stage F as an exploratory comparison outside the headline gate. Train-side full VN1 did not improve (selection 62.91 to 62.95, old validation 57.23 to 57.46) because the lower Client 0 level makes the pooled bias more negative, while Client 0 alone fell from 81.88 to 71.41 VN1 on 11 selection origins with scorable targets (descriptive only). The other 45 clients are byte-identical. Report: [reports/2026-11-30_e12_client0_tl_results.md](../reports/2026-11-30_e12_client0_tl_results.md).
+- Stage F frozen candidate list: baseline plus E9.1 (headline); E12 as an exploratory pair.
