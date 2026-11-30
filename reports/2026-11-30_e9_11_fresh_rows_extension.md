@@ -108,3 +108,9 @@ E9.1 gain on selection by horizon bucket, against the feature-age reduction E9.1
 - Kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu` (Kaggle CPU, private), runner `kaggle_e9_11/kernel/runner.py`.
 - Expected runtime: about 100 to 120 minutes (three variants of 29 fits).
 - Results are not pulled or scored before the kernel is COMPLETE.
+
+## 8. Execution status (2026-11-30)
+
+- Dataset `quyenuit24/vn1-e9-11-source-20261130` uploaded (weeks at most 130 only).
+- Kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu` version 2 is RUNNING (version 1 was pushed before the dataset finished processing and failed immediately; no results came from it).
+- Nothing has been pulled or scored.

@@ -190,7 +190,7 @@ Every experiment below is planned only; nothing has been run.
 - Expected gain: 0.1 to 0.3 pp (prior estimate from the E9.1 gain per week of staleness removed, not verified); failure of G1 is plausible.
 - Kill criteria: gate failure, mechanism failure, or a missed reproduction target (invalid run).
 - Enters stage F only after E9.1 and only if it passes its own gate; then it replaces the E9.1 row rule in the stack.
-- [ ] Status: planned (pre-registered, not yet pushed to Kaggle). Pre-registration: [reports/2026-11-30_e9_11_fresh_rows_extension.md](../reports/2026-11-30_e9_11_fresh_rows_extension.md).
+- [ ] Status: running on Kaggle (kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu`, pushed 2026-11-30, selection and old validation only). Pre-registration: [reports/2026-11-30_e9_11_fresh_rows_extension.md](../reports/2026-11-30_e9_11_fresh_rows_extension.md).
 
 ## F Stacking and final holdout scoring
 
