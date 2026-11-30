@@ -202,3 +202,26 @@ Code fact found for this design (verified by reading the demo-package code):
 | E12 | Trusted-label route for Client 0 | Client 0 GBM fit rows (drop Client 0 rows with flat-period target weeks) | E9.1-on blend | Label-free kill checks now; exploratory one-time stage-F reading on trusted origins, outside the headline gate | about 30 to 35 percent for Client 0, about 20 percent for full VN1 |
 
 Verification level: inspected (reports, results tables and code read); nothing executed.
+
+## 6. Execution notes (E9.8-POP, appended 2026-11-30 before the run; earlier text unchanged)
+
+Implementation: `scripts/e9_8_client18_branch.py` (modes selftest, train, report) and the bundle `kaggle_e9_8/`.
+No design choice was changed.
+Where the text allowed more than one reading, the most literal reading was implemented, as listed below.
+
+1. The `client` column in the feature matrix is a factorized client code, not the raw client id.
+   The Client 18 rows are identified from the series id (raw client 18), and the kernel asserts that this set carries one single feature code and that the code column marks exactly the same rows (two-way check at origins 66, 100 and 118, before any fit).
+2. "`client` kept as a constant column": the column stays in the feature list and stays a categorical feature, as in the control; inside the treated fit set it takes one value.
+   The 54 columns are asserted equal to the published feature list.
+3. The treated fit set is built by an independent draw-for-draw copy of the E9.1 row rule and then filtered by series.
+   The kernel asserts at origins 66, 100 and 118 that this copy equals the E9.1 training set array for array (features, labels, weights), and asserts at every origin that the treated row positions are a subset of the control row positions.
+4. The treated GBM predicts only series that are in the origin's feature table and belong to Client 18; every other series keeps the control GBM value, so series outside Client 18 are untouched by construction and the byte-identity assert on the final blend is an additional check.
+5. Reproduction gate: the control must match the E9.1-on scores 57.23 (old validation) and 62.91 (selection) within 0.006 before any treated fit; the published baseline 58.12 and 64.05 is printed as reference only.
+6. G3a (byte identity of the 45 other clients) is asserted in the kernel at every origin and re-checked from the saved forecasts at report time.
+   G3b uses the standard scope "other 45 clients" = every client except Client 0, which includes Client 18, with the 0.10 pp tolerance as written.
+7. G1 and G4 use Client 18 VN1 as the mean over origins of the per-origin VN1 (MAE plus absolute bias on actual-revenue weights), the same scorer as the control.
+   G4 "without the 2021 origins" scores selection origins 78 to 118, and "without the 2022 origins" scores origins 66 to 76 (six origins).
+8. Quarterly sign rule: a quarter is counted for an origin when at least one of its 13 target weeks falls in it, so partial-horizon origins are included and their number is reported next to the origin count.
+   "Worsens" means After minus Before above 5 pp on Client 18 VN1; the same quarterly statistic is used for the 3 pp kill criterion on 2022Q2 and 2022Q3 and for the 2021Q4 and 2022Q4 mechanism check.
+9. Old validation scores are taken from the same saved selection forecasts (origins 79, 92, 105, 118), so both splits share one set of fits.
+10. Verification level before the run: the self-test (synthetic data with NaN columns, a binding and a non-binding row cap, real scikit-learn fits and a synthetic report) passes locally; the real pipeline has not been run yet.
