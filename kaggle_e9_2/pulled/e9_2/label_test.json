@@ -1,0 +1,16 @@
+{
+ "66": {
+  "rows": 525447,
+  "positive_rows": 295833,
+  "positive_share": 0.563012064014068,
+  "min_label": 0.0,
+  "clipped_at_30": 2373
+ },
+ "118": {
+  "rows": 1199613,
+  "positive_rows": 681442,
+  "positive_share": 0.5680515299517428,
+  "min_label": 0.0,
+  "clipped_at_30": 6119
+ }
+}
