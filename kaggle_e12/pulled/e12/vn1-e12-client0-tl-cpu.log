@@ -1,0 +1,85 @@
+[{"stream_name":"stderr","time":38.489313126,"data":"/kaggle/working/e12_src/scripts/06_forecast.py:347: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":38.489382154,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stdout","time":40.472785523,"data":"E12-TL: 11326 series, 815 Client 0 series (feature code 0), seed 0, sklearn 1.8.0\n"}
+,{"stream_name":"stdout","time":42.933149529,"data":"leakage test origin 66: 691977 eligible rows unchanged; 126490 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":49.870474519,"data":"leakage test origin 100: 1695935 eligible rows unchanged; 229092 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":59.674748295,"data":"leakage test origin 118: 2308561 eligible rows unchanged; 247629 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":60.639658886,"data":"features 10/49 origins, 1s\n"}
+,{"stream_name":"stdout","time":62.309656431,"data":"features 20/49 origins, 3s\n"}
+,{"stream_name":"stdout","time":64.344339531,"data":"features 30/49 origins, 5s\n"}
+,{"stream_name":"stdout","time":66.606050669,"data":"features 40/49 origins, 7s\n"}
+,{"stream_name":"stdout","time":68.943089031,"data":"features 49/49 origins, 9s\n"}
+,{"stream_name":"stdout","time":69.036284092,"data":"boundary leakage test origin 66: B_o 66 unchanged by randomising weeks \u003e= 66; treated row sets identical\n"}
+,{"stream_name":"stdout","time":69.208811641,"data":"boundary leakage test origin 100: B_o 100 unchanged by randomising weeks \u003e= 100; treated row sets identical\n"}
+,{"stream_name":"stdout","time":69.391323322,"data":"boundary leakage test origin 118: B_o 112 unchanged by randomising weeks \u003e= 118; treated row sets identical; sensitivity (week 111 randomised) gives B_o 111\n"}
+,{"stream_name":"stdout","time":113.006659513,"data":"control 01/29 origin 66: full VN1 101.77, 44s\n"}
+,{"stream_name":"stdout","time":159.013971101,"data":"control 02/29 origin 68: full VN1 102.90, 46s\n"}
+,{"stream_name":"stdout","time":206.678696091,"data":"control 03/29 origin 70: full VN1 91.28, 48s\n"}
+,{"stream_name":"stdout","time":257.254959822,"data":"control 04/29 origin 72: full VN1 81.10, 50s\n"}
+,{"stream_name":"stdout","time":312.45904383,"data":"control 05/29 origin 74: full VN1 65.05, 55s\n"}
+,{"stream_name":"stdout","time":369.86089876,"data":"control 06/29 origin 76: full VN1 104.90, 57s\n"}
+,{"stream_name":"stdout","time":430.759521128,"data":"control 07/29 origin 78: full VN1 53.88, 61s\n"}
+,{"stream_name":"stdout","time":493.331544574,"data":"control 08/29 origin 79: full VN1 50.18, 62s\n"}
+,{"stream_name":"stdout","time":559.833995511,"data":"control 09/29 origin 81: full VN1 48.58, 66s\n"}
+,{"stream_name":"stdout","time":630.687701294,"data":"control 10/29 origin 83: full VN1 51.06, 71s\n"}
+,{"stream_name":"stdout","time":701.241475718,"data":"control 11/29 origin 85: full VN1 51.10, 70s\n"}
+,{"stream_name":"stdout","time":771.249352128,"data":"control 12/29 origin 87: full VN1 51.31, 70s\n"}
+,{"stream_name":"stdout","time":842.261766105,"data":"control 13/29 origin 89: full VN1 51.68, 71s\n"}
+,{"stream_name":"stdout","time":915.296169617,"data":"control 14/29 origin 91: full VN1 48.82, 73s\n"}
+,{"stream_name":"stdout","time":984.879793193,"data":"control 15/29 origin 92: full VN1 50.29, 69s\n"}
+,{"stream_name":"stdout","time":1054.791586093,"data":"control 16/29 origin 94: full VN1 56.13, 70s\n"}
+,{"stream_name":"stdout","time":1123.87602526,"data":"control 17/29 origin 96: full VN1 53.68, 69s\n"}
+,{"stream_name":"stdout","time":1192.622313909,"data":"control 18/29 origin 98: full VN1 55.31, 69s\n"}
+,{"stream_name":"stdout","time":1264.289923193,"data":"control 19/29 origin 100: full VN1 54.78, 72s\n"}
+,{"stream_name":"stdout","time":1335.858170506,"data":"control 20/29 origin 102: full VN1 57.48, 71s\n"}
+,{"stream_name":"stdout","time":1405.556816774,"data":"control 21/29 origin 104: full VN1 57.95, 70s\n"}
+,{"stream_name":"stdout","time":1476.042907673,"data":"control 22/29 origin 105: full VN1 57.80, 70s\n"}
+,{"stream_name":"stdout","time":1545.273329302,"data":"control 23/29 origin 107: full VN1 53.29, 69s\n"}
+,{"stream_name":"stdout","time":1614.319103326,"data":"control 24/29 origin 109: full VN1 50.95, 69s\n"}
+,{"stream_name":"stdout","time":1683.637104524,"data":"control 25/29 origin 111: full VN1 57.03, 69s\n"}
+,{"stream_name":"stdout","time":1752.587296235,"data":"control 26/29 origin 113: full VN1 61.28, 69s\n"}
+,{"stream_name":"stdout","time":1823.345401392,"data":"control 27/29 origin 115: full VN1 65.88, 71s\n"}
+,{"stream_name":"stdout","time":1892.109658356,"data":"control 28/29 origin 117: full VN1 68.15, 69s\n"}
+,{"stream_name":"stdout","time":1960.160386973,"data":"control 29/29 origin 118: full VN1 70.65, 68s\n"}
+,{"stream_name":"stdout","time":1960.246771798,"data":"control reproduction: old validation 57.2293 (target 57.23, published baseline 58.12), selection 62.9056 (target 62.91, published baseline 64.05)\n"}
+,{"stream_name":"stdout","time":1997.653959075,"data":"treated 01/29 origin 66: B_o 66, Client 0 rows 74095 of 691977, dropped 74095; Client 0 GBM total ratio 0.9865314727486025; Client 0 VN1 nan -\u003e nan; full 101.77 -\u003e 101.77; byte-identical outside Client 0 OK; 37s\n"}
+,{"stream_name":"stdout","time":2037.690931024,"data":"treated 02/29 origin 68: B_o 68, Client 0 rows 79191 of 743899, dropped 79191; Client 0 GBM total ratio 1.0418808482085444; Client 0 VN1 nan -\u003e nan; full 102.90 -\u003e 102.90; byte-identical outside Client 0 OK; 40s\n"}
+,{"stream_name":"stdout","time":2080.055603002,"data":"treated 03/29 origin 70: B_o 70, Client 0 rows 84292 of 796876, dropped 84292; Client 0 GBM total ratio 0.9907310568759005; Client 0 VN1 nan -\u003e nan; full 91.28 -\u003e 91.28; byte-identical outside Client 0 OK; 42s\n"}
+,{"stream_name":"stdout","time":2125.084016262,"data":"treated 04/29 origin 72: B_o 72, Client 0 rows 88832 of 845318, dropped 88832; Client 0 GBM total ratio 1.400577785899012; Client 0 VN1 nan -\u003e nan; full 81.10 -\u003e 81.10; byte-identical outside Client 0 OK; 45s\n"}
+,{"stream_name":"stdout","time":2174.733363522,"data":"treated 05/29 origin 74: B_o 73, Client 0 rows 93975 of 901452, dropped 91684; Client 0 GBM total ratio 1.3925359968534816; Client 0 VN1 nan -\u003e nan; full 65.05 -\u003e 65.05; byte-identical outside Client 0 OK; 50s\n"}
+,{"stream_name":"stdout","time":2227.001845937,"data":"treated 06/29 origin 76: B_o 76, Client 0 rows 99141 of 958852, dropped 99141; Client 0 GBM total ratio 1.5715820041751365; Client 0 VN1 nan -\u003e nan; full 104.90 -\u003e 104.90; byte-identical outside Client 0 OK; 52s\n"}
+,{"stream_name":"stdout","time":2280.261254537,"data":"treated 07/29 origin 78: B_o 78, Client 0 rows 103761 of 1011334, dropped 103761; Client 0 GBM total ratio 1.1907485164843652; Client 0 VN1 nan -\u003e nan; full 53.88 -\u003e 53.88; byte-identical outside Client 0 OK; 53s\n"}
+,{"stream_name":"stdout","time":2335.890586785,"data":"treated 08/29 origin 79: B_o 79, Client 0 rows 106664 of 1044618, dropped 106664; Client 0 GBM total ratio 0.9374915667461827; Client 0 VN1 nan -\u003e nan; full 50.18 -\u003e 50.18; byte-identical outside Client 0 OK; 56s\n"}
+,{"stream_name":"stdout","time":2394.990202238,"data":"treated 09/29 origin 81: B_o 81, Client 0 rows 111324 of 1098918, dropped 111324; Client 0 GBM total ratio 0.9967618950476658; Client 0 VN1 nan -\u003e nan; full 48.58 -\u003e 48.58; byte-identical outside Client 0 OK; 59s\n"}
+,{"stream_name":"stdout","time":2457.01886994,"data":"treated 10/29 origin 83: B_o 83, Client 0 rows 116599 of 1160953, dropped 116599; Client 0 GBM total ratio 0.9641059409448568; Client 0 VN1 nan -\u003e nan; full 51.06 -\u003e 51.06; byte-identical outside Client 0 OK; 62s\n"}
+,{"stream_name":"stdout","time":2518.727576744,"data":"treated 11/29 origin 85: B_o 85, Client 0 rows 119592 of 1200102, dropped 119592; Client 0 GBM total ratio 1.0240346250138244; Client 0 VN1 nan -\u003e nan; full 51.10 -\u003e 51.10; byte-identical outside Client 0 OK; 62s\n"}
+,{"stream_name":"stdout","time":2581.439073897,"data":"treated 12/29 origin 87: B_o 87, Client 0 rows 118697 of 1199677, dropped 118697; Client 0 GBM total ratio 1.0059680964866955; Client 0 VN1 nan -\u003e nan; full 51.31 -\u003e 51.31; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":2644.64627428,"data":"treated 13/29 origin 89: B_o 89, Client 0 rows 117868 of 1199993, dropped 117868; Client 0 GBM total ratio 1.0980307640706475; Client 0 VN1 nan -\u003e nan; full 51.68 -\u003e 51.68; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":2708.092678612,"data":"treated 14/29 origin 91: B_o 91, Client 0 rows 116819 of 1200129, dropped 116819; Client 0 GBM total ratio 1.0088397089099834; Client 0 VN1 nan -\u003e nan; full 48.82 -\u003e 48.82; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":2771.532070454,"data":"treated 15/29 origin 92: B_o 92, Client 0 rows 116567 of 1199930, dropped 116567; Client 0 GBM total ratio 1.046134064052006; Client 0 VN1 nan -\u003e nan; full 50.29 -\u003e 50.29; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":2834.921673473,"data":"treated 16/29 origin 94: B_o 94, Client 0 rows 116018 of 1200378, dropped 116018; Client 0 GBM total ratio 0.9594753196424467; Client 0 VN1 nan -\u003e nan; full 56.13 -\u003e 56.13; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":2898.287425131,"data":"treated 17/29 origin 96: B_o 96, Client 0 rows 115249 of 1200114, dropped 115249; Client 0 GBM total ratio 0.9090455354753194; Client 0 VN1 nan -\u003e nan; full 53.68 -\u003e 53.68; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":2961.059635861,"data":"treated 18/29 origin 98: B_o 98, Client 0 rows 114781 of 1201091, dropped 114781; Client 0 GBM total ratio 0.8928618626473124; Client 0 VN1 nan -\u003e nan; full 55.31 -\u003e 55.31; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":3024.066043155,"data":"treated 19/29 origin 100: B_o 100, Client 0 rows 113792 of 1200171, dropped 113792; Client 0 GBM total ratio 0.8862151595095553; Client 0 VN1 76.17 -\u003e 65.73; full 54.78 -\u003e 54.99; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":3087.10357897,"data":"treated 20/29 origin 102: B_o 102, Client 0 rows 113159 of 1199616, dropped 113159; Client 0 GBM total ratio 0.9319782901604564; Client 0 VN1 99.06 -\u003e 95.21; full 57.48 -\u003e 57.82; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":3149.577781214,"data":"treated 21/29 origin 104: B_o 104, Client 0 rows 112588 of 1198854, dropped 112588; Client 0 GBM total ratio 0.9161781385114218; Client 0 VN1 92.24 -\u003e 80.10; full 57.95 -\u003e 58.47; byte-identical outside Client 0 OK; 62s\n"}
+,{"stream_name":"stdout","time":3212.191172161,"data":"treated 22/29 origin 105: B_o 105, Client 0 rows 112424 of 1199747, dropped 112424; Client 0 GBM total ratio 0.8778219202294257; Client 0 VN1 79.85 -\u003e 63.40; full 57.80 -\u003e 58.47; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":3274.554279216,"data":"treated 23/29 origin 107: B_o 107, Client 0 rows 111754 of 1201764, dropped 111754; Client 0 GBM total ratio 0.9081542895630169; Client 0 VN1 71.76 -\u003e 60.72; full 53.29 -\u003e 54.32; byte-identical outside Client 0 OK; 62s\n"}
+,{"stream_name":"stdout","time":3337.772156237,"data":"treated 24/29 origin 109: B_o 109, Client 0 rows 111305 of 1200810, dropped 111305; Client 0 GBM total ratio 0.8320626861431341; Client 0 VN1 85.50 -\u003e 65.50; full 50.95 -\u003e 51.50; byte-identical outside Client 0 OK; 63s\n"}
+,{"stream_name":"stdout","time":3402.253816361,"data":"treated 25/29 origin 111: B_o 111, Client 0 rows 110838 of 1199937, dropped 110838; Client 0 GBM total ratio 0.8283527269444168; Client 0 VN1 93.70 -\u003e 71.09; full 57.03 -\u003e 52.32; byte-identical outside Client 0 OK; 64s\n"}
+,{"stream_name":"stdout","time":3402.753318333,"data":"  origin 113: B_o 112 equals the E4.0 boundary; dropped set equals the flagged flat cells (109935 Client 0 rows checked)\n"}
+,{"stream_name":"stdout","time":3466.269702073,"data":"treated 26/29 origin 113: B_o 112, Client 0 rows 109935 of 1199800, dropped 108538; Client 0 GBM total ratio 0.8720043047862237; Client 0 VN1 58.46 -\u003e 62.96; full 61.28 -\u003e 62.53; byte-identical outside Client 0 OK; 64s\n"}
+,{"stream_name":"stdout","time":3466.78929571,"data":"  origin 115: B_o 112 equals the E4.0 boundary; dropped set equals the flagged flat cells (109734 Client 0 rows checked)\n"}
+,{"stream_name":"stdout","time":3531.317938327,"data":"treated 27/29 origin 115: B_o 112, Client 0 rows 109734 of 1200316, dropped 105304; Client 0 GBM total ratio 0.9212684129484577; Client 0 VN1 71.70 -\u003e 67.96; full 65.88 -\u003e 66.57; byte-identical outside Client 0 OK; 65s\n"}
+,{"stream_name":"stdout","time":3531.844868374,"data":"  origin 117: B_o 112 equals the E4.0 boundary; dropped set equals the flagged flat cells (109069 Client 0 rows checked)\n"}
+,{"stream_name":"stdout","time":3596.484378892,"data":"treated 28/29 origin 117: B_o 112, Client 0 rows 109069 of 1200736, dropped 102058; Client 0 GBM total ratio 0.8353119544403997; Client 0 VN1 91.27 -\u003e 77.91; full 68.15 -\u003e 68.74; byte-identical outside Client 0 OK; 65s\n"}
+,{"stream_name":"stdout","time":3596.984516152,"data":"  origin 118: B_o 112 equals the E4.0 boundary; dropped set equals the flagged flat cells (108917 Client 0 rows checked)\n"}
+,{"stream_name":"stdout","time":3659.044394499,"data":"treated 29/29 origin 118: B_o 112, Client 0 rows 108917 of 1199765, dropped 100306; Client 0 GBM total ratio 0.9229734682622572; Client 0 VN1 80.96 -\u003e 74.95; full 70.65 -\u003e 70.92; byte-identical outside Client 0 OK; 62s\n"}
+,{"stream_name":"stdout","time":3659.136330981,"data":"DONE\n"}
+,{"stream_name":"stderr","time":3662.580771509,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":3662.580814789,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":3662.923217858,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":3662.923292399,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":3664.06143328,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":3665.374246474,"data":"[NbConvertApp] Writing 278146 bytes to __results__.html\n"}
+]

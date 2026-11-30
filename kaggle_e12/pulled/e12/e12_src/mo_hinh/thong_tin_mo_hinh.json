@@ -1,0 +1,117 @@
+{
+ "mo_hinh": "GBM toàn cục (HistGradientBoostingRegressor), lịch sử từ tuần bán đầu tiên",
+ "cau_hinh": {
+  "loss": "poisson",
+  "iters": 250,
+  "lr": 0.07,
+  "leaves": 63,
+  "min_leaf": 100,
+  "p": 0.5
+ },
+ "phan_vi": {
+  "p10": 0.1,
+  "p90": 0.9
+ },
+ "dac_trung": [
+  "age",
+  "zero_run",
+  "group",
+  "client",
+  "log_scale",
+  "last",
+  "m4",
+  "m13",
+  "m26",
+  "m52",
+  "max13",
+  "nz4",
+  "nz13",
+  "nz52",
+  "adi",
+  "cv2",
+  "q4_share",
+  "log_price",
+  "price_rel",
+  "lag2",
+  "lag3",
+  "lag4",
+  "m8",
+  "std13",
+  "max52",
+  "trend_4_13",
+  "trend_13_52",
+  "nz26",
+  "price_chg",
+  "flag_q4",
+  "client_log13",
+  "client_mom_4_13",
+  "client_mom_13_52",
+  "client_n",
+  "client_share",
+  "wh_log13",
+  "wh_mom_4_13",
+  "wh_mom_13_52",
+  "wh_n",
+  "wh_share",
+  "prod_log13",
+  "prod_mom_4_13",
+  "prod_mom_13_52",
+  "prod_n",
+  "prod_share",
+  "prod_sibling_level",
+  "season_own_h13",
+  "h",
+  "woy",
+  "is_bf",
+  "season_global",
+  "season_client",
+  "season_own",
+  "season_global_2y"
+ ],
+ "sklearn": "1.8.0",
+ "python": "3.14.3",
+ "so_chuoi": 15053,
+ "tuan_dau": "2020-07-06",
+ "tuan_cuoi": "2024-01-01",
+ "van_tay_doanh_thu": "f3e941aee941dd42",
+ "moc": {
+  "131": {
+   "tuan_moc": "2023-01-09",
+   "so_dong_huan_luyen": 1199903,
+   "van_tay_dac_trung": "64243bc105731396",
+   "giay": 83.4
+  },
+  "144": {
+   "tuan_moc": "2023-04-10",
+   "so_dong_huan_luyen": 1200106,
+   "van_tay_dac_trung": "866af0035d7634b1",
+   "giay": 107.8
+  },
+  "157": {
+   "tuan_moc": "2023-07-10",
+   "so_dong_huan_luyen": 1198486,
+   "van_tay_dac_trung": "e4f3ec8344210aac",
+   "giay": 69.1
+  },
+  "170": {
+   "tuan_moc": "2023-10-09",
+   "so_dong_huan_luyen": 1199935,
+   "van_tay_dac_trung": "635ad5987c22249b",
+   "giay": 68.8
+  },
+  "183": {
+   "tuan_moc": "2024-01-08",
+   "so_dong_huan_luyen": 1198509,
+   "van_tay_dac_trung": "aae18014b7276688",
+   "giay": 68.0
+  }
+ },
+ "giay_tong": 501.4,
+ "thoi_diem_huan_luyen": "2026-11-24 20:32",
+ "chronos2": {
+  "repo": "amazon/chronos-2",
+  "lo": 256,
+  "hoc_cheo": true,
+  "giay_4_moc": 890.9
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "66": {
+  "B_o": 66,
+  "B_o_after_future_randomisation": 66,
+  "B_o_after_randomising_week_111": null
+ },
+ "100": {
+  "B_o": 100,
+  "B_o_after_future_randomisation": 100,
+  "B_o_after_randomising_week_111": null
+ },
+ "118": {
+  "B_o": 112,
+  "B_o_after_future_randomisation": 112,
+  "B_o_after_randomising_week_111": 111
+ }
+}
