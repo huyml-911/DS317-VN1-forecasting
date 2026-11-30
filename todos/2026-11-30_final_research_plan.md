@@ -180,6 +180,18 @@ Every experiment below is planned only; nothing has been run.
 - Compute: Kaggle T4 GPU; the GPU quota is weekly, so pair B runs on the fixed subset of independent origins, not all 29.
 - [ ] Status: deferred. E9.3 moved the target scope in the harmful direction and unevenly across clients (+0.25 pp pooled, Client 30 +1.13, Clients 14 and 22 about -0.6), so there is no stable regularization sensitivity to tune; keep only pair A as an optional speed-up if the project owner wants faster experiments, and decide on re-baselining before running it.
 
+## E9.11 Dense recent training origins (extension of E9.1)
+
+- Hypothesis: the 3-week grid leaves the newest training example for each horizon h on average 1 week older than necessary; adding every off-grid origin in the last 13 weeks makes it exactly h weeks old and moves the h1-6 bias further toward zero.
+- Single changed factor: training origins inside the partial window, relative to the E9.1-on pipeline (E9.1 grid rows plus every off-grid integer origin t in [o - 13, o - 1], rows with h at most o - t); window 13 weeks and spacing 1 week fixed now.
+- Control: E9.1-on pipeline recomputed in the same kernel (must reproduce full VN1 57.23 and 62.91 within 0.006); the published baseline (58.12 and 64.05) is also recomputed and shown for reference.
+- Target scope: full panel; other 45 clients for G3.
+- Gate: G1 (at least 0.10 pp on selection and old validation), G2, G3, G4; registered mechanism check: pooled bias h1-6 on selection moves toward zero beyond E9.1.
+- Expected gain: 0.1 to 0.3 pp (prior estimate from the E9.1 gain per week of staleness removed, not verified); failure of G1 is plausible.
+- Kill criteria: gate failure, mechanism failure, or a missed reproduction target (invalid run).
+- Enters stage F only after E9.1 and only if it passes its own gate; then it replaces the E9.1 row rule in the stack.
+- [ ] Status: planned (pre-registered, not yet pushed to Kaggle). Pre-registration: [reports/2026-11-30_e9_11_fresh_rows_extension.md](../reports/2026-11-30_e9_11_fresh_rows_extension.md).
+
 ## F Stacking and final holdout scoring
 
 - Order of stacking (fixed now): E9.1, E9.4, E9.3, E9.5, E9.2, E9.6, E9.7, E9.8, then E10 (only after pair A is accepted as a new control); only factors that passed their own gate enter.
