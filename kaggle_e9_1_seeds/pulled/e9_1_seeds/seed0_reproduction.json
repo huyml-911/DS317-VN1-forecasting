@@ -1,0 +1,12 @@
+{
+ "66": {
+  "max_abs_diff_control": 0.0,
+  "max_abs_diff_fresh": 0.0,
+  "exactly_equal": true
+ },
+ "79": {
+  "max_abs_diff_control": 0.0,
+  "max_abs_diff_fresh": 0.0,
+  "exactly_equal": true
+ }
+}
