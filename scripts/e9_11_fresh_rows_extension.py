@@ -90,7 +90,7 @@ def selftest():
             v2 = SimpleNamespace(TRAIN_MIN=30, TRAIN_STEP=3, MAX_ROWS=max_rows, CACHE=tmp, ALL=["a", "h"])
             for t in range(30, 118):
                 hh = np.tile(np.arange(1, H + 1), n_series).astype(np.float32)
-                X = np.stack([np.zeros_like(hh), hh], axis=1)
+                X = np.stack([np.full_like(hh, np.nan), hh], axis=1)   # NaN feature column, as in the real cache
                 y = (np.repeat(np.arange(n_series), H) * 1e5 + t * 100 + hh).astype(np.float32)
                 np.save(os.path.join(tmp, f"X_{t}.npy"), X)
                 np.save(os.path.join(tmp, f"y_{t}.npy"), y)
@@ -103,7 +103,7 @@ def selftest():
                 X1, y1, w1 = fresh_ts(o, 0)
                 Xe = np.concatenate([np.load(os.path.join(tmp, f"X_{t}.npy"))[k] for t, k in ke])
                 ye = np.concatenate([np.load(os.path.join(tmp, f"y_{t}.npy"))[k] for t, k in ke])
-                assert np.array_equal(X1, Xe) and np.array_equal(y1, ye), (o, max_rows)
+                assert np.array_equal(X1, Xe, equal_nan=True) and np.array_equal(y1, ye), (o, max_rows)
                 # (2) every row of the dense set has its label observed before o
                 Xd, yd, _ = dense_ts(o, 0)
                 t_of = ((yd % 1e5) // 100).astype(int)
@@ -213,7 +213,7 @@ def train(root: Path, out: Path):
         keeps, _ = select_rows(v2, o, v2.SEED, False)
         X1, y1, w1 = e91_ts(o, v2.SEED)
         Xs = np.concatenate([np.load(os.path.join(v2.CACHE, f"X_{t}.npy"), mmap_mode="r")[k] for t, k in keeps])
-        assert np.array_equal(X1, Xs), o
+        assert np.array_equal(X1, Xs, equal_nan=True), o   # features hold NaN (lags), so NaN must compare equal
         Xd, yd, wd = dense_ts(o, v2.SEED)
         print(f"row rule check origin {o}: E9.1 rows {len(y1)}, E9.11 rows {len(yd)}", flush=True)
         assert len(yd) > len(y1)

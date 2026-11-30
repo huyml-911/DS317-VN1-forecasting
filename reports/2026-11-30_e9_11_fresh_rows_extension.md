@@ -114,3 +114,17 @@ E9.1 gain on selection by horizon bucket, against the feature-age reduction E9.1
 - Dataset `quyenuit24/vn1-e9-11-source-20261130` uploaded (weeks at most 130 only).
 - Kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu` version 2 is RUNNING (version 1 was pushed before the dataset finished processing and failed immediately; no results came from it).
 - Nothing has been pulled or scored.
+
+## 9. Execution notes (2026-11-30, after kernel version 2 failed)
+
+- Observed: kernel version 2 passed the leakage test at origins 66, 100 and 118 and built all 74 feature origins, then stopped at the in-kernel row-rule check with `AssertionError: 66` (`assert np.array_equal(X1, Xs)` in `train`).
+  No model was fitted and no forecast was produced, so no reproduction target was reached or missed and no verdict exists.
+- Cause: a bug in the check itself, not in the row rule.
+  The real feature matrices contain NaN (for example lag features of young series), and `np.array_equal` returns False for NaN entries unless `equal_nan=True` is passed.
+  The leakage test already used `equal_nan=True`; the row-rule check did not, and the synthetic self-test had no NaN, so it could not catch this.
+  Both sides of the comparison run the same selection code (`select_rows` with the E9.1 rule against `make_training_set_fresh`), as read in the source.
+- Class: code bug in a check (comparison semantics), not an infrastructure limit and not a failed pre-registered property.
+- Fix (checks only): `equal_nan=True` in the in-kernel comparison and in the self-test comparison, and a NaN column in the synthetic self-test cache so the self-test now covers NaN.
+  The compared quantities, the row rule, the added origins, the random streams, the gates, the control targets and all parameters are unchanged.
+- The local self-test passed after the fix (no cap and binding cap).
+- Version 3 of the kernel uses a new version of the same dataset (weeks at most 130 only).
