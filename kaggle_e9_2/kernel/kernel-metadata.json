@@ -1,0 +1,15 @@
+{
+  "id": "quyenuit24/vn1-e9-2-hurdle-component-cpu",
+  "title": "VN1 E9 2 Hurdle Component CPU",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "machine_shape": "",
+  "dataset_sources": ["quyenuit24/vn1-e9-2-source-20261130"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
