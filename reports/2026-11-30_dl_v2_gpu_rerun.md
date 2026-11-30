@@ -172,3 +172,15 @@ Holdout (confirmation and old-test) is not scored in E11.
 - Kernel A (phase A, GPU, internet on for `pip`): `quyenuit24/vn1-e11-dl-v2-gpu`, pushed 2026-11-30.
 - Phase B (seeds 1 and 2 on the subset) is not pushed yet.
 - Results are not pulled or scored until the kernel is COMPLETE.
+
+## 13. Execution notes (2026-11-30, after kernel A version 1 failed)
+
+- Observed: kernel A version 1 ended in status ERROR about 2 seconds after start, at `/kaggle/src/script.py` line 13, `assert len(zips) == 1, zips`, with `AssertionError: []`.
+  No package was installed, no model was fitted and no forecast was produced, so no result and no verdict exists.
+- Cause: the runner only looked for `e11_source.zip` under `/kaggle/input`, but Kaggle extracted the zip on upload.
+  `kaggle datasets files quyenuit24/vn1-e11-source-20261130` lists the extracted files (`clean/vn1_long.parquet`, `scripts/e11_dl_v2.py`, `scripts/e11_models.py`, `e9_1_ref/du_bao/o*.npz`, ...) and no zip.
+- Class: runner bug (input discovery), not an infrastructure limit and not a failed pre-registered check.
+- Fix (runner only): the runner prints the mounted input layout, accepts either the zip or an extracted folder that holds `scripts/e11_dl_v2.py` (the same pattern as the E9 runners), and asserts that the script, the model module and the long table are present after unpacking.
+  It also asserts right after importing the preinstalled torch that the GPU is visible, before any `pip` step.
+- Checked locally on three simulated layouts (zip, extracted under `/kaggle/input/<slug>/`, extracted under `/kaggle/input/datasets/<owner>/<slug>/`): the bundle was found and the required files were present in each.
+- Unchanged: the dataset (same version, weeks at most 130 only), `scripts/e11_dl_v2.py`, the models, the rungs, the seeds, the gates, the GPU settings (`enable_gpu` true, `enable_internet` true for `pip`) and the package pins (`neuralforecast==3.3.0` and its listed companions installed with `--no-deps`, preinstalled torch kept).
