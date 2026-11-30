@@ -60,3 +60,4 @@ Direction report: `reports/2026-11-30_research_directions_underfit_overfit.md`.
 - Kernel `quyenuit24/vn1-e9-4-recency-weight-cpu` (Kaggle CPU, private), dataset `quyenuit24/vn1-e9-4-source-20261130`.
 - Scripts: `scripts/e9_4_recency_weight.py` (train mode on Kaggle, report mode local), `kaggle_e9_4/make_bundle.py`, `kaggle_e9_4/kernel/runner.py`.
 - Results are not pulled or scored before the kernel is COMPLETE.
+- Kernel pushed after the pre-registration commit (763ab23); status at push: RUNNING.
