@@ -128,3 +128,9 @@ E9.1 gain on selection by horizon bucket, against the feature-age reduction E9.1
   The compared quantities, the row rule, the added origins, the random streams, the gates, the control targets and all parameters are unchanged.
 - The local self-test passed after the fix (no cap and binding cap).
 - Version 3 of the kernel uses a new version of the same dataset (weeks at most 130 only).
+
+## 10. Execution status after the fix (2026-11-30)
+
+- Dataset `quyenuit24/vn1-e9-11-source-20261130` has a new version with the corrected script (weeks at most 130 only).
+- Kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu` version 3 is RUNNING.
+- Nothing has been pulled or scored.
