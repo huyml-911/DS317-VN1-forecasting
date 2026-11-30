@@ -1,0 +1,17 @@
+{
+ "66": {
+  "eligible_rows_checked": 1031380,
+  "added_rows_checked": 339403,
+  "excluded_labels_changed": 453220
+ },
+ "100": {
+  "eligible_rows_checked": 2112681,
+  "added_rows_checked": 416746,
+  "excluded_labels_changed": 593867
+ },
+ "118": {
+  "eligible_rows_checked": 2760426,
+  "added_rows_checked": 451865,
+  "excluded_labels_changed": 641102
+ }
+}
