@@ -38,7 +38,8 @@ Every experiment below is planned only; nothing has been run.
 | 8 | E9.7 | Cold-start allowance | P2 | E9.0 | 1 day, post-processing | CPU |
 | 9 | E9.8 | Client 18 client-specific branch | P3 | E9.1, E9.4 | 1.5 days + about 1 h CPU | CPU |
 | 10 | E9.9 | Tweedie loss via LightGBM (two pairs) | P3 | none | 2 days + about 3 h CPU | CPU |
-| 11 | F | Stack passing factors, then one holdout scoring | P1 when reached | all above | 1 day + holdout run | CPU |
+| 11 | E10 | XGBoost GPU engine and time-split hyperparameter tuning (two sequential pairs) | P3, conditional | E9.1 to E9.4 and E9.2 results, pipeline frozen | 3 days + about 6 h GPU | Kaggle T4 GPU |
+| 12 | F | Stack passing factors, then one holdout scoring | P1 when reached | all above | 1 day + holdout run | CPU |
 
 ## E8.1 Momentum 13/52 feature (closed unscored)
 
@@ -155,9 +156,33 @@ Every experiment below is planned only; nothing has been run.
 - Kill criteria: pair A outside tolerance (stop, do not run B); pair B gate failure.
 - [ ] Status: planned, lowest priority.
 
+## E10 XGBoost GPU engine and time-split hyperparameter tuning (two sequential pairs)
+
+- Hypothesis: after the structural factors are frozen, (a) a GPU XGBoost engine can replace the sklearn HGB engine without changing results, and (b) a small, pre-registered, time-split search of regularization hyperparameters reduces the remaining generalization gap.
+- Why conditional: the train-side evidence says the main errors are level drift, stale training rows, zero cells and event lumps, not hyperparameter misfit (in-sample bias near zero, out-of-sample bias large); the bias-loss result also showed that changing the optimization target cannot beat Poisson.
+  Tuning on 29 overlapping selection origins (about 5 independent 13-week windows) risks fitting selection noise.
+- Start conditions (all must hold): E9.3, E9.4 and E9.2 have final results; the stack of passing factors is frozen; E9.3 shows measurable sensitivity to regularization (a fixed-value change moved a target scope by at least 0.10 pp in either direction on selection).
+  If E9.3 shows no sensitivity, skip pair B and run only pair A when a faster engine is wanted.
+- Pair A (engine, not a hypothesis): XGBoost `count:poisson` with `device=cuda` (T4), settings matched as closely as the library allows (iterations, learning rate, leaves or depth, min child weight mapped from `min_samples_leaf`, L2 = 1, categorical handling, seed 0), against the sklearn control.
+  Single changed factor: the engine.
+  Accepted as the new control only if full VN1 is within 0.30 pp of the sklearn control on both splits; otherwise stop.
+  Accepting it re-baselines every later score: the published 52.14 percent and the 58.12 and 64.05 reproduction checks no longer apply to XGBoost runs, so the project owner decides before pair B.
+- Pair B (hyperparameters): tuned XGBoost against the pair A XGBoost control.
+  Single changed factor: the hyperparameter set.
+  Search space, number of trials (at most 30), sampler (Bayesian, seeded) and objective (full VN1) are fixed and committed before the first trial.
+  Tuning uses only early selection origins (a fixed subset of about 5 independent origins, for example 66, 79, 92); the choice is checked on the later selection origins with a gap of at least 13 weeks between tuning targets and check targets.
+  Only one tuned set is carried forward; no re-tuning after seeing the check.
+- Control: pair A control for pair B; sklearn baseline for pair A.
+- Target scope: full panel, plus Clients 14, 22, 30 and WH177 as diagnostic scopes.
+- Gate: pair A tolerance above; pair B G1, G2, G3, G4 plus: the gain on the check origins must keep at least 50 percent of the gain on the tuning origins.
+- Expected gain: low (prior estimate, not verified); the main value of pair A is faster experiments (59 fits currently take about 65 minutes on CPU).
+- Kill criteria: pair A outside tolerance; pair B gate failure; more than 30 trials requested; any look at confirmation or old test.
+- Compute: Kaggle T4 GPU; the GPU quota is weekly, so pair B runs on the fixed subset of independent origins, not all 29.
+- [ ] Status: planned, conditional on E9.3, E9.4 and E9.2 results.
+
 ## F Stacking and final holdout scoring
 
-- Order of stacking (fixed now): E9.1, E9.4, E9.3, E9.5, E9.2, E9.6, E9.7, E9.8; only factors that passed their own gate enter.
+- Order of stacking (fixed now): E9.1, E9.4, E9.3, E9.5, E9.2, E9.6, E9.7, E9.8, then E10 (only after pair A is accepted as a new control); only factors that passed their own gate enter.
 - Each step is a sequential pair (previous stack against previous stack plus one factor) with the same train-side gate.
 - After the last train-side step, score old test and confirmation once for every passing pair and for each stacking step, with the scopes and quarterly tables of the shared protocol.
 - No result of this scoring changes any design in this plan.
