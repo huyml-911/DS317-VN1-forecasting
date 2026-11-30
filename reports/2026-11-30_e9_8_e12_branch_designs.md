@@ -225,3 +225,64 @@ Where the text allowed more than one reading, the most literal reading was imple
    "Worsens" means After minus Before above 5 pp on Client 18 VN1; the same quarterly statistic is used for the 3 pp kill criterion on 2022Q2 and 2022Q3 and for the 2021Q4 and 2022Q4 mechanism check.
 9. Old validation scores are taken from the same saved selection forecasts (origins 79, 92, 105, 118), so both splits share one set of fits.
 10. Verification level before the run: the self-test (synthetic data with NaN columns, a binding and a non-binding row cap, real scikit-learn fits and a synthetic report) passes locally; the real pipeline has not been run yet.
+
+## 7. Execution notes (E12-TL train-side kernel, appended 2026-11-30 before the run; earlier text unchanged)
+
+Implementation: `scripts/e12_client0_trusted_label.py` (modes selftest, train, report) and the bundle `kaggle_e12/`.
+No design choice was changed.
+Where the text allowed more than one reading, the most literal reading was implemented, as listed below.
+
+### 7.1 Open point resolved from the code: which Client 0 rows enter GBM training in the control
+
+Finding: the control keeps the Client 0 flat-period rows, so E12-TL is not vacuous.
+Evidence (code read, then confirmed on the bounded bundle with weeks at most 130, no model fitted):
+
+1. The E9.1-on control kernel (`scripts/e9_1_fresh_rows.py`, mode `train`) builds `D_cut` with `base.load_data()` and then `D = b1.lich_su_tu_tuan_ban_dau(D_cut, ids, weeks)`.
+   Every training and forecasting feature and every label comes from `D`.
+2. `lich_su_tu_tuan_ban_dau` sets `D["start"]` to the first-sale week of each series and rebuilds `D["Rh"]` and `D["Qh"]` from the `revenue` and `sales` columns of the long table from that week on.
+   Only `D["F"]` (the scoring mask source) is left unchanged.
+3. `v2.features(..., with_target=True)` takes the label from `D["Rh"][:, t:t+13]` and the row filter is `exists & scale > 0`, which does not read `F` or `is_flat_period`.
+   `training_set` and the E9.1 `training_set_fresh` keep every cached row (sampling only by the uniform draw and the row cap), so no row is removed for being flat.
+4. Measured on the bounded bundle: Client 0 has 815 series and 64,328 flagged flat cells (weeks 0 to 111), whose summed revenue in `D["Rh"]` is 279,228,711 in the control.
+   With the default `load_data` history (the older setting that drops the flat period) the same weeks sum to 0 and every Client 0 series starts at week 112 or later.
+   Under the control the Client 0 series start between week 0 and week 130 and keep the flat period.
+5. The older project note (keeping Client 0 flat history hurt at the only fair validation origin) describes an earlier comparison of the two history settings.
+   It does not change what the control pipeline does: the final blend and the E9.1-on control use the flat-period history.
+   E12-TL therefore changes a real factor (dropping those rows from the Client 0 fit), so the run goes ahead.
+
+### 7.2 Implementation notes and the literal readings taken
+
+1. Artifact week: week w with at least 50 Client 0 series selling and at least half of their positive sales cells exact multiples of 7 (integer test, 2 x multiples >= selling cells), computed from week w only.
+   The sales matrix is `D["Qh"]` of the Client 0 series (history sales from the first sale week, flat period included).
+   The repository cleaner has an extra client-level rule (at least 26 such weeks); it is not applied, because the design defines only the weekly rule.
+2. B_o is 1 plus the last artifact week below o, 0 if none.
+   A local check on the bounded bundle (no fit, weeks at most 130) gives B_o equal to o for every selection origin up to 111 except origin 74 (B_o 73, because week 73 does not satisfy the weekly rule), and B_o 112 for origins 113, 115, 117 and 118.
+   At origin 74 the treated fit therefore keeps the Client 0 rows whose target week is exactly 73; this is the literal rule and was not altered.
+3. Dropped rows at origin o are the Client 0 rows (series, grid origin t, horizon h) of the E9.1-on sample (same draws, same cap) with target week t + h - 1 below B_o.
+   The treated fit set is built from the control row positions, so it is a strict subset and the rows of all other clients are identical (asserted per origin).
+4. For origins up to 112 the treated fit holds no (or almost no) Client 0 rows, so the Client 0 feature code (0) is unseen at fit time and scikit-learn routes it as missing, as stated in the known limitation of section 3.2.
+   The self-test covers this case (finite, non-negative predictions).
+5. The treated GBM predicts only Client 0 series; every other series keeps the control GBM array itself.
+   The kernel asserts both the byte identity of the final blend outside Client 0 and the equality of the GBM component outside Client 0 at every origin.
+6. Consistency assert (weeks at most 130): for origins 113, 115, 117 and 118 the dropped set must equal the Client 0 rows whose target cell is flagged `is_flat_period` (`D["F"]`), and B_o must equal 112.
+   The design wrote "origins 113 to 118"; the selection set contains only 113, 115, 117 and 118.
+   A local check confirmed that for active Client 0 cells the flag equals "week below 112".
+7. Leakage tests at origins 66, 100 and 118: B_o and the treated row sets are unchanged when every sales value at weeks at or after o is randomised, and randomising week 111 changes B_o at origin 118 (sensitivity).
+   The E9.1 control-matrix leakage test is rerun unchanged.
+   The treated matrix depends only on the control rows (covered by the E9.1 test), the static client id, h, t and B_o, so the two tests together cover it.
+8. Reproduction gate as in E9.8: the control must match 57.23 (old validation) and 62.91 (selection) within 0.006 before any treated fit, with 58.12 and 64.05 printed as reference only.
+9. Mechanism and stability checks use the Client 0 GBM-component forecast total (sum over all Client 0 series and 13 horizons), After over Before.
+   The median is taken over the selection origins 113, 115, 117 and 118 (four origins) and must be below 1.0.
+   The range [0.5, 2.0] is applied at every selection origin from 113 on, as written in section 3.5; ratios at earlier origins are printed descriptively and are not gated.
+   The final-blend ratio is reported descriptively.
+10. "No worsening of the 45 other clients": After minus Before of the other-45 VN1 must be at most 0 on both protocols (exactly 0 if the byte-identity assert holds).
+11. The E12.0 clause is recorded as not triggered, because the E12.0 mechanical verdict was inconclusive (c), not a finding that the multiples-of-7 signature fails to mark artifact labels.
+12. Client 0 descriptive scores use the standard scorer, which already restricts Client 0 to cells with target week at least 112 (flat cells are masked).
+    They are therefore the clean-week (112 to 130) scores, averaged over the origins with a positive scored Client 0 actual (11 selection origins and 2 old validation origins per E12.0), with no gate.
+13. Old validation scores come from the same saved selection forecasts (origins 79, 92, 105, 118), so both splits share one set of fits.
+14. The report mode writes, per split, one Before/After table with metrics as rows: full VN1, the other 45 clients (must be unchanged), Client 0 on the origins with a scored target, and full VN1 on those same origins.
+    It also writes per-origin diagnostics (B_o, dropped rows and share, ratios, Client 0 and full VN1), horizon buckets, quarterly tables with contributing and partial-horizon origin counts and a flag below 3 origins, origin-level paired counts and the stop-criteria checklist.
+15. Stage F (holdout scoring) is not implemented here and no confirmation or old-test data is loaded by any mode.
+16. Verification level before the run: the self-test passes locally (boundary rule thresholds and causality, row dropping with and without a binding cap, flagged-cell assert and its sensitivity, real scikit-learn fits with NaN columns and an unseen client code, byte-identity assert and its sensitivity, synthetic report and kill logic).
+    The boundary values and the flag equivalence were checked on the real bounded data.
+    The real pipeline (feature cache, control fit, treated fits) has not been run yet.
