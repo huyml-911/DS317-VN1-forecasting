@@ -90,3 +90,4 @@ Diagnostic that selected this experiment: `reports/2026-11-30_e9_0_horizon_zero_
 - Kernel `quyenuit24/vn1-e9-2-hurdle-component-cpu` (Kaggle CPU, private), dataset `quyenuit24/vn1-e9-2-source-20261130`.
 - Files: `scripts/e9_2_hurdle.py` (train mode on Kaggle, report mode local), `kaggle_e9_2/make_bundle.py`, `kaggle_e9_2/kernel/runner.py`.
 - Results are not pulled or scored before the kernel is COMPLETE.
+- Kernel pushed after the pre-registration commit (a7893bc); status at push: RUNNING.
