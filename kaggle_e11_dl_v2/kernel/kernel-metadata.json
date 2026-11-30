@@ -1,0 +1,15 @@
+{
+  "id": "quyenuit24/vn1-e11-dl-v2-gpu",
+  "title": "VN1 E11 DL V2 GPU",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "",
+  "dataset_sources": ["quyenuit24/vn1-e11-source-20261130"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
