@@ -192,6 +192,17 @@ Every experiment below is planned only; nothing has been run.
 - Enters stage F only after E9.1 and only if it passes its own gate; then it replaces the E9.1 row rule in the stack.
 - [ ] Status: running on Kaggle (kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu`, pushed 2026-11-30, selection and old validation only). Pre-registration: [reports/2026-11-30_e9_11_fresh_rows_extension.md](../reports/2026-11-30_e9_11_fresh_rows_extension.md).
 
+## E11 Deep learning ladder on the train side (DL v2)
+
+- Hypothesis: the earlier DL loss (11 to 18 points behind the GBM on old validation) came from design handicaps rather than from the model family: no count loss, no scale-free target, no category or calendar input, stale training data (freshest 13 weeks held out), single seed.
+- Design: sequential single-factor ladder per model (ModernTCN, TimeXer): R0 control, R1a scale-free target, R1b Poisson deviance, R2 static and calendar features, R3 train on the freshest 13 weeks; plus rung 4, LSTM direct versus recursive decoding (subset origins, 3 seeds).
+- Control: R0 re-run in the same kernel; GBM and blend reference must reproduce 58.12 and 64.05 from saved forecasts.
+- Scope: 29 selection origins and 4 old-validation origins only; rung 4 and the seed phase on {66, 79, 92, 105, 118}; Client 0 excluded from gates.
+- Gate: pair claim needs 0.10 pp on selection and old validation, other 45 clients not worse by 0.10 pp, sign in 2 of 3 seeds; DL versus baseline claim needs R3 below the blend on full VN1 and the other 45 clients on both splits.
+- Note: this overrides the "Not to try" lines on neural models and recursive strategies at the user's request; those lines described the earlier unfair design.
+- Holdout is not scored by E11.
+- [ ] Status: pre-registered, kernel pending. Pre-registration: [reports/2026-11-30_dl_v2_gpu_rerun.md](../reports/2026-11-30_dl_v2_gpu_rerun.md).
+
 ## F Stacking and final holdout scoring
 
 - Order of stacking (fixed now): E9.1, E9.4, E9.3, E9.5, E9.2, E9.6, E9.7, E9.8, then E10 (only after pair A is accepted as a new control); only factors that passed their own gate enter.
