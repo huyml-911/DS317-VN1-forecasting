@@ -294,3 +294,12 @@ The project owner withdrew the confirmation exception.
 E6.1 to E6.6 and the first Phase 1 run looked at confirmation and are marked contaminated.
 Their reports stay in the repository as a record of what was run, not as evidence.
 E4.1-WF was stopped and its drafts deleted.
+
+## E9 series status (2026-11-30)
+
+E9.0 is done as a read-only diagnostic.
+E9.1 (fresh partial-horizon rows) helped on selection and old validation and passed G1 to G4; confirmation and old test are not scored yet.
+E9.3 (min_samples_leaf 400) did not help and failed its mechanism check.
+E9.4 (recency-decay weight) did not help because G4 failed; its gain comes from the 2021 origins only.
+E10 (XGBoost GPU engine and time-split tuning) is added to the final plan as conditional and is deferred after E9.3.
+Details are in todos/2026-11-30_final_research_plan.md and the per-experiment reports.

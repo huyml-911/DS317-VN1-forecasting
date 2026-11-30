@@ -87,7 +87,7 @@ Every experiment below is planned only; nothing has been run.
 - Gate: G1 on the target scope, G2, G3, G4; mechanism check: the target-scope in-sample VN1 rises less than its out-of-sample VN1 falls.
 - Expected gain: small; in-sample bias is near zero, so the gap is mostly drift, not variance.
 - Kill criteria: gate failure; or in-sample error rises without out-of-sample gain (the falsifier in the underfit analysis).
-- [ ] Status: planned.
+- [x] Status: done on Kaggle (selection and old validation only), did not help: control reproduced, target scope +0.25 pp on selection and -0.095 pp on old validation (G1 failed), G4 failed, the in-sample mechanism check failed (out-of-sample VN1 rose +0.20 pp), so the kill criterion fired. The generalization gap is not mainly variance. Report: [reports/2026-11-30_e9_3_leaf_regularization.md](../reports/2026-11-30_e9_3_leaf_regularization.md).
 
 ## E9.4 Recency-decay sample weight
 
@@ -98,7 +98,7 @@ Every experiment below is planned only; nothing has been run.
 - Gate: G1, G2, G3, G4.
 - Expected gain: 0 to 0.5 pp; Zanotti (2025) found less frequent retraining kept accuracy, which suggests limited recency value.
 - Kill criteria: gate failure.
-- [ ] Status: planned.
+- [x] Status: done on Kaggle (selection and old validation only), did not help: control reproduced, full VN1 -0.31 pp selection and -0.17 pp old validation (G1, G2, G3 passed) but G4 failed (dropping 2022 origins leaves -0.003 pp); the gain sits in the 2021 origins with short history. Report: [reports/2026-11-30_e9_4_recency_weight.md](../reports/2026-11-30_e9_4_recency_weight.md).
 
 ## E9.5 Seasonally aligned growth features
 
@@ -178,7 +178,7 @@ Every experiment below is planned only; nothing has been run.
 - Expected gain: low (prior estimate, not verified); the main value of pair A is faster experiments (59 fits currently take about 65 minutes on CPU).
 - Kill criteria: pair A outside tolerance; pair B gate failure; more than 30 trials requested; any look at confirmation or old test.
 - Compute: Kaggle T4 GPU; the GPU quota is weekly, so pair B runs on the fixed subset of independent origins, not all 29.
-- [ ] Status: planned, conditional on E9.3, E9.4 and E9.2 results.
+- [ ] Status: deferred. E9.3 moved the target scope in the harmful direction and unevenly across clients (+0.25 pp pooled, Client 30 +1.13, Clients 14 and 22 about -0.6), so there is no stable regularization sensitivity to tune; keep only pair A as an optional speed-up if the project owner wants faster experiments, and decide on re-baselining before running it.
 
 ## F Stacking and final holdout scoring
 
