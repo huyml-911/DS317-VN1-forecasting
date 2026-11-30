@@ -69,6 +69,27 @@ def select_rows(v2, o, seed, dense):
     return keeps, frac
 
 
+def eligible_rows(v2, o, dense):
+    """Number of eligible rows (h <= o - t) before the cap, for the E9.1 set (dense=False) or the E9.11 set (dense=True)."""
+    ts = sorted(set(range(v2.TRAIN_MIN, o, v2.TRAIN_STEP)) | (set(off_grid_origins(v2, o)) if dense else set()))
+    hidx = v2.ALL.index("h")
+    return sum(int((np.load(os.path.join(v2.CACHE, f"X_{t}.npy"), mmap_mode="r")[:, hidx] <= (o - t)).sum()) for t in ts)
+
+
+def row_rule_check(v2, e91_ts, dense_ts, o, seed):
+    """The E9.1 selector equals the E9.1 function row for row; the E9.11 eligible set is strictly larger (before the cap).
+    Under a binding cap both kept sets hold about MAX_ROWS rows by design, so kept counts are not compared."""
+    keeps, _ = select_rows(v2, o, seed, False)
+    X1, y1, _ = e91_ts(o, seed)
+    Xs = np.concatenate([np.load(os.path.join(v2.CACHE, f"X_{t}.npy"), mmap_mode="r")[k] for t, k in keeps])
+    assert np.array_equal(X1, Xs, equal_nan=True), o   # features hold NaN (lags), so NaN must compare equal
+    _, yd, _ = dense_ts(o, seed)
+    n1, nd = eligible_rows(v2, o, False), eligible_rows(v2, o, True)
+    print(f"row rule check origin {o}: eligible rows E9.1 {n1}, E9.11 {nd}; kept rows E9.1 {len(y1)}, E9.11 {len(yd)}", flush=True)
+    assert nd > n1, o
+    return n1, nd, len(y1), len(yd)
+
+
 def make_training_set_dense(v2):
     def training_set_dense(o, seed):
         keeps, _ = select_rows(v2, o, seed, True)
@@ -104,6 +125,9 @@ def selftest():
                 Xe = np.concatenate([np.load(os.path.join(tmp, f"X_{t}.npy"))[k] for t, k in ke])
                 ye = np.concatenate([np.load(os.path.join(tmp, f"y_{t}.npy"))[k] for t, k in ke])
                 assert np.array_equal(X1, Xe, equal_nan=True) and np.array_equal(y1, ye), (o, max_rows)
+                # (1b) the in-kernel row-rule check itself (NaN features, with and without a binding cap)
+                n1, nd, k1, kd_rows = row_rule_check(v2, fresh_ts, dense_ts, o, 0)
+                assert n1 == len(y1) or max_rows < 10 ** 9
                 # (2) every row of the dense set has its label observed before o
                 Xd, yd, _ = dense_ts(o, 0)
                 t_of = ((yd % 1e5) // 100).astype(int)
@@ -210,13 +234,7 @@ def train(root: Path, out: Path):
     dense_ts = make_training_set_dense(v2)
     # In-kernel check on real cached rows: the E9.1 selector equals the E9.1 function, the dense set only adds rows.
     for o in (66, 118):
-        keeps, _ = select_rows(v2, o, v2.SEED, False)
-        X1, y1, w1 = e91_ts(o, v2.SEED)
-        Xs = np.concatenate([np.load(os.path.join(v2.CACHE, f"X_{t}.npy"), mmap_mode="r")[k] for t, k in keeps])
-        assert np.array_equal(X1, Xs, equal_nan=True), o   # features hold NaN (lags), so NaN must compare equal
-        Xd, yd, wd = dense_ts(o, v2.SEED)
-        print(f"row rule check origin {o}: E9.1 rows {len(y1)}, E9.11 rows {len(yd)}", flush=True)
-        assert len(yd) > len(y1)
+        row_rule_check(v2, e91_ts, dense_ts, o, v2.SEED)
 
     def make_row(o):
         store = v2.init_store(o, D)

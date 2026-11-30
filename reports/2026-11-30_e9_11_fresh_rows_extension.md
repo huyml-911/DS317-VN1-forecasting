@@ -134,3 +134,18 @@ E9.1 gain on selection by horizon bucket, against the feature-age reduction E9.1
 - Dataset `quyenuit24/vn1-e9-11-source-20261130` has a new version with the corrected script (weeks at most 130 only).
 - Kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu` version 3 is RUNNING.
 - Nothing has been pulled or scored.
+
+## 11. Execution notes (2026-11-30, after kernel version 3 failed)
+
+- Observed: kernel version 3 passed the leakage test at origins 66, 100 and 118, built all 74 feature origins and passed the NaN-safe row-for-row comparison at both check origins, then stopped at the in-kernel row-rule check with `AssertionError` at `assert len(yd) > len(y1)` in `train`.
+  The last log lines before the traceback were `row rule check origin 66: E9.1 rows 691977, E9.11 rows 1031380` and `row rule check origin 118: E9.1 rows 1199765, E9.11 rows 1199498`.
+  No model was fitted and no forecast was produced, so no reproduction target was reached or missed and no verdict exists.
+- Cause: a bug in the check itself, not a failure of the registered property.
+  The check compared the kept row counts after the 1.2 million row cap, but at origin 118 the cap binds for both variants (section 1.4 and section 2), so both kept sets hold about 1.2 million rows by design and their difference is random sampling noise.
+  The registered property (the E9.11 set is strictly larger) is about the eligible set before the cap, and it holds on the real cache: the leakage test at origin 118 counted 2760426 eligible E9.11 rows, of which 451865 are added rows.
+  The synthetic self-test checked the row-count relation only without a cap, so it could not catch this; with the binding cap it now reproduces the same pattern (kept rows E9.1 572, E9.11 569 at origin 100).
+- Class: code bug in a check (compared quantity after the cap instead of before it), not an infrastructure limit and not a failed pre-registered property.
+- Fix (checks only): the in-kernel check moved to one function, `row_rule_check`, that the self-test also calls; it keeps the NaN-safe row-for-row comparison and asserts that the eligible row count before the cap is strictly larger for E9.11, and it prints both eligible and kept counts.
+  The row rule, the added origins, the cap rule, the random streams, the gates, the control targets and all parameters are unchanged.
+- The local self-test passed after the fix, with the NaN feature column, without a cap and with a binding cap.
+- Version 4 of the kernel uses a new version of the same dataset (weeks at most 130 only).
