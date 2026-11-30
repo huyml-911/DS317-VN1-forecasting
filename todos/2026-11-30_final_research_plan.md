@@ -64,7 +64,7 @@ Every experiment below is planned only; nothing has been run.
 - Leakage unit test: the training matrix at origins 66, 100, 118 is unchanged when every label at weeks at or after the origin is replaced by random values.
 - Expected gain: 0 to 1 pp full; train-side support is indirect (the Client 18 direct learner, which has fresh rows among other differences, improved Client 18 by 1.33 on old validation and was flat on selection).
 - Kill criteria: gate failure; or the mechanism check fails (no bias reduction in h1-6), in which case E9.4 is also downgraded to P3.
-- [ ] Status: pre-registered and committed; Kaggle kernel `quyenuit24/vn1-e9-1-fresh-rows-cpu` running, not yet pulled or scored. Report: [reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md](../reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md).
+- [x] Status: done on Kaggle (selection and old validation only), helped: leakage test passed, control reproduced (58.12, 64.05), full VN1 -1.14 pp selection and -0.89 pp old validation, other 45 clients -1.32 / -1.08, G1 to G4 and the mechanism check all pass. Confirmation and old test not scored, kept for the final paired run. Report: [reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md](../reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md).
 
 ## E9.2 Global hurdle component
 

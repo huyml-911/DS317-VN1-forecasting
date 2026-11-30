@@ -224,6 +224,10 @@ Full pre-registration, tables, and verdicts: [reports/2026-11-29_e6_drift_adapta
 - [x] Protocol coverage: selection (29 origins) and old validation (4 origins) only, plus two leave-one-season-out runs and a leave-one-year-of-origins check; confirmation and old test are not scored and stay untouched.
 - [ ] Status: stopped by the user before completion; kernel quyenuit24/vn1-e8-1-momentum-cpu cancelled; not scored. Report: [reports/2026-11-29_e8_1_momentum_feature.md](../reports/2026-11-29_e8_1_momentum_feature.md).
 
+### E9.1 Fresh partial-horizon training rows (final research plan)
+
+- [x] Status: done on Kaggle (selection and old validation only), helped. Leakage test passed, control reproduced (58.12, 64.05). Full VN1 -1.14 pp selection and -0.89 pp old validation, other 45 clients -1.32 / -1.08; G1 to G4 and the mechanism check pass. Confirmation and old test not scored. Report: [reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md](../reports/2026-11-30_e9_1_fresh_partial_horizon_rows.md).
+
 ## Completion
 
 - [ ] Each experiment gets its own dated report section with Before and After tables per split, a quarterly table, and a verdict.

@@ -271,6 +271,13 @@ Trusted origins under the primary rule: selection 0, old validation 0, confirmat
 **Status.** stopped by the user before completion; kernel quyenuit24/vn1-e8-1-momentum-cpu cancelled; not scored. The pre-registration had predicted a near-zero effect (redundant with `m52`, `trend_13_52` and `client_mom_13_52`). Confirmation and old test were not scored and remain untouched.
 **Details.** [2026-11-29_e8_1_momentum_feature.md](2026-11-29_e8_1_momentum_feature.md).
 
+### E9.1 Fresh partial-horizon training rows (final research plan)
+
+**Changed factor.** Training-row eligibility: origins extended to o - 1 with only the horizons whose labels are observed before the origin.
+**Control.** Final group blend recomputed in the same kernel; reproduced 58.12 (old validation) and 64.05 (selection).
+**Status.** Done on Kaggle (selection and old validation only), helped. Leakage test passed. Full VN1 -1.14 pp on selection and -0.89 pp on old validation; other 45 clients -1.32 / -1.08; G1 to G4 and the mechanism check pass. Confirmation and old test not scored.
+**Details.** [2026-11-30_e9_1_fresh_partial_horizon_rows.md](2026-11-30_e9_1_fresh_partial_horizon_rows.md).
+
 ## Execution order
 
 1. E1.1, E1.2, E1.3, E4.0, and E5.1 (read-only, independent).
