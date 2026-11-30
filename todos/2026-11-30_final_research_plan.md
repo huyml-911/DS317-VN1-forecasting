@@ -201,7 +201,7 @@ Every experiment below is planned only; nothing has been run.
 - Gate: pair claim needs 0.10 pp on selection and old validation, other 45 clients not worse by 0.10 pp, sign in 2 of 3 seeds; DL versus baseline claim needs R3 below the blend on full VN1 and the other 45 clients on both splits.
 - Note: this overrides the "Not to try" lines on neural models and recursive strategies at the user's request; those lines described the earlier unfair design.
 - Holdout is not scored by E11.
-- [ ] Status: pre-registered, kernel pending. Pre-registration: [reports/2026-11-30_dl_v2_gpu_rerun.md](../reports/2026-11-30_dl_v2_gpu_rerun.md).
+- [ ] Status: running on Kaggle (kernel `quyenuit24/vn1-e11-dl-v2-gpu`, phase A pushed 2026-11-30; phase B seeds pending). Pre-registration: [reports/2026-11-30_dl_v2_gpu_rerun.md](../reports/2026-11-30_dl_v2_gpu_rerun.md).
 
 ## F Stacking and final holdout scoring
 

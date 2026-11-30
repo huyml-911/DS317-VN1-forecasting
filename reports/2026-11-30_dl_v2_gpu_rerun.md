@@ -166,4 +166,9 @@ Holdout (confirmation and old-test) is not scored in E11.
 
 ## 12. Execution record
 
-Filled in later (kernel id, status, outputs).
+- Local checks before the push (no GPU, 300-series subset, 30 steps, shape and syntax only): every rung, both models and the three LSTM arms ran; the report step ran on the smoke output.
+- Full-data checks run locally without any fit: the blend reference reproduces 58.1201 (old validation) and 64.0467 (selection), and the shuffle test passed at origins 66, 100, 118.
+- Dataset: `quyenuit24/vn1-e11-source-20261130` (bounded long table, weeks up to 130, plus saved E9.1 reference forecasts).
+- Kernel A (phase A, GPU, internet on for `pip`): `quyenuit24/vn1-e11-dl-v2-gpu`, pushed 2026-11-30.
+- Phase B (seeds 1 and 2 on the subset) is not pushed yet.
+- Results are not pulled or scored until the kernel is COMPLETE.
