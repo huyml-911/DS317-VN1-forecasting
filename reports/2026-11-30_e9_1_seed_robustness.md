@@ -60,3 +60,11 @@ If a kernel failure leaves fewer than three seeds, no verdict is issued and the 
 - Script: `scripts/e9_1_seed_robustness.py` (train mode on Kaggle, report mode local and light).
 - Kernel and dataset under `kaggle_e9_1_seeds/`; results are not pulled or scored before the kernel is COMPLETE.
 - Expected runtime about 1.5 hours per seed, about 3 hours in total.
+
+## 7. Execution status (2026-11-30)
+
+- Dataset `quyenuit24/vn1-e9-1-seeds-source-20261130` uploaded (private, weeks at most 130 only; the zip is not committed).
+- Kernel `quyenuit24/vn1-e9-1-seeds-cpu` (version 1, CPU, private, seeds 1 and 2 sequentially) pushed.
+  Status returned by Kaggle right after the push: `KernelWorkerStatus.RUNNING`.
+- Nothing is pulled or scored until the status is COMPLETE.
+  Next step: pull `/kaggle/working/e9_1_seeds/` to `kaggle_e9_1_seeds/pulled/`, run `scripts/e9_1_seed_robustness.py report --seed-dirs 0=kaggle_e9_1/pulled/e9_1 1=<seed1 dir> 2=<seed2 dir>`, and append the per-seed Before and After tables, the three-seed summary and the verdict of section 5.
