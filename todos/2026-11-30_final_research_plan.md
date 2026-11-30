@@ -190,7 +190,7 @@ Every experiment below is planned only; nothing has been run.
 - Expected gain: 0.1 to 0.3 pp (prior estimate from the E9.1 gain per week of staleness removed, not verified); failure of G1 is plausible.
 - Kill criteria: gate failure, mechanism failure, or a missed reproduction target (invalid run).
 - Enters stage F only after E9.1 and only if it passes its own gate; then it replaces the E9.1 row rule in the stack.
-- [ ] Status: running on Kaggle (kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu`, pushed 2026-11-30, selection and old validation only). Pre-registration: [reports/2026-11-30_e9_11_fresh_rows_extension.md](../reports/2026-11-30_e9_11_fresh_rows_extension.md).
+- [x] Status: done on Kaggle (selection and old validation only), did not help: controls reproduced (58.12, 64.05, 57.23, 62.91); full VN1 -0.34 pp old validation and -0.31 pp selection versus the E9.1-on control (G1, G2, G3 passed) but G4 failed (the 2021-origin subset gives +0.20 pp; origin 76 +2.83 pp), Clients 14 and 30 worsened on selection; the 1.2M-row cap from origin 85 means rows were swapped for fresher ones, not added. Report: [reports/2026-11-30_e9_11_fresh_rows_extension.md](../reports/2026-11-30_e9_11_fresh_rows_extension.md).
 
 ## E11 Deep learning ladder on the train side (DL v2)
 
@@ -201,7 +201,7 @@ Every experiment below is planned only; nothing has been run.
 - Gate: pair claim needs 0.10 pp on selection and old validation, other 45 clients not worse by 0.10 pp, sign in 2 of 3 seeds; DL versus baseline claim needs R3 below the blend on full VN1 and the other 45 clients on both splits.
 - Note: this overrides the "Not to try" lines on neural models and recursive strategies at the user's request; those lines described the earlier unfair design.
 - Holdout is not scored by E11.
-- [ ] Status: running on Kaggle (kernel `quyenuit24/vn1-e11-dl-v2-gpu`, phase A pushed 2026-11-30; phase B seeds pending). Pre-registration: [reports/2026-11-30_dl_v2_gpu_rerun.md](../reports/2026-11-30_dl_v2_gpu_rerun.md).
+- [x] Status: done on Kaggle T4 (selection and old validation only), did not help: 335 of 335 planned fits finished in 3.56 h, references reproduced (58.12, 64.05); the best DL rung (R3) stays 10 to 18 pp above the blend on both splits; the Poisson and scaling rungs recover about one third of the gap, static and calendar features hurt TimeXer, recursive LSTM is not better than a direct final-state head; phase B (extra seeds) not run and not recommended. Report: [reports/2026-11-30_dl_v2_gpu_rerun.md](../reports/2026-11-30_dl_v2_gpu_rerun.md).
 
 ## F Stacking and final holdout scoring
 

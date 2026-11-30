@@ -306,3 +306,5 @@ Details are in todos/2026-11-30_final_research_plan.md and the per-experiment re
 E9.2 (global hurdle component) did not help: G1 failed on old validation, G4, G6 and the zero-cell mechanism check also failed.
 E9.11 (dense recent training origins, an extension of E9.1) is pre-registered and running on Kaggle; see reports/2026-11-30_e9_11_fresh_rows_extension.md.
 E11 (deep learning ladder on the train side with a fair design, plus a direct versus recursive LSTM rung) is pre-registered; see reports/2026-11-30_dl_v2_gpu_rerun.md.
+E9.11 (dense recent training origins) did not help: G4 failed on the 2021-origin subset.
+E11 (deep learning v2 ladder on GPU) did not help: the best DL rung stays 10 to 18 pp above the blend; phase B is not recommended.
