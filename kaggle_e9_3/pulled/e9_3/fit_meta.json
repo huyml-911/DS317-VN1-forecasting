@@ -1,0 +1,486 @@
+{
+ "sklearn": "1.8.0",
+ "seed": 0,
+ "control": {
+  "loss": "poisson",
+  "iters": 250,
+  "lr": 0.07,
+  "leaves": 63,
+  "min_leaf": 100,
+  "p": 0.5
+ },
+ "treated": {
+  "loss": "poisson",
+  "iters": 250,
+  "lr": 0.07,
+  "leaves": 63,
+  "min_leaf": 400,
+  "p": 0.5
+ },
+ "fits": [
+  {
+   "variant": "control",
+   "o": 66,
+   "rows": 525447,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 8
+  },
+  {
+   "variant": "control",
+   "o": 68,
+   "rows": 595985,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 9
+  },
+  {
+   "variant": "control",
+   "o": 70,
+   "rows": 667589,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 10
+  },
+  {
+   "variant": "control",
+   "o": 72,
+   "rows": 667589,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 10
+  },
+  {
+   "variant": "control",
+   "o": 74,
+   "rows": 741377,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 11
+  },
+  {
+   "variant": "control",
+   "o": 76,
+   "rows": 818467,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 12
+  },
+  {
+   "variant": "control",
+   "o": 78,
+   "rows": 818467,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 12
+  },
+  {
+   "variant": "control",
+   "o": 79,
+   "rows": 898209,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 13
+  },
+  {
+   "variant": "control",
+   "o": 81,
+   "rows": 898209,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 13
+  },
+  {
+   "variant": "control",
+   "o": 83,
+   "rows": 982462,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 14
+  },
+  {
+   "variant": "control",
+   "o": 85,
+   "rows": 1069354,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 15
+  },
+  {
+   "variant": "control",
+   "o": 87,
+   "rows": 1069354,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 15
+  },
+  {
+   "variant": "control",
+   "o": 89,
+   "rows": 1159600,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 16
+  },
+  {
+   "variant": "control",
+   "o": 91,
+   "rows": 1199800,
+   "frac": 0.9591107125473262,
+   "n_iter": 250,
+   "n_train_origins": 17
+  },
+  {
+   "variant": "control",
+   "o": 92,
+   "rows": 1199742,
+   "frac": 0.9591107125473262,
+   "n_iter": 250,
+   "n_train_origins": 17
+  },
+  {
+   "variant": "control",
+   "o": 94,
+   "rows": 1200284,
+   "frac": 0.8931475487193381,
+   "n_iter": 250,
+   "n_train_origins": 18
+  },
+  {
+   "variant": "control",
+   "o": 96,
+   "rows": 1199571,
+   "frac": 0.8931475487193381,
+   "n_iter": 250,
+   "n_train_origins": 18
+  },
+  {
+   "variant": "control",
+   "o": 98,
+   "rows": 1200845,
+   "frac": 0.8349632511799074,
+   "n_iter": 250,
+   "n_train_origins": 19
+  },
+  {
+   "variant": "control",
+   "o": 100,
+   "rows": 1200505,
+   "frac": 0.7835767536284501,
+   "n_iter": 250,
+   "n_train_origins": 20
+  },
+  {
+   "variant": "control",
+   "o": 102,
+   "rows": 1200048,
+   "frac": 0.7835767536284501,
+   "n_iter": 250,
+   "n_train_origins": 20
+  },
+  {
+   "variant": "control",
+   "o": 104,
+   "rows": 1198697,
+   "frac": 0.7374762701645986,
+   "n_iter": 250,
+   "n_train_origins": 21
+  },
+  {
+   "variant": "control",
+   "o": 105,
+   "rows": 1200307,
+   "frac": 0.7374762701645986,
+   "n_iter": 250,
+   "n_train_origins": 21
+  },
+  {
+   "variant": "control",
+   "o": 107,
+   "rows": 1201441,
+   "frac": 0.6957848772316575,
+   "n_iter": 250,
+   "n_train_origins": 22
+  },
+  {
+   "variant": "control",
+   "o": 109,
+   "rows": 1201155,
+   "frac": 0.6578604732757888,
+   "n_iter": 250,
+   "n_train_origins": 23
+  },
+  {
+   "variant": "control",
+   "o": 111,
+   "rows": 1200046,
+   "frac": 0.6578604732757888,
+   "n_iter": 250,
+   "n_train_origins": 23
+  },
+  {
+   "variant": "control",
+   "o": 113,
+   "rows": 1199831,
+   "frac": 0.6233678800349294,
+   "n_iter": 250,
+   "n_train_origins": 24
+  },
+  {
+   "variant": "control",
+   "o": 115,
+   "rows": 1199868,
+   "frac": 0.5920081854998448,
+   "n_iter": 250,
+   "n_train_origins": 25
+  },
+  {
+   "variant": "control",
+   "o": 117,
+   "rows": 1200063,
+   "frac": 0.5920081854998448,
+   "n_iter": 250,
+   "n_train_origins": 25
+  },
+  {
+   "variant": "control",
+   "o": 118,
+   "rows": 1199613,
+   "frac": 0.56330173680008,
+   "n_iter": 250,
+   "n_train_origins": 26
+  },
+  {
+   "variant": "leaf400",
+   "o": 66,
+   "rows": 525447,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 8
+  },
+  {
+   "variant": "leaf400",
+   "o": 68,
+   "rows": 595985,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 9
+  },
+  {
+   "variant": "leaf400",
+   "o": 70,
+   "rows": 667589,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 10
+  },
+  {
+   "variant": "leaf400",
+   "o": 72,
+   "rows": 667589,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 10
+  },
+  {
+   "variant": "leaf400",
+   "o": 74,
+   "rows": 741377,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 11
+  },
+  {
+   "variant": "leaf400",
+   "o": 76,
+   "rows": 818467,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 12
+  },
+  {
+   "variant": "leaf400",
+   "o": 78,
+   "rows": 818467,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 12
+  },
+  {
+   "variant": "leaf400",
+   "o": 79,
+   "rows": 898209,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 13
+  },
+  {
+   "variant": "leaf400",
+   "o": 81,
+   "rows": 898209,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 13
+  },
+  {
+   "variant": "leaf400",
+   "o": 83,
+   "rows": 982462,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 14
+  },
+  {
+   "variant": "leaf400",
+   "o": 85,
+   "rows": 1069354,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 15
+  },
+  {
+   "variant": "leaf400",
+   "o": 87,
+   "rows": 1069354,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 15
+  },
+  {
+   "variant": "leaf400",
+   "o": 89,
+   "rows": 1159600,
+   "frac": 1.0,
+   "n_iter": 250,
+   "n_train_origins": 16
+  },
+  {
+   "variant": "leaf400",
+   "o": 91,
+   "rows": 1199800,
+   "frac": 0.9591107125473262,
+   "n_iter": 250,
+   "n_train_origins": 17
+  },
+  {
+   "variant": "leaf400",
+   "o": 92,
+   "rows": 1199742,
+   "frac": 0.9591107125473262,
+   "n_iter": 250,
+   "n_train_origins": 17
+  },
+  {
+   "variant": "leaf400",
+   "o": 94,
+   "rows": 1200284,
+   "frac": 0.8931475487193381,
+   "n_iter": 250,
+   "n_train_origins": 18
+  },
+  {
+   "variant": "leaf400",
+   "o": 96,
+   "rows": 1199571,
+   "frac": 0.8931475487193381,
+   "n_iter": 250,
+   "n_train_origins": 18
+  },
+  {
+   "variant": "leaf400",
+   "o": 98,
+   "rows": 1200845,
+   "frac": 0.8349632511799074,
+   "n_iter": 250,
+   "n_train_origins": 19
+  },
+  {
+   "variant": "leaf400",
+   "o": 100,
+   "rows": 1200505,
+   "frac": 0.7835767536284501,
+   "n_iter": 250,
+   "n_train_origins": 20
+  },
+  {
+   "variant": "leaf400",
+   "o": 102,
+   "rows": 1200048,
+   "frac": 0.7835767536284501,
+   "n_iter": 250,
+   "n_train_origins": 20
+  },
+  {
+   "variant": "leaf400",
+   "o": 104,
+   "rows": 1198697,
+   "frac": 0.7374762701645986,
+   "n_iter": 250,
+   "n_train_origins": 21
+  },
+  {
+   "variant": "leaf400",
+   "o": 105,
+   "rows": 1200307,
+   "frac": 0.7374762701645986,
+   "n_iter": 250,
+   "n_train_origins": 21
+  },
+  {
+   "variant": "leaf400",
+   "o": 107,
+   "rows": 1201441,
+   "frac": 0.6957848772316575,
+   "n_iter": 250,
+   "n_train_origins": 22
+  },
+  {
+   "variant": "leaf400",
+   "o": 109,
+   "rows": 1201155,
+   "frac": 0.6578604732757888,
+   "n_iter": 250,
+   "n_train_origins": 23
+  },
+  {
+   "variant": "leaf400",
+   "o": 111,
+   "rows": 1200046,
+   "frac": 0.6578604732757888,
+   "n_iter": 250,
+   "n_train_origins": 23
+  },
+  {
+   "variant": "leaf400",
+   "o": 113,
+   "rows": 1199831,
+   "frac": 0.6233678800349294,
+   "n_iter": 250,
+   "n_train_origins": 24
+  },
+  {
+   "variant": "leaf400",
+   "o": 115,
+   "rows": 1199868,
+   "frac": 0.5920081854998448,
+   "n_iter": 250,
+   "n_train_origins": 25
+  },
+  {
+   "variant": "leaf400",
+   "o": 117,
+   "rows": 1200063,
+   "frac": 0.5920081854998448,
+   "n_iter": 250,
+   "n_train_origins": 25
+  },
+  {
+   "variant": "leaf400",
+   "o": 118,
+   "rows": 1199613,
+   "frac": 0.56330173680008,
+   "n_iter": 250,
+   "n_train_origins": 26
+  }
+ ]
+}

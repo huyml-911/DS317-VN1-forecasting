@@ -1,0 +1,79 @@
+[{"stream_name":"stderr","time":21.025234503,"data":"/kaggle/working/e9_3_src/scripts/06_forecast.py:347: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":21.025297177,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stdout","time":22.863665045,"data":"E9.3: 11326 series, 131 weeks, seed 0, sklearn 1.8.0\n"}
+,{"stream_name":"stdout","time":24.965360347,"data":"leakage test origin 66: 525447 training rows unchanged; 126490 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":30.823864279,"data":"leakage test origin 100: 1531439 training rows unchanged; 229092 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":38.991502171,"data":"leakage test origin 118: 2130297 training rows unchanged; 247629 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":39.777851671,"data":"features 10/47 origins, 1s\n"}
+,{"stream_name":"stdout","time":41.131779,"data":"features 20/47 origins, 2s\n"}
+,{"stream_name":"stdout","time":42.717398039,"data":"features 30/47 origins, 4s\n"}
+,{"stream_name":"stdout","time":44.53600625,"data":"features 40/47 origins, 6s\n"}
+,{"stream_name":"stdout","time":45.987238545,"data":"features 47/47 origins, 7s\n"}
+,{"stream_name":"stdout","time":45.987263534,"data":"features 54\n"}
+,{"stream_name":"stdout","time":85.042274231,"data":"control 01/29 origin 66: full VN1 105.68, 39s\n"}
+,{"stream_name":"stdout","time":127.776637795,"data":"control 02/29 origin 68: full VN1 104.65, 43s\n"}
+,{"stream_name":"stdout","time":174.911055948,"data":"control 03/29 origin 70: full VN1 95.54, 47s\n"}
+,{"stream_name":"stdout","time":221.623490135,"data":"control 04/29 origin 72: full VN1 88.44, 47s\n"}
+,{"stream_name":"stdout","time":273.563377507,"data":"control 05/29 origin 74: full VN1 62.41, 52s\n"}
+,{"stream_name":"stdout","time":330.586948406,"data":"control 06/29 origin 76: full VN1 106.04, 57s\n"}
+,{"stream_name":"stdout","time":387.40880837,"data":"control 07/29 origin 78: full VN1 54.83, 57s\n"}
+,{"stream_name":"stdout","time":449.786281935,"data":"control 08/29 origin 79: full VN1 51.33, 62s\n"}
+,{"stream_name":"stdout","time":512.22726513,"data":"control 09/29 origin 81: full VN1 50.15, 62s\n"}
+,{"stream_name":"stdout","time":580.109824786,"data":"control 10/29 origin 83: full VN1 52.15, 68s\n"}
+,{"stream_name":"stdout","time":653.421658718,"data":"control 11/29 origin 85: full VN1 52.37, 73s\n"}
+,{"stream_name":"stdout","time":727.581978744,"data":"control 12/29 origin 87: full VN1 53.03, 74s\n"}
+,{"stream_name":"stdout","time":806.899661425,"data":"control 13/29 origin 89: full VN1 52.61, 79s\n"}
+,{"stream_name":"stdout","time":887.25565842,"data":"control 14/29 origin 91: full VN1 51.04, 80s\n"}
+,{"stream_name":"stdout","time":967.808981424,"data":"control 15/29 origin 92: full VN1 52.76, 80s\n"}
+,{"stream_name":"stdout","time":1048.665804221,"data":"control 16/29 origin 94: full VN1 57.46, 81s\n"}
+,{"stream_name":"stdout","time":1129.812573606,"data":"control 17/29 origin 96: full VN1 55.51, 81s\n"}
+,{"stream_name":"stdout","time":1213.450575747,"data":"control 18/29 origin 98: full VN1 56.61, 84s\n"}
+,{"stream_name":"stdout","time":1300.032065051,"data":"control 19/29 origin 100: full VN1 56.39, 87s\n"}
+,{"stream_name":"stdout","time":1382.529210745,"data":"control 20/29 origin 102: full VN1 56.68, 82s\n"}
+,{"stream_name":"stdout","time":1464.323704809,"data":"control 21/29 origin 104: full VN1 58.10, 82s\n"}
+,{"stream_name":"stdout","time":1546.26036076,"data":"control 22/29 origin 105: full VN1 57.99, 82s\n"}
+,{"stream_name":"stdout","time":1630.200703954,"data":"control 23/29 origin 107: full VN1 52.90, 84s\n"}
+,{"stream_name":"stdout","time":1713.282847263,"data":"control 24/29 origin 109: full VN1 51.18, 83s\n"}
+,{"stream_name":"stdout","time":1795.424473625,"data":"control 25/29 origin 111: full VN1 54.14, 82s\n"}
+,{"stream_name":"stdout","time":1877.822648651,"data":"control 26/29 origin 113: full VN1 62.44, 82s\n"}
+,{"stream_name":"stdout","time":1958.632697343,"data":"control 27/29 origin 115: full VN1 65.44, 81s\n"}
+,{"stream_name":"stdout","time":2041.021314268,"data":"control 28/29 origin 117: full VN1 69.07, 82s\n"}
+,{"stream_name":"stdout","time":2121.945867349,"data":"control 29/29 origin 118: full VN1 70.40, 81s\n"}
+,{"stream_name":"stdout","time":2122.01549993,"data":"control reproduction: old validation 58.1201 (target 58.12), selection 64.0467 (target 64.05)\n"}
+,{"stream_name":"stdout","time":2160.950252565,"data":"treated 01/29 origin 66: control 105.68 -\u003e leaf400 104.77, 39s\n"}
+,{"stream_name":"stdout","time":2204.820133946,"data":"treated 02/29 origin 68: control 104.65 -\u003e leaf400 104.54, 44s\n"}
+,{"stream_name":"stdout","time":2254.282255049,"data":"treated 03/29 origin 70: control 95.54 -\u003e leaf400 96.94, 49s\n"}
+,{"stream_name":"stdout","time":2303.811805344,"data":"treated 04/29 origin 72: control 88.44 -\u003e leaf400 89.77, 49s\n"}
+,{"stream_name":"stdout","time":2358.2981385,"data":"treated 05/29 origin 74: control 62.41 -\u003e leaf400 61.91, 54s\n"}
+,{"stream_name":"stdout","time":2420.297462728,"data":"treated 06/29 origin 76: control 106.04 -\u003e leaf400 104.44, 62s\n"}
+,{"stream_name":"stdout","time":2484.896866273,"data":"treated 07/29 origin 78: control 54.83 -\u003e leaf400 53.47, 65s\n"}
+,{"stream_name":"stdout","time":2553.611080593,"data":"treated 08/29 origin 79: control 51.33 -\u003e leaf400 51.53, 69s\n"}
+,{"stream_name":"stdout","time":2619.127775323,"data":"treated 09/29 origin 81: control 50.15 -\u003e leaf400 49.56, 65s\n"}
+,{"stream_name":"stdout","time":2689.252857448,"data":"treated 10/29 origin 83: control 52.15 -\u003e leaf400 51.13, 70s\n"}
+,{"stream_name":"stdout","time":2764.75763004,"data":"treated 11/29 origin 85: control 52.37 -\u003e leaf400 52.32, 75s\n"}
+,{"stream_name":"stdout","time":2839.593458965,"data":"treated 12/29 origin 87: control 53.03 -\u003e leaf400 52.34, 75s\n"}
+,{"stream_name":"stdout","time":2920.695664727,"data":"treated 13/29 origin 89: control 52.61 -\u003e leaf400 53.06, 81s\n"}
+,{"stream_name":"stdout","time":3003.502062875,"data":"treated 14/29 origin 91: control 51.04 -\u003e leaf400 51.30, 83s\n"}
+,{"stream_name":"stdout","time":3086.357738864,"data":"treated 15/29 origin 92: control 52.76 -\u003e leaf400 52.50, 83s\n"}
+,{"stream_name":"stdout","time":3169.516216048,"data":"treated 16/29 origin 94: control 57.46 -\u003e leaf400 57.56, 83s\n"}
+,{"stream_name":"stdout","time":3253.778936122,"data":"treated 17/29 origin 96: control 55.51 -\u003e leaf400 55.78, 84s\n"}
+,{"stream_name":"stdout","time":3338.63444288,"data":"treated 18/29 origin 98: control 56.61 -\u003e leaf400 56.73, 85s\n"}
+,{"stream_name":"stdout","time":3424.348674351,"data":"treated 19/29 origin 100: control 56.39 -\u003e leaf400 54.84, 86s\n"}
+,{"stream_name":"stdout","time":3508.585352923,"data":"treated 20/29 origin 102: control 56.68 -\u003e leaf400 56.56, 84s\n"}
+,{"stream_name":"stdout","time":3593.831022521,"data":"treated 21/29 origin 104: control 58.10 -\u003e leaf400 58.24, 85s\n"}
+,{"stream_name":"stdout","time":3677.910530955,"data":"treated 22/29 origin 105: control 57.99 -\u003e leaf400 57.86, 84s\n"}
+,{"stream_name":"stdout","time":3765.253989278,"data":"treated 23/29 origin 107: control 52.90 -\u003e leaf400 53.36, 87s\n"}
+,{"stream_name":"stdout","time":3850.847826083,"data":"treated 24/29 origin 109: control 51.18 -\u003e leaf400 50.24, 86s\n"}
+,{"stream_name":"stdout","time":3935.843401897,"data":"treated 25/29 origin 111: control 54.14 -\u003e leaf400 52.21, 85s\n"}
+,{"stream_name":"stdout","time":4021.480670117,"data":"treated 26/29 origin 113: control 62.44 -\u003e leaf400 62.64, 86s\n"}
+,{"stream_name":"stdout","time":4107.935022815,"data":"treated 27/29 origin 115: control 65.44 -\u003e leaf400 66.62, 86s\n"}
+,{"stream_name":"stdout","time":4194.326822529,"data":"treated 28/29 origin 117: control 69.07 -\u003e leaf400 69.36, 86s\n"}
+,{"stream_name":"stdout","time":4279.481383133,"data":"treated 29/29 origin 118: control 70.40 -\u003e leaf400 70.69, 85s\n"}
+,{"stream_name":"stdout","time":4279.726478756,"data":"DONE\n"}
+,{"stream_name":"stderr","time":4283.089817969,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":4283.0898572,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":4283.469034157,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":4283.469083798,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":4284.790688718,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":4286.103538024,"data":"[NbConvertApp] Writing 278108 bytes to __results__.html\n"}
+]
