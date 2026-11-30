@@ -66,3 +66,9 @@ Pattern reused from E9.1: `scripts/e9_1_fresh_rows.py` and `kaggle_e9_1/`.
 - Kernel `quyenuit24/vn1-e9-3-leaf-regularization-cpu` (Kaggle CPU, private), dataset `quyenuit24/vn1-e9-3-source-20261130` (bounded long table, Chronos-2 arrays of the 29 selection origins, demo-package code, `scripts/e9_3_leaf_regularization.py`).
 - Bundle builder: `kaggle_e9_3/make_bundle.py`; runner: `kaggle_e9_3/kernel/runner.py`.
 - Results are not pulled or scored before the kernel is COMPLETE.
+
+## 7. Execution log
+
+- Dataset `quyenuit24/vn1-e9-3-source-20261130` uploaded (status ready); bundle holds weeks at most 130 only.
+- Kernel `quyenuit24/vn1-e9-3-leaf-regularization-cpu` version 1 pushed on 2026-11-30 after the pre-registration commit 7adecc5; status RUNNING.
+- Not pulled or scored until COMPLETE.
