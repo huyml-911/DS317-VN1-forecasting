@@ -184,3 +184,9 @@ Holdout (confirmation and old-test) is not scored in E11.
   It also asserts right after importing the preinstalled torch that the GPU is visible, before any `pip` step.
 - Checked locally on three simulated layouts (zip, extracted under `/kaggle/input/<slug>/`, extracted under `/kaggle/input/datasets/<owner>/<slug>/`): the bundle was found and the required files were present in each.
 - Unchanged: the dataset (same version, weeks at most 130 only), `scripts/e11_dl_v2.py`, the models, the rungs, the seeds, the gates, the GPU settings (`enable_gpu` true, `enable_internet` true for `pip`) and the package pins (`neuralforecast==3.3.0` and its listed companions installed with `--no-deps`, preinstalled torch kept).
+
+## 14. Execution status after the runner fix (2026-11-30)
+
+- Kernel A `quyenuit24/vn1-e11-dl-v2-gpu` version 3 was pushed with the fixed runner and the same dataset version; `kaggle kernels status` returned `KernelWorkerStatus.RUNNING`.
+- The GPU check in the log has not been read yet; the runner stops at once if `torch.cuda.is_available()` is false.
+- Nothing has been pulled or scored.

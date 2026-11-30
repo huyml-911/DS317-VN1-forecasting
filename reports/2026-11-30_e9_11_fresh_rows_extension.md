@@ -149,3 +149,9 @@ E9.1 gain on selection by horizon bucket, against the feature-age reduction E9.1
   The row rule, the added origins, the cap rule, the random streams, the gates, the control targets and all parameters are unchanged.
 - The local self-test passed after the fix, with the NaN feature column, without a cap and with a binding cap.
 - Version 4 of the kernel uses a new version of the same dataset (weeks at most 130 only).
+
+## 12. Execution status after the second fix (2026-11-30)
+
+- Dataset `quyenuit24/vn1-e9-11-source-20261130` has a new version with the corrected check (weeks at most 130 only); its status was `ready` before the push.
+- Kernel `quyenuit24/vn1-e9-11-fresh-rows-extension-cpu` version 4 was pushed; `kaggle kernels status` returned `KernelWorkerStatus.RUNNING`.
+- Nothing has been pulled or scored.
