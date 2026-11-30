@@ -145,7 +145,7 @@ Every experiment below is planned only; nothing has been run.
 - Expected gain: uncertain; the direct learner was flat on selection overall and lost about 10 points in Q2 and Q3.
 - Kill criteria: gate failure; or Q2 and Q3 worsen by more than 3 points on selection.
 - Run only if E9.1 and E9.4 do not already remove most of the Client 18 Q4 and Q1 bias.
-- [ ] Status: planned, conditional.
+- [x] Status: done on Kaggle (selection and old validation only), did not help: controls reproduced (57.23, 62.91), all in-kernel checks passed; training only on Client 18 rows worsened Client 18 by +4.70 pp on selection and +4.55 pp on old validation (only 4 of 29 origins improved), full VN1 +0.84 pp, bias moved from -15.8 to -19.6, quarterly sign rule failed in 2021Q4 and 2022Q4; the pooled shrinkage hypothesis is rejected and no further Client 18 population variant is proposed. Report: [reports/2026-11-30_e9_8_client18_pop_results.md](../reports/2026-11-30_e9_8_client18_pop_results.md).
 
 ## E9.9 Tweedie loss via LightGBM (two sequential pairs)
 
