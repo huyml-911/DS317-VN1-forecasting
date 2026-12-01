@@ -20,3 +20,12 @@ Nothing pulled or interpreted.
 - Datasets: source dataset `quyenuit24/vn1-e13-b1-source-20261201` updated to the fixed script (status ready); new state dataset `quyenuit24/vn1-e13-b1-state-20261201` holds the fold F journal and resume log (status ready).
 - Fold F relaunched as kernel version 2 with both datasets (resume from the journal).
   Status returned by Kaggle on the first check after push: KernelWorkerStatus.QUEUED.
+
+## Update after the fold R kill (2026-12-01)
+
+- Fold R version 1 ended ERROR (`Killed`, 15 counted trials); the pulled journal holds trials 0 to 14 COMPLETE and trial 15 RUNNING (see `reports/2026-12-01_e13_pair_b1.md` section 13, commit 934a84a).
+- New state dataset `quyenuit24/vn1-e13-b1-state-r-20261201` (fold R journal and resume log only; status ready).
+  The fold F state dataset and the fold F kernel were not touched.
+- Fold R pushed as kernel version 2 with datasets source and state-r (resume).
+  Status returned by Kaggle after the push: KernelWorkerStatus.QUEUED (two checks about one minute apart, both QUEUED).
+- Nothing pulled or interpreted.
