@@ -1,0 +1,937 @@
+Reading additional input from stdin...
+OpenAI Codex v0.155.1
+--------
+workdir: D:\DS317-VN1-forecasting
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2321b-349e-7320-ae62-4d71336f7a26
+--------
+user
+Implement a safe scoring job from E13 B1 outputs. Inspect only code/metadata and data strictly limited to origins 66..117, targets through 2022-12-26. Never access origin 118+, 2023, confirmation, or holdout data/results. Add fail-closed validation, expected coverage selection 28/29 and old validation 3/4, report explicitly incomplete coverage. Do not run tests or inspect restricted results. Use Vietnamese terminal output for data explanations, English docs. Static verification only. Stage only task files and commit.
+warning: Skill descriptions were shortened to fit the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+2026-12-01T14:56:20.117844Z ERROR codex_rmcp_client::oauth::refresh_transaction: error=failed to refresh OAuth tokens for server resend: OAuth refresh token was rejected: Server returned error response: invalid_grant: Refresh token has been revoked
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Ok đội trưởng, mình có thể làm. Mình sẽ chỉ đọc code, metadata và dữ liệu thuộc origins 66–117 với target đến 2022-12-26, bổ sung kiểm tra fail-closed và báo rõ coverage thiếu; không chạy test hay mở kết quả bị hạn chế.
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+2026-12-01T14:56:35.698289Z ERROR codex_rmcp_client::oauth::refresh_transaction: error=failed to refresh OAuth tokens for server resend: OAuth refresh token was rejected: Server returned error response: invalid_grant: Refresh token has been revoked
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command "Get-Location; git status --short; rg --files -g '"'!results/**'"' -g '"'!data/**'"' -g '"'!*.csv'"' -g '"'!*.parquet'"' -g '"'!*.xlsx'"' | Select-Object -First 160" in D:\DS317-VN1-forecasting
+ succeeded in 501ms:
+
+ M scripts/07_forecast_v2.py
+?? .claude/
+?? audit_client18_codex.log
+?? audit_client18_review.log
+?? audit_kaggle_safety.log
+?? audit_readonly.log
+?? client18_audit.log
+?? client18_audit_agent.log
+?? client18_feature_inventory.log
+?? client18_inspection_2026-11-29.log
+?? client18_repo_audit.log
+?? client18_repo_research.log
+?? client18_research.log
+?? client18_research_agent.log
+?? client18_scalar_audit.log
+?? codex.log
+?? followup_evidence_inspection.log
+?? kaggle-auth-check.log
+?? kaggle_bias_loss/
+?? kaggle_blocks/
+?? kaggle_chronos_blend/
+?? kaggle_cli_help.log
+?? kaggle_client0_dedicated/
+?? kaggle_client0_eda/
+?? kaggle_client0_flag/
+?? kaggle_client0_research/
+?? kaggle_client18_methods/local_direct_smoke/
+?? kaggle_client18_methods/local_residual/
+?? kaggle_client18_methods/pulled/direct/
+?? kaggle_client18_methods/pulled/final-direct/client18_method/mounted-synchronized-source.zip
+?? kaggle_client18_methods/pulled/final-residual/client18_method/mounted-synchronized-source.zip
+?? kaggle_client18_methods/pulled/residual/
+?? kaggle_client18_methods/pulled/v4-direct/
+?? kaggle_client18_methods/pulled/v4-residual/
+?? kaggle_client18_methods/pulled/v5-residual/
+?? kaggle_client18_methods/pulled/wh177_horizon_feature/client18_method/mounted-synchronized-source.zip
+?? kaggle_client18_methods/pulled_direct/
+?? kaggle_client18_methods/pulled_residual/
+?? kaggle_e11_dl_v2/dataset/e11_source.zip
+?? kaggle_e11_dl_v2/pulled/e11/du_bao/
+?? kaggle_e11_dl_v2/pulled/e11/ref/
+?? kaggle_e11_dl_v2/pulled/e11_src/
+?? kaggle_e11_dl_v2/pulled/log_text.txt
+?? kaggle_e12/dataset/e12_source.zip
+?? kaggle_e12/pulled/e12/e12/du_bao/
+?? kaggle_e12/pulled/e12/e12/meta.npz
+?? kaggle_e12/pulled/log_text.txt
+?? kaggle_e13_a/dataset/e13_a_source.zip
+?? kaggle_e13_a/kernels/
+?? kaggle_e13_a/pulled/e13_a/meta.npz
+?? kaggle_e13_a/pulled/e13_a/ref_o66.npz
+?? kaggle_e13_a/pulled/e13_a/ref_o79.npz
+?? kaggle_e13_a/pulled/e13_a/seed0/sklearn/
+?? kaggle_e13_a/pulled/e13_a/seed0/xgb/
+?? kaggle_e13_a/pulled/e13_a/seed1/sklearn/
+?? kaggle_e13_a/pulled/e13_a/seed1/xgb/
+?? kaggle_e13_a/pulled/e13_a/seed2/sklearn/
+?? kaggle_e13_a/pulled/e13_a/seed2/xgb/
+?? kaggle_e13_a/pulled/e13_a_src/
+?? kaggle_e13_b1/dataset/e13_b1_source.zip
+?? kaggle_e13_b1/kernels/vn1-e13-b1-tune-f-gpu/
+?? kaggle_e13_b1/pulled/
+?? kaggle_e13_b1/safe_score/
+?? kaggle_e13_p0/dataset/e13_p0_source.zip
+?? kaggle_e13_p0/pulled/e13_p0_src/
+?? kaggle_e6_34/pulled-final/mounted-source-repacked.zip
+?? kaggle_e6_34/pulled-revise-final/mounted-source-repacked.zip
+?? kaggle_e6_34/pulled-revise-select/mounted-source-repacked.zip
+?? kaggle_e6_34/pulled-select/mounted-source-repacked.zip
+?? kaggle_e6_drift/pulled-final/mounted-source-repacked.zip
+?? kaggle_e6_drift/pulled-select/mounted-source-repacked.zip
+?? kaggle_e7_1/dataset/e7_1_source.zip
+?? kaggle_e7_1/pulled/e7_1/cache/
+?? kaggle_e7_1/pulled/e7_1/du_bao/
+?? kaggle_e7_1/pulled/e7_1_src/
+?? kaggle_e7_1/pulled/vn1-e7-1-event-week-flag-cpu.log
+?? kaggle_e8_1/dataset/e8_1_source.zip
+?? kaggle_e9_1/dataset/e9_1_source.zip
+?? kaggle_e9_1/pulled/e9_1/du_bao/
+?? kaggle_e9_1/pulled/e9_1/meta.npz
+?? kaggle_e9_1/pulled/e9_1/trong_so_tron.json
+?? kaggle_e9_1/pulled/e9_1_src/
+?? kaggle_e9_11/dataset/e9_11_source.zip
+?? kaggle_e9_11/pulled/e9_11/du_bao/
+?? kaggle_e9_11/pulled/e9_11/meta.npz
+?? kaggle_e9_11/pulled/e9_11_src/
+?? kaggle_e9_11/pulled_safe/
+?? kaggle_e9_11_safe/bundle-build.log
+?? kaggle_e9_11_safe/dataset/e9_11_safe_source.zip
+?? kaggle_e9_11_safe/pulled_logs/
+?? kaggle_e9_11_safe/pulled_v2/
+?? kaggle_e9_1_seeds/dataset/e9_1_seeds_source.zip
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed1/du_bao/
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed1/meta.npz
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed2/du_bao/
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed2/meta.npz
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds_src/
+?? kaggle_e9_2/dataset/e9_2_source.zip
+?? kaggle_e9_2/pulled/e9_2/du_bao/
+?? kaggle_e9_2/pulled/e9_2/meta.npz
+?? kaggle_e9_2/pulled/e9_2_src/
+?? kaggle_e9_3/dataset/e9_3_source.zip
+?? kaggle_e9_3/pulled/e9_3/du_bao/
+?? kaggle_e9_3/pulled/e9_3/meta.npz
+?? kaggle_e9_3/pulled/e9_3/trong_so_tron.json
+?? kaggle_e9_3/pulled/e9_3_src/
+?? kaggle_e9_4/dataset/e9_4_source.zip
+?? kaggle_e9_4/pulled/e9_4/cache/
+?? kaggle_e9_4/pulled/e9_4/du_bao/
+?? kaggle_e9_4/pulled/e9_4/meta.npz
+?? kaggle_e9_4/pulled/e9_4/trong_so_tron.json
+?? kaggle_e9_4/pulled/e9_4_src/
+?? kaggle_e9_4/pulled/vn1-e9-4-recency-weight-cpu.log
+?? kaggle_e9_8/dataset/e9_8_source.zip
+?? kaggle_e9_8/pulled/e9_8/du_bao/
+?? kaggle_e9_8/pulled/e9_8/meta.npz
+?? kaggle_e9_8/pulled/e9_8_src/
+?? kaggle_final_baseline/
+?? kaggle_final_routing/
+?? kaggle_flat_weight/
+?? kaggle_group_chronos/
+?? kaggle_group_kmeans_feature/
+?? kaggle_kernel_metadata.log
+?? kaggle_kernel_status.log
+?? kaggle_kernel_status_verified.log
+?? kaggle_metadata_audit.log
+?? kaggle_output_audit_2026-11-30.log
+?? kaggle_priority_download_2026-11-30.log
+?? kaggle_priority_download_execution_2026-11-30.log
+?? kaggle_priority_top_contributor_feature_ablation/audit_current/
+?? kaggle_priority_top_contributor_feature_ablation/dataset/
+?? kaggle_priority_top_contributor_feature_ablation/kernel/
+?? kaggle_priority_top_contributor_feature_ablation/pulled/
+?? kaggle_priority_top_contributor_feature_ablation_audit_2026-11-30.log
+?? kaggle_q4/
+?? kaggle_selective_download_2026-11-30.log
+?? kaggle_selective_learning/
+?? kaggle_sl_deep/
+?? kaggle_top_client_followup/pulled-complete/top-client-followup/
+?? kaggle_top_client_followup/pulled-final/top-client-followup/
+?? kaggle_top_client_followup/pulled-v1/
+?? kaggle_top_client_followup/pulled-v2/
+?? kaggle_top_client_followup/pulled-v3/
+?? kaggle_top_client_followup/pulled-v4/
+?? kaggle_top_contributor_calibration/
+?? kaggle_underfit_top10/dataset/bundle.zip
+?? kaggle_underfit_top10/dataset/scikit_learn-1.8.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+?? kaggle_v2fc/
+?? kaggle_vn1_e13_b1_eval_gpu_status.log
+?? kaggle_vn1_e13_b1_metadata.log
+?? ket_qua/Quyen.zip
+?? readonly_45_top10_client_feature_eda_2026-11-29.log
+?? readonly_eda_verification.log
+?? readonly_verification_2026-11-29.log
+?? readonly_verification_20261129.log
+?? readonly_verify_45_top10_client_feature_eda.log
+?? reports/2026-11-29_top10_frozen_errors.log
+?? reports/agent_independent_evidence_audit.log
+?? reports/baseline_tron_nhom_hai_cach_chia.md
+?? reports/eda_client0_chia_moi/
+?? reports/experiment_top_contributor_calibration.md
+?? reports/fig_vn1_truc_thoi_gian_train.png
+?? reports/forecast_age_loss/
+?? reports/forecast_bias_loss/
+?? reports/forecast_blocks/
+?? reports/forecast_calib_reconcile/
+?? reports/forecast_chronos/
+?? reports/forecast_chronos_blend/
+?? reports/forecast_client0_dedicated/
+?? reports/forecast_client0_flag/
+?? reports/forecast_client0_routing/
+?? reports/forecast_danh_muc/
+?? reports/forecast_flat_weight/
+?? reports/forecast_group_chronos/
+?? reports/forecast_hai_tang/
+?? reports/forecast_phan_cap/
+?? reports/forecast_q4/
+?? reports/forecast_selective/
+?? reports/forecast_sl_deep/
+?? reports/forecast_tang_truong/
+?? reports/giai_thich_dataset_vn1.md
+?? reports/giai_thich_sample_weight_vs_routing.html
+?? reports/inspect_features_hien_tai.md
+?? reports/kaggle_kernel_audit.log
+?? reports/kaggle_kernel_audit_readout.log
+?? reports/plan_top10_4_calibration_thi_nghiem.md
+?? reports/report_2026-11-29_top10_frozen_error_diagnostics.md
+?? reports/so_sanh_routing_theo_nhom_syntetos.md
+?? reports/sota_mae_vn1_theo_client.md
+?? reports/thi_nghiem_client0_1_2.md
+?? reports/thi_nghiem_client0_3_4.md
+?? reports/thi_nghiem_client0_age_loss.md
+?? reports/thi_nghiem_client0_calib_reconcile.md
+?? reports/thi_nghiem_client0_dedicated.md
+?? reports/thi_nghiem_client0_routing.md
+?? reports/thi_nghiem_kmeans_feature.md
+?? reports/thi_nghiem_tron_nhom_routing_client0.md
+?? reports/thi_nghiem_tron_theo_nhom_chronos.md
+?? reports/tong_hop_chia_moi_va_quy4.md
+?? reports/top10_dong_gop_doanh_thu_mae_vn1.md
+?? reports/ty_trong_doanh_thu_theo_client.md
+?? results/
+?? scalar_calibration_audit.log
+?? scripts/08_experiment_client0_flag.py
+?? scripts/09_experiment_selective_learning.py
+?? scripts/10_experiment_giu_lich_su_phang.py
+?? scripts/11_proof_bias_loss.py
+?? scripts/12_danh_gia_theo_khoi.py
+?? scripts/13_chronos_nhieu_moc.py
+?? scripts/14_v2_du_bao_theo_khoi.py
+?? scripts/15_tron_chronos.py
+?? scripts/16_sl_hoc_sau.py
+?? scripts/17_xu_ly_quy4.py
+?? scripts/18_eda_client0_chia_moi.py
+?? scripts/19_client0_danh_muc.py
+?? scripts/20_client0_phan_cap.py
+?? scripts/21_build_client0_research_bundle.py
+?? scripts/22_client0_tang_truong.py
+?? scripts/23_client0_hai_tang.py
+?? scripts/24_client0_routing.py
+?? scripts/25_client0_calib_reconcile.py
+?? scripts/26_client0_age_loss.py
+?? scripts/27_group_chronos_mix.py
+?? scripts/28_build_group_chronos_bundle.py
+?? scripts/29_client0_dedicated.py
+?? scripts/30_build_client0_dedicated_bundle.py
+?? scripts/31_baseline_tron_nhom.py
+?? scripts/32_build_baseline_bundle.py
+?? scripts/33_routing_client0_tren_tron_nhom.py
+?? scripts/34_so_sanh_tron_client0_theo_nhom.py
+?? scripts/35_so_sanh_feature_kmeans_tron_nhom.py
+?? scripts/36_sota_theo_client.py
+?? scripts/37_ty_trong_doanh_thu_client.py
+?? scripts/38_top10_dong_gop_mae_vn1.py
+?? scripts/39_top_contributor_calibration.py
+?? scripts/40_build_top_contributor_calibration_bundle.py
+?? scripts/41_report_top_contributor_calibration.py
+?? scripts/42_inspect_top_contributor_errors.py
+?? scripts/45_inspect_top10_frozen_errors.py
+?? scripts/46_priority_top_contributor_feature_ablation.py
+?? scripts/47_build_priority_feature_bundle.py
+?? scripts/inspect_bias_val_test.py
+?? scripts/inspect_client0.py
+?? scripts/inspect_client0_khai_niem.py
+?? scripts/inspect_client0_toan_bo.py
+?? scripts/inspect_client0_tuan_khong_phang.py
+?? scripts/inspect_client0_two_stage_errors.py
+?? scripts/inspect_covid.py
+?? scripts/inspect_data.py
+?? scripts/inspect_exp1_results.py
+?? scripts/inspect_exp3_results.py
+?? scripts/inspect_exp4_results.py
+?? scripts/inspect_exp5_blocks.py
+?? scripts/inspect_exp5_summary.py
+?? scripts/inspect_exp6_results.ps1
+?? scripts/inspect_features.py
+?? scripts/inspect_o_co_ban.py
+?? scripts/inspect_weeks_tin_cay_theo_client.py
+?? scripts/phan_tich_khoi.py
+?? scripts/test_routing_full.py
+?? scripts/test_routing_math.py
+?? scripts/ve_truc_thoi_gian_train.py
+?? task_2026-11-29_baseline_audit.log
+?? task_2026-11-29_client18_audit_subagent.log
+?? task_2026-11-29_client18_baseline_reconciliation.log
+?? task_2026-11-29_client18_discrepancy.log
+?? task_2026-11-29_client18_feature_ablation_kaggle.log
+?? task_2026-11-29_client18_kaggle_jobs.log
+?? task_2026-11-29_client18_methods.log
+?? task_2026-11-29_client18_scalar_audit_agent.log
+?? task_2026-11-29_priority_top_contributor_feature_ablation.log
+?? task_2026-11-29_protocol_audit.log
+?? task_2026-11-29_top10_client_feature_eda_readonly_verify.log
+?? task_2026-11-29_top_client_followup_experiments.log
+?? task_2026-11-29_top_client_followup_kaggle.log
+?? task_2026-11-30_e9_11_kaggle_cli_access.log
+?? task_2026-11-30_e9_11_safe_rerun.log
+?? task_2026-11-30_e9_11_safe_rerun_worker.log
+?? task_2026-11-30_e9_11_safe_score.log
+?? task_2026-11-30_kaggle_kernel_audit.log
+?? task_2026-11-30_kaggle_status_agent.log
+?? task_2026-11-30_priority_feature_ablation_status.log
+?? task_2026-12-01_e13_b1_files_page1.json
+?? task_2026-12-01_e13_b1_files_page2.json
+?? task_2026-12-01_e13_b1_safe_score.log
+?? task_2026-12-01_e13_b1_status.log
+?? task_kaggle_metadata.log
+?? todos/safe_scoring_job_20261201.log
+?? todos/todo_2026-11-29_top10_feature_ablation.md
+?? top10_artifact_inspection.log
+?? top10_complete_eda.log
+?? top10_feature_inventory_final.log
+?? top10_feature_map.log
+?? verify_top10_client_feature_eda_codex.log
+Path
+----
+D:\DS317-VN1-forecasting
+task_2026-11-29_client18_discrepancy.log
+kaggle_priority_download_2026-11-30.log
+task_2026-11-29_client18_baseline_reconciliation.log
+task_2026-11-29_client18_audit_subagent.log
+task_2026-11-29_baseline_audit.log
+kaggle_output_audit_2026-11-30.log
+kaggle_metadata_audit.log
+kaggle_kernel_status_verified.log
+kaggle_kernel_status.log
+kaggle_kernel_metadata.log
+verify_top10_client_feature_eda_codex.log
+top10_feature_map.log
+top10_feature_inventory_final.log
+top10_complete_eda.log
+top10_artifact_inspection.log
+TODO_RESEARCH_CLIENT0.md
+kaggle_e8_1\make_bundle.py
+todos\todo_2026-11-30_e9_11_safe_2022.md
+todos\todo_2026-11-29_top_client_followup_experiments.md
+todos\todo_2026-11-29_top10_feature_ablation.md
+todos\todo_2026-11-29_top10_client_feature_eda.md
+todos\todo_2026-11-29_priority_top_contributor_feature_ablation.md
+todos\todo_2026-11-29_client18_wh177_horizon_feature.md
+todos\todo_2026-11-29_client18_method_research.md
+todos\todo_2026-11-29_client18_kaggle_experiments.md
+todos\safe_scoring_job_20261201.log
+todos\2026-11-30_final_research_plan.md
+todos\2026-11-29_next_experiments_plan.md
+task_kaggle_metadata.log
+task_2026-12-01_e13_b1_status.log
+task_2026-12-01_e13_b1_safe_score.log
+task_2026-12-01_e13_b1_files_page2.json
+task_2026-12-01_e13_b1_files_page1.json
+task_2026-11-30_priority_feature_ablation_status.log
+task_2026-11-30_kaggle_status_agent.log
+task_2026-11-30_kaggle_kernel_audit.log
+task_2026-11-30_e9_11_safe_score.log
+task_2026-11-30_e9_11_safe_rerun_worker.log
+task_2026-11-30_e9_11_safe_rerun.log
+task_2026-11-30_e9_11_kaggle_cli_access.log
+task_2026-11-29_top_client_followup_kaggle.log
+task_2026-11-29_top_client_followup_experiments.log
+task_2026-11-29_top10_client_feature_eda_readonly_verify.log
+task_2026-11-29_protocol_audit.log
+task_2026-11-29_priority_top_contributor_feature_ablation.log
+task_2026-11-29_client18_wh177_horizon_feature.log
+task_2026-11-29_client18_scalar_audit_agent.log
+task_2026-11-29_client18_methods.log
+task_2026-11-29_client18_kaggle_jobs.log
+task_2026-11-29_client18_feature_ablation_kaggle.log
+codex.log
+client18_scalar_audit.log
+client18_research_agent.log
+client18_research.log
+client18_repo_research.log
+client18_repo_audit.log
+client18_inspection_2026-11-29.log
+client18_feature_inventory.log
+client18_audit_agent.log
+client18_audit.log
+audit_readonly.log
+audit_kaggle_safety.log
+audit_client18_review.log
+audit_client18_codex.log
+AGENTS.md
+kaggle_e8_1\kernel\runner.py
+kaggle_e11_dl_v2\pulled\vn1-e11-dl-v2-gpu.log
+kaggle_e8_1\kernel\kernel-metadata.json
+kaggle_e11_dl_v2\pulled\log_text.txt
+kaggle_e8_1\dataset\e8_1_source.zip
+kaggle_e8_1\dataset\dataset-metadata.json
+kaggle_top_contributor_calibration\verify-output\summary_vi.md
+kaggle_top_contributor_calibration\verify-output\results.json
+kaggle_client0_eda\upload\dataset-metadata.json
+kaggle_client0_eda\upload\bundle.zip
+kaggle_e11_dl_v2\pulled\e11_src\e9_1_ref\trong_so_tron.json
+kaggle_client0_eda\kernel\runner.py
+kaggle_client0_eda\kernel\kernel-metadata.json
+kaggle_top_contributor_calibration\test-output\summary_vi.md
+kaggle_top_contributor_calibration\test-output\results.json
+kaggle_final_routing\pulled\vn1-final-routing\thu_nghiem_toi_uu\b1_thanh_phan.py
+kaggle_e7_1\pulled\vn1-e7-1-event-week-flag-cpu.log
+kaggle_e7_1\pulled\e7_1_tables.md
+kaggle_top_contributor_calibration\pulled-v3\vn1-top-contributor-calibration-cpu.log
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\thu_nghiem_toi_uu\b1_thanh_phan.py
+kaggle_final_routing\pulled\vn1-final-routing\scripts\33_routing_client0_tren_tron_nhom.py
+kaggle_final_routing\pulled\vn1-final-routing\scripts\31_baseline_tron_nhom.py
+kaggle_final_routing\pulled\vn1-final-routing\scripts\15_du_bao_demo.py
+kaggle_final_routing\pulled\vn1-final-routing\scripts\14_luu_mo_hinh.py
+kaggle_final_routing\pulled\vn1-final-routing\scripts\07_forecast_v2.py
+kaggle_final_routing\pulled\vn1-final-routing\scripts\06_forecast.py
+kaggle_final_routing\pulled\vn1-final-routing\requirements.txt
+kaggle_client0_eda\dataset\stage\scripts\18_eda_client0_chia_moi.py
+kaggle_e7_1\pulled\e7_1_src\thu_nghiem_toi_uu\b1_thanh_phan.py
+kaggle_top_contributor_calibration\pulled-v3\top-contributor-calibration-src\scripts\39_top_contributor_calibration.py
+kaggle_top_contributor_calibration\pulled-v3\top-contributor-calibration-src\mounted-source-repacked.zip
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\scripts\35_so_sanh_feature_kmeans_tron_nhom.py
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\scripts\31_baseline_tron_nhom.py
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\scripts\15_du_bao_demo.py
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\scripts\14_luu_mo_hinh.py
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\scripts\07_forecast_v2.py
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\scripts\06_forecast.py
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\requirements.txt
+kaggle_top_contributor_calibration\pulled-v2\vn1-top-contributor-calibration-cpu.log
+kaggle_e11_dl_v2\pulled\e11\ref\o98.npz
+kaggle_client0_eda\dataset\stage\reports\forecast_blocks\results.json
+kaggle_e11_dl_v2\pulled\e11\ref\o96.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o94.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o92.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o91.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o89.npz
+kaggle_client0_eda\dataset\dataset-metadata.json
+kaggle_client0_eda\dataset\bundle.zip
+kaggle_e11_dl_v2\pulled\e11\ref\o87.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o85.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o83.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o81.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o79.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o78.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o76.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o74.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o72.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o70.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o68.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o66.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o118.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o117.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o115.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o113.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o111.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o109.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o107.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o105.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o104.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o102.npz
+kaggle_e11_dl_v2\pulled\e11\ref\o100.npz
+kaggle_e11_dl_v2\pulled\e11\r3_steps.json
+kaggle_e11_dl_v2\pulled\e11\leakage_test.json
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\trong_so_tron.json
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\thong_tin_mo_hinh.json
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\gbm_170_tb.joblib
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\gbm_157_tb.joblib
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\gbm_144_tb.joblib
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\gbm_131_tb.joblib
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\chronos2_170.npz
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\chronos2_157.npz
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\chronos2_144.npz
+kaggle_final_routing\pulled\vn1-final-routing\mo_hinh\chronos2_131.npz
+kaggle_final_routing\pulled\vn1-final-blend-client0-routing-cpu.log
+kaggle_e7_1\pulled\e7_1_src\scripts\e7_1_event_flag.py
+kaggle_e7_1\pulled\e7_1_src\scripts\14_luu_mo_hinh.py
+kaggle_e7_1\pulled\e7_1_src\scripts\07_forecast_v2.py
+kaggle_e7_1\pulled\e7_1_src\scripts\06_forecast.py
+kaggle_top_contributor_calibration\pulled\vn1-top-contributor-calibration-cpu.log
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\mo_hinh\trong_so_tron.json
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\mo_hinh\thong_tin_mo_hinh.json
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\mo_hinh\gbm_170_tb.joblib
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\mo_hinh\gbm_157_tb.joblib
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\mo_hinh\gbm_144_tb.joblib
+kaggle_group_kmeans_feature\pulled\vn1-final-kmeans-feature\mo_hinh\gbm_131_tb.joblib
+
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'Get-Content AGENTS.md -TotalCount 120; rg --files kaggle_e13_b1/safe_score kaggle_e13_b1/kernels | Sort-Object' in D:\DS317-VN1-forecasting
+ succeeded in 413ms:
+# Project Working Rules
+
+- For every task that requires work, delegate the work to exactly one agent.
+  If the user specifies an agent/model and reasoning level, use that choice.
+  Otherwise use `gpt-6-luna` with `high` reasoning effort.
+  For research, the agent independently reviews the question and must not run experiments or modify data unless requested.
+- The delegated agent must run its assigned work through `codex exec` and redirect the complete process output to a task-specific `.log` file (for example, `codex exec "<task>" > <task>.log 2>&1`).
+  Keep the log as an execution artifact and report only the verified final result to the user, without forwarding agent progress or intermediate messages.
+  The coordinating agent may inspect the log when needed to verify completion, errors, and final artifacts.
+- When the user asks to inspect or explain data, create a read-only script and present its results directly in the terminal.
+- Every experiment must be fair and evaluated on both dataset splits.
+- Run data-inspection scripts from the project root using Git Bash.
+- State the unit represented by one row in the source file and in the long-form table, including column names, data types, meanings, and one real record.
+- Scripts that print data explanations to the terminal must use Vietnamese with proper diacritics.
+- Experiment reports and project documents must be written in English.
+- Code comments, hints, and user-facing messages inside code must be written in English.
+- Direct replies to the user and summary tables or commentary printed in the terminal must be written in Vietnamese.
+- Keep replies concise, polished, and data-driven; acknowledge receipt of a task with “Ok đội trưởng”.
+- Conserve tokens: prefer concise tables and direct conclusions, adding only details needed to reproduce or understand results.
+- Always report experiment results as before versus after, with evaluation metrics.
+  Every VN1 forecasting experiment must score both split protocols: the old split with four 2022 validation origins and four 2023 test origins; and the new split with 29 selection origins and 22 confirmation origins.
+  For each split, report full VN1, Client 0 when its labels are trusted, and the other 45 clients.
+  If forecasts or labels are missing for either split, state why and do not call the experiment complete.
+  Comparisons must use the same data and evaluation origins, scoring method, environment, seed, and all hyperparameters outside the stated hypothesis.
+  Each paired comparison may change only one factor, stated before the run.
+  If multiple factors must change, separate them into sequential paired comparisons and report each pair.
+- For comparisons against the final group blend, use the synchronized data and code from `results/goi_demo_VN1.zip`, seed 0, scikit-learn 1.8.0, and the per-origin GBM training protocol in `reports/baseline_tron_nhom_hai_cach_chia.md`.
+  The published 52.14% score is only a reproduction check; every variant's control score must be recalculated from the same forecasts, data, and origins as that variant.
+  Use one table per experiment, with metrics as rows and `Before` and `After` as columns.
+  `Before` must be a baseline run with the same environment and seed as `After`.
+  Example:
+
+  | Metric | Before | After |
+  | --- | ---: | ---: |
+  | Full VN1 score (validation) | 64.27% | 64.27% |
+  | Client 0 VN1 score (validation) | 132.37% | 132.37% |
+
+  After the table, state whether the experiment helped, did not help, or was excluded before measurement, and explain why.
+- For every forecasting training or experiment report, also report MAE and VN1 by target calendar quarter whenever weekly predictions can be mapped to dates.
+  Assign each forecasted week to its calendar quarter, aggregate the weekly errors within each origin and quarter using actual-revenue weights, calculate VN1 as quarterly MAE plus the absolute quarterly signed bias, then average origin-level quarterly scores.
+  Show the number of contributing origins; flag quarters with fewer than three origins and distinguish partial horizons that cross a quarter boundary.
+- Commit the files for each completed experiment or other substantial task after verification.
+  Stage only the files belonging to that task, and never include unrelated workspace changes in its commit.
+
+- For tasks that prepare multiple experiments, create one dedicated dated TODO file in `todos/` and a separate dated report file in `reports/`; document each experiment independently in both files, including its hypothesis, one-factor comparison, protocol coverage, and conclusion or execution status.
+
+- No data leakage, including leakage through experiment selection.
+  Error EDA, signal searches, gate decisions, hyperparameter or blend-weight choices, and hypothesis selection may use only training and selection data (the 29 selection origins in the new split, the four 2022 validation origins in the old split).
+  Never load, print, or inspect holdout results (the 22 confirmation origins or the four 2023 test origins) before a paired Before/After experiment is final.
+  Pre-register tests and gate thresholds before looking at results, and do not switch tests after seeing them.
+  Holdout is scored once, at the end of each paired comparison, and must not feed back into the next experiment's design.
+  Mark any analysis that has already seen holdout as contaminated and do not use it as evidence.
+  The earlier confirmation exception was withdrawn by the project owner on 2026-11-29.
+  Do not look at confirmation or 2023 test labels, forecasts or errors for any reason until the final paired comparison.
+  Results from analyses that already looked at confirmation (E6.1 to E6.6 and the first Phase 1 run) are contaminated and must not be used as evidence or as design input.
+kaggle_e13_b1/kernels\vn1-e13-b1-eval-gpu\kernel-metadata.json
+kaggle_e13_b1/kernels\vn1-e13-b1-eval-gpu\runner.py
+kaggle_e13_b1/kernels\vn1-e13-b1-tune-f-gpu\kernel-metadata.json
+kaggle_e13_b1/kernels\vn1-e13-b1-tune-f-gpu\runner.py
+kaggle_e13_b1/kernels\vn1-e13-b1-tune-r-gpu\kernel-metadata.json
+kaggle_e13_b1/kernels\vn1-e13-b1-tune-r-gpu\runner.py
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o100.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o102.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o104.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o105.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o107.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o109.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o111.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o113.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o115.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o117.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o66.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o68.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o70.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o72.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o74.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o76.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o78.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o79.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o81.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o83.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o85.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o87.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o89.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o91.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o92.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o94.npz
+kaggle_e13_b1/safe_score\pulled\e13_b1\shared\o94.npz.kaggle-partial
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'Get-Content kaggle_e13_b1/kernels/vn1-e13-b1-eval-gpu/runner.py; Get-Content kaggle_e13_b1/kernels/vn1-e13-b1-eval-gpu/kernel-metadata.json; Get-ChildItem kaggle_e13_b1/safe_score -File | Select-Object FullName,Length,LastWriteTime' in D:\DS317-VN1-forecasting
+ succeeded in 367ms:
+"""Kaggle runner for E13 pair B1 (rendered by make_bundle.py; do not edit the rendered copies).
+Stages: tune (one Optuna study for fold F or R) and evaluate (Before, fold F winner, fold R winner).
+Locates the bounded bundle (zipped or auto-extracted), installs the pinned packages, checks the GPU, restores any earlier state
+(journal, best configurations) from an input dataset that holds an `e13_b1` folder, then runs scripts/e13_pair_b1.py."""
+import glob
+import os
+import runpy
+import shutil
+import subprocess
+import sys
+import zipfile
+
+STAGE = "evaluate"            # tune or evaluate
+FOLD = ""              # F or R for the tune stage, empty for evaluate
+DEVICE = "cuda"
+BUDGET_H = "8.0"
+WORK = "/kaggle/working/e13_b1_src"
+OUT = "/kaggle/working/e13_b1"
+CACHE = "/kaggle/temp/e13_b1_cache" if os.path.isdir("/kaggle/temp") else "/tmp/e13_b1_cache"   # outside the kernel output folder
+
+if DEVICE == "cuda":
+    # A clear error beats a silent CPU run.
+    try:
+        smi = subprocess.run(["nvidia-smi"], capture_output=True, text=True, timeout=60)
+        print(smi.stdout, flush=True)
+        ok = smi.returncode == 0 and "NVIDIA" in smi.stdout
+    except Exception as e:
+        ok = False
+        print("nvidia-smi failed:", e, flush=True)
+    if not ok:
+        raise SystemExit("E13 B1 STOP: no GPU is visible in this session (check enable_gpu and the accelerator).")
+
+for path in sorted(glob.glob("/kaggle/input/**", recursive=True))[:80]:
+    print("input:", path, flush=True)
+zips = glob.glob("/kaggle/input/**/e13_b1_source.zip", recursive=True)
+folders = [os.path.dirname(os.path.dirname(p)) for p in glob.glob("/kaggle/input/**/scripts/e13_pair_b1.py", recursive=True)]
+print(f"bundle zips {zips}, extracted folders {folders}", flush=True)
+if zips:
+    assert len(zips) == 1, zips
+    with zipfile.ZipFile(zips[0]) as z:
+        z.extractall(WORK)
+else:
+    assert len(folders) == 1, folders
+    shutil.copytree(folders[0], WORK, dirs_exist_ok=True)
+for rel in ("scripts/e13_pair_b1.py", "scripts/e13_pair_a.py", "scripts/e13_p0_probe.py", "scripts/e9_1_fresh_rows.py", "config/matched_config.json",
+            "clean/vn1_long.parquet", "thu_nghiem_toi_uu/b1_thanh_phan.py", "c2/o118.npy"):
+    assert os.path.exists(os.path.join(WORK, rel)), rel
+
+# Restore earlier state (study journal, resume log, best configurations) so that a paused study resumes and the evaluation finds both winners.
+os.makedirs(OUT, exist_ok=True)
+for state in sorted(glob.glob("/kaggle/input/**/e13_b1", recursive=True)):
+    if os.path.isdir(state) and not state.startswith(WORK):
+        print("restoring state from", state, flush=True)
+        shutil.copytree(state, OUT, dirs_exist_ok=True)
+# Kaggle mounts a state dataset without the e13_b1 folder name (files sit at the dataset root), so also restore state files found anywhere under /kaggle/input.
+for pattern in ("best_fold_*.json", "trials_fold_*.json", "tune_state_fold_*.json", "resume_log_fold_*.json", "study_fold_*.journal"):
+    for f in sorted(glob.glob("/kaggle/input/**/" + pattern, recursive=True)):
+        if not f.startswith(WORK) and not os.path.exists(os.path.join(OUT, os.path.basename(f))):
+            print("restoring state file", f, flush=True)
+            shutil.copy2(f, OUT)
+
+pkgs = ["scikit-learn==1.8.0", "pyarrow", "psutil"] + (["optuna==4.5.0"] if STAGE == "tune" else [])
+subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *pkgs], check=True)
+import sklearn
+assert sklearn.__version__ == "1.8.0", sklearn.__version__
+try:
+    import xgboost  # the preinstalled version is used as is
+except ImportError:
+    subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", "xgboost"], check=True)
+    import xgboost
+print(f"python {sys.version.split()[0]}, scikit-learn {sklearn.__version__}, xgboost {xgboost.__version__}", flush=True)
+
+argv = ["e13_pair_b1.py", STAGE, "--root", WORK, "--out", OUT, "--cache", CACHE, "--device", DEVICE]
+if STAGE == "tune":
+    argv += ["--fold", FOLD, "--time-budget-h", BUDGET_H]
+else:
+    argv += ["--configs-dir", OUT]
+sys.argv = argv
+runpy.run_path(os.path.join(WORK, "scripts", "e13_pair_b1.py"), run_name="__main__")
+{
+  "id": "quyenuit24/vn1-e13-b1-eval-gpu",
+  "title": "VN1 E13 B1 Eval GPU",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "",
+  "dataset_sources": [
+    "quyenuit24/vn1-e13-b1-source-20261201",
+    "quyenuit24/vn1-e13-b1-eval-state-20261201"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command "rg --files | rg 'e13_pair_b1\\.py|e13_b1.*(safe|score)|safe.*e13' | Select-Object -First 100" in D:\DS317-VN1-forecasting
+ succeeded in 272ms:
+task_2026-12-01_e13_b1_safe_score.log
+scripts\e13_pair_b1.py
+kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o113.npz.kaggle-partial
+kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o113.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o111.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o109.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o107.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o105.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o98.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o96.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o94.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o92.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o91.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o89.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o87.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o85.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o83.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o81.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o79.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o78.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o76.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o74.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o72.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o70.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o68.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o66.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o117.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o115.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o113.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o111.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o109.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o107.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o105.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o104.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o102.npz
+kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o100.npz
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command "rg -n 'def |origin|coverage|2022|selection|validation|score|E13|B1' scripts/e13_pair_b1.py" in D:\DS317-VN1-forecasting
+ succeeded in 247ms:
+1:"""E13 pair B1: Bayesian hyperparameter tuning of the XGBoost engine (E9.1 rows on). Train side only.
+8:  evaluate (Kaggle GPU): Before (matched config file), fold F winner and fold R winner, seeds 0 to 2, per-origin forecasts.
+10:  report   (local, light): scores the saved forecasts, writes English tables and JSON, applies the pre-registered rules R1 to R4.
+14:Leakage guard: the bundle holds target weeks <= 130 only; only the 29 selection origins are processed; the tuning objective is computed from
+15:the labels of the tuning block only, because labels reach the optimisation process only through a LabelVault that refuses other origins.
+37:def load_module(name, path):
+73:def needed_origins(tune_origins, extra=()):
+74:    """Feature cache origins: the training grid below the largest tuning origin plus the tuning origins."""
+75:    return sorted(set(range(30, max(tune_origins), 3)) | set(tune_origins) | set(extra))
+78:def check_design():
+79:    """Static consistency of the folds (fold blocks inside selection, disjoint, 13-week target gap)."""
+88:def load_matched(path):
+98:def sha_file(path):
+104:    def __init__(self, make_row, allowed, name):
+107:    def row(self, o):
+109:            raise CheckFoldAccess(f"{self.name}: origin {o} is outside the allowed block {sorted(self.allowed)}")
+114:def _no_labels(*a, **k):
+119:    """Fit context (rows, features, XGBoost) plus label-free scorers; it has no direct access to labels."""
+121:    def __init__(self, fit_ctx, vn1_blend, vn1_gbm):
+133:def mem_limit_mb():
+134:    """Container RAM limit in MB: E13_RSS_LIMIT_MB if set, else the cgroup limit (v2 then v1), capped by the machine RAM."""
+135:    env = os.environ.get("E13_RSS_LIMIT_MB")
+154:def release_memory():
+163:def check_memory(where, limit_mb=None, fraction=RSS_PAUSE_FRACTION):
+176:def fit_forecast(bctx, o, seed, hp, rounds, patience, mds0, with_hash=False):
+177:    """Forecast of the GBM component at origin o (same path as pair A fit_xgb, hyperparameters as arguments)."""
+199:    info = {"seed": seed, "origin": o, "t_total": total, "t_rows": t_rows, "t_build": data.t_build, "t_boost": fit["t_boost"], "n_trees": fit["n_trees"],
+207:def trial_objective(bctx, vault, hp, origins, rounds, patience, mds0, seed=0):
+208:    """Mean over the tuning origins of the full VN1 of the published-weight blend (and, for logging only, of the GBM alone)."""
+212:    for o in origins:
+214:        rss_max = max(rss_max, check_memory(f"after the fit at origin {o}"))
+216:            return {"value": float("nan"), "reason": f"non-finite forecast at origin {o}", "seconds": time.time() - t0}
+223:    return {"value": float(np.mean(per)), "per_origin": [float(x) for x in per], "gbm_alone_mean": float(np.mean(gper)), "trees_mean": float(np.mean(trees)),
+228:def suggest_hp(trial):
+235:def make_storage(path):
+244:def jdump(path, obj):
+248:def run_study(fold, bctx, vault, out, matched, n_trials=N_TRIALS, rounds=TUNE_ROUNDS, patience=TUNE_PATIENCE, time_budget_s=None, t_start=None,
+256:    tune_origins = FOLDS[fold]["tune"]
+257:    assert tuple(sorted(vault.allowed)) == tuple(sorted(tune_origins)), "the label vault must hold exactly the tuning block"
+296:            res = objective_fn(bctx, vault, hp, tune_origins, rounds, patience, matched["max_delta_step"])
+313:def finish_study(fold, study, out, n_trials, paused, rlog, t_start, vault, TS, mem_paused=False):
+322:             "elapsed_s": time.time() - t_start, "tuning_origins": list(FOLDS[fold]["tune"]), "labels_requested_origins": sorted(set(vault.requested)),
+339:def load_configs(configs_dir):
+352:def variant_plan(matched, cfgs, rounds=TUNE_ROUNDS, patience=TUNE_PATIENCE):
+353:    return {"before": {"hp": matched["hp"], "rounds": int(matched["rounds"]), "patience": int(matched["patience"]), "origins": tuple(SELECT)},
+354:            "R": {"hp": cfgs["R"]["hp"], "rounds": rounds, "patience": patience, "origins": tuple(SELECT)},
+355:            "F": {"hp": cfgs["F"]["hp"], "rounds": rounds, "patience": patience, "origins": tuple(EARLY) + tuple(LATE)}}
+358:def run_evaluate(bctx, vault, out, matched, plan, seeds=SEEDS, log=print):
+367:            for o in v["origins"]:
+374:                    raise SystemExit(f"E13 B1 STOP: non-finite forecast of variant {name} at origin {o} seed {seed} after the label-free fallback.")
+376:                assert h == info["hash"], f"training rows differ between variants at origin {o} seed {seed}"
+387:                log(f"{name:6s} seed {seed} origin {o:3d}: full VN1 {info['vn1_blend']:.2f}, rows {info['rows']}, trees {info['n_trees']}, {time.time() - s0:.0f}s", flush=True)
+393:def real_setup(root: Path, cache: Path, device, needed, leak_origins, out: Path):
+412:    leak = E91.leakage_test(v2, D, origins=leak_origins)
+416:        v2.cache_origin(t, D, t + H <= len(weeks))
+418:            print(f"features {i}/{len(needed)} origins, {time.time() - t0:.0f}s", flush=True)
+421:    def make_row(o):
+427:    def vn1_blend(store, group, c2, gbm):
+429:        sc = base.score({0: store}, [0], lambda _: pred)
+432:    def vn1_gbm(store, gbm):
+433:        sc = base.score({0: store}, [0], lambda _: gbm)
+443:def tune_real(root, out, cache, fold, device, time_budget_h):
+448:    manifest = {"fold": fold, "device": device, "env": P0.env_record(), "optuna": optuna.__version__, "tuning_origins": list(FOLDS[fold]["tune"])}
+454:    bctx, make_row, _ = real_setup(root, cache, device, needed_origins(tune_o), LEAK_ORIGINS[fold], out)
+455:    assert max(needed_origins(tune_o)) <= max(tune_o), "the tuning cache must not reach beyond the tuning block"
+464:def evaluate_real(root, out, cache, configs_dir, device):
+472:    bctx, make_row, meta = real_setup(root, cache, device, needed_origins(SELECT), LEAK_ORIGINS["evaluate"], out)
+474:    vault = LabelVault(make_row, SELECT, "evaluation (selection origins)")
+477:                     "plan": {k: {"hp": v["hp"], "rounds": v["rounds"], "patience": v["patience"], "origins": list(v["origins"])} for k, v in plan.items()}})
+487:    """One seed: shared per-origin arrays plus the GBM forecast of each variant, each blended with the published weights."""
+489:    def __init__(self, meta, weights, shared, variant_dirs):
+503:def mean_agg_v(Ps, bv, av, origins, scope, cols=None, wm=None):
+504:    rb = [P.agg(bv, origins, scope, cols, wm) for P in Ps]
+505:    ra = [P.agg(av, origins, scope, cols, wm) for P in Ps]
+512:def gain_v(Ps, bv, av, origins, scope):
+516:        b, a = P.agg(bv, origins, scope), P.agg(av, origins, scope)
+521:def sd(g):
+525:def noise_floor(per_seed):
+529:def decide_b1(TF, CF, TR, CR, sF, sR, gates_ok, n_seeds_improved):
+539:def quarter_rows_v(Ps, bv, av, origins, scope):
+542:    for o in origins:
+547:        def wm(o, y=y, q=q):
+553:        flag = " (fewer than 3 origins)" if len(os_) < 3 else ""
+559:def find_one(dirs, pattern):
+566:def report(dirs, tables_out: Path, json_out: Path, pair_a_dirs=None):
+581:    assert seeds, "no seed has all variants and origins"
+605:    gates = {"G2 full VN1 on selection not worse (tolerance 0.005 pp)": dS <= G2_TOL,
+606:             "G3 other 45 clients not worse by more than 0.10 pp (selection)": g3s <= G3_TOL, "G3 other 45 clients not worse by more than 0.10 pp (old validation)": g3o <= G3_TOL,
+607:             "G4 improvement of at least 0.10 pp without the 2021 origins (66 to 76 removed)": g4a <= G4_MIN,
+608:             "G4 improvement of at least 0.10 pp without the 2022 origins (78 to 118 removed)": g4b <= G4_MIN}
+623:                                                          [f"R4 consistency (seeds improved on selection: {n_impr} of {len(seeds)}, need {R4_MIN_SEEDS})", "pass" if dec["rules"]["R4"] else "fail"],
+627:    res["decision"] = {"T_F": TF, "C_F": CF, "T_R": TR, "C_R": CR, "s_F": sF, "s_R": sR, "dS": dS, "dO_partly_in_sample": dO, "gates": gates, "seeds_improved_selection": n_impr,
+628:                       "per_seed": {"T_F": perTF, "C_F": perCF, "T_R": perTR, "C_R": perCR, "selection_R": perS, "old_validation_R": perO}, **dec}
+649:        md.append(f"\n### Study fold {f} (tuned on the {tune_block}, seed 0, objective = mean full VN1 of the blend over the tuning origins)\n\nStatus: {st.get('status', 'n/a')}, counted trials {st.get('n_counted', 'n/a')}, sessions {len(rlogs.get(f, {}).get('sessions', []))}, crashed trials {len(rlogs.get(f, {}).get('crashed_trials', []))}, origins whose labels were requested by the study: {st.get('labels_requested_origins', 'n/a')}.\n\n" +
+653:    def ba_table(title, var, origins, label):
+656:            b, a = mean_agg_v(Ps, "before", var, origins, mask)
+663:    ba_table("Before and After, carried configuration (fold R), selection (29 origins)", "R", SELECT, "R|selection")
+664:    ba_table("Before and After, carried configuration (fold R), old validation (4 origins, partly in-sample for the late block and origin 79)", "R", OLD_VAL, "R|old validation")
+680:    md.append("\n### Full VN1 gain per seed (After minus Before; origins improved)\n\n" + E91.md_table(
+681:        ["Seed", "R selection", "improved", "R old validation", "improved", "F early", "improved", "F late", "improved"], rows) +
+682:        f"\n\nStandard deviation over seeds (n minus 1): R selection {sd(perS):.2f}, R old validation {sd(perO):.2f}, F early {sd(perTF):.2f}, F late {sd(perCF):.2f}, R late {sd(perTR):.2f}, R early {sd(perCR):.2f}.")
+689:        for origins in (OLD_VAL, SELECT):
+690:            b, a = mean_agg_v(Ps, "before", "R", origins, m)
+698:    for sname, origins in (("old validation", OLD_VAL), ("selection", SELECT)):
+701:                b, a = mean_agg_v(Ps, "before", "R", origins, scopes[scope], cols)
+704:    md.append(f"\n### By horizon bucket, fold R configuration, mean over seeds {seeds}\n\nSlice VN1 (MAE + |bias| of the slice, averaged over origins) is only comparable between slices.\n\n" +
+708:    qh = ["Target quarter", "Origins", "Partial-horizon origins", "MAE B", "MAE A", "bias B", "bias A", "VN1 B", "VN1 A", "delta"]
+709:    for sname, origins in (("selection", SELECT), ("old validation", OLD_VAL)):
+711:            md.append(f"\n### Quarterly by target quarter, {scope}, {sname}, fold R configuration, mean over seeds {seeds}\n\nWeekly errors are aggregated within origin and quarter with actual-revenue weights, VN1 is quarterly MAE plus the absolute quarterly bias, then averaged over origins. Partial means the origin horizon crosses a quarter boundary.\n\n" +
+712:                      E91.md_table(qh, quarter_rows_v(Ps, "before", "R", origins, scopes[scope])))
+735:        md.append("\n### Before against the pair A XGBoost forecasts (informational, never asserted)\n\n" + E91.md_table(["Seed", "Max absolute forecast difference over the 29 origins", "Bit-identical"], rows))
+736:    md.append("\n### Split coverage\n\nThe old split is covered on the train side by its four 2022 validation origins and the new split by its 29 selection origins.\n"
+737:              "The 2023 test origins and the 22 confirmation origins are not scored here by design; they are scored once at stage F, so B1 is not complete as a holdout experiment until then.")
+750:def make_fake_b1(tmp, n_series, cache_origins, max_rows, check_origins=(), poison=0, record=None, forbid=False):
+751:    """Synthetic fit context. Labels of origins in check_origins can be poisoned (replaced) or forbidden (raise on access)."""
+752:    ns = P0.make_fake_v2(tmp, n_series, cache_origins, max_rows, seed=0)
+758:    def make_row(o):
+761:        if forbid and o in check_origins:
+762:            raise AssertionError(f"check-block label of origin {o} was read")
+764:        pr = np.random.default_rng(o + 77 * poison) if o in check_origins else r                          # poisoned labels differ only at check origins
+770:    def score(pred, store):
+776:    def vn1_blend(store, group_, c2, gbm):
+777:        return score(E91.blend(group_, gbm, c2, store["fc"]["naive"], store["fc"]["tsb_a0.2"], weights), store)
+780:    return BCtx(fit_ctx, vn1_blend, lambda store, gbm: score(gbm, store)), make_row, weights
+783:def selftest():
+789:    print(f"Tự kiểm tra B1: sklearn {sklearn.__version__}, xgboost {xgb.__version__}, optuna {optuna.__version__}", flush=True)
+817:        needed = needed_origins(tune_o)
+826:                bctx, make_row, _ = make_fake_b1(tmp, 220, needed, 15000, check_origins=set(check_o), poison={"forbid": 0, "poison1": 1, "poison2": 2}[mode],
+842:            bctx, make_row, _ = make_fake_b1(tmp, 220, sorted(set(needed) | set(check_o)), 15000, check_origins=set(check_o), poison=1)
+849:                raise AssertionError("the vault let a check-block origin through")
+852:                bctx_p, mr_p, _ = make_fake_b1(tmp, 220, sorted(set(needed) | set(check_o)), 15000, check_origins=set(check_o), poison=poison)
+855:                def leaky(bc, vt, hp, origins, rounds, patience, mds, seed=0, ov=open_vault):
+856:                    r = trial_objective(bc, vt, hp, origins, rounds, patience, mds, seed)
+872:        bctx, make_row, _ = make_fake_b1(tmp, 220, needed_origins(tune_o), 15000)
+894:        bctx, make_row, _ = make_fake_b1(tmp, 220, needed_origins(tune_o), 15000)
+896:        os.environ["E13_RSS_LIMIT_MB"] = "1"                                    # every process is above 85 percent of 1 MB
+900:            del os.environ["E13_RSS_LIMIT_MB"]
+902:        os.environ["E13_RSS_LIMIT_MB"] = str(P0.rss_mb() + 100000)             # trips only inside a trial: plain objective that raises
+904:            def pausing(bc, vt, hp, origins, rounds, patience, mds, seed=0):
+910:            del os.environ["E13_RSS_LIMIT_MB"]
+934:        plan = {"before": {"hp": matched["hp"], "rounds": 10, "patience": 4, "origins": tuple(SELECT)},
+935:                "R": {"hp": hp_r, "rounds": ROUNDS, "patience": PAT, "origins": tuple(SELECT)},
+936:                "F": {"hp": hp_f, "rounds": ROUNDS, "patience": PAT, "origins": tuple(EARLY) + tuple(LATE)}}
+939:        n_fits = sum(len(v["origins"]) for v in plan.values()) * len(SEEDS)
+953:            jdump(out / f"tune_state_fold_{f}.json", {"status": "COMPLETE", "n_counted": N_TRIALS, "labels_requested_origins": list(FOLDS[f]["tune"])})
+960:        for head in ("Decision (pre-registered)", "Study fold F", "Study fold R", "Before and After, carried configuration (fold R), selection", "Before and After, carried configuration (fold R), old validation",
+961:                     "fold F configuration, late block", "Full VN1 gain per seed", "Top 10 clients", "By horizon bucket", "Quarterly by target quarter", "Label-free checks", "Split coverage"):
+964:        assert "fewer than 3 origins" in md or "Partial" in md
+988:    print("Tự kiểm tra B1: tất cả kiểm tra đều đạt", flush=True)
+991:def main():
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+codex
+Mình đã khoanh vùng runner và mã B1. Runner hiện gọi pipeline báo cáo rộng hơn yêu cầu, nên job mới cần giới hạn nguồn ở code và metadata, khóa origin/target ở ranh giới cho phép, và dừng khi metadata báo phạm vi vượt giới hạn.
+hook: PreToolUse
+hook: PreToolUse Completed
+collab: Wait
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+collab: Wait
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+collab: Wait
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+collab: Wait
