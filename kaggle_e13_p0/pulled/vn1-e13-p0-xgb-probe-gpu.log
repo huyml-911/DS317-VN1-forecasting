@@ -1,0 +1,103 @@
+[{"stream_name":"stdout","time":1.7765875979999999,"data":"Tue Dec  1 03:48:07 2026       \n"}
+,{"stream_name":"stdout","time":1.776628844,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.7766329330000001,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":1.776635374,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.776637825,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":1.776640148,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":1.7766425300000002,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":1.7766451170000002,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":1.77664745,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.776649749,"data":"| N/A   45C    P8             12W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.7766520510000001,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.776654451,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.7766567659999999,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":1.776659078,"data":"| N/A   42C    P8              9W /   70W |       0MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":1.776661402,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":1.776663778,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":1.776666115,"data":"\n"}
+,{"stream_name":"stdout","time":1.776668349,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.776670658,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":1.7766730339999999,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":1.776675355,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":1.7766776480000002,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":1.776679965,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":1.776683433,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":1.776685818,"data":"\n"}
+,{"stream_name":"stdout","time":2.1914285,"data":"input: /kaggle/input/\n"}
+,{"stream_name":"stdout","time":2.191460896,"data":"input: /kaggle/input/datasets\n"}
+,{"stream_name":"stdout","time":2.191465952,"data":"input: /kaggle/input/datasets/quyenuit24\n"}
+,{"stream_name":"stdout","time":2.191480844,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201\n"}
+,{"stream_name":"stdout","time":2.191484489,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/clean\n"}
+,{"stream_name":"stdout","time":2.191498296,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/clean/vn1_long.parquet\n"}
+,{"stream_name":"stdout","time":2.191502719,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/meta\n"}
+,{"stream_name":"stdout","time":2.1915062929999998,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/meta/keep_idx.npy\n"}
+,{"stream_name":"stdout","time":2.191510219,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/mo_hinh\n"}
+,{"stream_name":"stdout","time":2.191514073,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/mo_hinh/thong_tin_mo_hinh.json\n"}
+,{"stream_name":"stdout","time":2.191517989,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/mo_hinh/trong_so_tron.json\n"}
+,{"stream_name":"stdout","time":2.191521473,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/scripts\n"}
+,{"stream_name":"stdout","time":2.191524754,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/scripts/06_forecast.py\n"}
+,{"stream_name":"stdout","time":2.191532902,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/scripts/07_forecast_v2.py\n"}
+,{"stream_name":"stdout","time":2.191536419,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/scripts/14_luu_mo_hinh.py\n"}
+,{"stream_name":"stdout","time":2.191539812,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/scripts/e13_p0_probe.py\n"}
+,{"stream_name":"stdout","time":2.191543261,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/scripts/e9_1_fresh_rows.py\n"}
+,{"stream_name":"stdout","time":2.191546722,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/thu_nghiem_toi_uu\n"}
+,{"stream_name":"stdout","time":2.191550225,"data":"input: /kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201/thu_nghiem_toi_uu/b1_thanh_phan.py\n"}
+,{"stream_name":"stdout","time":2.934903671,"data":"bundle zips [], extracted folders ['/kaggle/input/datasets/quyenuit24/vn1-e13-p0-source-20261201']\n"}
+,{"stream_name":"stdout","time":15.083506478,"data":"python 3.13.16, scikit-learn 1.8.0, xgboost 3.4.1\n"}
+,{"stream_name":"stdout","time":21.71476309,"data":"torch 2.11.0+cu130, cuda available True, cuda 13.0\n"}
+,{"stream_name":"stdout","time":21.729363409,"data":"environment: {\"python\": \"3.13.16\", \"platform\": \"Linux-6.18.55+-x86_64-with-glibc2.39\", \"cpu_count\": 4, \"numpy\": \"2.1.3\", \"pandas\": \"2.3.3\", \"scipy\": \"1.16.3\", \"sklearn\": \"1.8.0\", \"xgboost\": \"3.4.1\", \"torch\": \"2.11.0+cu130\", \"torch_cuda\": true, \"torch_cuda_version\": \"13.0\", \"psutil\": \"5.9.5\"}\n"}
+,{"stream_name":"stdout","time":22.123035409,"data":"Tue Dec  1 03:48:27 2026       \n"}
+,{"stream_name":"stdout","time":22.123082733,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":22.123088459,"data":"| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n"}
+,{"stream_name":"stdout","time":22.123092846,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":22.123096712,"data":"| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n"}
+,{"stream_name":"stdout","time":22.12310094,"data":"| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n"}
+,{"stream_name":"stdout","time":22.123115967,"data":"|                                         |                        |               MIG M. |\n"}
+,{"stream_name":"stdout","time":22.123119516,"data":"|=========================================+========================+======================|\n"}
+,{"stream_name":"stdout","time":22.123122866,"data":"|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":22.123126244,"data":"| N/A   46C    P8             16W /   70W |       3MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":22.123129631,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":22.123133215,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":22.123136564,"data":"|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n"}
+,{"stream_name":"stdout","time":22.123139992,"data":"| N/A   41C    P8             13W /   70W |       3MiB /  15360MiB |      0%      Default |\n"}
+,{"stream_name":"stdout","time":22.123143288,"data":"|                                         |                        |                  N/A |\n"}
+,{"stream_name":"stdout","time":22.123146902,"data":"+-----------------------------------------+------------------------+----------------------+\n"}
+,{"stream_name":"stdout","time":22.123156085,"data":"\n"}
+,{"stream_name":"stdout","time":22.12315917,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":22.123161467,"data":"| Processes:                                                                              |\n"}
+,{"stream_name":"stdout","time":22.123164408,"data":"|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n"}
+,{"stream_name":"stdout","time":22.123166764,"data":"|        ID   ID                                                               Usage      |\n"}
+,{"stream_name":"stdout","time":22.123170014,"data":"|=========================================================================================|\n"}
+,{"stream_name":"stdout","time":22.1231859,"data":"|  No running processes found                                                             |\n"}
+,{"stream_name":"stdout","time":22.123191152,"data":"+-----------------------------------------------------------------------------------------+\n"}
+,{"stream_name":"stdout","time":22.123194997,"data":"\n"}
+,{"stream_name":"stdout","time":23.086335502,"data":"T0 GPU gate: Tesla T4, 15360 MiB, 580.178.04\n"}
+,{"stream_name":"stdout","time":23.086364452,"data":"Tesla T4, 15360 MiB, 580.178.04; XGBoost config devices ['cuda:0']; tiny fit peak GPU memory 82.0 MB\n"}
+,{"stream_name":"stderr","time":25.175783945,"data":"/kaggle/working/e13_p0_src/scripts/06_forecast.py:347: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":25.175825798,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stdout","time":26.674497074,"data":"E13 P0: 11326 series, 131 weeks, xgboost 3.4.1, sklearn 1.8.0\n"}
+,{"stream_name":"stdout","time":28.459513572,"data":"leakage test origin 66: 691977 eligible rows unchanged; 126490 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":33.618710659,"data":"leakage test origin 100: 1695935 eligible rows unchanged; 229092 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":40.529651701,"data":"leakage test origin 118: 2308561 eligible rows unchanged; 247629 excluded labels changed (sensitivity)\n"}
+,{"stream_name":"stdout","time":44.331327437,"data":"features 32 origins cached in 4s, 54 columns\n"}
+,{"stream_name":"stdout","time":77.76567147,"data":"origin 66 sklearn: rows 691977, fit 31.6s, n_iter 250\n"}
+,{"stream_name":"stdout","time":90.887175879,"data":"origin 66 xgboost: build 3.3s boost 8.5s (callback 0.4s) trees 250 predict 0.10s peak GPU 180.0 MB; hashes equal True; T1 diff 0.00e+00\n"}
+,{"stream_name":"stdout","time":111.08959109,"data":"origin 66 determinism: {'max_abs_diff_same_matrices': 0.0, 'max_abs_diff_rebuilt_matrices': 0.0, 'val_margin_equal_same': True, 'trees': [250, 250, 250]}\n"}
+,{"stream_name":"stdout","time":126.331957264,"data":"origin 66 setting small: boost 15.0s trees 1000 stopped early False peak GPU 96.0 MB\n"}
+,{"stream_name":"stdout","time":157.511730931,"data":"origin 66 setting default_matched: boost 31.0s trees 1000 stopped early False peak GPU 102.0 MB\n"}
+,{"stream_name":"stdout","time":259.144786508,"data":"origin 66 setting large: boost 101.4s trees 1000 stopped early False peak GPU 212.0 MB\n"}
+,{"stream_name":"stdout","time":315.48596976,"data":"origin 92 sklearn: rows 1199930, fit 53.4s, n_iter 250\n"}
+,{"stream_name":"stdout","time":332.486738166,"data":"origin 92 xgboost: build 5.9s boost 8.9s (callback 0.6s) trees 250 predict 0.12s peak GPU 234.0 MB; hashes equal True; T1 diff 0.00e+00\n"}
+,{"stream_name":"stdout","time":388.428785296,"data":"origin 118 sklearn: rows 1199765, fit 52.7s, n_iter 250\n"}
+,{"stream_name":"stdout","time":405.276954453,"data":"origin 118 xgboost: build 5.7s boost 8.9s (callback 0.6s) trees 250 predict 0.13s peak GPU 312.0 MB; hashes equal True; T1 diff 0.00e+00\n"}
+,{"stream_name":"stdout","time":420.752379254,"data":"origin 118 setting small: boost 15.3s trees 1000 stopped early False peak GPU 118.0 MB\n"}
+,{"stream_name":"stdout","time":452.929786177,"data":"origin 118 setting default_matched: boost 31.9s trees 1000 stopped early False peak GPU 122.0 MB\n"}
+,{"stream_name":"stdout","time":555.481798083,"data":"origin 118 setting large: boost 102.3s trees 1000 stopped early False peak GPU 230.0 MB\n"}
+,{"stream_name":"stdout","time":555.57307726,"data":"DONE\n"}
+,{"stream_name":"stderr","time":560.954428795,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":560.954477174,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":561.268105913,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":561.268145198,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":562.109526714,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":563.153650765,"data":"[NbConvertApp] Writing 285887 bytes to __results__.html\n"}
+]

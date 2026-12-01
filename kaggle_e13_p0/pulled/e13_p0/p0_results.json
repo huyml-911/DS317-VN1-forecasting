@@ -1,0 +1,352 @@
+{
+ "env": {
+  "python": "3.13.16",
+  "platform": "Linux-6.18.55+-x86_64-with-glibc2.39",
+  "cpu_count": 4,
+  "numpy": "2.1.3",
+  "pandas": "2.3.3",
+  "scipy": "1.16.3",
+  "sklearn": "1.8.0",
+  "xgboost": "3.4.1",
+  "torch": "2.11.0+cu130",
+  "torch_cuda": true,
+  "torch_cuda_version": "13.0",
+  "psutil": "5.9.5"
+ },
+ "gpu": {
+  "nvidia_smi": "Tue Dec  1 03:48:27 2026       \n+-----------------------------------------------------------------------------------------+\n| NVIDIA-SMI 580.178.04             Driver Version: 580.178.04     CUDA Version: 13.0     |\n+-----------------------------------------+------------------------+----------------------+\n| GPU  Name                 Persistence-M | Bus-Id          Disp.A | Volatile Uncorr. ECC |\n| Fan  Temp   Perf          Pwr:Usage/Cap |           Memory-Usage | GPU-Util  Compute M. |\n|                                         |                        |               MIG M. |\n|=========================================+========================+======================|\n|   0  Tesla T4                       Off |   00000000:00:04.0 Off |                    0 |\n| N/A   46C    P8             16W /   70W |       3MiB /  15360MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n|   1  Tesla T4                       Off |   00000000:00:05.0 Off |                    0 |\n| N/A   41C    P8             13W /   70W |       3MiB /  15360MiB |      0%      Default |\n|                                         |                        |                  N/A |\n+-----------------------------------------+------------------------+----------------------+\n\n+-----------------------------------------------------------------------------------------+\n| Processes:                                                                              |\n|  GPU   GI   CI              PID   Type   Process name                        GPU Memory |\n|        ID   ID                                                               Usage      |\n|=========================================================================================|\n|  No running processes found                                                             |\n+-----------------------------------------------------------------------------------------+\n",
+  "ran_on_cuda": true,
+  "gpu": "Tesla T4, 15360 MiB, 580.178.04\nTesla T4, 15360 MiB, 580.178.04",
+  "config_devices": [
+   "cuda:0"
+  ],
+  "tiny_fit_peak_gpu_mb": 82.0
+ },
+ "setup": {
+  "t_load": 2.9217729568481445,
+  "t_features_total": 3.798102855682373,
+  "n_cached": 32,
+  "n_cached_pair_a": 49,
+  "n_columns": 54
+ },
+ "leakage": {
+  "66": {
+   "eligible_rows_checked": 691977,
+   "excluded_labels_changed": 126490
+  },
+  "100": {
+   "eligible_rows_checked": 1695935,
+   "excluded_labels_changed": 229092
+  },
+  "118": {
+   "eligible_rows_checked": 2308561,
+   "excluded_labels_changed": 247629
+  }
+ },
+ "origins": {
+  "66": {
+   "origin": 66,
+   "t_rows_sk": 0.44826283600002625,
+   "hash_sk": {
+    "X": "5d3d16c77d21a67db60f6dc92d58a581def11002353a848559e177551cc6c599",
+    "y": "d580c3caedf3be954332a50f02a3b4d95efdfd625d6444e1f272527a5eb2d22b",
+    "w": "600fbcfe6b0d45797da018f6ba2b88fd5c9a884a0d2eb353755a524a898cc15d",
+    "n": 691977
+   },
+   "sk": {
+    "t_fit": 31.583898336000004,
+    "t_predict": 0.7281114209999942,
+    "n_iter": 250,
+    "rows": 691977,
+    "finite_nonneg": true,
+    "mean_forecast": 997.2637507298925
+   },
+   "t_rows_xgb": 0.453520750999985,
+   "hash_xgb": {
+    "X": "5d3d16c77d21a67db60f6dc92d58a581def11002353a848559e177551cc6c599",
+    "y": "d580c3caedf3be954332a50f02a3b4d95efdfd625d6444e1f272527a5eb2d22b",
+    "w": "600fbcfe6b0d45797da018f6ba2b88fd5c9a884a0d2eb353755a524a898cc15d",
+    "n": 691977
+   },
+   "hash_equal": true,
+   "rss_growth_mb_matrices": 432.6953125,
+   "t1": {
+    "ours": -1.0000348315132852,
+    "hgb_first_validation_score": -1.0000348315132852,
+    "abs_diff": 0.0
+   },
+   "xgb": {
+    "t_build": 3.3246660489999726,
+    "t_boost": 8.472654180999996,
+    "t_callback": 0.39622707699925286,
+    "n_trees": 250,
+    "stopped_early": false,
+    "score_first": -1.0000348315132852,
+    "score_last": -0.701647966783158,
+    "t_predict": 0.09775106600000072,
+    "rows": 691977,
+    "n_train_rows": 622779,
+    "n_val_rows": 69198,
+    "peak_gpu_mb": 180.0,
+    "mu0": 1.011129854234283,
+    "max_delta_step_used": 0.0,
+    "max_delta_step_config": [
+     0.0,
+     0.0
+    ],
+    "unseen_category_cells": 0,
+    "finite_nonneg": true,
+    "mean_forecast": 984.1025706196898,
+    "uses_all_built_trees": true
+   },
+   "engine_comparison_label_free": {
+    "mean_ratio_xgb_over_sk": 0.9868027088114151,
+    "pearson": 0.9938274364383471
+   },
+   "determinism": {
+    "max_abs_diff_same_matrices": 0.0,
+    "max_abs_diff_rebuilt_matrices": 0.0,
+    "val_margin_equal_same": true,
+    "trees": [
+     250,
+     250,
+     250
+    ]
+   },
+   "tuning": {
+    "small": {
+     "t_boost": 15.048627295000017,
+     "t_callback": 1.5994315869991738,
+     "n_trees": 1000,
+     "stopped_early": false,
+     "score_first": -1.0000348315132852,
+     "score_last": -0.6891159828449799,
+     "t_predict": 0.11722232799996846,
+     "peak_gpu_mb": 96.0,
+     "hp": {
+      "eta": 0.2,
+      "leaves": 15,
+      "m": 2000,
+      "lambda": 100.0,
+      "colsample": 0.5
+     }
+    },
+    "default_matched": {
+     "t_boost": 30.956640241000002,
+     "t_callback": 1.527463743999533,
+     "n_trees": 1000,
+     "stopped_early": false,
+     "score_first": -1.0000348315132852,
+     "score_last": -0.643026278499564,
+     "t_predict": 0.13575457499996446,
+     "peak_gpu_mb": 102.0,
+     "hp": {
+      "eta": 0.07,
+      "leaves": 63,
+      "m": 100,
+      "lambda": 1.0,
+      "colsample": 1.0
+     }
+    },
+    "large": {
+     "t_boost": 101.38701351499998,
+     "t_callback": 1.7677879410001083,
+     "n_trees": 1000,
+     "stopped_early": false,
+     "score_first": -1.0000348315132852,
+     "score_last": -0.6308126488271096,
+     "t_predict": 0.1681842069999675,
+     "peak_gpu_mb": 212.0,
+     "hp": {
+      "eta": 0.02,
+      "leaves": 255,
+      "m": 20,
+      "lambda": 0.1,
+      "colsample": 1.0
+     }
+    }
+   },
+   "row_count_independent": 691977
+  },
+  "92": {
+   "origin": 92,
+   "t_rows_sk": 0.8131770489999326,
+   "hash_sk": {
+    "X": "758080297582a46f56a03cc622a00326b8dcc408e1e0a4796cb53cbd6a94abbc",
+    "y": "e0b7cb92db87cf5d260fb29be7187f112ae8d5373a93c596d745444c94474c87",
+    "w": "80a7117f7b064ff054d1a543df013e02655243a38fdba079429f864a69a7bc4b",
+    "n": 1199930
+   },
+   "sk": {
+    "t_fit": 53.41191907099994,
+    "t_predict": 0.9674363909999784,
+    "n_iter": 250,
+    "rows": 1199930,
+    "finite_nonneg": true,
+    "mean_forecast": 1007.183372371369
+   },
+   "t_rows_xgb": 0.8153057540000646,
+   "hash_xgb": {
+    "X": "758080297582a46f56a03cc622a00326b8dcc408e1e0a4796cb53cbd6a94abbc",
+    "y": "e0b7cb92db87cf5d260fb29be7187f112ae8d5373a93c596d745444c94474c87",
+    "w": "80a7117f7b064ff054d1a543df013e02655243a38fdba079429f864a69a7bc4b",
+    "n": 1199930
+   },
+   "hash_equal": true,
+   "rss_growth_mb_matrices": 686.6796875,
+   "t1": {
+    "ours": -0.9972649158847695,
+    "hgb_first_validation_score": -0.9972649158847695,
+    "abs_diff": 0.0
+   },
+   "xgb": {
+    "t_build": 5.86151014099994,
+    "t_boost": 8.870768693999935,
+    "t_callback": 0.6177539770001204,
+    "n_trees": 250,
+    "stopped_early": false,
+    "score_first": -0.9972649158847695,
+    "score_last": -0.6829439354523157,
+    "t_predict": 0.12210581500005446,
+    "rows": 1199930,
+    "n_train_rows": 1079937,
+    "n_val_rows": 119993,
+    "peak_gpu_mb": 234.0,
+    "mu0": 1.07752435504278,
+    "max_delta_step_used": 0.0,
+    "max_delta_step_config": [
+     0.0,
+     0.0
+    ],
+    "unseen_category_cells": 0,
+    "finite_nonneg": true,
+    "mean_forecast": 1006.0331167229274,
+    "uses_all_built_trees": true
+   },
+   "engine_comparison_label_free": {
+    "mean_ratio_xgb_over_sk": 0.9988579481353694,
+    "pearson": 0.9950338003428569
+   },
+   "row_count_independent": 1437941
+  },
+  "118": {
+   "origin": 118,
+   "t_rows_sk": 0.870020285999999,
+   "hash_sk": {
+    "X": "80f231c40db1582cf9846d412274cba679c716623612f33d783f6e641a69ef1c",
+    "y": "b9b6bad7d2f804e604504df3b92a4b86e0dcd5420deff32a17b2ed5eb6fe9a65",
+    "w": "01984e757d97635a5495ecbaa40d9fabd25a03fd3a378ca617dc9e54825c69ce",
+    "n": 1199765
+   },
+   "sk": {
+    "t_fit": 52.72209890699992,
+    "t_predict": 1.194849899000019,
+    "n_iter": 250,
+    "rows": 1199765,
+    "finite_nonneg": true,
+    "mean_forecast": 1158.1354807261202
+   },
+   "t_rows_xgb": 0.9291356659999792,
+   "hash_xgb": {
+    "X": "80f231c40db1582cf9846d412274cba679c716623612f33d783f6e641a69ef1c",
+    "y": "b9b6bad7d2f804e604504df3b92a4b86e0dcd5420deff32a17b2ed5eb6fe9a65",
+    "w": "01984e757d97635a5495ecbaa40d9fabd25a03fd3a378ca617dc9e54825c69ce",
+    "n": 1199765
+   },
+   "hash_equal": true,
+   "rss_growth_mb_matrices": 259.05078125,
+   "t1": {
+    "ours": -0.9988906140166299,
+    "hgb_first_validation_score": -0.9988906140166299,
+    "abs_diff": 0.0
+   },
+   "xgb": {
+    "t_build": 5.665578735000054,
+    "t_boost": 8.858168811000041,
+    "t_callback": 0.6046779689999084,
+    "n_trees": 250,
+    "stopped_early": false,
+    "score_first": -0.9988906140166299,
+    "score_last": -0.7298656595269368,
+    "t_predict": 0.1282088760000306,
+    "rows": 1199765,
+    "n_train_rows": 1079788,
+    "n_val_rows": 119977,
+    "peak_gpu_mb": 312.0,
+    "mu0": 1.0472938634719726,
+    "max_delta_step_used": 0.0,
+    "max_delta_step_config": [
+     0.0,
+     0.0
+    ],
+    "unseen_category_cells": 0,
+    "finite_nonneg": true,
+    "mean_forecast": 1174.8930154358286,
+    "uses_all_built_trees": true
+   },
+   "engine_comparison_label_free": {
+    "mean_ratio_xgb_over_sk": 1.014469407930756,
+    "pearson": 0.9936014568977508
+   },
+   "tuning": {
+    "small": {
+     "t_boost": 15.251810509000052,
+     "t_callback": 2.277726095998105,
+     "n_trees": 1000,
+     "stopped_early": false,
+     "score_first": -0.9988906140166299,
+     "score_last": -0.7150100090025272,
+     "t_predict": 0.15546705600002042,
+     "peak_gpu_mb": 118.0,
+     "hp": {
+      "eta": 0.2,
+      "leaves": 15,
+      "m": 2000,
+      "lambda": 100.0,
+      "colsample": 0.5
+     }
+    },
+    "default_matched": {
+     "t_boost": 31.916976148000003,
+     "t_callback": 2.3617847820016777,
+     "n_trees": 1000,
+     "stopped_early": false,
+     "score_first": -0.9988906140166299,
+     "score_last": -0.6795258954515021,
+     "t_predict": 0.1699546500000224,
+     "peak_gpu_mb": 122.0,
+     "hp": {
+      "eta": 0.07,
+      "leaves": 63,
+      "m": 100,
+      "lambda": 1.0,
+      "colsample": 1.0
+     }
+    },
+    "large": {
+     "t_boost": 102.252366467,
+     "t_callback": 2.579393214998504,
+     "n_trees": 1000,
+     "stopped_early": false,
+     "score_first": -0.9988906140166299,
+     "score_last": -0.6742292674100699,
+     "t_predict": 0.2151041099999702,
+     "peak_gpu_mb": 230.0,
+     "hp": {
+      "eta": 0.02,
+      "leaves": 255,
+      "m": 20,
+      "lambda": 0.1,
+      "colsample": 1.0
+     }
+    }
+   },
+   "row_count_independent": 2308561
+  }
+ },
+ "stopping_rule_unit_test": {
+  "sequences_checked": 800,
+  "equal": true
+ },
+ "done": true
+}
