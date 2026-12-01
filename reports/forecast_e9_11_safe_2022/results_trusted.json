@@ -1,0 +1,335 @@
+{
+  "experiment": "E9.11 dense recent training origins, safe 2022-only subset",
+  "cutoff": "2022-12-26",
+  "seed": 0,
+  "sklearn": "1.8.0",
+  "gbm": {
+    "loss": "poisson",
+    "iters": 250,
+    "lr": 0.07,
+    "leaves": 63,
+    "min_leaf": 100,
+    "p": 0.5
+  },
+  "selection_origins": [
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    79,
+    81,
+    83,
+    85,
+    87,
+    89,
+    91,
+    92,
+    94,
+    96,
+    98,
+    100,
+    102,
+    104,
+    105,
+    107,
+    109,
+    111,
+    113,
+    115,
+    117
+  ],
+  "selection_coverage": "28/29; origin 118 excluded by cutoff",
+  "old_validation_origins": [
+    79,
+    92,
+    105
+  ],
+  "old_validation_coverage": "3/4; origin 118 excluded by cutoff",
+  "target_week_max": "2022-12-26",
+  "client0": "excluded from reported scopes because these labels are not trusted",
+  "execution_seconds": 5294.3,
+  "metrics": {
+    "published_baseline": {
+      "selection_28": {
+        "Other 45 clients": {
+          "mae": 52.275973529955635,
+          "bias": -9.529716485651331,
+          "vn1": 64.51404087591432,
+          "n_origins": 28
+        }
+      },
+      "old_validation_3_of_4": {
+        "Other 45 clients": {
+          "mae": 49.07186622938544,
+          "bias": -4.638291869625033,
+          "vn1": 54.835101641803625,
+          "n_origins": 3
+        }
+      }
+    },
+    "e9_1_before": {
+      "selection_28": {
+        "Other 45 clients": {
+          "mae": 51.573912610500415,
+          "bias": -8.889076103008666,
+          "vn1": 63.1523927852012,
+          "n_origins": 28
+        }
+      },
+      "old_validation_3_of_4": {
+        "Other 45 clients": {
+          "mae": 48.776694568376534,
+          "bias": -4.637868611229121,
+          "vn1": 53.41456317960564,
+          "n_origins": 3
+        }
+      }
+    },
+    "e9_11_after": {
+      "selection_28": {
+        "Other 45 clients": {
+          "mae": 51.605492885390504,
+          "bias": -8.282403758965339,
+          "vn1": 62.787927183082466,
+          "n_origins": 28
+        }
+      },
+      "old_validation_3_of_4": {
+        "Other 45 clients": {
+          "mae": 48.909420260538155,
+          "bias": -3.7225506990894295,
+          "vn1": 52.91831128183055,
+          "n_origins": 3
+        }
+      }
+    }
+  },
+  "quarterly": {
+    "published_baseline": {
+      "selection_28": {
+        "2021Q4|Other 45 clients": {
+          "mae": 63.47888299143739,
+          "bias": -18.39814302100611,
+          "vn1": 102.89557057008385,
+          "n_origins": 6,
+          "n_partial_horizon_origins": 6
+        },
+        "2022Q1|Other 45 clients": {
+          "mae": 51.651557394867574,
+          "bias": -7.747962137389483,
+          "vn1": 64.73736456101246,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q2|Other 45 clients": {
+          "mae": 47.5390854194731,
+          "bias": -3.2050614171867853,
+          "vn1": 52.04008649077117,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q3|Other 45 clients": {
+          "mae": 49.66820076915064,
+          "bias": -7.1481946842638,
+          "vn1": 57.44970110710916,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q4|Other 45 clients": {
+          "mae": 56.2436598096794,
+          "bias": -11.587856031315606,
+          "vn1": 67.83151584099501,
+          "n_origins": 7,
+          "n_partial_horizon_origins": 6
+        }
+      },
+      "old_validation_3_of_4": {
+        "2022Q1|Other 45 clients": {
+          "mae": 48.917271952213284,
+          "bias": 1.6099499155442034,
+          "vn1": 50.52722186775749,
+          "n_origins": 1,
+          "n_partial_horizon_origins": 1
+        },
+        "2022Q2|Other 45 clients": {
+          "mae": 52.0332927002878,
+          "bias": -1.8251372149288965,
+          "vn1": 56.49931839779492,
+          "n_origins": 2,
+          "n_partial_horizon_origins": 2
+        },
+        "2022Q3|Other 45 clients": {
+          "mae": 52.73197279977356,
+          "bias": -9.815286860788952,
+          "vn1": 62.5472596605625,
+          "n_origins": 2,
+          "n_partial_horizon_origins": 2
+        },
+        "2022Q4|Other 45 clients": {
+          "mae": 57.593822412905205,
+          "bias": -4.655638158901765,
+          "vn1": 62.24946057180697,
+          "n_origins": 1,
+          "n_partial_horizon_origins": 1
+        }
+      }
+    },
+    "e9_1_before": {
+      "selection_28": {
+        "2021Q4|Other 45 clients": {
+          "mae": 59.686412054352445,
+          "bias": -16.96702142321965,
+          "vn1": 94.45148491974804,
+          "n_origins": 6,
+          "n_partial_horizon_origins": 6
+        },
+        "2022Q1|Other 45 clients": {
+          "mae": 51.33607318146254,
+          "bias": -7.548628767022892,
+          "vn1": 64.33446453841877,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q2|Other 45 clients": {
+          "mae": 46.86186847219615,
+          "bias": -2.7823511594795027,
+          "vn1": 50.52304664050794,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q3|Other 45 clients": {
+          "mae": 49.12906342757995,
+          "bias": -6.813230246708743,
+          "vn1": 56.87291477348947,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q4|Other 45 clients": {
+          "mae": 55.95730575011017,
+          "bias": -11.527678025327972,
+          "vn1": 67.48498377543815,
+          "n_origins": 7,
+          "n_partial_horizon_origins": 6
+        }
+      },
+      "old_validation_3_of_4": {
+        "2022Q1|Other 45 clients": {
+          "mae": 48.53660853087579,
+          "bias": -1.1110853935442815,
+          "vn1": 49.64769392442007,
+          "n_origins": 1,
+          "n_partial_horizon_origins": 1
+        },
+        "2022Q2|Other 45 clients": {
+          "mae": 51.91991430610227,
+          "bias": -1.045978539512166,
+          "vn1": 54.95546293881451,
+          "n_origins": 2,
+          "n_partial_horizon_origins": 2
+        },
+        "2022Q3|Other 45 clients": {
+          "mae": 52.364331722006284,
+          "bias": -9.025319188586888,
+          "vn1": 61.389650910593176,
+          "n_origins": 2,
+          "n_partial_horizon_origins": 2
+        },
+        "2022Q4|Other 45 clients": {
+          "mae": 57.85726939277792,
+          "bias": -4.016372963120092,
+          "vn1": 61.87364235589801,
+          "n_origins": 1,
+          "n_partial_horizon_origins": 1
+        }
+      }
+    },
+    "e9_11_after": {
+      "selection_28": {
+        "2021Q4|Other 45 clients": {
+          "mae": 59.4404110403921,
+          "bias": -17.743477018440974,
+          "vn1": 93.72061944437208,
+          "n_origins": 6,
+          "n_partial_horizon_origins": 6
+        },
+        "2022Q1|Other 45 clients": {
+          "mae": 51.53909679620762,
+          "bias": -6.567266928801677,
+          "vn1": 64.31280843250518,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q2|Other 45 clients": {
+          "mae": 46.88330077642416,
+          "bias": -1.9263467235923928,
+          "vn1": 50.09053476123223,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q3|Other 45 clients": {
+          "mae": 49.05836528932316,
+          "bias": -6.2401102973578775,
+          "vn1": 56.25186289342484,
+          "n_origins": 13,
+          "n_partial_horizon_origins": 12
+        },
+        "2022Q4|Other 45 clients": {
+          "mae": 56.01126373316494,
+          "bias": -11.23163677015275,
+          "vn1": 67.24290050331768,
+          "n_origins": 7,
+          "n_partial_horizon_origins": 6
+        }
+      },
+      "old_validation_3_of_4": {
+        "2022Q1|Other 45 clients": {
+          "mae": 48.73102635376199,
+          "bias": 0.20630003385767476,
+          "vn1": 48.93732638761966,
+          "n_origins": 1,
+          "n_partial_horizon_origins": 1
+        },
+        "2022Q2|Other 45 clients": {
+          "mae": 51.99884019863684,
+          "bias": -0.04466370656142371,
+          "vn1": 55.220372282126135,
+          "n_origins": 2,
+          "n_partial_horizon_origins": 2
+        },
+        "2022Q3|Other 45 clients": {
+          "mae": 52.483307617929114,
+          "bias": -8.062175396375764,
+          "vn1": 60.54548301430488,
+          "n_origins": 2,
+          "n_partial_horizon_origins": 2
+        },
+        "2022Q4|Other 45 clients": {
+          "mae": 58.43357620114384,
+          "bias": -3.5670169686816195,
+          "vn1": 62.000593169825464,
+          "n_origins": 1,
+          "n_partial_horizon_origins": 1
+        }
+      }
+    }
+  },
+  "paired_delta_after_minus_before": {
+    "selection_28": {
+      "Other 45 clients": {
+        "mae": 0.0315802748900893,
+        "bias": 0.6066723440433268,
+        "vn1": -0.36446560211873447
+      }
+    },
+    "old_validation_3_of_4": {
+      "Other 45 clients": {
+        "mae": 0.1327256921616211,
+        "bias": 0.9153179121396913,
+        "vn1": -0.49625189777509604
+      }
+    }
+  }
+}
