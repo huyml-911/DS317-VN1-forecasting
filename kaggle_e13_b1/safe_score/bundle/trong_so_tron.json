@@ -1,0 +1,31 @@
+{
+  "theo_nhom": {
+    "smooth": {
+      "gbm": 0.8,
+      "C2": 0.2
+    },
+    "erratic": {
+      "gbm": 0.65,
+      "C2": 0.35
+    },
+    "intermittent": {
+      "tsb_a0.2": 0.55,
+      "gbm": 0.45
+    },
+    "lumpy": {
+      "naive": 0.2,
+      "gbm": 0.65,
+      "C2": 0.15
+    },
+    "new": {
+      "naive": 0.2,
+      "gbm": 0.4,
+      "C2": 0.4
+    }
+  },
+  "chung": {
+    "gbm": 0.8,
+    "C2": 0.2
+  },
+  "nguon": "thu_nghiem_toi_uu/so_sanh_cong_bang.json, tu_tuan_ban_dau (chọn trên 4 mốc xác thực 2022)"
+}

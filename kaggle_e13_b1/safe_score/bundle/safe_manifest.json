@@ -1,0 +1,49 @@
+{
+  "cutoff": "2022-12-26",
+  "max_week": "2022-12-26",
+  "selection_origins": [
+    66,
+    68,
+    70,
+    72,
+    74,
+    76,
+    78,
+    79,
+    81,
+    83,
+    85,
+    87,
+    89,
+    91,
+    92,
+    94,
+    96,
+    98,
+    100,
+    102,
+    104,
+    105,
+    107,
+    109,
+    111,
+    113,
+    115,
+    117
+  ],
+  "old_validation_origins": [
+    79,
+    92,
+    105
+  ],
+  "excluded_origin": 118,
+  "n_series": 11326,
+  "n_calendar_weeks": 130,
+  "npz_count": 196,
+  "source_columns_read": [
+    "unique_id",
+    "client"
+  ],
+  "calendar_column_read": "week filtered <= 2022-12-26",
+  "label_columns_read": []
+}

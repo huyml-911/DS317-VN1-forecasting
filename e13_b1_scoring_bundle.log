@@ -1,0 +1,1333 @@
+Reading additional input from stdin...
+OpenAI Codex v0.155.1
+--------
+workdir: D:\DS317-VN1-forecasting
+model: gpt-6-luna
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a23229-49b7-7281-9fcb-8df6787ad212
+--------
+user
+Build the safe E13 B1 scoring bundle using only allowlisted origins 66-117. Inspect AGENTS.md and current project artifacts first. Read only unique_id/client/week identity columns from the frozen source parquet; never load or inspect target values. Exclude origin 118 and all targets after 2022-12-26. Verify exact file allowlist and cutoff. Stop before score interpretation. Do not run tests unless needed for requested verification. Preserve unrelated changes. Keep outputs and report in English, terminal explanations in Vietnamese. Do not commit unless the completed task is verified and belongs cleanly to its own files.
+warning: Skill descriptions were shortened to fit the skills context budget. Codex can still see every skill, but some descriptions are shorter. Disable unused skills or plugins to leave more room for the rest.
+hook: SessionStart
+hook: SessionStart
+hook: SessionStart
+2026-12-01T15:11:42.999996Z ERROR codex_rmcp_client::oauth::refresh_transaction: error=failed to refresh OAuth tokens for server resend: OAuth refresh token was rejected: Server returned error response: invalid_grant: Refresh token has been revoked
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: SessionStart Completed
+hook: UserPromptSubmit
+hook: UserPromptSubmit Completed
+codex
+Ok đội trưởng, làm được. Tôi sẽ kiểm tra hướng dẫn và hiện trạng trước, rồi tạo bundle chỉ từ allowlist 66-117 và kiểm chứng danh sách file cùng cutoff. Tôi sẽ tránh đọc giá trị target, không diễn giải điểm số, và giữ nguyên thay đổi không liên quan.
+hook: PreToolUse
+hook: PreToolUse Completed
+hook: PostToolUse
+hook: PostToolUse Completed
+2026-12-01T15:12:00.475933Z ERROR codex_rmcp_client::oauth::refresh_transaction: error=failed to refresh OAuth tokens for server resend: OAuth refresh token was rejected: Server returned error response: invalid_grant: Refresh token has been revoked
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'Get-ChildItem -Force | Select-Object Mode,Length,LastWriteTime,Name; git status --short; Get-ChildItem -Path . -Filter AGENTS.md -Recurse -Force | Select-Object -ExpandProperty FullName' in D:\DS317-VN1-forecasting
+ succeeded in 5705ms:
+
+Mode  Length LastWriteTime          Name
+----  ------ -------------          ----
+d----        11/25/2026 8:40:47 AM  .claude
+d--h-        12/1/2026 10:06:43 PM  .git
+d----        11/29/2026 10:41:53 PM .tmp_priority_kaggle
+d----        10/27/2026 2:26:53 PM  .venv
+d----        10/27/2026 2:28:03 PM  clean
+d----        11/26/2026 3:37:34 PM  kaggle_bias_loss
+d----        11/27/2026 2:35:45 AM  kaggle_blocks
+d----        11/27/2026 3:42:26 AM  kaggle_chronos_blend
+d----        11/28/2026 4:02:04 PM  kaggle_client0_dedicated
+d----        11/27/2026 10:03:13 AM kaggle_client0_eda
+d----        11/25/2026 5:48:38 AM  kaggle_client0_flag
+d----        11/28/2026 1:11:44 PM  kaggle_client0_research
+d----        11/29/2026 8:01:44 PM  kaggle_client18_methods
+d----        11/30/2026 7:05:46 PM  kaggle_e11_dl_v2
+d----        12/1/2026 12:07:11 AM  kaggle_e12
+d----        12/1/2026 1:46:17 PM   kaggle_e13_a
+d----        12/1/2026 9:55:56 PM   kaggle_e13_b1
+d----        12/1/2026 11:09:10 AM  kaggle_e13_p0
+d----        11/29/2026 9:55:12 PM  kaggle_e6_34
+d----        11/29/2026 10:09:34 PM kaggle_e6_5
+d----        11/29/2026 10:17:07 PM kaggle_e6_6
+d----        11/29/2026 9:30:12 PM  kaggle_e6_drift
+d----        11/30/2026 3:45:42 AM  kaggle_e7_1
+d----        11/30/2026 4:54:33 AM  kaggle_e8_1
+d----        11/30/2026 8:14:53 AM  kaggle_e9_1
+d----        12/1/2026 12:04:19 AM  kaggle_e9_1_seeds
+d----        11/30/2026 7:05:20 PM  kaggle_e9_11
+d----        12/1/2026 9:38:31 PM   kaggle_e9_11_safe
+d----        11/30/2026 1:20:59 PM  kaggle_e9_2
+d----        11/30/2026 10:30:32 AM kaggle_e9_3
+d----        11/30/2026 10:41:40 AM kaggle_e9_4
+d----        11/30/2026 8:52:23 PM  kaggle_e9_8
+d----        11/28/2026 7:31:07 PM  kaggle_final_baseline
+d----        11/28/2026 9:11:59 PM  kaggle_final_routing
+d----        11/26/2026 2:52:38 PM  kaggle_flat_weight
+d----        11/28/2026 2:23:18 PM  kaggle_group_chronos
+d----        11/29/2026 11:23:45 AM kaggle_group_kmeans_feature
+d----        11/30/2026 4:31:02 PM  kaggle_priority_top_contributor_feature_ablation
+d----        11/27/2026 6:23:36 AM  kaggle_q4
+d----        11/26/2026 1:47:19 PM  kaggle_selective_learning
+d----        11/27/2026 3:36:42 AM  kaggle_sl_deep
+d----        11/29/2026 5:32:17 PM  kaggle_top_client_followup
+d----        11/29/2026 1:37:31 PM  kaggle_top_contributor_calibration
+d----        11/30/2026 4:41:11 AM  kaggle_underfit_top10
+d----        11/28/2026 9:34:31 AM  kaggle_v2fc
+d----        10/28/2026 9:00:09 AM  ket_qua
+d----        10/27/2026 6:10:43 PM  mlruns
+d----        10/27/2026 2:13:34 PM  notebooks
+d----        10/27/2026 2:27:02 PM  raw
+d----        12/1/2026 10:07:20 PM  reports
+d----        11/28/2026 7:22:42 PM  results
+d----        12/1/2026 10:07:25 PM  scripts
+d----        12/1/2026 9:56:13 PM   todos
+-a--- 408    10/27/2026 2:45:08 PM  .gitignore
+-a--- 5830   11/29/2026 10:20:07 PM AGENTS.md
+-a--- 54805  11/29/2026 6:04:01 PM  audit_client18_codex.log
+-a--- 85361  11/29/2026 6:03:41 PM  audit_client18_review.log
+-a--- 44855  11/29/2026 10:29:13 PM audit_kaggle_safety.log
+-a--- 20542  11/29/2026 10:29:42 PM audit_readonly.log
+-a--- 41589  11/29/2026 6:04:03 PM  client18_audit_agent.log
+-a--- 3247   11/29/2026 5:37:43 PM  client18_audit.log
+-a--- 663280 11/29/2026 7:43:11 PM  client18_feature_inventory.log
+-a--- 1636   11/29/2026 7:40:26 PM  client18_inspection_2026-11-29.log
+-a--- 456685 11/29/2026 7:40:13 PM  client18_repo_audit.log
+-a--- 11947… 11/29/2026 7:40:23 PM  client18_repo_research.log
+-a--- 189520 11/29/2026 5:43:17 PM  client18_research_agent.log
+-a--- 325308 11/29/2026 5:43:07 PM  client18_research.log
+-a--- 2662   11/29/2026 5:43:27 PM  client18_scalar_audit.log
+-a--- 296    11/29/2026 4:39:39 PM  codex.log
+-a--- 303663 12/1/2026 10:02:03 PM  e13_b1_inspection.log
+-a--- 0      12/1/2026 10:11:36 PM  e13_b1_scoring_bundle.log
+-a--- 141276 11/29/2026 4:54:14 PM  followup_evidence_inspection.log
+-a--- 963    12/1/2026 9:51:46 PM   kaggle_cli_help.log
+-a--- 2515   12/1/2026 9:51:07 PM   kaggle_kernel_metadata.log
+-a--- 1417   12/1/2026 9:52:42 PM   kaggle_kernel_status_verified.log
+-a--- 13667  12/1/2026 9:52:06 PM   kaggle_kernel_status.log
+-a--- 13833  12/1/2026 9:51:18 PM   kaggle_metadata_audit.log
+-a--- 2308   11/30/2026 4:32:04 PM  kaggle_output_audit_2026-11-30.log
+-a--- 2294   11/30/2026 4:29:12 PM  kaggle_priority_download_2026-11-30.log
+-a--- 4234   11/30/2026 4:31:23 PM  kaggle_priority_download_execution_2026-11-30.l…
+-a--- 2772   11/30/2026 4:31:48 PM  kaggle_priority_top_contributor_feature_ablatio…
+-a--- 2389   11/30/2026 4:32:40 PM  kaggle_selective_download_2026-11-30.log
+-a--- 9730   12/1/2026 9:53:05 PM   kaggle_vn1_e13_b1_eval_gpu_status.log
+-a--- 10101  12/1/2026 9:51:35 PM   kaggle_vn1_e13_b1_metadata.log
+-a--- 2216   11/30/2026 4:22:29 PM  kaggle-auth-check.log
+-a--- 98587  11/29/2026 9:00:22 PM  phase1_signal_eda_2026-11-29.log
+-a--- 3141   10/27/2026 6:16:31 PM  README.md
+-a--- 2519   11/29/2026 8:31:24 PM  readonly_45_top10_client_feature_eda_2026-11-29…
+-a--- 7047   11/29/2026 8:37:42 PM  readonly_eda_verification.log
+-a--- 2510   11/29/2026 8:33:58 PM  readonly_verification_2026-11-29.log
+-a--- 105318 11/29/2026 8:38:20 PM  readonly_verification_20261129.log
+-a--- 2691   11/29/2026 8:30:26 PM  readonly_verify_45_top10_client_feature_eda.log
+-a--- 587    10/27/2026 3:04:06 PM  requirements-hoc-sau.txt
+-a--- 38304  12/1/2026 10:09:09 PM  safe_scoring_job.log
+-a--- 18581… 11/29/2026 5:43:54 PM  scalar_calibration_audit.log
+-a--- 26485  12/1/2026 10:09:07 PM  static_review_e13_b1.log
+-a--- 25918  11/29/2026 10:27:25 PM task_2026-11-29_baseline_audit.log
+-a--- 24344… 11/29/2026 5:38:42 PM  task_2026-11-29_client18_audit_subagent.log
+-a--- 832242 11/29/2026 5:42:04 PM  task_2026-11-29_client18_baseline_reconciliatio…
+-a--- 23110… 11/29/2026 5:40:08 PM  task_2026-11-29_client18_discrepancy.log
+-a--- 28409  11/29/2026 7:57:51 PM  task_2026-11-29_client18_feature_ablation_kaggl…
+-a--- 72783  11/29/2026 6:05:07 PM  task_2026-11-29_client18_kaggle_jobs.log
+-a--- 767774 11/29/2026 5:44:12 PM  task_2026-11-29_client18_methods.log
+-a--- 697240 11/29/2026 5:44:24 PM  task_2026-11-29_client18_scalar_audit_agent.log
+-a--- 32772  11/29/2026 7:24:19 PM  task_2026-11-29_client18_wh177_horizon_feature.…
+-a--- 134639 11/29/2026 10:30:11 PM task_2026-11-29_priority_top_contributor_featur…
+-a--- 3331   11/29/2026 10:29:24 PM task_2026-11-29_protocol_audit.log
+-a--- 181202 11/29/2026 4:56:25 PM  task_2026-11-29_top_client_followup_experiments…
+-a--- 52290… 11/29/2026 5:38:58 PM  task_2026-11-29_top_client_followup_kaggle.log
+-a--- 2787   11/29/2026 8:30:35 PM  task_2026-11-29_top10_client_feature_eda_readon…
+-a--- 12329  11/30/2026 4:21:45 PM  task_2026-11-30_e9_11_kaggle_cli_access.log
+-a--- 9690   11/30/2026 4:34:48 PM  task_2026-11-30_e9_11_safe_rerun_worker.log
+-a--- 12787  11/30/2026 4:34:22 PM  task_2026-11-30_e9_11_safe_rerun.log
+-a--- 106511 11/30/2026 4:22:01 PM  task_2026-11-30_e9_11_safe_score.log
+-a--- 50190  11/30/2026 4:17:51 PM  task_2026-11-30_kaggle_kernel_audit.log
+-a--- 14054  11/30/2026 4:16:14 PM  task_2026-11-30_kaggle_status_agent.log
+-a--- 36053  11/30/2026 4:40:16 PM  task_2026-11-30_priority_feature_ablation_statu…
+-a--- 23195  12/1/2026 9:48:17 PM   task_2026-12-01_e13_b1_files_page1.json
+-a--- 14203  12/1/2026 9:48:35 PM   task_2026-12-01_e13_b1_files_page2.json
+-a--- 0      12/1/2026 10:11:08 PM  task_2026-12-01_e13_b1_safe_score.log
+-a--- 10609  12/1/2026 9:53:27 PM   task_2026-12-01_e13_b1_status.log
+-a--- 2502   12/1/2026 9:49:22 PM   task_kaggle_metadata.log
+-a--- 22261  11/29/2026 4:39:35 PM  TODO_RESEARCH_CLIENT0.md
+-a--- 209435 11/29/2026 8:12:45 PM  top10_artifact_inspection.log
+-a--- 724967 11/29/2026 8:17:05 PM  top10_complete_eda.log
+-a--- 33818  11/29/2026 8:26:43 PM  top10_feature_inventory_final.log
+-a--- 12197… 11/29/2026 8:09:02 PM  top10_feature_map.log
+-a--- 2196   11/29/2026 8:27:04 PM  verify_top10_client_feature_eda_codex.log
+ M kaggle_e13_b1/safe_score/README.md
+ M scripts/07_forecast_v2.py
+ M todos/safe_scoring_job_20261201.log
+?? .claude/
+?? audit_client18_codex.log
+?? audit_client18_review.log
+?? audit_kaggle_safety.log
+?? audit_readonly.log
+?? client18_audit.log
+?? client18_audit_agent.log
+?? client18_feature_inventory.log
+?? client18_inspection_2026-11-29.log
+?? client18_repo_audit.log
+?? client18_repo_research.log
+?? client18_research.log
+?? client18_research_agent.log
+?? client18_scalar_audit.log
+?? codex.log
+?? e13_b1_inspection.log
+?? e13_b1_scoring_bundle.log
+?? followup_evidence_inspection.log
+?? kaggle-auth-check.log
+?? kaggle_bias_loss/
+?? kaggle_blocks/
+?? kaggle_chronos_blend/
+?? kaggle_cli_help.log
+?? kaggle_client0_dedicated/
+?? kaggle_client0_eda/
+?? kaggle_client0_flag/
+?? kaggle_client0_research/
+?? kaggle_client18_methods/local_direct_smoke/
+?? kaggle_client18_methods/local_residual/
+?? kaggle_client18_methods/pulled/direct/
+?? kaggle_client18_methods/pulled/final-direct/client18_method/mounted-synchronized-source.zip
+?? kaggle_client18_methods/pulled/final-residual/client18_method/mounted-synchronized-source.zip
+?? kaggle_client18_methods/pulled/residual/
+?? kaggle_client18_methods/pulled/v4-direct/
+?? kaggle_client18_methods/pulled/v4-residual/
+?? kaggle_client18_methods/pulled/v5-residual/
+?? kaggle_client18_methods/pulled/wh177_horizon_feature/client18_method/mounted-synchronized-source.zip
+?? kaggle_client18_methods/pulled_direct/
+?? kaggle_client18_methods/pulled_residual/
+?? kaggle_e11_dl_v2/dataset/e11_source.zip
+?? kaggle_e11_dl_v2/pulled/e11/du_bao/
+?? kaggle_e11_dl_v2/pulled/e11/ref/
+?? kaggle_e11_dl_v2/pulled/e11_src/
+?? kaggle_e11_dl_v2/pulled/log_text.txt
+?? kaggle_e12/dataset/e12_source.zip
+?? kaggle_e12/pulled/e12/e12/du_bao/
+?? kaggle_e12/pulled/e12/e12/meta.npz
+?? kaggle_e12/pulled/log_text.txt
+?? kaggle_e13_a/dataset/e13_a_source.zip
+?? kaggle_e13_a/kernels/
+?? kaggle_e13_a/pulled/e13_a/meta.npz
+?? kaggle_e13_a/pulled/e13_a/ref_o66.npz
+?? kaggle_e13_a/pulled/e13_a/ref_o79.npz
+?? kaggle_e13_a/pulled/e13_a/seed0/sklearn/
+?? kaggle_e13_a/pulled/e13_a/seed0/xgb/
+?? kaggle_e13_a/pulled/e13_a/seed1/sklearn/
+?? kaggle_e13_a/pulled/e13_a/seed1/xgb/
+?? kaggle_e13_a/pulled/e13_a/seed2/sklearn/
+?? kaggle_e13_a/pulled/e13_a/seed2/xgb/
+?? kaggle_e13_a/pulled/e13_a_src/
+?? kaggle_e13_b1/dataset/e13_b1_source.zip
+?? kaggle_e13_b1/kernels/vn1-e13-b1-safe-score-cpu/
+?? kaggle_e13_b1/kernels/vn1-e13-b1-tune-f-gpu/
+?? kaggle_e13_b1/pulled/
+?? kaggle_e13_b1/safe_score/prepare_safe_bundle.py
+?? kaggle_e13_b1/safe_score/pulled/
+?? kaggle_e13_p0/dataset/e13_p0_source.zip
+?? kaggle_e13_p0/pulled/e13_p0_src/
+?? kaggle_e6_34/pulled-final/mounted-source-repacked.zip
+?? kaggle_e6_34/pulled-revise-final/mounted-source-repacked.zip
+?? kaggle_e6_34/pulled-revise-select/mounted-source-repacked.zip
+?? kaggle_e6_34/pulled-select/mounted-source-repacked.zip
+?? kaggle_e6_drift/pulled-final/mounted-source-repacked.zip
+?? kaggle_e6_drift/pulled-select/mounted-source-repacked.zip
+?? kaggle_e7_1/dataset/e7_1_source.zip
+?? kaggle_e7_1/pulled/e7_1/cache/
+?? kaggle_e7_1/pulled/e7_1/du_bao/
+?? kaggle_e7_1/pulled/e7_1_src/
+?? kaggle_e7_1/pulled/vn1-e7-1-event-week-flag-cpu.log
+?? kaggle_e8_1/dataset/e8_1_source.zip
+?? kaggle_e9_1/dataset/e9_1_source.zip
+?? kaggle_e9_1/pulled/e9_1/du_bao/
+?? kaggle_e9_1/pulled/e9_1/meta.npz
+?? kaggle_e9_1/pulled/e9_1/trong_so_tron.json
+?? kaggle_e9_1/pulled/e9_1_src/
+?? kaggle_e9_11/dataset/e9_11_source.zip
+?? kaggle_e9_11/pulled/e9_11/du_bao/
+?? kaggle_e9_11/pulled/e9_11/meta.npz
+?? kaggle_e9_11/pulled/e9_11_src/
+?? kaggle_e9_11/pulled_safe/
+?? kaggle_e9_11_safe/bundle-build.log
+?? kaggle_e9_11_safe/dataset/e9_11_safe_source.zip
+?? kaggle_e9_11_safe/pulled_logs/
+?? kaggle_e9_11_safe/pulled_v2/
+?? kaggle_e9_1_seeds/dataset/e9_1_seeds_source.zip
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed1/du_bao/
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed1/meta.npz
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed2/du_bao/
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds/seed2/meta.npz
+?? kaggle_e9_1_seeds/pulled/e9_1_seeds_src/
+?? kaggle_e9_2/dataset/e9_2_source.zip
+?? kaggle_e9_2/pulled/e9_2/du_bao/
+?? kaggle_e9_2/pulled/e9_2/meta.npz
+?? kaggle_e9_2/pulled/e9_2_src/
+?? kaggle_e9_3/dataset/e9_3_source.zip
+?? kaggle_e9_3/pulled/e9_3/du_bao/
+?? kaggle_e9_3/pulled/e9_3/meta.npz
+?? kaggle_e9_3/pulled/e9_3/trong_so_tron.json
+?? kaggle_e9_3/pulled/e9_3_src/
+?? kaggle_e9_4/dataset/e9_4_source.zip
+?? kaggle_e9_4/pulled/e9_4/cache/
+?? kaggle_e9_4/pulled/e9_4/du_bao/
+?? kaggle_e9_4/pulled/e9_4/meta.npz
+?? kaggle_e9_4/pulled/e9_4/trong_so_tron.json
+?? kaggle_e9_4/pulled/e9_4_src/
+?? kaggle_e9_4/pulled/vn1-e9-4-recency-weight-cpu.log
+?? kaggle_e9_8/dataset/e9_8_source.zip
+?? kaggle_e9_8/pulled/e9_8/du_bao/
+?? kaggle_e9_8/pulled/e9_8/meta.npz
+?? kaggle_e9_8/pulled/e9_8_src/
+?? kaggle_final_baseline/
+?? kaggle_final_routing/
+?? kaggle_flat_weight/
+?? kaggle_group_chronos/
+?? kaggle_group_kmeans_feature/
+?? kaggle_kernel_metadata.log
+?? kaggle_kernel_status.log
+?? kaggle_kernel_status_verified.log
+?? kaggle_metadata_audit.log
+?? kaggle_output_audit_2026-11-30.log
+?? kaggle_priority_download_2026-11-30.log
+?? kaggle_priority_download_execution_2026-11-30.log
+?? kaggle_priority_top_contributor_feature_ablation/audit_current/
+?? kaggle_priority_top_contributor_feature_ablation/dataset/
+?? kaggle_priority_top_contributor_feature_ablation/kernel/
+?? kaggle_priority_top_contributor_feature_ablation/pulled/
+?? kaggle_priority_top_contributor_feature_ablation_audit_2026-11-30.log
+?? kaggle_q4/
+?? kaggle_selective_download_2026-11-30.log
+?? kaggle_selective_learning/
+?? kaggle_sl_deep/
+?? kaggle_top_client_followup/pulled-complete/top-client-followup/
+?? kaggle_top_client_followup/pulled-final/top-client-followup/
+?? kaggle_top_client_followup/pulled-v1/
+?? kaggle_top_client_followup/pulled-v2/
+?? kaggle_top_client_followup/pulled-v3/
+?? kaggle_top_client_followup/pulled-v4/
+?? kaggle_top_contributor_calibration/
+?? kaggle_underfit_top10/dataset/bundle.zip
+?? kaggle_underfit_top10/dataset/scikit_learn-1.8.0-cp313-cp313-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl
+?? kaggle_v2fc/
+?? kaggle_vn1_e13_b1_eval_gpu_status.log
+?? kaggle_vn1_e13_b1_metadata.log
+?? ket_qua/Quyen.zip
+?? readonly_45_top10_client_feature_eda_2026-11-29.log
+?? readonly_eda_verification.log
+?? readonly_verification_2026-11-29.log
+?? readonly_verification_20261129.log
+?? readonly_verify_45_top10_client_feature_eda.log
+?? reports/2026-11-29_top10_frozen_errors.log
+?? reports/agent_independent_evidence_audit.log
+?? reports/baseline_tron_nhom_hai_cach_chia.md
+?? reports/e13_b1_safe_scoring_scope.md
+?? reports/eda_client0_chia_moi/
+?? reports/experiment_top_contributor_calibration.md
+?? reports/fig_vn1_truc_thoi_gian_train.png
+?? reports/forecast_age_loss/
+?? reports/forecast_bias_loss/
+?? reports/forecast_blocks/
+?? reports/forecast_calib_reconcile/
+?? reports/forecast_chronos/
+?? reports/forecast_chronos_blend/
+?? reports/forecast_client0_dedicated/
+?? reports/forecast_client0_flag/
+?? reports/forecast_client0_routing/
+?? reports/forecast_danh_muc/
+?? reports/forecast_flat_weight/
+?? reports/forecast_group_chronos/
+?? reports/forecast_hai_tang/
+?? reports/forecast_phan_cap/
+?? reports/forecast_q4/
+?? reports/forecast_selective/
+?? reports/forecast_sl_deep/
+?? reports/forecast_tang_truong/
+?? reports/giai_thich_dataset_vn1.md
+?? reports/giai_thich_sample_weight_vs_routing.html
+?? reports/inspect_features_hien_tai.md
+?? reports/kaggle_kernel_audit.log
+?? reports/kaggle_kernel_audit_readout.log
+?? reports/plan_top10_4_calibration_thi_nghiem.md
+?? reports/report_2026-11-29_top10_frozen_error_diagnostics.md
+?? reports/so_sanh_routing_theo_nhom_syntetos.md
+?? reports/sota_mae_vn1_theo_client.md
+?? reports/thi_nghiem_client0_1_2.md
+?? reports/thi_nghiem_client0_3_4.md
+?? reports/thi_nghiem_client0_age_loss.md
+?? reports/thi_nghiem_client0_calib_reconcile.md
+?? reports/thi_nghiem_client0_dedicated.md
+?? reports/thi_nghiem_client0_routing.md
+?? reports/thi_nghiem_kmeans_feature.md
+?? reports/thi_nghiem_tron_nhom_routing_client0.md
+?? reports/thi_nghiem_tron_theo_nhom_chronos.md
+?? reports/tong_hop_chia_moi_va_quy4.md
+?? reports/top10_dong_gop_doanh_thu_mae_vn1.md
+?? reports/ty_trong_doanh_thu_theo_client.md
+?? results/
+?? safe_scoring_job.log
+?? scalar_calibration_audit.log
+?? scripts/08_experiment_client0_flag.py
+?? scripts/09_experiment_selective_learning.py
+?? scripts/10_experiment_giu_lich_su_phang.py
+?? scripts/11_proof_bias_loss.py
+?? scripts/12_danh_gia_theo_khoi.py
+?? scripts/13_chronos_nhieu_moc.py
+?? scripts/14_v2_du_bao_theo_khoi.py
+?? scripts/15_tron_chronos.py
+?? scripts/16_sl_hoc_sau.py
+?? scripts/17_xu_ly_quy4.py
+?? scripts/18_eda_client0_chia_moi.py
+?? scripts/19_client0_danh_muc.py
+?? scripts/20_client0_phan_cap.py
+?? scripts/21_build_client0_research_bundle.py
+?? scripts/22_client0_tang_truong.py
+?? scripts/23_client0_hai_tang.py
+?? scripts/24_client0_routing.py
+?? scripts/25_client0_calib_reconcile.py
+?? scripts/26_client0_age_loss.py
+?? scripts/27_group_chronos_mix.py
+?? scripts/28_build_group_chronos_bundle.py
+?? scripts/29_client0_dedicated.py
+?? scripts/30_build_client0_dedicated_bundle.py
+?? scripts/31_baseline_tron_nhom.py
+?? scripts/32_build_baseline_bundle.py
+?? scripts/33_routing_client0_tren_tron_nhom.py
+?? scripts/34_so_sanh_tron_client0_theo_nhom.py
+?? scripts/35_so_sanh_feature_kmeans_tron_nhom.py
+?? scripts/36_sota_theo_client.py
+?? scripts/37_ty_trong_doanh_thu_client.py
+?? scripts/38_top10_dong_gop_mae_vn1.py
+?? scripts/39_top_contributor_calibration.py
+?? scripts/40_build_top_contributor_calibration_bundle.py
+?? scripts/41_report_top_contributor_calibration.py
+?? scripts/42_inspect_top_contributor_errors.py
+?? scripts/45_inspect_top10_frozen_errors.py
+?? scripts/46_priority_top_contributor_feature_ablation.py
+?? scripts/47_build_priority_feature_bundle.py
+?? scripts/e13_b1_safe_score.py
+?? scripts/inspect_bias_val_test.py
+?? scripts/inspect_client0.py
+?? scripts/inspect_client0_khai_niem.py
+?? scripts/inspect_client0_toan_bo.py
+?? scripts/inspect_client0_tuan_khong_phang.py
+?? scripts/inspect_client0_two_stage_errors.py
+?? scripts/inspect_covid.py
+?? scripts/inspect_data.py
+?? scripts/inspect_exp1_results.py
+?? scripts/inspect_exp3_results.py
+?? scripts/inspect_exp4_results.py
+?? scripts/inspect_exp5_blocks.py
+?? scripts/inspect_exp5_summary.py
+?? scripts/inspect_exp6_results.ps1
+?? scripts/inspect_features.py
+?? scripts/inspect_o_co_ban.py
+?? scripts/inspect_weeks_tin_cay_theo_client.py
+?? scripts/phan_tich_khoi.py
+?? scripts/test_routing_full.py
+?? scripts/test_routing_math.py
+?? scripts/ve_truc_thoi_gian_train.py
+?? static_review_e13_b1.log
+?? task_2026-11-29_baseline_audit.log
+?? task_2026-11-29_client18_audit_subagent.log
+?? task_2026-11-29_client18_baseline_reconciliation.log
+?? task_2026-11-29_client18_discrepancy.log
+?? task_2026-11-29_client18_feature_ablation_kaggle.log
+?? task_2026-11-29_client18_kaggle_jobs.log
+?? task_2026-11-29_client18_methods.log
+?? task_2026-11-29_client18_scalar_audit_agent.log
+?? task_2026-11-29_priority_top_contributor_feature_ablation.log
+?? task_2026-11-29_protocol_audit.log
+?? task_2026-11-29_top10_client_feature_eda_readonly_verify.log
+?? task_2026-11-29_top_client_followup_experiments.log
+?? task_2026-11-29_top_client_followup_kaggle.log
+?? task_2026-11-30_e9_11_kaggle_cli_access.log
+?? task_2026-11-30_e9_11_safe_rerun.log
+?? task_2026-11-30_e9_11_safe_rerun_worker.log
+?? task_2026-11-30_e9_11_safe_score.log
+?? task_2026-11-30_kaggle_kernel_audit.log
+?? task_2026-11-30_kaggle_status_agent.log
+?? task_2026-11-30_priority_feature_ablation_status.log
+?? task_2026-12-01_e13_b1_files_page1.json
+?? task_2026-12-01_e13_b1_files_page2.json
+?? task_2026-12-01_e13_b1_safe_score.log
+?? task_2026-12-01_e13_b1_status.log
+?? task_kaggle_metadata.log
+?? todos/todo_2026-11-29_top10_feature_ablation.md
+?? top10_artifact_inspection.log
+?? top10_complete_eda.log
+?? top10_feature_inventory_final.log
+?? top10_feature_map.log
+?? verify_top10_client_feature_eda_codex.log
+D:\DS317-VN1-forecasting\AGENTS.md
+
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'Get-Content AGENTS.md; Get-Content reports/e13_b1_safe_scoring_scope.md; Get-ChildItem kaggle_e13_b1 -Recurse -Force | Select-Object FullName,Length,LastWriteTime | Format-Table -AutoSize; Get-Content scripts/e13_b1_safe_score.py' in D:\DS317-VN1-forecasting
+ succeeded in 365ms:
+# Project Working Rules
+
+- For every task that requires work, delegate the work to exactly one agent.
+  If the user specifies an agent/model and reasoning level, use that choice.
+  Otherwise use `gpt-6-luna` with `high` reasoning effort.
+  For research, the agent independently reviews the question and must not run experiments or modify data unless requested.
+- The delegated agent must run its assigned work through `codex exec` and redirect the complete process output to a task-specific `.log` file (for example, `codex exec "<task>" > <task>.log 2>&1`).
+  Keep the log as an execution artifact and report only the verified final result to the user, without forwarding agent progress or intermediate messages.
+  The coordinating agent may inspect the log when needed to verify completion, errors, and final artifacts.
+- When the user asks to inspect or explain data, create a read-only script and present its results directly in the terminal.
+- Every experiment must be fair and evaluated on both dataset splits.
+- Run data-inspection scripts from the project root using Git Bash.
+- State the unit represented by one row in the source file and in the long-form table, including column names, data types, meanings, and one real record.
+- Scripts that print data explanations to the terminal must use Vietnamese with proper diacritics.
+- Experiment reports and project documents must be written in English.
+- Code comments, hints, and user-facing messages inside code must be written in English.
+- Direct replies to the user and summary tables or commentary printed in the terminal must be written in Vietnamese.
+- Keep replies concise, polished, and data-driven; acknowledge receipt of a task with “Ok đội trưởng”.
+- Conserve tokens: prefer concise tables and direct conclusions, adding only details needed to reproduce or understand results.
+- Always report experiment results as before versus after, with evaluation metrics.
+  Every VN1 forecasting experiment must score both split protocols: the old split with four 2022 validation origins and four 2023 test origins; and the new split with 29 selection origins and 22 confirmation origins.
+  For each split, report full VN1, Client 0 when its labels are trusted, and the other 45 clients.
+  If forecasts or labels are missing for either split, state why and do not call the experiment complete.
+  Comparisons must use the same data and evaluation origins, scoring method, environment, seed, and all hyperparameters outside the stated hypothesis.
+  Each paired comparison may change only one factor, stated before the run.
+  If multiple factors must change, separate them into sequential paired comparisons and report each pair.
+- For comparisons against the final group blend, use the synchronized data and code from `results/goi_demo_VN1.zip`, seed 0, scikit-learn 1.8.0, and the per-origin GBM training protocol in `reports/baseline_tron_nhom_hai_cach_chia.md`.
+  The published 52.14% score is only a reproduction check; every variant's control score must be recalculated from the same forecasts, data, and origins as that variant.
+  Use one table per experiment, with metrics as rows and `Before` and `After` as columns.
+  `Before` must be a baseline run with the same environment and seed as `After`.
+  Example:
+
+  | Metric | Before | After |
+  | --- | ---: | ---: |
+  | Full VN1 score (validation) | 64.27% | 64.27% |
+  | Client 0 VN1 score (validation) | 132.37% | 132.37% |
+
+  After the table, state whether the experiment helped, did not help, or was excluded before measurement, and explain why.
+- For every forecasting training or experiment report, also report MAE and VN1 by target calendar quarter whenever weekly predictions can be mapped to dates.
+  Assign each forecasted week to its calendar quarter, aggregate the weekly errors within each origin and quarter using actual-revenue weights, calculate VN1 as quarterly MAE plus the absolute quarterly signed bias, then average origin-level quarterly scores.
+  Show the number of contributing origins; flag quarters with fewer than three origins and distinguish partial horizons that cross a quarter boundary.
+- Commit the files for each completed experiment or other substantial task after verification.
+  Stage only the files belonging to that task, and never include unrelated workspace changes in its commit.
+
+- For tasks that prepare multiple experiments, create one dedicated dated TODO file in `todos/` and a separate dated report file in `reports/`; document each experiment independently in both files, including its hypothesis, one-factor comparison, protocol coverage, and conclusion or execution status.
+
+- No data leakage, including leakage through experiment selection.
+  Error EDA, signal searches, gate decisions, hyperparameter or blend-weight choices, and hypothesis selection may use only training and selection data (the 29 selection origins in the new split, the four 2022 validation origins in the old split).
+  Never load, print, or inspect holdout results (the 22 confirmation origins or the four 2023 test origins) before a paired Before/After experiment is final.
+  Pre-register tests and gate thresholds before looking at results, and do not switch tests after seeing them.
+  Holdout is scored once, at the end of each paired comparison, and must not feed back into the next experiment's design.
+  Mark any analysis that has already seen holdout as contaminated and do not use it as evidence.
+  The earlier confirmation exception was withdrawn by the project owner on 2026-11-29.
+  Do not look at confirmation or 2023 test labels, forecasts or errors for any reason until the final paired comparison.
+  Results from analyses that already looked at confirmation (E6.1 to E6.6 and the first Phase 1 run) are contaminated and must not be used as evidence or as design input.
+# E13 B1 Safe Scoring Scope
+
+## Status
+
+The scoring job is implemented and statically reviewed.
+
+No scorer run was performed, so this report contains no measured metrics.
+
+Saved forecast and label artifacts were not opened for this task.
+
+## Allowlisted protocol
+
+The job reads only per-origin artifacts for origins 66 through 117.
+
+Target weeks are derived from the fixed week-index mapping and capped at 2022-12-26.
+
+The metadata date array is not loaded because it extends beyond the permitted target window.
+
+Selection protocol coverage is expected to be 28 of 29 origins after excluding origin 118.
+
+Old 2022 validation coverage is expected to be 3 of 4 origins after excluding origin 118.
+
+The scorer marks the run explicitly incomplete by protocol, even when every allowlisted artifact is present.
+
+Any additional missing safe-origin artifact is reported by split and seed and lowers the reported coverage.
+
+## Metric outputs
+
+The scorer reports paired `before` and `R` MAE, signed bias, and VN1 for full VN1, Client 0, and the other 45 clients.
+
+It also reports calendar-quarter MAE and VN1, contributing origin counts, and partial horizons that cross a quarter boundary.
+
+Quarter rows with fewer than three contributing origins are flagged.
+
+These metrics remain unmeasured until the scorer is run on an explicitly supplied E13 B1 output directory.
+
+## Verification
+
+Verification was limited to code and documentation review.
+
+Tests and the scoring job were not run, and restricted origins and results were not inspected.
+
+FullName                                                                                                    Length   LastWriteTime
+--------                                                                                                    ------   -------------
+D:\DS317-VN1-forecasting\kaggle_e13_b1\dataset                                                                       12/1/2026 11:32:15 AM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels                                                                       12/1/2026 10:10:43 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled                                                                        12/1/2026 7:35:17 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score                                                                    12/1/2026 10:12:14 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset                                                                 12/1/2026 3:55:06 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval                                                            12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_r                                                               12/1/2026 4:05:15 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\make_bundle.py                                                       8293     12/1/2026 7:37:18 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\matched_config.json                                                  322      12/1/2026 11:25:01 AM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\runner_template.py                                                   4261     12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\status.md                                                            2814     12/1/2026 7:49:54 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\dataset\dataset-metadata.json                                        159      12/1/2026 7:40:50 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\dataset\e13_b1_source.zip                                            19106365 12/1/2026 7:40:49 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-eval-gpu                                                   12/1/2026 1:56:45 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-safe-score-cpu                                             12/1/2026 10:11:52 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-tune-f-gpu                                                 12/1/2026 1:56:45 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-tune-r-gpu                                                 12/1/2026 1:56:45 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-eval-gpu\kernel-metadata.json                     467      12/1/2026 7:40:50 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-eval-gpu\runner.py                                4237     12/1/2026 7:40:50 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-safe-score-cpu\__pycache__                                 12/1/2026 10:11:58 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-safe-score-cpu\runner.py                          2038     12/1/2026 10:11:00 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-safe-score-cpu\__pycache__\runner.cpython-312.pyc 3305     12/1/2026 10:11:52 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-safe-score-cpu\__pycache__\runner.cpython-314.pyc 3525     12/1/2026 10:11:58 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-tune-f-gpu\kernel-metadata.json                   466      12/1/2026 4:02:26 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-tune-f-gpu\runner.py                              3666     12/1/2026 4:02:26 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-tune-r-gpu\kernel-metadata.json                   468      12/1/2026 4:05:17 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\kernels\vn1-e13-b1-tune-r-gpu\runner.py                              3666     12/1/2026 4:05:17 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f                                                                 12/1/2026 7:35:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r                                                                 12/1/2026 7:35:47 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1                                                          12/1/2026 7:35:27 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1_src                                                      12/1/2026 7:35:30 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\vn1-e13-b1-tune-f-gpu.log                              25917    12/1/2026 7:35:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\best_fold_F.json                                485      12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\leakage_test.json                               86       12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\resume_log_fold_F.json                          138      12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\run_manifest_tune_F.json                        3959     12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\study_fold_F.journal                            65035    12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\trials_fold_F.json                              19478    12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1\tune_state_fold_F.json                          450      12/1/2026 12:32:28 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1_src\config                                               12/1/2026 7:35:29 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1_src\mo_hinh                                              12/1/2026 7:35:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1_src\config\matched_config.json                  322      12/1/2026 12:32:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1_src\mo_hinh\thong_tin_mo_hinh.json              2177     12/1/2026 12:32:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_f\e13_b1_src\mo_hinh\trong_so_tron.json                  488      12/1/2026 12:32:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1                                                          12/1/2026 7:35:42 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1_src                                                      12/1/2026 7:35:45 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\vn1-e13-b1-tune-r-gpu.log                              26271    12/1/2026 7:35:47 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\best_fold_R.json                                482      12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\leakage_test.json                               258      12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\resume_log_fold_R.json                          138      12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\run_manifest_tune_R.json                        3983     12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\study_fold_R.journal                            64986    12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\trials_fold_R.json                              19429    12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1\tune_state_fold_R.json                          466      12/1/2026 12:27:21 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1_src\config                                               12/1/2026 7:35:44 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1_src\mo_hinh                                              12/1/2026 7:35:47 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1_src\config\matched_config.json                  322      12/1/2026 12:27:23 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1_src\mo_hinh\thong_tin_mo_hinh.json              2177     12/1/2026 12:27:24 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\pulled\tune_r\e13_b1_src\mo_hinh\trong_so_tron.json                  488      12/1/2026 12:27:24 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\__pycache__                                                        12/1/2026 10:11:58 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\bundle                                                             12/1/2026 10:12:14 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\dataset                                                            12/1/2026 10:10:43 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled                                                             12/1/2026 10:02:35 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\prepare_safe_bundle.py                                    4412     12/1/2026 10:10:17 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\README.md                                                 1735     12/1/2026 10:07:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\score_e13_b1_safe.py                                      17998    12/1/2026 10:06:35 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1                                                      12/1/2026 9:56:51 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\vn1-e13-b1-eval-gpu.log                            49934    12/1/2026 10:02:35 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared                                               12/1/2026 9:56:49 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants                                             12/1/2026 10:00:16 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o100.npz                             711632   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o102.npz                             718396   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o104.npz                             724250   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o105.npz                             726653   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o107.npz                             734208   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o109.npz                             743716   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o111.npz                             751427   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o113.npz                             762413   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o115.npz                             773701   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o117.npz                             784158   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o66.npz                              587959   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o68.npz                              601007   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o70.npz                              614174   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o72.npz                              625944   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o74.npz                              634118   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o76.npz                              643455   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o78.npz                              646883   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o79.npz                              648984   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o81.npz                              652185   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o83.npz                              659098   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o85.npz                              665118   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o87.npz                              671805   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o89.npz                              677299   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o91.npz                              684294   12/1/2026 2:33:07 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o92.npz                              689716   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o94.npz                              696359   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o96.npz                              701104   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\shared\o98.npz                              705062   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before                                      12/1/2026 10:01:48 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F                                           12/1/2026 9:57:37 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R                                           12/1/2026 9:59:31 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0                                12/1/2026 10:01:02 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1                                12/1/2026 10:01:47 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2                                12/1/2026 10:02:32 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o100.npz              344915   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o102.npz              359535   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o104.npz              366427   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o105.npz              374450   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o107.npz              363735   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o109.npz              373192   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o111.npz              378520   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o113.npz              381122   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o115.npz              399526   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o117.npz              404718   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o66.npz               221152   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o68.npz               230239   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o70.npz               265310   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o72.npz               277001   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o74.npz               278078   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o76.npz               295682   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o78.npz               299509   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o79.npz               304191   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o81.npz               331887   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o83.npz               331128   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o85.npz               335261   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o87.npz               349019   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o89.npz               343545   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o91.npz               351245   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o92.npz               354487   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o94.npz               352626   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o96.npz               361652   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed0\o98.npz               331788   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o100.npz              361041   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o102.npz              356524   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o104.npz              372726   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o105.npz              375481   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o107.npz              368115   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o109.npz              375338   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o111.npz              378625   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o113.npz              389270   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o115.npz              397532   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o117.npz              407979   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o66.npz               227121   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o68.npz               234231   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o70.npz               256559   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o72.npz               273354   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o74.npz               294871   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o76.npz               274415   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o78.npz               306258   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o79.npz               304493   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o81.npz               342198   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o83.npz               335121   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o85.npz               341499   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o87.npz               350848   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o89.npz               343322   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o91.npz               355395   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o92.npz               351644   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o94.npz               347863   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o96.npz               354503   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed1\o98.npz               345112   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o100.npz              365381   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o102.npz              359167   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o104.npz              354063   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o105.npz              374224   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o107.npz              366944   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o109.npz              366620   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o111.npz              380240   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o113.npz              389698   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o115.npz              397497   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o117.npz              405782   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o66.npz               238227   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o68.npz               236394   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o70.npz               253960   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o72.npz               279066   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o74.npz               292101   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o76.npz               271322   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o78.npz               302485   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o79.npz               312208   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o81.npz               334421   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o83.npz               329922   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o85.npz               339935   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o87.npz               349368   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o89.npz               340578   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o91.npz               357299   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o92.npz               355377   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o94.npz               348737   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o96.npz               348912   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\before\seed2\o98.npz               356172   12/1/2026 2:33:09 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0                                     12/1/2026 9:57:13 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1                                     12/1/2026 9:57:37 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2                                     12/1/2026 9:58:01 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o105.npz                   388102   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o107.npz                   390823   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o109.npz                   393101   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o111.npz                   394383   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o113.npz                   398011   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o115.npz                   404982   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o117.npz                   410366   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o66.npz                    298110   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o68.npz                    309433   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o70.npz                    321239   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o72.npz                    326979   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o74.npz                    336298   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o76.npz                    343492   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o78.npz                    345767   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed0\o79.npz                    346075   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o105.npz                   387873   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o107.npz                   390968   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o109.npz                   392959   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o111.npz                   394373   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o113.npz                   398019   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o115.npz                   405035   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o117.npz                   410225   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o66.npz                    296407   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o68.npz                    309493   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o70.npz                    320458   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o72.npz                    326798   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o74.npz                    336956   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o76.npz                    342942   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o78.npz                    345815   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed1\o79.npz                    346064   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o105.npz                   387999   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o107.npz                   391090   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o109.npz                   392431   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o111.npz                   394248   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o113.npz                   397759   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o115.npz                   404831   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o117.npz                   410261   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o66.npz                    299315   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o68.npz                    308332   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o70.npz                    319667   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o72.npz                    325379   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o74.npz                    335762   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o76.npz                    342981   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o78.npz                    345714   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\F\seed2\o79.npz                    346148   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0                                     12/1/2026 9:58:47 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1                                     12/1/2026 9:59:30 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2                                     12/1/2026 10:00:15 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o100.npz                   373405   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o102.npz                   369676   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o104.npz                   373715   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o105.npz                   378587   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o107.npz                   381384   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o109.npz                   391563   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o111.npz                   389822   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o113.npz                   397637   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o115.npz                   403681   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o117.npz                   409248   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o66.npz                    259404   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o68.npz                    281153   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o70.npz                    296770   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o72.npz                    314961   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o74.npz                    328653   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o76.npz                    316133   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o78.npz                    334978   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o79.npz                    335923   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o81.npz                    342677   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o83.npz                    349398   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o85.npz                    352115   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o87.npz                    354354   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o89.npz                    351406   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o91.npz                    358238   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o92.npz                    362886   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o94.npz                    362654   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o96.npz                    367785   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed0\o98.npz                    358825   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o100.npz                   373358   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o102.npz                   375967   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o104.npz                   380406   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o105.npz                   384623   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o107.npz                   389599   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o109.npz                   391167   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o111.npz                   389951   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o113.npz                   396983   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o115.npz                   403978   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o117.npz                   410224   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o66.npz                    259662   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o68.npz                    278375   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o70.npz                    297202   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o72.npz                    321953   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o74.npz                    324110   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o76.npz                    323850   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o78.npz                    331971   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o79.npz                    322627   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o81.npz                    347541   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o83.npz                    348813   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o85.npz                    351011   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o87.npz                    354544   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o89.npz                    349600   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o91.npz                    356570   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o92.npz                    363677   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o94.npz                    359331   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o96.npz                    370210   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed1\o98.npz                    356813   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o100.npz                   374192   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o102.npz                   369107   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o104.npz                   375503   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o105.npz                   383664   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o107.npz                   382166   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o109.npz                   385976   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o111.npz                   392416   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o113.npz                   396927   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o115.npz                   404660   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o117.npz                   409545   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o66.npz                    265490   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o68.npz                    280009   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o70.npz                    291605   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o72.npz                    316322   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o74.npz                    326698   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o76.npz                    315134   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o78.npz                    330697   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o79.npz                    336695   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o81.npz                    342445   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o83.npz                    350927   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o85.npz                    351729   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o87.npz                    354884   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o89.npz                    350400   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o91.npz                    361542   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o92.npz                    363778   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o94.npz                    360580   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o96.npz                    369940   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\pulled\e13_b1\variants\R\seed2\o98.npz                    366088   12/1/2026 2:33:08 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\__pycache__\prepare_safe_bundle.cpython-312.pyc           6869     12/1/2026 10:11:52 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\__pycache__\prepare_safe_bundle.cpython-314.pyc           7503     12/1/2026 10:11:58 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\__pycache__\score_e13_b1_safe.cpython-312.pyc             24991    12/1/2026 10:11:52 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\safe_score\__pycache__\score_e13_b1_safe.cpython-314.pyc             28768    12/1/2026 10:11:58 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset\e13_b1                                                          12/1/2026 3:55:06 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset\dataset-metadata.json                                  157      12/1/2026 3:55:06 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset\e13_b1\resume_log_fold_F.json                          138      12/1/2026 8:25:59 AM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset\e13_b1\study_fold_F.journal                            21064    12/1/2026 8:25:58 AM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\best_fold_F.json                                  485      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\best_fold_R.json                                  482      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\dataset-metadata.json                             138      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\resume_log_fold_F.json                            138      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\resume_log_fold_R.json                            138      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\study_fold_F.journal                              65035    12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\study_fold_R.journal                              64986    12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\trials_fold_F.json                                19478    12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\trials_fold_R.json                                19429    12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\tune_state_fold_F.json                            450      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_eval\tune_state_fold_R.json                            466      12/1/2026 7:37:10 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_r\e13_b1                                                        12/1/2026 4:05:15 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_r\dataset-metadata.json                                161      12/1/2026 4:05:15 PM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_r\e13_b1\resume_log_fold_R.json                        138      12/1/2026 9:03:30 AM
+D:\DS317-VN1-forecasting\kaggle_e13_b1\state_dataset_r\e13_b1\study_fold_R.journal                          33832    12/1/2026 9:03:30 AM
+
+"""Score only E13 B1 forecast rows with targets dated through 2022-12-26."""
+from __future__ import annotations
+
+import json
+import sys
+from pathlib import Path
+
+import numpy as np
+
+H = 13
+CUTOFF = "2022-12-26"
+SELECT = (66, 68, 70, 72, 74, 76, 78, 79, 81, 83, 85, 87, 89, 91, 92, 94, 96, 98, 100, 102,
+          104, 105, 107, 109, 111, 113, 115, 117)
+OLD_VAL = (79, 92, 105)
+EARLY = (66, 68, 70, 72, 74, 76, 78, 79)
+LATE = (105, 107, 109, 111, 113, 115, 117)
+SEEDS = (0, 1, 2)
+EPS, NOISE_FLOOR, R1_KEEP, R2_MULT, R4_MIN = 1e-9, 0.30, 0.5, 2.0, 2
+G2_TOL, G3_TOL, G4_MIN = 0.005, 0.10, -0.10
+
+
+def blend(group, gbm, shared, weights):
+    parts = {"gbm": gbm, "C2": shared["c2"], "naive": shared["naive"], "tsb_a0.2": shared["tsb"]}
+    pred = sum(float(w) * parts[key] for key, w in weights["chung"].items())
+    for code, name in enumerate(("smooth", "erratic", "intermittent", "lumpy", "new")):
+        mask = group == code
+        pred[mask] = sum(float(w) * parts[key][mask] for key, w in weights["theo_nhom"][name].items())
+    return pred
+
+
+def stats(pred, shared, scope, week_mask=None):
+    mask = shared["valid"].astype(bool) & scope[:, None]
+    if week_mask is not None:
+        mask &= week_mask[None, :]
+    actual = shared["actual"].astype(np.float64)
+    denom = float(actual[mask].sum())
+    if denom <= 0:
+        return None
+    error = pred.astype(np.float64) - actual
+    mae = float(np.abs(error[mask]).sum() / denom * 100)
+    bias = float(error[mask].sum() / denom * 100)
+    return {"mae": mae, "bias": bias, "vn1": mae + abs(bias), "n": int(mask.sum())}
+
+
+def aggregate(rows):
+    rows = [r for r in rows if r is not None]
+    if not rows:
+        return None
+    return {key: float(np.mean([r[key] for r in rows])) for key in ("mae", "bias", "vn1")} | {"n_origins": len(rows)}
+
+
+def seed_vn1(scores, variant, origins, scope):
+    return float(np.mean([scores[(seed, variant, origin)][scope]["vn1"] for seed in SEEDS for origin in origins]))
+
+
+def main(root: Path, output: Path) -> None:
+    meta = json.loads((root / "safe_metadata.json").read_text(encoding="utf-8"))
+    weights = json.loads((root / "weights.json").read_text(encoding="utf-8"))
+    assert meta["cutoff"] == CUTOFF and meta["max_week"] == CUTOFF
+    assert meta["selection_origins"] == list(SELECT) and meta["old_validation_origins"] == list(OLD_VAL)
+    weeks = np.array(meta["weeks"], dtype="datetime64[D]")
+    clients = np.asarray(meta["client"], dtype=np.int16)
+    assert len(weeks) == 130 and str(weeks[-1]) == CUTOFF
+    assert len(clients) == 11326
+    assert max(SELECT) + H - 1 == len(weeks) - 1
+    assert max(weeks[o:o + H]) <= np.datetime64(CUTOFF) for o in SELECT
+    scopes = {"Full": np.ones(len(clients), dtype=bool), "Other 45 clients": clients != 0}
+    root_out = root / "e13_b1"
+    scores, predictions = {}, {}
+    for origin in SELECT:
+        with np.load(root_out / "shared" / f"o{origin}.npz", allow_pickle=False) as z:
+            shared = {key: z[key] for key in z.files}
+        assert shared["actual"].shape == shared["valid"].shape == (len(clients), H)
+        assert shared["group"].shape == (len(clients),)
+        assert weeks[origin:origin + H].max() <= np.datetime64(CUTOFF)
+        for variant in ("before", "R", "F"):
+            origins_for_variant = SELECT if variant != "F" else EARLY + LATE
+            if origin not in origins_for_variant:
+                continue
+            for seed in SEEDS:
+                with np.load(root_out / "variants" / variant / f"seed{seed}" / f"o{origin}.npz", allow_pickle=False) as z:
+                    gbm = z["gbm"].astype(np.float64)
+                assert gbm.shape == (len(clients), H)
+                pred = blend(shared["group"], gbm, shared, weights)
+                predictions[(seed, variant, origin)] = pred
+                scores[(seed, variant, origin)] = {scope: stats(pred, shared, mask) for scope, mask in scopes.items()}
+
+    def gain(before, after, origins, scope):
+        per_seed = [float(np.mean([scores[(s, after, o)][scope]["vn1"] - scores[(s, before, o)][scope]["vn1"] for o in origins])) for s in SEEDS]
+        return float(np.mean(per_seed)), per_seed
+
+    paired = {}
+    for label, variant, origins in (("R_selection", "R", SELECT), ("R_old_validation", "R", OLD_VAL),
+                                     ("R_early_check", "R", EARLY), ("R_late_fit", "R", LATE),
+                                     ("F_early_fit", "F", EARLY), ("F_late_check", "F", LATE)):
+        paired[label] = {}
+        for scope in scopes:
+            paired[label][scope] = {}
+            for metric in ("mae", "bias", "vn1"):
+                b = aggregate([scores[(s, "before", o)][scope][metric] for s in SEEDS for o in origins])
+                a = aggregate([scores[(s, variant, o)][scope][metric] for s in SEEDS for o in origins])
+                paired[label][scope][metric] = {"before": b, "after": a, "delta": a["value"] - b["value"]} if False else {
+                    "before": float(np.mean([scores[(s, "before", o)][scope][metric] for s in SEEDS for o in origins])),
+                    "after": float(np.mean([scores[(s, variant, o)][scope][metric] for s in SEEDS for o in origins]))}
+                paired[label][scope][metric]["delta"] = paired[label][scope][metric]["after"] - paired[label][scope][metric]["before"]
+
+    # Registered R1-R4 quantities, calculated on the safe subset and explicitly provisional.
+    TF, perTF = gain("before", "F", EARLY, "Full")
+    CF, perCF = gain("before", "F", LATE, "Full")
+    TR, perTR = gain("before", "R", LATE, "Full")
+    CR, perCR = gain("before", "R", EARLY, "Full")
+    sf = max(NOISE_FLOOR, float(np.std(perCF, ddof=1)))
+    sr = max(NOISE_FLOOR, float(np.std(perCR, ddof=1)))
+    dS, perS = gain("before", "R", SELECT, "Full")
+    g3s, _ = gain("before", "R", SELECT, "Other 45 clients")
+    g3o, _ = gain("before", "R", OLD_VAL, "Other 45 clients")
+    g4a, _ = gain("before", "R", tuple(o for o in SELECT if o >= 78), "Full")
+    g4b, _ = gain("before", "R", tuple(o for o in SELECT if o <= 76), "Full")
+    r1 = TF < 0 and CF <= R1_KEEP * TF + EPS and TR < 0 and CR <= R1_KEEP * TR + EPS
+    r2 = CF <= -R2_MULT * sf + EPS and CR <= -R2_MULT * sr + EPS
+    gates = {"G2_full_selection": dS <= G2_TOL, "G3_other45_selection": g3s <= G3_TOL,
+             "G3_other45_old_validation": g3o <= G3_TOL, "G4_exclude_2021": g4a <= G4_MIN,
+             "G4_exclude_2022": g4b <= G4_MIN}
+    r4 = sum(x < 0 for x in perS) >= R4_MIN
+
+    quarters = {}
+    for cohort, origins in (("selection_28_of_29", SELECT), ("old_validation_3_of_4", OLD_VAL)):
+        quarters[cohort] = {}
+        for scope, scope_mask in scopes.items():
+            quarter_origins = {}
+            for origin in origins:
+                for year, quarter in sorted({(int(str(d)[:4]), (int(str(d)[5:7]) - 1) // 3 + 1) for d in weeks[origin:origin + H]}):
+                    qmask = np.array([(int(str(d)[:4]) == year and (int(str(d)[5:7]) - 1) // 3 + 1 == quarter) for d in weeks[origin:origin + H]])
+                    for variant in ("before", "R"):
+                        vals = []
+                        for seed in SEEDS:
+                            pred = predictions[(seed, variant, origin)]
+                            with np.load(root_out / "shared" / f"o{origin}.npz", allow_pickle=False) as z:
+                                sh = {key: z[key] for key in z.files}
+                            vals.append(stats(pred, sh, scope_mask, qmask))
+                        quarter_origins.setdefault((year, quarter, variant), []).extend(vals)
+            table = {}
+            for (year, quarter, variant), vals in quarter_origins.items():
+                table.setdefault(f"{year}Q{quarter}", {})[variant] = aggregate(vals)
+            quarters[cohort][scope] = table
+
+    result = {
+        "experiment": "E13 B1 safe scoring, bounded through 2022",
+        "cutoff": CUTOFF, "max_target_week": CUTOFF, "seeds": list(SEEDS),
+        "selection_origins": list(SELECT), "selection_coverage": "28/29; origin 118 excluded",
+        "old_validation_origins": list(OLD_VAL), "old_validation_coverage": "3/4; origin 118 excluded",
+        "scopes": ["Full", "Other 45 clients"], "paired": paired, "quarterly": quarters,
+        "preliminary_registered_gates": {
+            "R1": {"value": bool(r1), "coverage": "incomplete", "quantities": {"T_F": TF, "C_F": CF, "T_R": TR, "C_R": CR}},
+            "R2": {"value": bool(r2), "coverage": "incomplete", "quantities": {"C_F": CF, "s_F": sf, "C_R": CR, "s_R": sr}},
+            "R3": {"value": bool(all(gates.values())), "coverage": "incomplete", "gates": gates,
+                   "quantities": {"delta_selection_full": dS, "delta_selection_other45": g3s, "delta_old_validation_other45": g3o, "delta_excluding_2021": g4a, "delta_excluding_2022": g4b}},
+            "R4": {"value": bool(r4), "coverage": "28/29 selection origins", "seeds_improved": int(sum(x < 0 for x in perS)), "required": R4_MIN},
+            "verdict": "NOT ASSESSED: origin 118 excluded by the 2022 cutoff; do not declare pass/fail",
+        },
+    }
+    output.write_text(json.dumps(result, indent=2), encoding="utf-8")
+    print(f"Wrote safe-only aggregate results; cutoff={CUTOFF}; selection={len(SELECT)}/29; old validation={len(OLD_VAL)}/4", flush=True)
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 3:
+        raise SystemExit("Usage: e13_b1_safe_score.py <safe-bundle-root> <output.json>")
+    main(Path(sys.argv[1]), Path(sys.argv[2]))
+
+hook: PostToolUse
+hook: PostToolUse Completed
+hook: PreToolUse
+hook: PreToolUse Completed
+exec
+"C:\\Users\\Admin\\AppData\\Local\\Microsoft\\WindowsApps\\Microsoft.PowerShell_8wekyb3d8bbwe\\pwsh.exe" -Command 'Get-Content kaggle_e13_b1/safe_score/README.md; Get-Content kaggle_e13_b1/safe_score/prepare_safe_bundle.py; Get-Content kaggle_e13_b1/kernels/vn1-e13-b1-safe-score-cpu/runner.py; Get-Content kaggle_e13_b1/status.md; Get-ChildItem kaggle_e13_b1/safe_score/bundle -Recurse -File | Select-Object FullName,Length; Get-ChildItem -Path raw -Recurse -File -Include *.parquet | Select-Object FullName,Length,LastWriteTime' in D:\DS317-VN1-forecasting
+ succeeded in 337ms:
+# E13 B1 Safe Scoring
+
+`score_e13_b1_safe.py` scores the paired `before` and `R` forecasts from an E13 B1 output folder.
+
+The reader allowlist is origins 66 through 117, seeds 0 through 2, and 13-week target windows ending no later than 2022-12-26.
+
+It constructs exact paths for allowed origins instead of recursively discovering forecast files.
+
+It derives each target week from the fixed cutoff anchor before opening any per-origin NPZ file.
+
+It reads only the `client` key from `meta.npz` and never loads its date array.
+
+Origin 118 and later, 2023 targets, confirmation origins, and holdout artifacts are outside the job.
+
+Run the scorer only after the E13 B1 output folder is available:
+
+```powershell
+python kaggle_e13_b1/safe_score/score_e13_b1_safe.py `
+  --input-root <exact-e13-b1-output-folder> `
+  --report-md kaggle_e13_b1/safe_score/report.md `
+  --report-json kaggle_e13_b1/safe_score/report.json
+```
+
+The expected selection coverage is 28 of 29 protocol origins after excluding origin 118.
+
+The expected old-validation coverage is 3 of 4 protocol origins after excluding origin 118.
+
+The scorer writes per-seed coverage, common paired coverage, full and other-client paired metrics, and quarterly metrics.
+
+Client 0 is reported separately using the output's validity mask.
+
+The run is explicitly incomplete by protocol because origin 118 is excluded to honor the cutoff.
+
+Missing additional files reduce safe coverage and are listed by split and seed.
+
+Incomplete coverage produces a nonzero exit status.
+
+Malformed inputs, invalid forecasts, invalid shapes, and target dates outside the allowlist are refused.
+
+Static verification for this change must not run the scorer or inspect saved forecast or label artifacts.
+"""Build a label-bounded scorer input from allowlisted E13 B1 files only."""
+from __future__ import annotations
+
+import json
+import shutil
+import zipfile
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+ROOT = Path(__file__).resolve().parents[2]
+SAFE_ORIGINS = (66, 68, 70, 72, 74, 76, 78, 79, 81, 83, 85, 87, 89, 91, 92, 94, 96,
+                98, 100, 102, 104, 105, 107, 109, 111, 113, 115, 117)
+SEEDS = (0, 1, 2)
+CUTOFF = pd.Timestamp("2022-12-26")
+
+
+def main() -> None:
+    source_zip = ROOT / "kaggle_e13_b1/dataset/e13_b1_source.zip"
+    safe_source = ROOT / "kaggle_e13_b1/safe_score/pulled/e13_b1"
+    out = ROOT / "kaggle_e13_b1/safe_score/bundle"
+    if out.exists():
+        shutil.rmtree(out)
+    out.mkdir(parents=True)
+
+    # Read identity and calendar fields only. No sales, revenue, or future labels are loaded.
+    with zipfile.ZipFile(source_zip) as zf:
+        parquet = pd.read_parquet(zf.open("clean/vn1_long.parquet"), columns=["unique_id", "client", "week"])
+        weights = json.loads(zf.read("mo_hinh/trong_so_tron.json"))
+    parquet["week"] = pd.to_datetime(parquet["week"])
+    bounded = parquet.loc[parquet["week"] <= CUTOFF, ["unique_id", "client", "week"]]
+    weeks = sorted(bounded["week"].drop_duplicates())
+    ids = sorted(bounded["unique_id"].drop_duplicates().astype(str))
+    if len(weeks) != 130 or weeks[-1] != CUTOFF or len(ids) != 11326:
+        raise RuntimeError(f"Source identity/calendar check failed: weeks={len(weeks)}, max={weeks[-1]}, ids={len(ids)}")
+    client_by_id = bounded.groupby("unique_id", sort=False)["client"].nunique(dropna=False)
+    if (client_by_id != 1).any():
+        raise RuntimeError("A unique_id maps to multiple clients")
+    client_values = bounded.drop_duplicates("unique_id").set_index("unique_id")["client"].reindex(ids).to_numpy(dtype=np.int16)
+    if len(client_values) != 11326 or np.isnan(client_values).any():
+        raise RuntimeError("Client vector does not align with the 11,326 sorted series IDs")
+    np.savez_compressed(out / "meta.npz", client=client_values)
+    (out / "trong_so_tron.json").write_text(json.dumps(weights, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    for rel in (Path("shared"), Path("variants/before"), Path("variants/R")):
+        (out / rel).mkdir(parents=True, exist_ok=True)
+    expected = 0
+    for origin in SAFE_ORIGINS:
+        # This independently derives target dates from the 130-week pre-2023 calendar.
+        start = weeks[origin]
+        end = weeks[origin + 12]
+        if end > CUTOFF:
+            raise RuntimeError(f"Origin {origin} exceeds the registered cutoff: {end.date()}")
+        for kind in ("shared",):
+            src = safe_source / kind / f"o{origin}.npz"
+            if not src.is_file():
+                raise FileNotFoundError(src)
+            shutil.copy2(src, out / kind / src.name)
+            expected += 1
+        for variant in ("before", "R"):
+            for seed in SEEDS:
+                src = safe_source / "variants" / variant / f"seed{seed}" / f"o{origin}.npz"
+                if not src.is_file():
+                    raise FileNotFoundError(src)
+                dest_dir = out / "variants" / variant / f"seed{seed}"
+                dest_dir.mkdir(parents=True, exist_ok=True)
+                shutil.copy2(src, dest_dir / src.name)
+                expected += 1
+
+    actual = sorted(p.name for p in (out / "shared").glob("o*.npz"))
+    if actual != [f"o{o}.npz" for o in SAFE_ORIGINS]:
+        raise RuntimeError("Safe shared-origin allowlist verification failed")
+    for p in out.rglob("o*.npz"):
+        name = p.stem
+        origin = int(name[1:])
+        if origin not in SAFE_ORIGINS or origin >= 118:
+            raise RuntimeError(f"Unexpected origin file in bundle: {p.relative_to(out)}")
+    manifest = {
+        "cutoff": CUTOFF.strftime("%Y-%m-%d"),
+        "max_week": weeks[-1].strftime("%Y-%m-%d"),
+        "selection_origins": list(SAFE_ORIGINS),
+        "old_validation_origins": [79, 92, 105],
+        "excluded_origin": 118,
+        "n_series": len(ids),
+        "n_calendar_weeks": len(weeks),
+        "npz_count": expected,
+        "source_columns_read": ["unique_id", "client", "week"],
+        "label_columns_read": [],
+    }
+    (out / "safe_manifest.json").write_text(json.dumps(manifest, indent=2), encoding="utf-8")
+    print(json.dumps(manifest, indent=2))
+
+
+if __name__ == "__main__":
+    main()
+"""Run the bounded E13 B1 paired scorer on Kaggle CPU."""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+
+import numpy as np
+
+INPUT = Path("/kaggle/input/vn1-e13-b1-safe-score-20261201")
+WORK = Path("/kaggle/working/e13_b1_safe")
+OUTPUT = Path("/kaggle/working/safe_results.json")
+CUTOFF = "2022-12-26"
+
+manifest_path = INPUT / "safe_manifest.json"
+assert manifest_path.is_file(), f"Safe manifest missing: {manifest_path}"
+manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+assert manifest["cutoff"] == manifest["max_week"] == CUTOFF
+assert manifest["selection_origins"][-1] == 117
+assert manifest["excluded_origin"] == 118
+assert manifest["label_columns_read"] == []
+
+# Kaggle datasets are mounted as extracted folders. Copy only the bounded package.
+WORK.mkdir(parents=True, exist_ok=True)
+for name in ("meta.npz", "trong_so_tron.json", "safe_manifest.json", "shared", "variants"):
+    source = INPUT / name
+    assert source.exists(), f"Required safe input is missing: {source}"
+    destination = WORK / name
+    if source.is_dir():
+        import shutil
+        shutil.copytree(source, destination, dirs_exist_ok=True)
+    else:
+        import shutil
+        shutil.copy2(source, destination)
+
+with np.load(WORK / "meta.npz", allow_pickle=False) as meta:
+    assert meta.files == ["client"]
+    assert meta["client"].shape == (11326,)
+
+for path in WORK.rglob("o*.npz"):
+    origin = int(path.stem[1:])
+    assert 66 <= origin <= 117, f"Forbidden origin in safe package: {path.name}"
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from score_e13_b1_safe import score_job, markdown_report
+
+result = score_job(WORK)
+assert result["scope"]["target_date_max"] == CUTOFF
+OUTPUT.write_text(json.dumps(result, indent=2, allow_nan=False), encoding="utf-8")
+(Path("/kaggle/working/safe_results.md")).write_text(markdown_report(result), encoding="utf-8")
+print(f"Safe scoring complete: {result['status']}; selection 28/29; old validation 3/4; cutoff {CUTOFF}", flush=True)
+# E13 pair B1 stage 1 status (2026-12-01)
+
+Pre-registration execution notes: commit 42081d6 (made before any upload).
+Dataset: quyenuit24/vn1-e13-b1-source-20261201 (private, ready before the kernels were pushed; weeks at most 2023-01-02, 29 selection Chronos-2 files).
+
+| Kernel | Version | Status returned by Kaggle (first check after push) |
+| --- | ---: | --- |
+| quyenuit24/vn1-e13-b1-tune-f-gpu (fold F) | 1 | KernelWorkerStatus.RUNNING |
+| quyenuit24/vn1-e13-b1-tune-r-gpu (fold R) | 1 | KernelWorkerStatus.RUNNING |
+
+Both kernels were accepted concurrently.
+Expected duration: about 3.5 to 3.8 GPU hours per fold, time guard 8 hours with journal resume.
+Nothing pulled or interpreted.
+
+## Update after the fold F kill (2026-12-01)
+
+- Fold F version 1 ended ERROR (`Killed` after trial 8, no traceback); diagnosis and fix are in `reports/2026-12-01_e13_pair_b1.md` section 12, commit c695368.
+- Fold R version 1 also ended ERROR with a bare `Killed` at 6805 s, after 15 counted trials (0 to 14, objective 59.993 to 62.922); its journal and resume log were pulled for inspection only (not in the repo).
+  Nothing was pushed or changed for fold R.
+- Datasets: source dataset `quyenuit24/vn1-e13-b1-source-20261201` updated to the fixed script (status ready); new state dataset `quyenuit24/vn1-e13-b1-state-20261201` holds the fold F journal and resume log (status ready).
+- Fold F relaunched as kernel version 2 with both datasets (resume from the journal).
+  Status returned by Kaggle on the first check after push: KernelWorkerStatus.QUEUED.
+
+## Update after the fold R kill (2026-12-01)
+
+- Fold R version 1 ended ERROR (`Killed`, 15 counted trials); the pulled journal holds trials 0 to 14 COMPLETE and trial 15 RUNNING (see `reports/2026-12-01_e13_pair_b1.md` section 13, commit 934a84a).
+- New state dataset `quyenuit24/vn1-e13-b1-state-r-20261201` (fold R journal and resume log only; status ready).
+  The fold F state dataset and the fold F kernel were not touched.
+- Fold R pushed as kernel version 2 with datasets source and state-r (resume).
+  Status returned by Kaggle after the push: KernelWorkerStatus.QUEUED (two checks about one minute apart, both QUEUED).
+- Nothing pulled or interpreted.
+
+## Update after both tuning folds COMPLETE (2026-12-01)
+
+- Fold F and fold R tuning kernels (latest runs) ended COMPLETE with 30 counted trials each; details and best parameters are in `reports/2026-12-01_e13_pair_b1.md` section 14 (commit 0ef8199).
+- Evaluation state dataset `quyenuit24/vn1-e13-b1-eval-state-20261201` created (status ready).
+- Evaluation kernel `quyenuit24/vn1-e13-b1-eval-gpu` pushed as version 1 (GPU, weeks at most 2023-01-02).
+  Status returned by Kaggle: KernelWorkerStatus.RUNNING (checked right after the push and about one minute later).
+- Nothing was scored or interpreted.
+
+hook: PostToolUse
+hook: PostToolUse Completed
