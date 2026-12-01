@@ -38,7 +38,8 @@ Every experiment below is planned only; nothing has been run.
 | 8 | E9.7 | Cold-start allowance | P2 | E9.0 | 1 day, post-processing | CPU |
 | 9 | E9.8 | Client 18 client-specific branch | P3 | E9.1, E9.4 | 1.5 days + about 1 h CPU | CPU |
 | 10 | E9.9 | Tweedie loss via LightGBM (two pairs) | P3 | none | 2 days + about 3 h CPU | CPU |
-| 11 | E10 | XGBoost GPU engine and time-split hyperparameter tuning (two sequential pairs) | P3, conditional | E9.1 to E9.4 and E9.2 results, pipeline frozen | 3 days + about 6 h GPU | Kaggle T4 GPU |
+| 11 | E10 | XGBoost GPU engine and time-split hyperparameter tuning (two sequential pairs), superseded by E13 | superseded | E9.1 to E9.4 and E9.2 results, pipeline frozen | 3 days + about 6 h GPU | Kaggle T4 GPU |
+| 11b | E13 | XGBoost engine, Bayesian tuning and blend tuning ladder (E9.1 on throughout) | P1 (user request) | E9.1 frozen as base | about 5 to 8 h GPU + 16 to 38 h CPU | Kaggle T4 GPU and CPU |
 | 12 | F | Stack passing factors, then one holdout scoring | P1 when reached | all above | 1 day + holdout run | CPU |
 
 ## E8.1 Momentum 13/52 feature (closed unscored)
@@ -158,6 +159,8 @@ Every experiment below is planned only; nothing has been run.
 
 ## E10 XGBoost GPU engine and time-split hyperparameter tuning (two sequential pairs)
 
+- Superseded on 2026-12-01 by E13 (below): the conditional start rule of E10 no longer applies, because the user requested the engine, tuning and blend ladder directly; the text below is kept unchanged for the record.
+
 - Hypothesis: after the structural factors are frozen, (a) a GPU XGBoost engine can replace the sklearn HGB engine without changing results, and (b) a small, pre-registered, time-split search of regularization hyperparameters reduces the remaining generalization gap.
 - Why conditional: the train-side evidence says the main errors are level drift, stale training rows, zero cells and event lumps, not hyperparameter misfit (in-sample bias near zero, out-of-sample bias large); the bias-loss result also showed that changing the optimization target cannot beat Poisson.
   Tuning on 29 overlapping selection origins (about 5 independent 13-week windows) risks fitting selection noise.
@@ -179,6 +182,25 @@ Every experiment below is planned only; nothing has been run.
 - Kill criteria: pair A outside tolerance; pair B gate failure; more than 30 trials requested; any look at confirmation or old test.
 - Compute: Kaggle T4 GPU; the GPU quota is weekly, so pair B runs on the fixed subset of independent origins, not all 29.
 - [ ] Status: deferred. E9.3 moved the target scope in the harmful direction and unevenly across clients (+0.25 pp pooled, Client 30 +1.13, Clients 14 and 22 about -0.6), so there is no stable regularization sensitivity to tune; keep only pair A as an optional speed-up if the project owner wants faster experiments, and decide on re-baselining before running it.
+
+## E13 XGBoost engine, tuning and blend tuning ladder (supersedes E10)
+
+- Protocol (pre-registered, design only): [reports/2026-12-01_xgb_blend_tuning_protocol.md](../reports/2026-12-01_xgb_blend_tuning_protocol.md).
+- Base: sklearn HGB + E9.1 from the start in every pair; the seed 0 control must reproduce 57.23 (old validation) and 62.91 (selection) within 0.006; no E9.1-off variant is run.
+- Training rows: both engines take (X, y, w) from the same `make_training_set_fresh` (E9.1 rule, 1.2M-row cap, `default_rng(seed + o)` draw order), checked by SHA-256 equality at origins 66 and 118.
+- Folds: tune on 66 to 79 and check on 105 to 118 (fold F), and the reverse (fold R); 13-week target gap; origins 81 to 104 unused by tuning; the fold R configuration is the only one carried forward.
+- [ ] P0: XGBoost timing and label-free checks on origins 66, 92, 118 (split reproduction, determinism, finite forecasts); no VN1 computed.
+- [ ] A: XGBoost matched + E9.1 against sklearn + E9.1, seeds 0 to 2; equivalent if the 3-seed mean full VN1 is within 0.30 pp (selection) and 0.50 pp (old validation); worse beyond closes the XGBoost branch.
+- [ ] B1: Optuna TPE (seed 20261201, 10 random starts, 30 trials per fold, no pruner) on XGBoost + E9.1 against A After.
+- [ ] B2: same space, budget, sampler, folds and objective on sklearn HGB + E9.1 against the sklearn + E9.1 control.
+  B1 and B2 gate: check gain keeps at least 50 percent of the tuning gain and is at least 2 * s (s at least 0.30 pp) in both folds, plus G2 to G4 and 2 of 3 seeds.
+- [ ] E: engine and configuration chosen on origins 66 to 104 (3-seed mean); a tie within 0.30 pp goes to sklearn.
+- [ ] C1: group weights re-fitted with shrinkage lambda in {0, 0.25, 0.5, 0.75, 1} chosen by the two folds; gain of at least 0.10 pp in both folds, otherwise stage C stops.
+- [ ] C2a (global, 3 numbers), C2b (GBM plus one fixed partner, 6), C2c (group by horizon bucket, 54), sequential; required gain 0.10 pp + 0.03 pp per extra free number in both folds.
+- [ ] X12: E12 carried unchanged as an exploratory pair on the frozen pipeline (label-free stop criteria re-checked if XGBoost is chosen).
+- [ ] F: hash-verified freeze, then one holdout look; final table columns: published without E9.1 (52.14 check), recomputed sklearn without E9.1, Before = sklearn + E9.1 control, After = final pipeline; sequential pairs S1 (E9.1), S2 (engine), S3 (tuning), S4 (blend), X12.
+- Expected: most likely only E9.1 survives; prior probability of a real gain about 10 percent for each of B1, B2 and C1, about 5 percent for C2.
+- Kill criteria: any look at confirmation or old test before the freeze; any change of space, N, folds or thresholds after the first trial.
 
 ## E9.11 Dense recent training origins (extension of E9.1)
 
@@ -209,6 +231,7 @@ Every experiment below is planned only; nothing has been run.
 - Each step is a sequential pair (previous stack against previous stack plus one factor) with the same train-side gate.
 - After the last train-side step, score old test and confirmation once for every passing pair and for each stacking step, with the scopes and quarterly tables of the shared protocol.
 - No result of this scoring changes any design in this plan.
+- Update 2026-12-01: the E10 slot of the stacking order is replaced by E13 (engine, tuning, blend on top of E9.1), and the final table and sequential pairs follow section 9 of reports/2026-12-01_xgb_blend_tuning_protocol.md.
 - [ ] Status: not started.
 
 ## Not to try (and why)

@@ -311,3 +311,4 @@ E11 (deep learning v2 ladder on GPU) did not help: the best DL rung stays 10 to 
 E9.8-POP (Client 18 population-restricted branch) did not help: Client 18 VN1 rose by about 4.6 pp on both train protocols and nearly every quarterly and gate check failed.
 E9.1 seed robustness: seed-stable by the frozen rule, mean full VN1 gain about 0.8 pp on selection and on old validation.
 E12-TL (Client 0 trusted-label branch): train-side stop criteria passed; full VN1 unchanged on train, Client 0 improved descriptively; goes to stage F as an exploratory pair.
+E13 (XGBoost engine, Bayesian tuning and blend tuning ladder, E9.1 on throughout) is pre-registered and supersedes E10; see reports/2026-12-01_xgb_blend_tuning_protocol.md.
