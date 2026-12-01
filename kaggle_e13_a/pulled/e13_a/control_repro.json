@@ -1,0 +1,12 @@
+{
+ "measured": {
+  "old_val": 57.22930505401797,
+  "selection": 62.90562494151004
+ },
+ "target": {
+  "old_val": 57.23,
+  "selection": 62.91
+ },
+ "tolerance": 0.006,
+ "ok": true
+}
