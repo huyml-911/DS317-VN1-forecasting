@@ -52,6 +52,12 @@ for state in sorted(glob.glob("/kaggle/input/**/e13_b1", recursive=True)):
     if os.path.isdir(state) and not state.startswith(WORK):
         print("restoring state from", state, flush=True)
         shutil.copytree(state, OUT, dirs_exist_ok=True)
+# Kaggle mounts a state dataset without the e13_b1 folder name (files sit at the dataset root), so also restore state files found anywhere under /kaggle/input.
+for pattern in ("best_fold_*.json", "trials_fold_*.json", "tune_state_fold_*.json", "resume_log_fold_*.json", "study_fold_*.journal"):
+    for f in sorted(glob.glob("/kaggle/input/**/" + pattern, recursive=True)):
+        if not f.startswith(WORK) and not os.path.exists(os.path.join(OUT, os.path.basename(f))):
+            print("restoring state file", f, flush=True)
+            shutil.copy2(f, OUT)
 
 pkgs = ["scikit-learn==1.8.0", "pyarrow", "psutil"] + (["optuna==4.5.0"] if STAGE == "tune" else [])
 subprocess.run([sys.executable, "-m", "pip", "install", "--quiet", *pkgs], check=True)

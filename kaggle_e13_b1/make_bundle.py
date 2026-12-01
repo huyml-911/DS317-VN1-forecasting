@@ -37,6 +37,7 @@ DATASET_ID = f"{OWNER}/vn1-e13-b1-source-20261201"
 STATE_ID = f"{OWNER}/vn1-e13-b1-state-20261201"
 STATE_R_ID = f"{OWNER}/vn1-e13-b1-state-r-20261201"          # separate fold R state dataset (the combined state hits the name clash)
 STATE_R_DIR = HERE / "state_dataset_r"
+EVAL_STATE_ID = f"{OWNER}/vn1-e13-b1-eval-state-20261201"   # both winners (flat files, assembled by hand from the two pulled tuning outputs)
 OUR_SCRIPTS = ("e9_1_fresh_rows.py", "e13_p0_probe.py", "e13_pair_a.py", "e13_pair_b1.py")
 ALLOWED_PREFIX = ("scripts/", "thu_nghiem_toi_uu/", "mo_hinh/", "clean/vn1_long.parquet", "meta/keep_idx.npy", "config/")
 STATE_PATTERNS = ("best_fold_*.json", "trials_fold_*.json", "tune_state_fold_*.json", "resume_log_fold_*.json", "study_fold_*.journal")
@@ -86,7 +87,7 @@ def cmd_bundle(a):
     build_zip()
     kdir = HERE / "kernels"
     extra = [STATE_ID] if a.resume else []                      # fold F resumes from the fold F state dataset; fold R from STATE_R_ID
-    plan = {"vn1-e13-b1-tune-f-gpu": ("tune", "F", extra), "vn1-e13-b1-tune-r-gpu": ("tune", "R", [STATE_R_ID] if a.resume else []), "vn1-e13-b1-eval-gpu": ("evaluate", "", [STATE_ID])}
+    plan = {"vn1-e13-b1-tune-f-gpu": ("tune", "F", extra), "vn1-e13-b1-tune-r-gpu": ("tune", "R", [STATE_R_ID] if a.resume else []), "vn1-e13-b1-eval-gpu": ("evaluate", "", [EVAL_STATE_ID])}
     if a.only:
         assert set(a.only) <= set(plan), a.only
         plan = {k: v for k, v in plan.items() if k in a.only}                    # render only these; the other kernel folders stay as pushed
@@ -94,7 +95,7 @@ def cmd_bundle(a):
         shutil.rmtree(kdir)
     for name, (stage, fold, ex) in plan.items():
         render_kernel(name, stage, fold, a.budget_h, ex)
-    print("kernel folders rendered: " + ", ".join(plan) + " (the evaluation kernel needs the state dataset " + STATE_ID + ")")
+    print("kernel folders rendered: " + ", ".join(plan) + " (the evaluation kernel needs the state dataset " + EVAL_STATE_ID + ")")
     print("Nothing was uploaded or pushed.")
 
 

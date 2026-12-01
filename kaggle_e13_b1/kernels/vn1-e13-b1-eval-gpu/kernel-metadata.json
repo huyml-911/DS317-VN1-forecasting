@@ -1,0 +1,18 @@
+{
+  "id": "quyenuit24/vn1-e13-b1-eval-gpu",
+  "title": "VN1 E13 B1 Eval GPU",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "machine_shape": "",
+  "dataset_sources": [
+    "quyenuit24/vn1-e13-b1-source-20261201",
+    "quyenuit24/vn1-e13-b1-eval-state-20261201"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

@@ -1,0 +1,36 @@
+{
+ "fold": "R",
+ "status": "COMPLETE",
+ "n_counted": 30,
+ "n_complete": 30,
+ "n_failed": 0,
+ "paused_by_time_guard": false,
+ "paused_by_memory_guard": false,
+ "elapsed_s": 10182.014149665833,
+ "tuning_origins": [
+  105,
+  107,
+  109,
+  111,
+  113,
+  115,
+  117,
+  118
+ ],
+ "labels_requested_origins": [
+  105,
+  107,
+  109,
+  111,
+  113,
+  115,
+  117,
+  118
+ ],
+ "sampler": {
+  "seed": 20261201,
+  "n_startup_trials": 10,
+  "multivariate": true
+ },
+ "n_trials": 30
+}

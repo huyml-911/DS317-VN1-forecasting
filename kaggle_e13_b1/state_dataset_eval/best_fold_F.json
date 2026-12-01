@@ -1,0 +1,23 @@
+{
+ "fold": "F",
+ "trial_number": 19,
+ "value": 79.92149436688878,
+ "params": {
+  "eta": 0.049306974836742276,
+  "leaves": 85,
+  "m": 809,
+  "lambda": 0.41509628626747375,
+  "colsample": 0.9324378814220373
+ },
+ "best_random_start": {
+  "number": 7,
+  "value": 79.94369900603351
+ },
+ "best_tpe": {
+  "number": 19,
+  "value": 79.92149436688878
+ },
+ "trial0_value": 81.4815875116364,
+ "journal_sha256": "f3231b6349a1412109bfe0f2e57af3acdf8e52554539bd4a16f0cfecc73a9576",
+ "n_counted": 30
+}
