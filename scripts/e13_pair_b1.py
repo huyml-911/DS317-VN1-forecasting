@@ -17,6 +17,8 @@ the labels of the tuning block only, because labels reach the optimisation proce
 from __future__ import annotations
 
 import argparse
+import ctypes
+import gc
 import hashlib
 import importlib.util
 import json
@@ -120,6 +122,56 @@ class BCtx:
         self.fit, self.vn1_blend, self.vn1_gbm = fit_ctx, vn1_blend, vn1_gbm
 
 
+# ------------------------------------------------------------------ host memory: release after every fit, log RSS, pause before the container kills the process
+RSS_PAUSE_FRACTION = 0.85                                                      # pause (state PAUSED, journal kept) above this share of the container RAM limit
+
+
+class MemoryPause(Exception):
+    """Raised between fits when the process RSS passes the pause threshold; the study is paused and can be resumed from its journal."""
+
+
+def mem_limit_mb():
+    """Container RAM limit in MB: E13_RSS_LIMIT_MB if set, else the cgroup limit (v2 then v1), capped by the machine RAM."""
+    env = os.environ.get("E13_RSS_LIMIT_MB")
+    if env:
+        return float(env)
+    limit = float("inf")
+    for path in ("/sys/fs/cgroup/memory.max", "/sys/fs/cgroup/memory/memory.limit_in_bytes"):
+        try:
+            raw = Path(path).read_text().strip()
+            if raw.isdigit():
+                limit = min(limit, int(raw) / 2 ** 20)
+        except OSError:
+            pass
+    try:
+        import psutil
+        limit = min(limit, psutil.virtual_memory().total / 2 ** 20)
+    except Exception:
+        pass
+    return limit
+
+
+def release_memory():
+    """Collect the reference cycles that keep each fit's Booster and DMatrix alive, then hand freed heap pages back to the OS (glibc)."""
+    gc.collect()
+    try:
+        ctypes.CDLL("libc.so.6").malloc_trim(0)
+    except (OSError, AttributeError):
+        pass
+
+
+def check_memory(where, limit_mb=None, fraction=RSS_PAUSE_FRACTION):
+    """Return the current RSS in MB; raise MemoryPause when it exceeds fraction of the limit even after a release."""
+    rss = P0.rss_mb()
+    limit = mem_limit_mb() if limit_mb is None else limit_mb
+    if rss > fraction * limit:
+        release_memory()
+        rss = P0.rss_mb()
+        if rss > fraction * limit:
+            raise MemoryPause(f"{where}: RSS {rss:.0f} MB above {fraction:.0%} of the {limit:.0f} MB limit")
+    return rss
+
+
 # ------------------------------------------------------------------ one XGBoost fit and forecast
 def fit_forecast(bctx, o, seed, hp, rounds, patience, mds0, with_hash=False):
     """Forecast of the GBM component at origin o (same path as pair A fit_xgb, hyperparameters as arguments)."""
@@ -148,6 +200,7 @@ def fit_forecast(bctx, o, seed, hp, rounds, patience, mds0, with_hash=False):
             "stopped_early": fit["stopped_early"], "hash": hashes, "rows": hashes["n"], "finite_nonneg": ok, "max_delta_step_used": mds,
             "fallback_used": fallback, "unseen_category_cells": unseen, "max_delta_step_config": P0.config_mds(bst)}
     del data, bst, Xo
+    release_memory()                                                           # the Booster and DMatrix sit in reference cycles; free them now
     return out.astype(np.float32), info
 
 
@@ -155,8 +208,10 @@ def trial_objective(bctx, vault, hp, origins, rounds, patience, mds0, seed=0):
     """Mean over the tuning origins of the full VN1 of the published-weight blend (and, for logging only, of the GBM alone)."""
     per, gper, trees, secs, fallbacks = [], [], [], [], 0
     t0 = time.time()
+    rss_max = 0.0
     for o in origins:
         gbm, info = fit_forecast(bctx, o, seed, hp, rounds, patience, mds0)
+        rss_max = max(rss_max, check_memory(f"after the fit at origin {o}"))
         if not info["finite_nonneg"]:
             return {"value": float("nan"), "reason": f"non-finite forecast at origin {o}", "seconds": time.time() - t0}
         store, group, c2 = vault.row(o)
@@ -166,7 +221,7 @@ def trial_objective(bctx, vault, hp, origins, rounds, patience, mds0, seed=0):
         fallbacks += int(info["fallback_used"])
         del store, gbm
     return {"value": float(np.mean(per)), "per_origin": [float(x) for x in per], "gbm_alone_mean": float(np.mean(gper)), "trees_mean": float(np.mean(trees)),
-            "fallbacks": fallbacks, "seconds": time.time() - t0}
+            "fallbacks": fallbacks, "seconds": time.time() - t0, "rss_mb_max": rss_max}
 
 
 # ------------------------------------------------------------------ the Optuna study (resumable)
@@ -223,15 +278,26 @@ def run_study(fold, bctx, vault, out, matched, n_trials=N_TRIALS, rounds=TUNE_RO
     log(f"fold {fold}: study with {session['counted_at_start']} counted trials, stale running {len(session['stale_running'])}, optuna {optuna.__version__}", flush=True)
     longest = 0.0
     objective_fn = objective_fn or trial_objective
-    paused = False
+    paused = mem_paused = False
     while counted() < n_trials:
         if time_budget_s is not None and longest > 0 and (time.time() - t_start) + 1.25 * longest > time_budget_s:
             paused = True
             log(f"fold {fold}: time guard, pausing after {counted()} counted trials (longest trial {longest:.0f}s)", flush=True)
             break
+        try:
+            check_memory("before a trial")
+        except MemoryPause as e:
+            paused = mem_paused = True
+            log(f"fold {fold}: memory guard, pausing after {counted()} counted trials ({e})", flush=True)
+            break
         trial = study.ask()
         hp = suggest_hp(trial)
-        res = objective_fn(bctx, vault, hp, tune_origins, rounds, patience, matched["max_delta_step"])
+        try:
+            res = objective_fn(bctx, vault, hp, tune_origins, rounds, patience, matched["max_delta_step"])
+        except MemoryPause as e:                                                # the trial stays RUNNING in the journal; the next session re-runs it
+            paused = mem_paused = True
+            log(f"fold {fold}: memory guard, pausing inside trial {trial.number} ({e}); the trial will be re-run on resume", flush=True)
+            break
         longest = max(longest, res["seconds"])
         trial.set_user_attr("detail", res)
         if np.isfinite(res["value"]):
@@ -239,11 +305,12 @@ def run_study(fold, bctx, vault, out, matched, n_trials=N_TRIALS, rounds=TUNE_RO
         else:
             study.tell(trial, state=TS.FAIL)
         log(f"fold {fold} trial {trial.number:2d}: objective {res['value']:.3f}, GBM alone {res.get('gbm_alone_mean', float('nan')):.3f}, "
-            f"trees {res.get('trees_mean', float('nan')):.0f}, {res['seconds']:.0f}s, {hp}", flush=True)
-    return finish_study(fold, study, out, n_trials, paused, rlog, t_start, vault, TS)
+            f"trees {res.get('trees_mean', float('nan')):.0f}, {res['seconds']:.0f}s, RSS {P0.rss_mb():.0f} MB (max in trial {res.get('rss_mb_max', float('nan')):.0f}), {hp}", flush=True)
+        release_memory()
+    return finish_study(fold, study, out, n_trials, paused, rlog, t_start, vault, TS, mem_paused)
 
 
-def finish_study(fold, study, out, n_trials, paused, rlog, t_start, vault, TS):
+def finish_study(fold, study, out, n_trials, paused, rlog, t_start, vault, TS, mem_paused=False):
     trials = []
     for t in study.get_trials(deepcopy=True):
         trials.append({"number": t.number, "state": t.state.name, "value": t.value, "params": t.params, "detail": t.user_attrs.get("detail"),
@@ -251,7 +318,7 @@ def finish_study(fold, study, out, n_trials, paused, rlog, t_start, vault, TS):
     n_counted = sum(1 for t in trials if t["state"] in ("COMPLETE", "FAIL") and not t["crashed"])
     done = [t for t in trials if t["state"] == "COMPLETE"]
     status = "COMPLETE" if n_counted >= n_trials else "PAUSED"
-    state = {"fold": fold, "status": status, "n_counted": n_counted, "n_complete": len(done), "n_failed": n_counted - len(done), "paused_by_time_guard": paused,
+    state = {"fold": fold, "status": status, "n_counted": n_counted, "n_complete": len(done), "n_failed": n_counted - len(done), "paused_by_time_guard": paused and not mem_paused, "paused_by_memory_guard": mem_paused,
              "elapsed_s": time.time() - t_start, "tuning_origins": list(FOLDS[fold]["tune"]), "labels_requested_origins": sorted(set(vault.requested)),
              "sampler": {"seed": SAMPLER_SEED, "n_startup_trials": N_STARTUP, "multivariate": True}, "n_trials": n_trials}
     jdump(out / f"trials_fold_{fold}.json", trials)
@@ -820,6 +887,39 @@ def selftest():
         assert sum(x["state"] == "COMPLETE" for x in tr) == NTR and len(tr) == NTR + 1
         s3 = run_study("F", bctx, mk(), out, matched, n_trials=NTR, rounds=ROUNDS, patience=PAT, log=lambda *a, **k: None)
         assert s3["n_counted"] == NTR and len(json.loads((out / "trials_fold_F.json").read_text(encoding="utf-8"))) == NTR + 1, "a finished study must not add trials"
+    # 4b. memory guard: a trial that trips it leaves the study PAUSED and resumable; release_memory frees fit garbage
+    with tempfile.TemporaryDirectory() as td:
+        tmp, out = Path(td) / "cache", Path(td) / "out"
+        tmp.mkdir()
+        bctx, make_row, _ = make_fake_b1(tmp, 220, needed_origins(tune_o), 15000)
+        mk = lambda: LabelVault(make_row, tune_o, "test")
+        os.environ["E13_RSS_LIMIT_MB"] = "1"                                    # every process is above 85 percent of 1 MB
+        try:
+            m1 = run_study("F", bctx, mk(), out, matched, n_trials=NTR, rounds=ROUNDS, patience=PAT, log=lambda *a, **k: None)
+        finally:
+            del os.environ["E13_RSS_LIMIT_MB"]
+        assert m1["status"] == "PAUSED" and m1["paused_by_memory_guard"] and not m1["paused_by_time_guard"] and m1["n_counted"] == 0, m1
+        os.environ["E13_RSS_LIMIT_MB"] = str(P0.rss_mb() + 100000)             # trips only inside a trial: plain objective that raises
+        try:
+            def pausing(bc, vt, hp, origins, rounds, patience, mds, seed=0):
+                raise MemoryPause("test")
+            m2 = run_study("F", bctx, mk(), out, matched, n_trials=NTR, rounds=ROUNDS, patience=PAT, log=lambda *a, **k: None, objective_fn=pausing)
+            assert m2["status"] == "PAUSED" and m2["paused_by_memory_guard"] and m2["n_counted"] == 0, m2
+            m3 = run_study("F", bctx, mk(), out, matched, n_trials=NTR, rounds=ROUNDS, patience=PAT, log=lambda *a, **k: None)
+        finally:
+            del os.environ["E13_RSS_LIMIT_MB"]
+        rl = json.loads((out / "resume_log_fold_F.json").read_text(encoding="utf-8"))
+        assert m3["status"] == "COMPLETE" and m3["n_counted"] == NTR and len(rl["sessions"]) == 3 and rl["crashed_trials"], (m3, rl)
+        assert all("rss_mb_max" in (t["detail"] or {}) for t in json.loads((out / "trials_fold_F.json").read_text(encoding="utf-8")) if t["state"] == "COMPLETE")
+        gc.disable()
+        try:
+            r0 = P0.rss_mb()
+            for _ in range(4):
+                fit_forecast(bctx, tune_o[0], 0, matched["hp"], ROUNDS, PAT, 0.0)
+            leaked = P0.rss_mb() - r0
+        finally:
+            gc.enable()
+        print(f"Bảo vệ bộ nhớ: tạm dừng PAUSED giữ nhật ký, tiếp tục chạy lại đúng lần thử đang dở; RSS tăng {leaked:.0f} MB sau 4 lần khớp khi tắt gc tự động", flush=True)
     print("Cơ chế nghiên cứu: dừng theo thời gian, tiếp tục từ nhật ký, phiên bị ngắt được chạy lại đúng tham số, không thêm lần thử quá 30: đạt", flush=True)
 
     # 5. evaluation end to end on synthetic data, then the report and the decision function

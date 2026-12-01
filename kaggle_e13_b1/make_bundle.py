@@ -6,6 +6,7 @@ Run from the project root.
         vn1-e13-b1-tune-f-gpu   fold F study (tune on origins 66 to 79)
         vn1-e13-b1-tune-r-gpu   fold R study (tune on origins 105 to 118)
         vn1-e13-b1-eval-gpu     evaluation of Before, the fold F winner and the fold R winner (needs the state dataset)
+      Option --only <kernel names> renders just those kernel folders and leaves the others (and what was pushed) untouched.
       Option --resume renders the two tuning kernels with the state dataset as an extra input (to continue a PAUSED study).
   python kaggle_e13_b1/make_bundle.py state --pulled <pulled output folder> [<folder> ...]
       Copies the study journals, trial tables, resume logs and best_fold_*.json of pulled tuning outputs into
@@ -82,13 +83,16 @@ def render_kernel(name, stage, fold, budget_h, extra_sources):
 def cmd_bundle(a):
     build_zip()
     kdir = HERE / "kernels"
-    if kdir.exists():
-        shutil.rmtree(kdir)
     extra = [STATE_ID] if a.resume else []
-    render_kernel("vn1-e13-b1-tune-f-gpu", "tune", "F", a.budget_h, extra)
-    render_kernel("vn1-e13-b1-tune-r-gpu", "tune", "R", a.budget_h, extra)
-    render_kernel("vn1-e13-b1-eval-gpu", "evaluate", "", a.budget_h, [STATE_ID])
-    print("kernel folders: vn1-e13-b1-tune-f-gpu, vn1-e13-b1-tune-r-gpu, vn1-e13-b1-eval-gpu (the evaluation kernel needs the state dataset " + STATE_ID + ")")
+    plan = {"vn1-e13-b1-tune-f-gpu": ("tune", "F", extra), "vn1-e13-b1-tune-r-gpu": ("tune", "R", extra), "vn1-e13-b1-eval-gpu": ("evaluate", "", [STATE_ID])}
+    if a.only:
+        assert set(a.only) <= set(plan), a.only
+        plan = {k: v for k, v in plan.items() if k in a.only}                    # render only these; the other kernel folders stay as pushed
+    elif kdir.exists():
+        shutil.rmtree(kdir)
+    for name, (stage, fold, ex) in plan.items():
+        render_kernel(name, stage, fold, a.budget_h, ex)
+    print("kernel folders rendered: " + ", ".join(plan) + " (the evaluation kernel needs the state dataset " + STATE_ID + ")")
     print("Nothing was uploaded or pushed.")
 
 
@@ -115,6 +119,7 @@ def main():
     sub = ap.add_subparsers(dest="cmd", required=True)
     b = sub.add_parser("bundle")
     b.add_argument("--resume", action="store_true", help="add the state dataset to the tuning kernels (continue a PAUSED study)")
+    b.add_argument("--only", nargs="+", help="render only these kernel folders and keep the others untouched (for example vn1-e13-b1-tune-f-gpu)")
     b.add_argument("--budget-h", type=float, default=8.0)
     s = sub.add_parser("state")
     s.add_argument("--pulled", nargs="+", required=True)
