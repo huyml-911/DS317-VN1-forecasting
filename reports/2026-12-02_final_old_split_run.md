@@ -93,4 +93,20 @@ Features for about 50 grid origins, then 72 GBM fits (V0, V1, V2 times 3 seeds t
 
 ## 8. Freeze addendum and execution status
 
-To be filled in later commits.
+### 8.1 Freeze addendum (implementation commit, before upload and push)
+
+| File | sha256 |
+| --- | --- |
+| scripts/final_old_split_run.py | 4f34695b9f24dba39f52219457da9913334661263f5e464395f556a17a850747 |
+| kaggle_final_old_split/kernel/runner.py | deb4633484ac77c911d5bc235a3364968a57995af75f5c072e6bc5ff8f3e1d0b |
+| kaggle_final_old_split/kernel/kernel-metadata.json | cde58cab104fcec573516cdcb7c0f6592322740658c4fdf30dd28a0ac5496233 |
+| kaggle_final_old_split/make_bundle.py | 3e869ae10d2788a4bd83b4182544b3f1e5cc47a9f096f32644e7ef6e6362d978 |
+| dataset zip final_old_split_source.zip (not committed) | 0afc90cea0f72753b4ef4e06154377fe2117f4c9defc8afdfbfbf8bb9ef59fb2 |
+
+The dataset holds data through 2024-01-01 and the saved Chronos-2 median arrays of the eight allowed origins only (only the `chronos2` array of those eight files was opened).
+Local selftest on synthetic data passed (guards, gates, leakage tests, end-to-end train with 3 seeds and 8 origins, V2 byte-identical to V1 outside Client 0, report tables and decision rule).
+The gate-failure path is covered by a unit check of the gate function; the kernel raises SystemExit when a gate fails.
+
+### 8.2 Execution status
+
+To be filled after the push.
