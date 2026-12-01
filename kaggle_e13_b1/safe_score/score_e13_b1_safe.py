@@ -14,6 +14,7 @@ HORIZON = 13
 MAX_ORIGIN = 117
 TARGET_CUTOFF = np.datetime64("2022-12-26")
 SEEDS = (0, 1, 2)
+FOLD_F_ORIGINS = (66, 68, 70, 72, 74, 76, 78, 79, 105, 107, 109, 111, 113, 115, 117)
 SELECTION_EXPECTED = (
     66, 68, 70, 72, 74, 76, 78, 79, 81, 83, 85, 87, 89, 91,
     92, 94, 96, 98, 100, 102, 104, 105, 107, 109, 111, 113, 115, 117,
@@ -112,7 +113,7 @@ def origin_files(root: Path, origin: int, seed: int) -> dict[str, Path]:
     }
 
 
-def quarter_score_rows(origins: tuple[int, ...], paired_by_seed: dict,
+def quarter_score_rows(cohort: str, origins: tuple[int, ...], paired_by_seed: dict,
                        scope_name: str, scope: np.ndarray) -> list[dict]:
     quarters = sorted({(str(date)[:4], (int(str(date)[5:7]) - 1) // 3 + 1)
                        for origin in origins for date in allowed_target_dates(origin)})
@@ -142,7 +143,7 @@ def quarter_score_rows(origins: tuple[int, ...], paired_by_seed: dict,
             for variant in VARIANTS:
                 per_variant[variant].append(mean_scores(seed_scores[variant]))
         before, after = (mean_scores(per_variant[name]) for name in VARIANTS)
-        rows.append({"quarter": f"{year}Q{quarter}", "scope": scope_name, "origins": len(contributing_origins),
+        rows.append({"cohort": cohort, "quarter": f"{year}Q{quarter}", "scope": scope_name, "origins": len(contributing_origins),
                      "partial_horizon_origins": len(partial_origins),
                      "before": before, "after": after,
                      "status": "incomplete" if len(contributing_origins) < 3 or before is None or after is None else "scored"})
@@ -180,6 +181,7 @@ def score_job(root: Path) -> dict:
               "Other 45 clients": client != 0}
 
     loaded: dict[tuple[int, int], dict] = {}
+    fold_f_scores: dict[tuple[int, int], dict[str, float]] = {}
     availability: dict[tuple[int, int], bool] = {}
     for seed in SEEDS:
         for origin in allowed_origins:
@@ -191,10 +193,12 @@ def score_job(root: Path) -> dict:
             before = load_array(paths["before"], ("gbm",))["gbm"].astype(np.float64)
             after = load_array(paths["R"], ("gbm",))["gbm"].astype(np.float64)
             expected_shape = (len(client), HORIZON)
-            if any(shared[name].shape != expected_shape for name in REQUIRED_SHARED):
+            if any(shared[name].shape != expected_shape for name in ("c2", "naive", "tsb", "actual", "valid")):
                 raise UnsafeInput(f"Shared origin {origin}, seed {seed} has an unexpected array shape")
-            if not np.isin(shared["group"], np.arange(len(GROUP_NAMES))).all():
-                raise UnsafeInput(f"Shared origin {origin}, seed {seed} has unknown groups")
+            if shared["group"].shape != (len(client),):
+                raise UnsafeInput(f"Shared origin {origin}, seed {seed} has an unexpected group shape")
+            if not np.issubdtype(shared["group"].dtype, np.integer) or (shared["group"] < 0).any():
+                raise UnsafeInput(f"Shared origin {origin}, seed {seed} has invalid group codes")
             if before.shape != expected_shape or after.shape != expected_shape:
                 raise UnsafeInput(f"Forecast origin {origin}, seed {seed} has an unexpected array shape")
             if not np.isfinite(shared["actual"]).all() or (shared["actual"] < 0).any():
@@ -203,7 +207,22 @@ def score_job(root: Path) -> dict:
                 "before": (shared, blend(shared, before, weights)),
                 "R": (shared, blend(shared, after, weights)),
             }
-            loaded[(seed, origin)] = {"shared": shared, "predictions": blended}
+            loaded[(seed, origin)] = {
+                "shared": shared,
+                "predictions": blended,
+                "scores": {variant: {scope_name: score_scope(prediction, shared, scope)
+                                     for scope_name, scope in scopes.items()}
+                           for variant, (_, prediction) in blended.items()},
+            }
+            if origin in FOLD_F_ORIGINS:
+                fold_f_path = allowed_path(root, Path("variants") / "F" / f"seed{seed}" / f"o{origin}.npz")
+                if not fold_f_path.is_file():
+                    continue
+                fold_f = load_array(fold_f_path, ("gbm",))["gbm"].astype(np.float64)
+                if fold_f.shape != expected_shape:
+                    raise UnsafeInput(f"Fold F forecast origin {origin}, seed {seed} has an unexpected shape")
+                fold_f_pred = blend(shared, fold_f, weights)
+                fold_f_scores[(seed, origin)] = score_scope(fold_f_pred, shared, scopes["Full VN1"])
 
     for split_name, (expected, protocol_count) in expected_sets.items():
         split_coverage = {}
@@ -234,14 +253,83 @@ def score_job(root: Path) -> dict:
                         origin_rows.append(score_scope(prediction, shared, scope))
                     by_seed.append(mean_scores(origin_rows))
                 scores[f"{split_name}|{scope_name}|{variant}"] = mean_scores(by_seed)
-            quarter_rows.extend(quarter_score_rows(tuple(common), paired_by_seed, scope_name, scope))
+            quarter_rows.extend(quarter_score_rows(split_name, tuple(common), paired_by_seed, scope_name, scope))
 
     complete = all(coverage[split]["common_across_seeds"]["complete"] for split in expected_sets)
     complete = complete and all(value is not None for value in scores.values())
+
+    def gain(after_variant: str, origins: tuple[int, ...], scope_name: str = "Full VN1") -> tuple[float, list[float]]:
+        per_seed = []
+        for seed in SEEDS:
+            before_rows = [scores_for_origin(seed, "before", origin, scope_name) for origin in origins]
+            after_rows = [scores_for_origin(seed, after_variant, origin, scope_name) for origin in origins]
+            before_mean, after_mean = mean_scores(before_rows), mean_scores(after_rows)
+            if before_mean is None or after_mean is None:
+                raise UnsafeInput(f"Cannot compute paired gain for {after_variant} on {origins}")
+            per_seed.append(after_mean["vn1"] - before_mean["vn1"])
+        return float(np.mean(per_seed)), per_seed
+
+    def scores_for_origin(seed: int, variant: str, origin: int, scope_name: str) -> dict[str, float] | None:
+        return loaded[(seed, origin)]["scores"][variant][scope_name]
+
+    # Reconstruct fold F paired gains only where its safe outputs exist.
+    def fold_f_gain(origins: tuple[int, ...]) -> tuple[float, list[float]]:
+        per_seed = []
+        for seed in SEEDS:
+            deltas = []
+            for origin in origins:
+                before_row = scores_for_origin(seed, "before", origin, "Full VN1")
+                fold_row = fold_f_scores.get((seed, origin))
+                if before_row is None or fold_row is None:
+                    raise UnsafeInput(f"Missing safe fold F pair at origin {origin}, seed {seed}")
+                deltas.append(fold_row["vn1"] - before_row["vn1"])
+            per_seed.append(float(np.mean(deltas)))
+        return float(np.mean(per_seed)), per_seed
+
+    early = tuple(o for o in SELECTION_EXPECTED if o in (66, 68, 70, 72, 74, 76, 78, 79))
+    late = tuple(o for o in SELECTION_EXPECTED if o in (105, 107, 109, 111, 113, 115, 117))
+    TF, perTF = fold_f_gain(early)
+    CF, perCF = fold_f_gain(late)
+    TR, perTR = gain("R", late)
+    CR, perCR = gain("R", early)
+    dS, perS = gain("R", SELECTION_EXPECTED)
+    g3s, _ = gain("R", SELECTION_EXPECTED, "Other 45 clients")
+    g3o, _ = gain("R", OLD_VALIDATION_EXPECTED, "Other 45 clients")
+    g4a, _ = gain("R", tuple(o for o in SELECTION_EXPECTED if o >= 78))
+    g4b, _ = gain("R", tuple(o for o in SELECTION_EXPECTED if o <= 76))
+    sf = max(0.30, float(np.std(perCF, ddof=1)))
+    sr = max(0.30, float(np.std(perCR, ddof=1)))
+    eps = 1e-9
+    gates = {
+        "G2_full_selection": dS <= 0.005,
+        "G3_other45_selection": g3s <= 0.10,
+        "G3_other45_old_validation": g3o <= 0.10,
+        "G4_without_2021_origins": g4a <= -0.10,
+        "G4_without_2022_origins": g4b <= -0.10,
+    }
+    r1_by_fold = {"F": TF < 0 and CF <= 0.5 * TF + eps,
+                  "R": TR < 0 and CR <= 0.5 * TR + eps}
+    r2_by_fold = {"F": CF <= -2.0 * sf + eps,
+                  "R": CR <= -2.0 * sr + eps}
+    gate_results = {
+        "R1": {"coverage": "incomplete", "by_fold_partial": r1_by_fold,
+               "quantities": {"T_F": TF, "C_F": CF, "T_R": TR, "C_R": CR}},
+        "R2": {"coverage": "incomplete", "by_fold_partial": r2_by_fold,
+               "quantities": {"C_F": CF, "s_F": sf, "required_C_F": -2.0 * sf,
+                              "C_R": CR, "s_R": sr, "required_C_R": -2.0 * sr}},
+        "R3": {"coverage": "incomplete", "subchecks_partial": gates,
+               "quantities": {"delta_selection_full": dS, "delta_selection_other45": g3s,
+                              "delta_old_validation_other45": g3o, "delta_without_2021": g4a,
+                              "delta_without_2022": g4b}},
+        "R4": {"coverage": "28/29 selection origins", "seeds_improved": int(sum(x < 0 for x in perS)),
+               "required": 2, "selection_gain_by_seed": perS},
+        "verdict": "NOT ASSESSED: origin 118 was excluded to honor the 2022 target-date cutoff",
+    }
     return {"status": "complete" if complete else "incomplete coverage",
             "scope": {"origin_min": 66, "origin_max": 117, "target_date_max": "2022-12-26",
                       "seeds": list(SEEDS), "variants": list(VARIANTS)},
-            "coverage": coverage, "scores": scores, "quarterly": quarter_rows}
+            "coverage": coverage, "scores": scores, "quarterly": quarter_rows,
+            "registered_rules": gate_results}
 
 
 def markdown_report(result: dict) -> str:
@@ -271,13 +359,23 @@ def markdown_report(result: dict) -> str:
             lines.append(f"| {split} | {scope} | {variant} | n/a | n/a | n/a |")
         else:
             lines.append(f"| {split} | {scope} | {variant} | {value['mae']:.4f} | {value['bias']:.4f} | {value['vn1']:.4f} |")
+    rules = result["registered_rules"]
+    lines += ["", "## Preregistered R1-R4 diagnostics", "",
+              "The following values use only safe origins and are partial diagnostics.",
+              "No R1-R4 rule is declared passed or failed because origin 118 is excluded.", "",
+              "| Rule | Safe diagnostic | Status |", "| --- | --- | --- |",
+              f"| R1 retention | F: T={rules['R1']['quantities']['T_F']:+.4f}, C={rules['R1']['quantities']['C_F']:+.4f}; R: T={rules['R1']['quantities']['T_R']:+.4f}, C={rules['R1']['quantities']['C_R']:+.4f} | incomplete coverage |",
+              f"| R2 minimum effect | F: C={rules['R2']['quantities']['C_F']:+.4f}, threshold={rules['R2']['quantities']['required_C_F']:+.4f}; R: C={rules['R2']['quantities']['C_R']:+.4f}, threshold={rules['R2']['quantities']['required_C_R']:+.4f} | incomplete coverage |",
+              f"| R3 no-harm subchecks | {rules['R3']['subchecks_partial']} | incomplete coverage |",
+              f"| R4 seed consistency | {rules['R4']['seeds_improved']}/3 seeds improved on 28/29 selection origins | partial, not a gate verdict |",
+              f"| Overall | {rules['verdict']} | not assessed |"]
     lines += ["", "## Quarterly scores", "", "Quarterly values use actual-revenue weights within each origin and quarter.",
               "Partial-horizon origin counts identify forecasts that cross a quarter boundary.", "Fewer than three contributing origins are flagged.", "",
-              "| Quarter | Scope | Origins | Partial horizons | Before MAE | After MAE | Before VN1 | After VN1 | Status |",
-              "| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |"]
+             "| Split | Quarter | Scope | Origins | Partial horizons | Before MAE | After MAE | Before VN1 | After VN1 | Status |",
+             "| --- | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | --- |"]
     seen = set()
     for row in result["quarterly"]:
-        key = (row["quarter"], row["scope"])
+        key = (row["cohort"], row["quarter"], row["scope"])
         if key in seen:
             continue
         seen.add(key)
@@ -287,7 +385,7 @@ def markdown_report(result: dict) -> str:
         before, after = row["before"], row["after"]
         values = ("n/a", "n/a", "n/a", "n/a") if before is None or after is None else (
             f"{before['mae']:.4f}", f"{after['mae']:.4f}", f"{before['vn1']:.4f}", f"{after['vn1']:.4f}")
-        lines.append(f"| {row['quarter']} | {row['scope']} | {row['origins']} | {row['partial_horizon_origins']} | "
+        lines.append(f"| {row['cohort']} | {row['quarter']} | {row['scope']} | {row['origins']} | {row['partial_horizon_origins']} | "
                      f"{values[0]} | {values[1]} | {values[2]} | {values[3]} | {status} |")
     if result["status"] != "complete":
         lines += ["", "## Incomplete coverage report", "", "This scoring run is incomplete and must not be treated as a completed experiment.",

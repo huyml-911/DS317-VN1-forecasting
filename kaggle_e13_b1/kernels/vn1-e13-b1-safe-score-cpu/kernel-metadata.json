@@ -1,0 +1,17 @@
+{
+  "id": "quyenuit24/vn1-e13-b1-safe-score-cpu",
+  "title": "VN1 E13 B1 Safe Score CPU",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": false,
+  "machine_shape": "",
+  "dataset_sources": [
+    "quyenuit24/vn1-e13-b1-safe-score-20261201"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}

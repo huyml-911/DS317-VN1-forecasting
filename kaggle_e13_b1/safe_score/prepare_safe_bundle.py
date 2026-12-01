@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[2]
 SAFE_ORIGINS = (66, 68, 70, 72, 74, 76, 78, 79, 81, 83, 85, 87, 89, 91, 92, 94, 96,
                 98, 100, 102, 104, 105, 107, 109, 111, 113, 115, 117)
 SEEDS = (0, 1, 2)
+F_ORIGINS = (66, 68, 70, 72, 74, 76, 78, 79, 105, 107, 109, 111, 113, 115, 117)
 CUTOFF = pd.Timestamp("2022-12-26")
 
 
@@ -45,7 +46,7 @@ def main() -> None:
     np.savez_compressed(out / "meta.npz", client=client_values)
     (out / "trong_so_tron.json").write_text(json.dumps(weights, ensure_ascii=False, indent=2), encoding="utf-8")
 
-    for rel in (Path("shared"), Path("variants/before"), Path("variants/R")):
+    for rel in (Path("shared"), Path("variants/before"), Path("variants/R"), Path("variants/F")):
         (out / rel).mkdir(parents=True, exist_ok=True)
     expected = 0
     for origin in SAFE_ORIGINS:
@@ -60,7 +61,8 @@ def main() -> None:
                 raise FileNotFoundError(src)
             shutil.copy2(src, out / kind / src.name)
             expected += 1
-        for variant in ("before", "R"):
+        variants = ("before", "R", "F") if origin in F_ORIGINS else ("before", "R")
+        for variant in variants:
             for seed in SEEDS:
                 src = safe_source / "variants" / variant / f"seed{seed}" / f"o{origin}.npz"
                 if not src.is_file():
