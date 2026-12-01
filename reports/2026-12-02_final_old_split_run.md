@@ -109,4 +109,8 @@ The gate-failure path is covered by a unit check of the gate function; the kerne
 
 ### 8.2 Execution status
 
-To be filled after the push.
+- Dataset `quyenuit24/vn1-final-old-split-source-20261202` uploaded (private) and reported ready.
+- Kernel `quyenuit24/vn1-final-old-split-cpu` (version 1, CPU, private) pushed.
+- Status returned by Kaggle about 20 seconds after the push: `KernelWorkerStatus.RUNNING`.
+- Nothing is pulled, scored or interpreted until the status is COMPLETE.
+- Next step: pull `/kaggle/working/final_old_split/` and run `scripts/final_old_split_run.py report`, then append the tables and the decision to this file.
