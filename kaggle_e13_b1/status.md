@@ -29,3 +29,11 @@ Nothing pulled or interpreted.
 - Fold R pushed as kernel version 2 with datasets source and state-r (resume).
   Status returned by Kaggle after the push: KernelWorkerStatus.QUEUED (two checks about one minute apart, both QUEUED).
 - Nothing pulled or interpreted.
+
+## Update after both tuning folds COMPLETE (2026-12-01)
+
+- Fold F and fold R tuning kernels (latest runs) ended COMPLETE with 30 counted trials each; details and best parameters are in `reports/2026-12-01_e13_pair_b1.md` section 14 (commit 0ef8199).
+- Evaluation state dataset `quyenuit24/vn1-e13-b1-eval-state-20261201` created (status ready).
+- Evaluation kernel `quyenuit24/vn1-e13-b1-eval-gpu` pushed as version 1 (GPU, weeks at most 2023-01-02).
+  Status returned by Kaggle: KernelWorkerStatus.RUNNING (checked right after the push and about one minute later).
+- Nothing was scored or interpreted.
