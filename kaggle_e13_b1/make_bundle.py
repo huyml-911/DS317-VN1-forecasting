@@ -7,8 +7,8 @@ Run from the project root.
         vn1-e13-b1-tune-r-gpu   fold R study (tune on origins 105 to 118)
         vn1-e13-b1-eval-gpu     evaluation of Before, the fold F winner and the fold R winner (needs the state dataset)
       Option --only <kernel names> renders just those kernel folders and leaves the others (and what was pushed) untouched.
-      Option --resume renders the two tuning kernels with the state dataset as an extra input (to continue a PAUSED study).
-  python kaggle_e13_b1/make_bundle.py state --pulled <pulled output folder> [<folder> ...]
+      Option --resume renders the tuning kernels with their state dataset as an extra input (fold F: state, fold R: state-r) to continue a PAUSED or killed study.
+  python kaggle_e13_b1/make_bundle.py state [--fold-r] --pulled <pulled output folder> [<folder> ...]
       Copies the study journals, trial tables, resume logs and best_fold_*.json of pulled tuning outputs into
       kaggle_e13_b1/state_dataset/e13_b1/ and writes its dataset-metadata.json. Used to resume a paused study and as the evaluation input.
 
@@ -35,6 +35,8 @@ SELECT = (66, 68, 70, 72, 74, 76, 78, 79, 81, 83, 85, 87, 89, 91, 92, 94, 96, 98
 OWNER = "quyenuit24"
 DATASET_ID = f"{OWNER}/vn1-e13-b1-source-20261201"
 STATE_ID = f"{OWNER}/vn1-e13-b1-state-20261201"
+STATE_R_ID = f"{OWNER}/vn1-e13-b1-state-r-20261201"          # separate fold R state dataset (the combined state hits the name clash)
+STATE_R_DIR = HERE / "state_dataset_r"
 OUR_SCRIPTS = ("e9_1_fresh_rows.py", "e13_p0_probe.py", "e13_pair_a.py", "e13_pair_b1.py")
 ALLOWED_PREFIX = ("scripts/", "thu_nghiem_toi_uu/", "mo_hinh/", "clean/vn1_long.parquet", "meta/keep_idx.npy", "config/")
 STATE_PATTERNS = ("best_fold_*.json", "trials_fold_*.json", "tune_state_fold_*.json", "resume_log_fold_*.json", "study_fold_*.journal")
@@ -83,8 +85,8 @@ def render_kernel(name, stage, fold, budget_h, extra_sources):
 def cmd_bundle(a):
     build_zip()
     kdir = HERE / "kernels"
-    extra = [STATE_ID] if a.resume else []
-    plan = {"vn1-e13-b1-tune-f-gpu": ("tune", "F", extra), "vn1-e13-b1-tune-r-gpu": ("tune", "R", extra), "vn1-e13-b1-eval-gpu": ("evaluate", "", [STATE_ID])}
+    extra = [STATE_ID] if a.resume else []                      # fold F resumes from the fold F state dataset; fold R from STATE_R_ID
+    plan = {"vn1-e13-b1-tune-f-gpu": ("tune", "F", extra), "vn1-e13-b1-tune-r-gpu": ("tune", "R", [STATE_R_ID] if a.resume else []), "vn1-e13-b1-eval-gpu": ("evaluate", "", [STATE_ID])}
     if a.only:
         assert set(a.only) <= set(plan), a.only
         plan = {k: v for k, v in plan.items() if k in a.only}                    # render only these; the other kernel folders stay as pushed
@@ -97,7 +99,8 @@ def cmd_bundle(a):
 
 
 def cmd_state(a):
-    target = STATE_DIR / "e13_b1"
+    state_dir, state_id = (STATE_R_DIR, STATE_R_ID) if a.fold_r else (STATE_DIR, STATE_ID)
+    target = state_dir / "e13_b1"
     if target.exists():
         shutil.rmtree(target)
     target.mkdir(parents=True)
@@ -108,8 +111,8 @@ def cmd_state(a):
                 assert not (target / f.name).exists(), f"two pulled folders hold {f.name}"
                 shutil.copy2(f, target / f.name)
                 copied.append(f.name)
-    meta = {"title": "VN1 E13 B1 State 20261201", "id": STATE_ID, "licenses": [{"name": "unknown"}]}
-    (STATE_DIR / "dataset-metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
+    meta = {"title": "VN1 E13 B1 State R 20261201" if a.fold_r else "VN1 E13 B1 State 20261201", "id": state_id, "licenses": [{"name": "unknown"}]}
+    (state_dir / "dataset-metadata.json").write_text(json.dumps(meta, indent=2) + "\n", encoding="utf-8")
     print("state dataset files:", ", ".join(copied) or "none")
     print("Nothing was uploaded or pushed.")
 
@@ -123,6 +126,7 @@ def main():
     b.add_argument("--budget-h", type=float, default=8.0)
     s = sub.add_parser("state")
     s.add_argument("--pulled", nargs="+", required=True)
+    s.add_argument("--fold-r", action="store_true", help="write the separate fold R state dataset (state_dataset_r, id vn1-e13-b1-state-r-20261201)")
     a = ap.parse_args()
     (cmd_bundle if a.cmd == "bundle" else cmd_state)(a)
 
