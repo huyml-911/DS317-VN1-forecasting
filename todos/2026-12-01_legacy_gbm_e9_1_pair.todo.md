@@ -19,6 +19,15 @@ Measure the effect of adding only E9.1 fresh partial-horizon training rows to th
 - Do not inspect, score, or reuse any confirmation or 2023 test forecasts, labels, errors, or result tables.
 - Exclude Client 0 unless source metadata establishes that its labels are trusted for all included origins; otherwise report Full VN1 and the other 45 clients.
 
+## Safe source-filter procedure and stop condition
+
+- Construct a source bundle that materializes only target weeks through 2022-12-26, the last weekly target date on or before the 2022-12-31 cutoff.
+- Use Parquet row-group and page metadata to prove that future-date sales pages can be skipped before any future sales values are decoded.
+- Stop without filtering or scoring if a row group or data page spans the cutoff and no exact page index can exclude all later targets.
+- The existing E7.1 Parquet source has one row group spanning 2020-07-06 through 2023-01-02 and no sales column or offset page index, so the current source fails this safety condition.
+- If a separately prepared cutoff-safe source becomes available, run the paired CPU comparison on only the 28 selection origins and three old-validation origins registered above.
+- Reuse no output unless the exact source version, runtime environment, seed, per-origin paired training, and scoring provenance are all verifiable.
+
 ## Scoring and preregistered decision rules
 
 - For each arm and split, report Full VN1, other-45 VN1, MAE, and signed bias using paired origin-level metrics.
@@ -32,5 +41,5 @@ Measure the effect of adding only E9.1 fresh partial-horizon training rows to th
 
 ## Execution status
 
-- Not executed on the safe scope because the available E9.1 bundle and runner include origin 118 and load source data extending beyond the cutoff.
-- Resume only with a source bundle whose underlying data have already been safely restricted to targets through 2022-12-31, or an independently verifiable eligible forecast bundle.
+- Not executed because the available E9.1 Parquet row group mixes eligible and post-cutoff dates without page indexes that can prove future labels are skipped.
+- Resume only with a source bundle whose underlying data are already restricted to targets through 2022-12-26, or an independently verifiable eligible forecast bundle.

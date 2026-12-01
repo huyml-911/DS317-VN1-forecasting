@@ -38,9 +38,31 @@ Kaggle CLI authentication and the kernel's completion status were verified from 
 
 The E9.1 source archive SHA-256 is `A0DB831A62B74BF3E727CD052DD7B74CD9E32B975BF3E4575C72315B20176160`.
 
-The local source parquet footer reports that both row groups span dates through 2024-01-01, so row-group selection cannot produce a safe cutoff bundle without reading mixed-date row-group data.
+The exact E7.1 Parquet bundled into E9.1 has one row group spanning 2020-07-06 through 2023-01-02 and has no sales page indexes.
 
-No existing forecast archive, confirmation result, 2023 test result, or label was opened or reused.
+Because that row group contains both eligible dates and dates after the 2022-12-31 cutoff, metadata cannot guarantee a cutoff-only rerun through 2022-12-26 without decoding post-cutoff labels.
+
+The local E9.1 training-script SHA-256 is `6B4CE44CB62CA556A9685D1E4838396E52967D0DE8572954E2EF036163316358`.
+
+The local Kaggle-runner SHA-256 is `2D1EEBCEA98F140C57D918F9BF26EFEE0D6AB0ADBF8C4AC3231C595E338C659A`.
+
+## Follow-up artifact audit
+
+Filesystem metadata confirms forecast-file paths exist for all 28 safe selection origins and all three safe old-validation origins.
+
+No forecast arrays, labels, output tables, or quarterly metrics were opened during this audit.
+
+The available Kaggle kernel metadata identifies the kernel and dataset slugs, CPU execution, and the runner's scikit-learn 1.8.0 install and assertion.
+
+The inspected metadata does not pin the exact dataset version or content hash consumed by the completed kernel run, and it does not record the Python runtime version.
+
+The per-origin file presence and current local code hashes therefore do not prove that the existing outputs used the exact source bundle and environment required for reuse.
+
+The available forecast paths were not reused, and no scorer was run.
+
+The exact E7.1 Parquet bundled into E9.1 has one row group spanning 2020-07-06 through 2023-01-02 and no sales page indexes. Row-group metadata therefore cannot isolate targets through 2022-12-26; a safe cutoff-only rerun cannot be guaranteed without decoding post-cutoff labels.
+
+No confirmation result, 2023 test result, or label was opened or reused.
 
 ## Safe protocol coverage
 
@@ -58,7 +80,7 @@ The final safe forecast week is week index 129, dated 2022-12-26.
 
 The resulting partial protocol is 28 safe selection origins and three safe old-validation origins.
 
-No selection or old-validation forecast was available in a verified cutoff-safe bundle, so the measured contributing-origin count is zero for both protocols.
+No selection or old-validation forecast was available in a provenance-verified cutoff-safe bundle, so the measured contributing-origin count is zero for both protocols.
 
 Client 0 label trust was not established from the inspected source code or metadata, so Client 0 is excluded.
 
@@ -93,4 +115,6 @@ The Kaggle CPU runner is available, but its registered input bundle contains the
 
 The local parquet metadata also shows mixed-date row groups extending through 2024-01-01, and no already-filtered source bundle was available.
 
-The blocker is a verifiably safe source bundle restricted to target weeks through 2022-12-31; the experiment can resume once such a bundle is available.
+The CPU rerun cannot safely proceed because the available source does not guarantee a cutoff-only materialization through 2022-12-26.
+
+The experiment can resume when a source bundle restricted through 2022-12-26 and its exact runtime provenance are available.
