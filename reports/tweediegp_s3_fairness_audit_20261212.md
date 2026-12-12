@@ -63,3 +63,10 @@ Before implementation, Quyền must document the source and long-form column nam
 13. Never use either holdout's final result to design a subsequent experiment, and mark any analysis that already viewed holdout as contaminated rather than evidence.
 
 No local code modification was necessary; this artifact is an audit only.
+
+## Upstream source pin, 2026-12-12
+
+The official TweedieGP repository is now included as a Git submodule at `third_party/TweedieGP`, pinned to commit `2567d1322c8cc65f19df4f2d1774c610b167fb66`.
+This source-only addition did not modify upstream files or retrieve datasets.
+After cloning this repository, initialize the pinned source with `git submodule update --init third_party/TweedieGP`.
+Run the same command to update an existing checkout to the commit recorded by this repository.

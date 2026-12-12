@@ -1,0 +1,3 @@
+[submodule "third_party/TweedieGP"]
+	path = third_party/TweedieGP
+	url = https://github.com/StefanoDamato/TweedieGP.git
