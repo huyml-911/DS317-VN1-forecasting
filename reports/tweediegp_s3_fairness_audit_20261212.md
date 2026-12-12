@@ -70,3 +70,35 @@ The official TweedieGP repository is now included as a Git submodule at `third_p
 This source-only addition did not modify upstream files or retrieve datasets.
 After cloning this repository, initialize the pinned source with `git submodule update --init third_party/TweedieGP`.
 Run the same command to update an existing checkout to the commit recorded by this repository.
+
+## 2026-12-12 source-to-source audit of local VN1 S3/Tweedie
+
+The audit inspected tracked path names first, then only the named local source files and the clean pinned upstream files, without loading data, forecasts, holdout artifacts, prior reports, or logs.
+The pinned upstream checkout is 2567d1322c8cc65f19df4f2d1774c610b167fb66, and the inspected README.md, LICENSE, environment.yml, src/utils/dataloader.py, src/tweediegp/main.py, and src/tweediegp/intermittent_gp.py have no working-tree changes.
+The tracked local source inventory under scripts/ contains 03_cluster.py, 06_forecast.py, 07_forecast_v2.py, e9_2_hurdle.py, final_old_split_run.py, and other task-named Python scripts, but no Tweedie or S3 adapter path, while project/vn1_competition does not exist locally.
+A scoped case-insensitive search of README.md and scripts/03_cluster.py, scripts/06_forecast.py, scripts/07_forecast_v2.py, scripts/e9_2_hurdle.py, scripts/final_old_split_run.py, scripts/hoc_sau_mo_hinh.py, and scripts/10_hoc_sau.py found no TweedieGP or intermittentGP reference and no S3 implementation.
+The incidental letters s3 in scripts/final_old_split_run.py are local variable names, not an S3 method.
+The local ADI rule is age divided by the positive-sales count and uses the 1.32 boundary in scripts/06_forecast.py:63-76, with the analogous classification in scripts/03_cluster.py:77-102.
+The existing local forecast path uses HistGradientBoostingRegressor with Poisson loss in scripts/06_forecast.py:175 and scripts/07_forecast_v2.py:158-170, so the ADI feature in scripts/07_forecast_v2.py:48-67 does not establish a Tweedie treatment.
+The local weekly source interface is scripts/06_forecast.py:337-357, which builds aligned unique_id-by-week revenue and sales matrices, weekly dates, client metadata, history starts, and invalid-label flags from clean/vn1_long.parquet.
+The existing 13-week origin and seed conventions are scripts/06_forecast.py:47-53 and scripts/07_forecast_v2.py:144-170, and the existing origin-level VN1 scorer is scripts/07_forecast_v2.py:190-203.
+No local source inspected implements an ADI greater than 1.32 Tweedie subset, a per-origin intermittentGP fit, a Tweedie seed and failure policy, mapped S3 forecast output, or a paired S3 scorer across both required protocols.
+The path clean/vn1_long.parquet exists, while third_party/TweedieGP/data/M5/data.csv, third_party/TweedieGP/data/VN1/data.csv, third_party/TweedieGP/trained_models, and project/vn1_competition do not exist, based on path checks only.
+
+The upstream README.md:59 states that its experimental CSV stores one time series per row, and src/utils/dataloader.py:11-22 defines M5 as 30,490 daily rows, length 1,969, horizon 28, read from data/M5/data.csv.
+The upstream CLI src/tweediegp/main.py:27-28 advertises VN1 and Tweedie, but src/utils/dataloader.py:20-22 rejects VN1 and has no VN1 metadata, so the stock CLI cannot load VN1 despite the advertised choice.
+The upstream CLI uses --dataset_name in src/tweediegp/main.py:27, whereas README.md:76 shows --dataset, which is another source-level entrypoint mismatch.
+The upstream CLI src/tweediegp/main.py:73-84 drops rows with missing values, removes all-zero training rows, slices one fixed terminal horizon, and constructs a regular daily, weekly, or monthly time axis.
+The upstream CLI src/tweediegp/main.py:95-135 builds, fits, and predicts once per retained series, while src/tweediegp/main.py:148-168 saves unkeyed forecast arrays, so it has no VN1 origin loop, unique_id alignment, eligibility mask, or VN1 score.
+The reusable upstream entrypoint is intermittentGP(likelihood='tweedie', scaling='median-demand', ...) followed by build(train_x, train_y), fit(train_x, train_y), and predict(test_x), as defined in src/tweediegp/intermittent_gp.py:83-99 and 129-145 and 204-240.
+The upstream fit uses VariationalELBO and Adam learning rate 0.1 in src/tweediegp/intermittent_gp.py:172-194, and the CLI seeds Python and Torch to 42 by default in src/tweediegp/main.py:43 and 52-55.
+The upstream environment.yml:5-14 pins Python 3.11.0, Torch 2.2.0, GPyTorch 1.11, StatsForecast 1.7.6, and NumPy below 2, which requires a separate compatibility decision before execution.
+
+A concrete local adapter should be added as a new VN1 source module that calls the existing load_data and series_state functions, constructs an origin-specific eligible mask using finite ADI strictly greater than 1.32 from sales observed before that origin, and preserves unique_id and target-week ordering.
+For each approved origin and eligible series, the adapter should build train_y from only observed weekly revenue before the origin, map train_x and the next 13 test_x values to the same weekly calendar index, set the agreed seed, call the upstream intermittentGP build, fit, and predict methods, and record fit failures explicitly.
+The adapter should place each 13-week mean forecast into an identified unique_id-by-origin-by-target-week table, define the agreed fallback for excluded and failed series, and pass the complete paired Before and After forecast arrays to the existing VN1 scorer with identical valid-label masks.
+The old protocol requires four 2022 validation and four 2023 test origins, and the new protocol requires 29 selection and 22 confirmation origins, with holdout scoring only after each paired comparison is finalized.
+This source audit is not an experiment, and it reports no Before or After metric because no model or scorer was run.
+The request specifies ADI greater than 1.32 and an S3/Tweedie comparison, while the exact S3 population and control definition, revenue versus units target, fallback and failure policy, authoritative synchronized bundle and origin indices for the new split, scorer implementation to reuse, seed choice, and compatible local runtime remain unspecified or unverified by this permitted source-only audit.
+The existing VN1 weekly field names are visible in scripts/06_forecast.py:337-357, but actual row-level schema values and dataset contents were intentionally not opened.
+The preceding README flag comparison is a spelling difference rather than a proven runtime failure, because Python argparse normally accepts the unambiguous --dataset abbreviation for --dataset_name.
