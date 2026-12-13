@@ -137,3 +137,24 @@ Because the variant failed the preregistered three-step gate, no new stock CLI s
 The earlier stock single-series smoke remains a separate failed observation with 0/1 completed predictions and no checkpoint.
 M5 reproduction is not completed, and no valid M5 forecast, accuracy metric, or numerical concordance result exists.
 The remaining blocker is the step-2 TweedieGP loss overflow and resulting NaN `likelihood.raw_phi`; this diagnostic does not establish the calculation that causes the overflow.
+
+## Final bounded loss decomposition
+
+The one-factor comparison above changed only `linear_operator` 0.6.1 to 0.5.1; both versions gave finite step-1 loss `2.37721586227417`, positive infinite step-2 loss, negative infinite step-2 `likelihood.raw_phi` gradient, and a NaN `likelihood.raw_phi` parameter after Adam step 2.
+The final decomposition reused the verified 0.5.1 overlay with its mandatory imports, original series index 2, seed 42, the same model, likelihood, scaling, VariationalELBO, Adam learning rate 0.1, and author defaults; only the diagnostic loop cap was set to two optimizer updates.
+An isolated copy of the wrapper recorded returned tensor summaries without changing formulas or the optimizer.
+
+| Observed quantity | Step 1 | Step 2 |
+| --- | ---: | ---: |
+| `Tweedie.log_prob` | 38,820/38,820 finite; minimum -401.3893 | 37,607/38,820 finite; 1,213 negative infinity; finite minimum -1.71765e22 |
+| `expected_log_prob` | 1,941/1,941 finite; mean -2.3772154 | 1,712/1,941 finite; 229 negative infinity |
+| Raw KL divergence | 0.0009765625, finite | 7,249.1552734375, finite |
+| Phi, rho before forward | 0.6931472, 1.5; finite | 0.7443967, 1.4750208; finite |
+| Negative VariationalELBO | 2.37721586227417, finite | Positive infinity |
+| First nonfinite gradient | None | `likelihood.raw_phi`: negative infinity |
+| Phi, rho after Adam | 0.7443967, 1.4750208; finite | Both NaN |
+
+The earliest nonfinite returned tensor observed in this pass was `Tweedie.log_prob` at step 2, before the negative infinite expected log probability and positive infinite total loss; the KL divergence remained finite.
+The exact internal arithmetic producing those negative infinities was not isolated, so the root cause remains unresolved.
+The bounded status is saved in `.m5-reproduction/loss_decomposition_20261213.json`.
+M5 reproduction remains incomplete, with no valid forecast or M5 accuracy metric.
