@@ -1,0 +1,1 @@
+{"datetime": "2026-12-13-19-08-30-045720", "dataset": "M5", "model": "gp", "likelihood": "tweedie", "kernel": null, "scaling": "median-demand", "priors": false, "scale_factor": 1.0, "max_iter": 100, "min_iter": 25, "tolerance": 1, "delta": 0.0001, "learning_rate": 0.1, "num_inducing_points": null, "init_inducing_points": null, "failed": [0]}
