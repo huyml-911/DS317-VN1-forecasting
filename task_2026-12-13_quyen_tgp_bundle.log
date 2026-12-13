@@ -1,0 +1,11 @@
+series 15053 without history_start 0
+protocol        origin_index
+old_test        131              9394
+                144             10519
+                157             11808
+                170             13166
+old_validation  79               6010
+                92               6644
+                105              7400
+                118              8242
+wrote D:\DS317-VN1-forecasting\kaggle_tweediegp\dataset\tweediegp_source.zip 5666599

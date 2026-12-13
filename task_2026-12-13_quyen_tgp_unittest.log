@@ -1,0 +1,16 @@
+test_fit_failure_uses_last_13_week_mean_times_price (tests.test_tweediegp_vn1_rows.RowTests.test_fit_failure_uses_last_13_week_mean_times_price) ... ok
+test_inverse_scaling_and_revenue (tests.test_tweediegp_vn1_rows.RowTests.test_inverse_scaling_and_revenue) ... ok
+test_no_index_at_or_after_origin_is_used (tests.test_tweediegp_vn1_rows.RowTests.test_no_index_at_or_after_origin_is_used) ... ok
+test_price_none_gives_zero_revenue_status (tests.test_tweediegp_vn1_rows.RowTests.test_price_none_gives_zero_revenue_status) ... ok
+test_price_s_rows_accept_zero_and_skip_nan (tests.test_tweediegp_vn1_rows.RowTests.test_price_s_rows_accept_zero_and_skip_nan) ... ok
+test_s1_window_is_113_or_origin (tests.test_tweediegp_vn1_rows.RowTests.test_s1_window_is_113_or_origin) ... ok
+test_s2_no_scaling (tests.test_tweediegp_vn1_rows.RowTests.test_s2_no_scaling) ... ok
+test_s3_keeps_leading_zeros_and_median_scale (tests.test_tweediegp_vn1_rows.RowTests.test_s3_keeps_leading_zeros_and_median_scale) ... ok
+test_v2_falls_back_to_m52_then_zero (tests.test_tweediegp_vn1_rows.RowTests.test_v2_falls_back_to_m52_then_zero) ... ok
+test_v2_m13_denominator_uses_age_when_young (tests.test_tweediegp_vn1_rows.RowTests.test_v2_m13_denominator_uses_age_when_young) ... ok
+test_v2_starts_at_history_start_and_uses_m13 (tests.test_tweediegp_vn1_rows.RowTests.test_v2_starts_at_history_start_and_uses_m13) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.127s
+
+OK

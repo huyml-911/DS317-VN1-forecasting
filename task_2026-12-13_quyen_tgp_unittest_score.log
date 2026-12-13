@@ -1,0 +1,9 @@
+test_assemble_roundtrip_and_incomplete_group (tests.test_quyen_score_subset.AssembleTests.test_assemble_roundtrip_and_incomplete_group) ... ok
+test_metrics_and_groups_match_manual_and_base_score (tests.test_quyen_score_subset.ScorerTests.test_metrics_and_groups_match_manual_and_base_score) ... ok
+test_test_split_requires_flag (tests.test_quyen_score_subset.ScorerTests.test_test_split_requires_flag) ... ok
+test_val_mode_never_loads_test_labels (tests.test_quyen_score_subset.ScorerTests.test_val_mode_never_loads_test_labels) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 5.678s
+
+OK

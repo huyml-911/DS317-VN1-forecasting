@@ -1,0 +1,17 @@
+{
+  "id": "quyenuit24/vn1-tweediegp-s3-s0of8",
+  "title": "VN1 TweedieGP s3-s0of8",
+  "code_file": "runner.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": false,
+  "enable_internet": true,
+  "machine_shape": "",
+  "dataset_sources": [
+    "quyenuit24/vn1-tweediegp-source-20261213"
+  ],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": []
+}
