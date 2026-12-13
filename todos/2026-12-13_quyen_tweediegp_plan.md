@@ -39,3 +39,22 @@ The corrected assignment inspection prints only columns A-G for Quyền's rows.
 3. Repair the local adapter's missing full-coverage and failure policies before running the 15 fitted rows.
 4. Rescore all V2 model columns on the same subset without using holdout outcomes for design.
 5. Run S3, V2, S1, S2, and the remaining assigned rows; reserve C until Đăng locks its configuration.
+
+## Scope change, 2026-12-13 (decided by the user): paper-scope run
+
+- Decision: "Reproduce following the paper [3] Damato, Azzimonti & Corani (2025): author code, S3 pipeline, single run".
+- Run only VN1 row S3, one seed (seed 0), author per-series code with n_samples=1, 8 old-split origins (79, 92, 105, 118, 131, 144, 157, 170) on the ADI > 1.32 subset.
+- Run the full M5 reproduction (30,490 series, `kaggle_m5_tweediegp` pipeline).
+- Dropped: rows V2, S1, S2, the price-reuse rows, and seeds 1 and 2; the batched-GPU idea is cancelled.
+- Reason: the full assignment costs about 225 kernel-hours on Kaggle CPU.
+- Details and known deviations: `reports/2026-12-13_quyen_tweediegp_paper_scope.md`.
+
+### Paper-scope checklist
+
+- [x] Shard coverage of shards 0-7 verified locally (73,183 series-origin pairs, each exactly once).
+- [x] Priority-queue launcher `kaggle_tweediegp/paper_scope_launch.py` started detached (S3 s5, s6, s7 seed 0, then M5 k0..k7).
+- [x] Seed-0 assemble and coverage check `kaggle_tweediegp/assemble_seed0.py`.
+- [ ] Original kernels `vn1-tweediegp-s3-s{0..4}of8` finish (expected 05:30-06:30 on 2026-12-14).
+- [ ] New kernels `vn1-tweediegp-s3-s{5,6,7}of8-seed0` pushed and finished.
+- [ ] M5 kernels k0..k7 pushed and finished; assemble with `kaggle_m5_tweediegp/assemble.py`.
+- [ ] Pull outputs, assemble S3 seed 0 (8 files, 951,379 rows), score with the agreed scorer.
