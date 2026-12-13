@@ -63,7 +63,8 @@ Its defaults include seed 42, 50,000 predictive samples, 100 maximum and 25 mini
 No valid M5 forecast metric is claimed.
 The paper reports a mean TweedieGP M5 runtime of 2.12 seconds per series on an Apple M3 CPU, implying about 17.95 hours for 30,490 series before host-specific differences.
 The stock CLI writes final forecast arrays only after all series finish and has no resume mechanism, so a large background run cannot meet the requested restartability and precise progress/ETA conditions without changing upstream behavior.
-The separate smoke runs below used the project-local `.venv-m5-311` with PyTorch 2.2.0+cpu, GPyTorch 1.11, and linear_operator 0.6.1.
+The separate smoke runs below used the project-local `.venv-m5-311` with torch 2.2.0, gpytorch 1.11, linear_operator 0.6.1, and scipy 1.17.1.
+The pinned `environment.yml` specifies torch 2.2.0 and gpytorch 1.11, leaves scipy unpinned, and does not list linear_operator directly.
 
 The task log is `task_2026-12-13_quyen_m5_reproduction.log`.
 
@@ -83,9 +84,17 @@ The second series was copied byte for byte with the original header into fresh s
 Both author log tails report `NanError` at training iteration 3, and both runs exhausted 100 retry attempts.
 For series index 2, free disk was 63,507,083,264 bytes before and 63,506,927,616 bytes after; free physical memory was 3,162,583,040 bytes before and 3,663,175,680 bytes after.
 The second run wrote 13 forecast array files totaling 4,360 bytes, but the author log explicitly reports zero completed predictions; these arrays are not usable forecasts.
-The pinned author training loop catches the exception and logs only its class, while linear_operator raises `NanError` when a matrix passed to Cholesky contains NaNs.
-This identifies the numerical failure point, but the swallowed exception does not establish which upstream calculation introduced the NaNs.
+The pinned author training loop in `src/tweediegp/intermittent_gp.py` catches forward/loss exceptions and logs only their class.
+A separate wrapper used the original series index 2 scratch row, author seed 42, default Tweedie GP, median-demand scaling, VariationalELBO loss, and Adam learning rate 0.1; only the optimizer loop was capped at three steps.
+It did not edit the pinned source or change model hyperparameters.
+The first nonfinite value was the negative VariationalELBO loss at step 2: positive infinity, 0/1 finite elements.
+The first nonfinite gradient was `likelihood.raw_phi` at step 2: negative infinity, 0/1 finite elements.
+After optimizer step 2, `likelihood.raw_phi` was NaN, 0/1 finite elements.
+Before a third optimizer step, GPyTorch's variational strategy called `linear_operator.utils.cholesky.psd_safe_cholesky`; its `NanError` reported 3,767,481/3,767,481 NaN covariance elements in a 1,941 by 1,941 matrix.
+The bounded diagnostic and traceback are recorded in ignored/untracked `.m5-reproduction/diagnostic_20261213.json`.
+These observations establish the failure sequence, but do not conclusively identify a dependency incompatibility or the calculation that first overflowed; the root cause remains unresolved.
 The full stock M5 run was not launched because both fixed series failed and no successful per-series runtime or checkpoint size was measured.
 Its completion, numerical concordance, and disk requirement cannot be inferred reliably from the failed runs.
+M5 dataset preparation succeeded, but stock M5 reproduction was not completed and no valid M5 metric was produced.
 
 The exact second command, UTC timings, resource measurements, author log tail, and file counts are recorded in `.m5-reproduction/smoke_series2_status.json`.
