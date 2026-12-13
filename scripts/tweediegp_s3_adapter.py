@@ -12,6 +12,8 @@ import numpy as np
 
 HORIZON = 13
 ADI_CUTOFF = 1.32
+# Matches the default in third_party/TweedieGP/src/tweediegp/intermittent_gp.py.
+UPSTREAM_N_SAMPLES = 50_000
 UPSTREAM_SRC = Path(__file__).resolve().parents[1] / "third_party" / "TweedieGP" / "src"
 
 
@@ -119,7 +121,7 @@ def upstream_predictor(normalized_history: np.ndarray, horizon: int, *, seed: in
     random.seed(seed)
     torch.manual_seed(seed)
     torch.use_deterministic_algorithms(True)
-    model = intermittentGP("tweedie", scaling=None, n_samples=1)
+    model = intermittentGP("tweedie", scaling=None, n_samples=UPSTREAM_N_SAMPLES)
     train_x = torch.arange(len(normalized_history), dtype=torch.float32) / 52.1
     test_x = torch.arange(len(normalized_history), len(normalized_history) + horizon, dtype=torch.float32) / 52.1
     train_y = torch.as_tensor(normalized_history, dtype=torch.float32)

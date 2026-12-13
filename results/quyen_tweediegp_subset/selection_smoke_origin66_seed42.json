@@ -1,0 +1,31 @@
+{
+  "protocol": "new_selection",
+  "origin_index": 66,
+  "origin_date": "2021-10-11",
+  "unique_id": "0_1_639",
+  "selection_rule": "first row in the frozen origin-66 author-ADI manifest, before any model result",
+  "history_week_indices": [
+    0,
+    65
+  ],
+  "seed": 42,
+  "n_samples": 50000,
+  "max_iter": 100,
+  "min_iter": 25,
+  "n1_median_sale_scale": 14.0,
+  "environment": {
+    "python": "3.11.5",
+    "torch": "2.2.0+cpu",
+    "device": "cpu"
+  },
+  "status": "success",
+  "completed_iterations": 68,
+  "mean_shape": [
+    13
+  ],
+  "sample_shape": [
+    50000,
+    13
+  ],
+  "elapsed_seconds": 3.093
+}
