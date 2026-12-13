@@ -158,3 +158,75 @@ The earliest nonfinite returned tensor observed in this pass was `Tweedie.log_pr
 The exact internal arithmetic producing those negative infinities was not isolated, so the root cause remains unresolved.
 The bounded status is saved in `.m5-reproduction/loss_decomposition_20261213.json`.
 M5 reproduction remains incomplete, with no valid forecast or M5 accuracy metric.
+
+## Root cause and faithful fix (second investigation)
+
+### Observed
+
+The stock command from the upstream README omits `--num_inducing_points`.
+In `main.py` the default is `None`, and `GP.__init__` then uses all `T = 1941` training inputs as inducing points.
+The paper, Appendix A, states the setting used in the experiments: `T` inducing points for `T <= 200`, and 200 inducing points for `T > 200`.
+For `T > 200` the initial locations are sampled from a multinomial with `p(i)` proportional to `log(1 + i/T)`, which is the `'log'` initialisation that `GP.__init__` applies by default when `--num_inducing_points` is given.
+The upstream README says explicitly that the number of inducing points is an additional parameter, but its M5 command line does not pass the paper's value.
+The remaining stock settings match the paper: Adam with learning rate 0.1, 100 iterations with early stopping, median-demand scaling, daily time axis `arange(L)/365`, and `T = 1941`, `h = 28` as in Table 1.
+The paper's evaluation cohort for M5 is `ADI > 1` (notebook cell 22 of `src/plots_and_tables.ipynb`); on this data all 30,490 series satisfy it, so no series needs to be dropped (known, checked in the scorer).
+
+### Cause
+
+Tensor-level evidence from `scripts/m5_tweediegp_inducing_diag.py` (upstream modules imported unmodified, loop mirrors `intermittentGP.fit`, seed 42, series 0 and 2, log `task_2026-12-13_quyen_m5_inducing_diag.log`):
+
+| Quantity at step 2 | All 1,941 inducing points (series 2) | 200 inducing points (series 2) |
+| --- | ---: | ---: |
+| KL divergence | 7,249.16 | 96.88 |
+| Maximum predictive std of latent f | 32.8 | 3.74 |
+| Quadrature points with `softplus(f) == 0` in float32 | 5,514 | 0 |
+| `Tweedie.log_prob` entries equal to -inf | 1,213 of 38,820 | 0 of 38,820 |
+| Negative ELBO | inf | 3.196 (step 3: 1.765) |
+
+For series 0 the same pattern holds: 2,032 -inf entries with all inducing points and none with 200.
+In both failing cases, every -inf entry is exactly a position with `y > 0` and `softplus(f) == 0` (1,213 of 1,213 and 2,032 of 2,032; no -inf with `mu > 0`).
+The 1,213 count equals the count reported in the earlier loss decomposition, so this is the same failure.
+The mechanism is: `Tweedie.log_prob` evaluates `mu**(1 - rho) / (1 - rho)` for non-zero observations, and `mu = softplus(f)` underflows to exactly 0 in float32 when `f` is very negative, so the term is `-inf`; the -inf gradient then drives `raw_phi` to NaN and the Cholesky fails.
+The latent std is large because the whitened `CholeskyVariationalDistribution` has `m(m+1)/2` free covariance entries (1.88 million for `m = 1941`), and one Adam step with learning rate 0.1 moves each of them by about 0.1, which inflates the variational covariance (KL 0.00098 to 7,249).
+With `m = 200` there are only about 20,000 such entries and the inflation is about 75 times smaller in KL.
+This explains why short or weekly series (such as VN1, with a few hundred inputs at most) never hit the problem: the variational parameter count is small there.
+Known: the -inf origin and the dependence on the number of inducing points.
+Inferred: the quantitative link between the count of covariance parameters and the variance inflation (consistent with the KL numbers, not isolated by a separate one-factor test of the optimiser).
+The `linear_operator` version is irrelevant, as shown earlier.
+
+### Fix
+
+Pass the paper's documented setting to the unmodified CLI: `--num_inducing_points 200`.
+The full stock-equivalent command becomes `python src/tweediegp/main.py -log --dataset_name M5 --likelihood tweedie --scaling median-demand --num_inducing_points 200`.
+No hyperparameter was tuned, no upstream file was edited, and the environment is unchanged.
+This is a one-factor change relative to the failing control (same series, seed, environment).
+The upstream branch `origin/extend_tweedie` (a continuous-data extension, not the paper version) and the upstream `main` have no commit mentioning this problem; `main` is at the pinned commit.
+
+### Verification (tested)
+
+| Check | Before: stock (all inducing points) | After: `--num_inducing_points 200` |
+| --- | --- | --- |
+| Series 0, stock CLI, seed 42 | Earlier smoke: NanError, 100 retries, 0/1 predicted | exit 0, 1/1 predicted, 28/28 finite values in all 13 forecast files, 14.95 s including start-up |
+| Series 2, stock CLI, seed 42 | NanError, 100 retries, 0/1 predicted (447.9 s) | exit 0, 1/1 predicted, 28/28 finite values in all 13 forecast files, 10.78 s including start-up |
+| First 20 rows, stock CLI | not run | 20/20 predicted at attempt 1, 0 failures, mean 7.32 s per series (multithreaded, 16 logical cores) |
+
+Both series stopped at "Max iterations reached" (100 iterations), which is the normal outcome for long series.
+These runs establish that the failure is removed; they do not yet establish numerical concordance with the paper, because no full M5 forecast set exists.
+Logs: `task_2026-12-13_quyen_m5_smoke_s0.log`, `task_2026-12-13_quyen_m5_smoke_s2.log`, `task_2026-12-13_quyen_m5_smoke_20rows.log`, `task_2026-12-13_quyen_m5_inducing_diag.log`.
+
+### Prepared full-run plan (not launched)
+
+The stock CLI only writes forecasts at the end and cannot resume, so the plan uses `scripts/m5_tweediegp_sharded_run.py`.
+It imports `intermittentGP` unmodified and reproduces the `main.py` per-series loop (build, fit, retry if fewer than `min_iter` iterations, state-dict round trip, predict, 11 quantiles), with 200 inducing points.
+Deviations, all about restartability: the seed is reset to `42 + series_index` for each series instead of one shared stream, results are checkpointed every 25 series per shard file, and state dicts are not written to disk.
+Resume was tested (a finished shard is skipped), and a 10-series shard was written and scored.
+`scripts/m5_tweediegp_score.py` reuses the upstream `quantile_loss`, `rmsse`, and `compute_intermittent_indicators`, mirrors notebook cell 22 (rounded quantile forecasts, per-series in-sample empirical-quantile scaling, `approx_rps` over the 11 levels, ADI > 1 cohort), and prints each metric next to the paper value with the pre-registered +/-0.02 gate.
+Its output on 10 series is only a plumbing check and says nothing about concordance.
+
+Runtime measured locally: 6.7 to 7.3 s per series with multithreaded torch, and 15 s per series with one thread (10 series, series 100 to 109).
+Estimate for Kaggle CPU (4 vCPU, four single-thread worker processes): about 3.75 s of wall time per series if the Kaggle cores match this host, so about 32 hours for 30,490 series.
+With a 12-hour session limit and a safe 9-hour work window, that is about 4 kernel sessions of about 8,000 series each (shards of 2,000 series per worker, one worker per core), with pulled shard files carried between sessions.
+This is an extrapolation from 10 and 20 series; the real figure should be re-measured in the first Kaggle session before committing to the remaining ones.
+The paper reports 2.12 s per series on an Apple M3, so this host and, likely, Kaggle are slower by a factor of about 3 to 7.
+Disk need is small: about 28 x 12 x 8 bytes per series for the quantiles, under 100 MB in total.
+The exact Kaggle commands, dataset packaging, and launch need the project owner's decision.
