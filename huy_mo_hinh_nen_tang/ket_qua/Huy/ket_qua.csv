@@ -1,0 +1,7 @@
+ho,nhanh,model,vn1_val,vn1_test,mae_test,bias_test,vn1_smooth,vn1_erratic,vn1_intermittent,vn1_lumpy,thoi_gian_phut,phan_cung
+moc_so_sanh,naive,naive,73.67,65.38,55.68,-0.39,54.29,81.91,84.77,91.79,0.0,
+nen_tang,zero_shot,ChronosBolt_small,71.46,59.59,50.42,-9.17,38.71,64.0,88.07,93.74,3.58,Kaggle T4
+nen_tang,zero_shot,Chronos2,68.96,56.99,47.92,-9.08,37.44,61.17,87.76,96.26,4.87,Kaggle T4
+nen_tang,bien_phu,Chronos2_co_gia,68.64,57.28,48.2,-9.09,40.47,63.82,84.06,94.55,6.13,Kaggle T4
+nen_tang,tinh_chinh,Chronos2_tinh_chinh,75.0,61.6,46.8,-14.8,38.37,61.82,93.5,103.64,26.64,Kaggle T4
+nen_tang,zero_shot,Chronos2_tu_tuan_ban_dau,63.22,55.16,48.23,-6.93,38.23,61.05,87.46,95.65,4.51,Kaggle T4

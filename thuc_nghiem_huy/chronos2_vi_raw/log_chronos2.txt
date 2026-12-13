@@ -1,0 +1,159 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/170 [00:00<?, ?it/s]
+Loading weights:  69%|██████▉   | 117/170 [00:00<00:00, 1150.51it/s]
+Loading weights: 100%|██████████| 170/170 [00:00<00:00, 1174.25it/s]
+  V2 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 7s
+  V2 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 13s
+  V2 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 20s
+  V2 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 28s
+  V2 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 39s
+  V2 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 52s
+  V2 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 66s
+  V2 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 84s
+V2|Chronos-2: 55,19 (63,18); điểm từng quý: 2022Q1 54,30; 2022Q2 55,48; 2022Q3 61,67; 2022Q4 81,27; 2023Q1 52,56; 2023Q2 49,22; 2023Q3 56,71; 2023Q4 62,27  [84s]
+  S1 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  S1 Chronos-2 2022Q2: 8555 chuỗi chạy mới (0 dùng lại V2), 12s
+  S1 Chronos-2 2022Q3: 9323 chuỗi chạy mới (0 dùng lại V2), 21s
+  S1 Chronos-2 2022Q4: 10158 chuỗi chạy mới (0 dùng lại V2), 30s
+  S1 Chronos-2 2023Q1: 11326 chuỗi chạy mới (0 dùng lại V2), 40s
+  S1 Chronos-2 2023Q2: 12437 chuỗi chạy mới (0 dùng lại V2), 52s
+  S1 Chronos-2 2023Q3: 13736 chuỗi chạy mới (0 dùng lại V2), 64s
+  S1 Chronos-2 2023Q4: 15053 chuỗi chạy mới (0 dùng lại V2), 79s
+S1|Chronos-2: 58,11 (64,74); điểm từng quý: 2022Q1 58,86; 2022Q2 55,33; 2022Q3 62,61; 2022Q4 82,18; 2023Q1 63,19; 2023Q2 51,11; 2023Q3 56,71; 2023Q4 61,41  [79s]
+  S2 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  S2 Chronos-2 2022Q2: 8555 chuỗi chạy mới (0 dùng lại V2), 14s
+  S2 Chronos-2 2022Q3: 9323 chuỗi chạy mới (0 dùng lại V2), 22s
+  S2 Chronos-2 2022Q4: 10158 chuỗi chạy mới (0 dùng lại V2), 32s
+  S2 Chronos-2 2023Q1: 11326 chuỗi chạy mới (0 dùng lại V2), 46s
+  S2 Chronos-2 2023Q2: 12437 chuỗi chạy mới (0 dùng lại V2), 61s
+  S2 Chronos-2 2023Q3: 13736 chuỗi chạy mới (0 dùng lại V2), 78s
+  S2 Chronos-2 2023Q4: 15053 chuỗi chạy mới (0 dùng lại V2), 98s
+S2|Chronos-2: 58,29 (64,74); điểm từng quý: 2022Q1 58,86; 2022Q2 55,33; 2022Q3 62,61; 2022Q4 82,16; 2023Q1 63,80; 2023Q2 50,90; 2023Q3 56,27; 2023Q4 62,18  [98s]
+S3|Chronos-2: 58,29 (64,74); điểm từng quý: 2022Q1 58,86; 2022Q2 55,33; 2022Q3 62,61; 2022Q4 82,16; 2023Q1 63,80; 2023Q2 50,90; 2023Q3 56,27; 2023Q4 62,18  [2s]
+  L1 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  L1 Chronos-2 2022Q2: 8555 chuỗi chạy mới (0 dùng lại V2), 14s
+  L1 Chronos-2 2022Q3: 9323 chuỗi chạy mới (0 dùng lại V2), 23s
+  L1 Chronos-2 2022Q4: 10158 chuỗi chạy mới (0 dùng lại V2), 33s
+  L1 Chronos-2 2023Q1: 11326 chuỗi chạy mới (0 dùng lại V2), 47s
+  L1 Chronos-2 2023Q2: 12437 chuỗi chạy mới (0 dùng lại V2), 61s
+  L1 Chronos-2 2023Q3: 13736 chuỗi chạy mới (0 dùng lại V2), 79s
+  L1 Chronos-2 2023Q4: 15053 chuỗi chạy mới (0 dùng lại V2), 99s
+L1|Chronos-2: 58,27 (64,73); điểm từng quý: 2022Q1 58,89; 2022Q2 55,25; 2022Q3 62,59; 2022Q4 82,17; 2023Q1 63,82; 2023Q2 50,84; 2023Q3 56,33; 2023Q4 62,10  [99s]
+  Z1 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 7s
+  Z1 Chronos-2 2022Q2: 8555 chuỗi chạy mới (0 dùng lại V2), 14s
+  Z1 Chronos-2 2022Q3: 9323 chuỗi chạy mới (0 dùng lại V2), 23s
+  Z1 Chronos-2 2022Q4: 10158 chuỗi chạy mới (0 dùng lại V2), 33s
+  Z1 Chronos-2 2023Q1: 11326 chuỗi chạy mới (0 dùng lại V2), 46s
+  Z1 Chronos-2 2023Q2: 12437 chuỗi chạy mới (0 dùng lại V2), 61s
+  Z1 Chronos-2 2023Q3: 13736 chuỗi chạy mới (0 dùng lại V2), 78s
+  Z1 Chronos-2 2023Q4: 15053 chuỗi chạy mới (0 dùng lại V2), 98s
+Z1|Chronos-2: 55,24 (63,27); điểm từng quý: 2022Q1 54,35; 2022Q2 55,68; 2022Q3 61,72; 2022Q4 81,31; 2023Q1 52,64; 2023Q2 49,36; 2023Q3 56,72; 2023Q4 62,25  [98s]
+  P1 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  P1 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 14s
+  P1 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 23s
+  P1 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 32s
+  P1 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 46s
+  P1 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 60s
+  P1 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 77s
+  P1 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 97s
+P1|Chronos-2: 55,19 (63,17); điểm từng quý: 2022Q1 54,27; 2022Q2 55,51; 2022Q3 61,66; 2022Q4 81,23; 2023Q1 52,60; 2023Q2 49,26; 2023Q3 56,62; 2023Q4 62,28  [97s]
+  P2 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  P2 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 14s
+  P2 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 23s
+  P2 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 33s
+  P2 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 46s
+  P2 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 60s
+  P2 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 78s
+  P2 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 98s
+P2|Chronos-2: 55,18 (63,17); điểm từng quý: 2022Q1 54,30; 2022Q2 55,47; 2022Q3 61,67; 2022Q4 81,26; 2023Q1 52,56; 2023Q2 49,18; 2023Q3 56,71; 2023Q4 62,26  [98s]
+  P3 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 10s
+  P3 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 20s
+  P3 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 33s
+  P3 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 47s
+  P3 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 65s
+  P3 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 83s
+  P3 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 105s
+  P3 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 129s
+P3|Chronos-2: 55,19 (63,17); điểm từng quý: 2022Q1 54,30; 2022Q2 55,48; 2022Q3 61,66; 2022Q4 81,26; 2023Q1 52,56; 2023Q2 49,22; 2023Q3 56,71; 2023Q4 62,26  [129s]
+  P4 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 7s
+  P4 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 15s
+  P4 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 25s
+  P4 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 36s
+  P4 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 49s
+  P4 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 65s
+  P4 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 83s
+  P4 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 105s
+P4|Chronos-2: 55,19 (63,18); điểm từng quý: 2022Q1 54,30; 2022Q2 55,48; 2022Q3 61,66; 2022Q4 81,27; 2023Q1 52,56; 2023Q2 49,22; 2023Q3 56,72; 2023Q4 62,27  [105s]
+  P5 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  P5 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 14s
+  P5 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 23s
+  P5 Chronos-2 2022Q4: 10143 chuỗi chạy mới (0 dùng lại V2), 33s
+  P5 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 46s
+  P5 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 61s
+  P5 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 78s
+  P5 Chronos-2 2023Q4: 15039 chuỗi chạy mới (0 dùng lại V2), 98s
+P5|Chronos-2: 55,21 (63,17); điểm từng quý: 2022Q1 54,27; 2022Q2 55,53; 2022Q3 61,66; 2022Q4 81,22; 2023Q1 52,59; 2023Q2 49,27; 2023Q3 56,69; 2023Q4 62,28  [98s]
+  O1 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  O1 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 14s
+  O1 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 23s
+  O1 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 33s
+  O1 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 47s
+  O1 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 61s
+  O1 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 79s
+  O1 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 99s
+O1|Chronos-2: 56,88 (63,65); điểm từng quý: 2022Q1 54,43; 2022Q2 55,56; 2022Q3 61,90; 2022Q4 82,74; 2023Q1 55,04; 2023Q2 50,64; 2023Q3 57,64; 2023Q4 64,21  [99s]
+  O2 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 7s
+  O2 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 14s
+  O2 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 23s
+  O2 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 34s
+  O2 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 47s
+  O2 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 62s
+  O2 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 80s
+  O2 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 100s
+O2|Chronos-2: 56,36 (63,40); điểm từng quý: 2022Q1 54,33; 2022Q2 55,48; 2022Q3 61,83; 2022Q4 81,94; 2023Q1 54,47; 2023Q2 50,47; 2023Q3 57,41; 2023Q4 63,11  [100s]
+  O3 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  O3 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 14s
+  O3 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 23s
+  O3 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 33s
+  O3 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 46s
+  O3 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 61s
+  O3 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 79s
+  O3 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 99s
+O3|Chronos-2: 56,41 (63,48); điểm từng quý: 2022Q1 54,39; 2022Q2 55,50; 2022Q3 61,93; 2022Q4 82,12; 2023Q1 54,36; 2023Q2 50,36; 2023Q3 57,56; 2023Q4 63,38  [99s]
+  O4 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 8s
+  O4 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 17s
+  O4 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 28s
+  O4 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 40s
+  O4 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 56s
+  O4 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 74s
+  O4 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 94s
+  O4 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 117s
+O4|Chronos-2: 57,60 (64,85); điểm từng quý: 2022Q1 55,12; 2022Q2 56,15; 2022Q3 62,03; 2022Q4 86,10; 2023Q1 57,45; 2023Q2 50,32; 2023Q3 56,88; 2023Q4 65,73  [117s]
+  O5 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 12s
+  O5 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 25s
+  O5 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 42s
+  O5 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 60s
+  O5 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 83s
+  O5 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 107s
+  O5 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 137s
+  O5 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 170s
+O5|Chronos-2: 55,97 (63,60); điểm từng quý: 2022Q1 54,73; 2022Q2 55,67; 2022Q3 61,70; 2022Q4 82,29; 2023Q1 53,63; 2023Q2 49,52; 2023Q3 56,88; 2023Q4 63,86  [170s]
+  F1 Chronos-2 2022Q1: 7306 chuỗi chạy mới (0 dùng lại V2), 6s
+  F1 Chronos-2 2022Q2: 7920 chuỗi chạy mới (0 dùng lại V2), 13s
+  F1 Chronos-2 2022Q3: 8671 chuỗi chạy mới (0 dùng lại V2), 21s
+  F1 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 31s
+  F1 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 44s
+  F1 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 58s
+  F1 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 74s
+  F1 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 94s
+F1|Chronos-2: 57,04 (68,95); điểm từng quý: 2022Q1 53,87; 2022Q2 55,08; 2022Q3 83,46; 2022Q4 83,40; 2023Q1 56,00; 2023Q2 51,69; 2023Q3 57,54; 2023Q4 62,91  [94s]
+  F2 Chronos-2 2022Q1: 7919 chuỗi chạy mới (0 dùng lại V2), 6s
+  F2 Chronos-2 2022Q2: 8550 chuỗi chạy mới (0 dùng lại V2), 13s
+  F2 Chronos-2 2022Q3: 9319 chuỗi chạy mới (0 dùng lại V2), 22s
+  F2 Chronos-2 2022Q4: 10142 chuỗi chạy mới (0 dùng lại V2), 32s
+  F2 Chronos-2 2023Q1: 11315 chuỗi chạy mới (0 dùng lại V2), 44s
+  F2 Chronos-2 2023Q2: 12428 chuỗi chạy mới (0 dùng lại V2), 59s
+  F2 Chronos-2 2023Q3: 13724 chuỗi chạy mới (0 dùng lại V2), 76s
+  F2 Chronos-2 2023Q4: 15037 chuỗi chạy mới (0 dùng lại V2), 95s
+F2|Chronos-2: 55,78 (63,39); điểm từng quý: 2022Q1 54,30; 2022Q2 55,48; 2022Q3 60,86; 2022Q4 82,91; 2023Q1 53,42; 2023Q2 49,85; 2023Q3 56,97; 2023Q4 62,90  [95s]

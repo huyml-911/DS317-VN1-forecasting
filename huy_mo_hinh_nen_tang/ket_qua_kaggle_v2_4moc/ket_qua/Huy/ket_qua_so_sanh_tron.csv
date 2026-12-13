@@ -1,0 +1,4 @@
+mo_hinh,diem_vn1,diem_2023-01-09,diem_2023-04-10,diem_2023-07-10,diem_2023-10-09,mae_pct,bias_pct,tb_abs_bias_pct,rmse,mase_trung_vi,mase_tb_theo_doanh_thu,rmsse_trung_vi,rmsse_tb_theo_doanh_thu,mae_pct_muc_nha_ban_hang,mae_pct_muc_tong,diem_vn1_muc_nha_ban_hang,diem_vn1_muc_tong,diem_vn1_smooth,diem_vn1_erratic,diem_vn1_intermittent,diem_vn1_lumpy,diem_vn1_new
+v2_tron_cua_nhom,55.621,58.683,48.078,50.226,65.496,50.195,3.31,5.426,3531.306,0.766,3.284,0.586,1.928,18.931,8.692,24.357,14.119,42.212,58.548,77.355,86.361,83.377
+chronos2_zeroshot,56.993,55.928,51.743,57.491,62.808,47.917,-9.075,9.075,3536.08,0.596,3.292,0.549,1.969,19.719,10.367,28.794,19.442,37.439,61.17,87.76,96.258,79.387
+tb_50_50_minh_hoa,50.715,49.548,47.963,52.981,52.365,47.604,-2.882,3.111,3491.002,0.671,3.199,0.546,1.898,17.498,7.386,20.609,10.497,37.06,55.84,76.795,83.332,70.687

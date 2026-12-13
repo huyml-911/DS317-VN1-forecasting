@@ -1,0 +1,18 @@
+{
+ "id": "huyml911/vn1-huy-mo-hinh-nen-tang",
+ "title": "VN1 Huy mo hinh nen tang",
+ "code_file": "huy_mo_hinh_nen_tang.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": true,
+ "enable_tpu": false,
+ "enable_internet": true,
+ "machine_shape": "NvidiaTeslaT4",
+ "dataset_sources": [
+  "santoshkumarpuvvada/vn1-forecasting-competition-data-set"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [],
+ "model_sources": []
+}

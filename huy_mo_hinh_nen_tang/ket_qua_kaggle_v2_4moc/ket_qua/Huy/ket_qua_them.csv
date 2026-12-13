@@ -1,0 +1,6 @@
+mo_hinh,diem_vn1,mae_pct,bias_pct,rmse,mase_trung_vi,mase_tb_theo_doanh_thu,rmsse_trung_vi,rmsse_tb_theo_doanh_thu,so_chuoi_tinh_mase,so_chuoi_bi_loai,mae_pct_muc_nha_ban_hang,bias_pct_muc_nha_ban_hang,mae_pct_muc_tong,bias_pct_muc_tong
+naive,65.378,55.679,-0.387,3767.075,0.655,3.425,0.617,2.065,12995,2057,24.345,-0.387,13.288,-0.387
+bolt_small_zeroshot,59.585,50.417,-9.169,3588.71,0.649,3.389,0.571,2.033,12995,2057,20.737,-9.169,10.872,-9.169
+chronos2_zeroshot,56.993,47.917,-9.075,3536.08,0.596,3.292,0.549,1.969,12995,2057,19.719,-9.075,10.367,-9.075
+chronos2_tinhchinh,63.058,46.716,-16.341,3544.27,0.566,3.332,0.536,1.998,12995,2057,22.122,-16.341,16.497,-16.341
+chronos2_gia_zeroshot,57.285,48.2,-9.085,3567.899,0.589,3.268,0.547,1.967,12995,2057,20.791,-9.085,10.719,-9.085

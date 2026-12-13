@@ -1,0 +1,6 @@
+thanh_vien,ho,mo_hinh,cach_dung,diem_vn1,mae_pct,bias_pct,diem_2023-01-09,diem_2023-04-10,diem_2023-07-10,diem_2023-10-09,diem_nha_ban_hang_0,diem_con_lai,thoi_gian_du_bao_giay
+Huy,Mô hình nền tảng,naive,mốc so sánh,65.38,55.68,-0.39,82.96,50.33,53.83,74.39,69.95,68.08,0
+Huy,Mô hình nền tảng,bolt_small_zeroshot,zero-shot,59.59,50.42,-9.17,58.93,54.04,58.68,66.7,59.9,59.41,99
+Huy,Mô hình nền tảng,chronos2_zeroshot,zero-shot,56.99,47.92,-9.08,55.93,51.74,57.49,62.81,57.2,56.88,159
+Huy,Mô hình nền tảng,chronos2_tinhchinh,tinh chỉnh,63.06,46.72,-16.34,63.09,57.44,62.86,68.84,63.0,63.01,166
+Huy,Mô hình nền tảng,chronos2_gia_zeroshot,zero-shot có biến phụ,57.28,48.2,-9.09,53.38,52.05,56.64,67.07,57.53,58.43,238

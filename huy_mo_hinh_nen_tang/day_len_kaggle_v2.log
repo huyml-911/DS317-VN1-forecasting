@@ -1,0 +1,49 @@
+﻿> kaggle kernels push -p C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\_kaggle_push
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+Kernel version 2 successfully pushed.  Please check progress at https://www.kaggle.com/code/huyml911/vn1-huy-mo-hinh-nen-tang
+ 
+Pushed: https://www.kaggle.com/code/huyml911/vn1-huy-mo-hinh-nen-tang
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:31 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:33 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:35 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:37 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:39 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:41 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:43 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:45 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-mo-hinh-nen-tang
+17:47 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-mo-hinh-nen-tang has status "KernelWorkerStatus.COMPLETE"
+> kaggle kernels output huyml911/vn1-huy-mo-hinh-nen-tang -p C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle
+ng_gia/models/ChronosBoltSmall[autogluon__chronos-bolt-small]/model.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ag_models/khong_gia/models/ChronosBoltSmall[autogluon__chronos-bolt-small]/utils/oof.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ag_models/khong_gia/models/cached_predictions.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ag_models/khong_gia/models/trainer.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ag_models/khong_gia/predictor.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ag_models/khong_gia/utils/data/train.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ag_models/khong_gia/version.txt
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ket_qua/Huy/du_bao_bolt_small_zeroshot.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ket_qua/Huy/du_bao_chronos2_gia_zeroshot.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ket_qua/Huy/du_bao_chronos2_tinhchinh.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ket_qua/Huy/du_bao_chronos2_zeroshot.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ket_qua/Huy/ket_qua.csv
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\ket_qua/Huy/vn1_long.csv
+Kernel log downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle\vn1-huy-mo-hinh-nen-tang.log 
+ 
+Output: C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle

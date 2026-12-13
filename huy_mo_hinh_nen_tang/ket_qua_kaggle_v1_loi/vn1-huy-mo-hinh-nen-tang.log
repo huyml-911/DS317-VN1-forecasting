@@ -1,0 +1,1296 @@
+[{"stream_name":"stderr","time":10.109516861,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":10.109568578,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":11.624574249,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.624619274,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.62462511,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.624629607,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":12.411195597,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.411231907,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.411237411,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.4112432,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.674132648,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":22.282860538,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":22.587327132,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":133.390773413,"data":"  Building wheel for statsforecast (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":292.49611409,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":292.496156505,"data":"bigframes 2.48.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":292.496163669,"data":"gradio 6.26.0 requires huggingface-hub\u003c2.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":292.496169405,"data":"gradio 6.26.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":292.496175117,"data":"datasets 4.8.5 requires pyarrow\u003e=21.0.0, but you have pyarrow 20.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":292.496179577,"data":"bigframes 2.48.0 requires pyarrow\u003e=23.0.1, but you have pyarrow 20.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":292.496184545,"data":"diffusers 0.40.0 requires huggingface-hub\u003c2.0,\u003e=1.23.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":292.496189141,"data":"torchvision 0.26.0+cu128 requires torch==2.11.0, but you have torch 2.9.1 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":295.281227977,"data":"\u001b[0mDữ liệu thô ở: /kaggle/input/datasets/santoshkumarpuvvada/vn1-forecasting-competition-data-set ['Phase 0 - Price.csv', 'Phase 0 - Sales.csv', 'Phase 1 - Price.csv', 'Phase 1 - Sales.csv', 'Phase 2 - Sales.csv']\n"}
+,{"stream_name":"stdout","time":312.699971989,"data":"vn1_long.csv: 1,615,437 dòng, 15,053 chuỗi\n"}
+,{"stream_name":"stderr","time":314.382283236,"data":"/tmp/ipykernel_23/485365879.py:6: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":314.382321949,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stderr","time":314.382341823,"data":"\n"}
+,{"stream_name":"stderr","time":314.382346149,"data":"/tmp/ipykernel_23/485365879.py:6: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":314.382351036,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stdout","time":314.659874714,"data":"15053 chuỗi x 183 tuần, từ 2020-07-06 đến 2024-01-01\n"}
+,{"stream_name":"stdout","time":314.659917387,"data":"Các mốc: ['2023-01-09', '2023-04-10', '2023-07-10', '2023-10-09']\n"}
+,{"stream_name":"stdout","time":314.692329137,"data":"Naive: {'diem_vn1': np.float64(65.4), 'mae_pct': np.float64(55.7), 'bias_pct': np.float64(-0.4), 'diem_2023-01-09': np.float64(83.0), 'diem_2023-04-10': np.float64(50.3), 'diem_2023-07-10': np.float64(53.8), 'diem_2023-10-09': np.float64(74.4)}\n"}
+,{"stream_name":"stdout","time":314.965650491,"data":"Đường ống dữ liệu khớp. Ngữ cảnh mốc 1: 841868 dòng, 11326 chuỗi\n"}
+,{"stream_name":"stderr","time":320.037167155,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":320.037199421,"data":"\n"}
+,{"stream_name":"stderr","time":320.037204345,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":320.038179403,"data":"AutoGluon will save models to '/kaggle/working/ag_models/khong_gia'\n"}
+,{"stream_name":"stderr","time":320.038200049,"data":"\n"}
+,{"stream_name":"stderr","time":320.038204298,"data":"AutoGluon will save models to '/kaggle/working/ag_models/khong_gia'\n"}
+,{"stream_name":"stderr","time":333.291617889,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":333.291660815,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":333.291667478,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":333.29167151,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":333.29167584,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":333.291680133,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":333.2916843,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":333.291688553,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":333.291692968,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":333.291697162,"data":"GPU Memory:         GPU 0: 14.56/14.56 GB\n"}
+,{"stream_name":"stderr","time":333.291701451,"data":"Total GPU Memory:   Free: 14.56 GB, Allocated: 0.00 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":333.291705775,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":333.29171006,"data":"Memory Avail:       29.63 GB / 31.35 GB (94.5%)\n"}
+,{"stream_name":"stderr","time":333.291714207,"data":"Disk Space Avail:   19.34 GB / 19.52 GB (99.1%)\n"}
+,{"stream_name":"stderr","time":333.291732795,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":333.29173669,"data":"\n"}
+,{"stream_name":"stderr","time":333.291739562,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":333.291742948,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":333.291746182,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":333.291749559,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":333.291752682,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":333.291756059,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":333.291759255,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":333.29176257,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":333.291765884,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":333.291769073,"data":"GPU Memory:         GPU 0: 14.56/14.56 GB\n"}
+,{"stream_name":"stderr","time":333.291772259,"data":"Total GPU Memory:   Free: 14.56 GB, Allocated: 0.00 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":333.29177576,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":333.291778785,"data":"Memory Avail:       29.63 GB / 31.35 GB (94.5%)\n"}
+,{"stream_name":"stderr","time":333.291782296,"data":"Disk Space Avail:   19.34 GB / 19.52 GB (99.1%)\n"}
+,{"stream_name":"stderr","time":333.29178563,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":333.292721565,"data":"\n"}
+,{"stream_name":"stderr","time":333.292742382,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":333.29274714,"data":"\n"}
+,{"stream_name":"stderr","time":333.292750512,"data":"\n"}
+,{"stream_name":"stderr","time":333.292753675,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":333.29368092,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":333.293696779,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":333.293700928,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":333.293704386,"data":" 'hyperparameters': {'Chronos': {'ag_args': {'name_suffix': 'BoltSmall'},\n"}
+,{"stream_name":"stderr","time":333.293707763,"data":"                                 'model_path': 'autogluon/chronos-bolt-small'},\n"}
+,{"stream_name":"stderr","time":333.293711189,"data":"                     'Chronos2': [{'ag_args': {'name_suffix': 'ZeroShot'}},\n"}
+,{"stream_name":"stderr","time":333.293715141,"data":"                                  {'ag_args': {'name_suffix': 'FineTuned'},\n"}
+,{"stream_name":"stderr","time":333.293719131,"data":"                                   'fine_tune': True}]},\n"}
+,{"stream_name":"stderr","time":333.293722816,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":333.293726484,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":333.293729768,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":333.293733559,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":333.293738766,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":333.293746364,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":333.293749134,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":333.293751433,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":333.293753664,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":333.293785073,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":333.293789112,"data":"\n"}
+,{"stream_name":"stderr","time":333.293792768,"data":"\n"}
+,{"stream_name":"stderr","time":333.293795965,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":333.293799512,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":333.293803261,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":333.293806249,"data":" 'hyperparameters': {'Chronos': {'ag_args': {'name_suffix': 'BoltSmall'},\n"}
+,{"stream_name":"stderr","time":333.293809231,"data":"                                 'model_path': 'autogluon/chronos-bolt-small'},\n"}
+,{"stream_name":"stderr","time":333.293812462,"data":"                     'Chronos2': [{'ag_args': {'name_suffix': 'ZeroShot'}},\n"}
+,{"stream_name":"stderr","time":333.293815843,"data":"                                  {'ag_args': {'name_suffix': 'FineTuned'},\n"}
+,{"stream_name":"stderr","time":333.293819279,"data":"                                   'fine_tune': True}]},\n"}
+,{"stream_name":"stderr","time":333.293823233,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":333.293826806,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":333.293830112,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":333.293833581,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":333.293836684,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":333.293839786,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":333.293842917,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":333.293846201,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":333.293849984,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":333.293853771,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":333.293856848,"data":"\n"}
+,{"stream_name":"stderr","time":334.13682384,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":334.136890468,"data":"\n"}
+,{"stream_name":"stderr","time":334.136897668,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":347.687353979,"data":"Provided train_data has 364179 rows, 7269 time series. Median time series length is 58 (min=1, max=78). \n"}
+,{"stream_name":"stderr","time":347.687422855,"data":"\n"}
+,{"stream_name":"stderr","time":347.687428148,"data":"Provided train_data has 364179 rows, 7269 time series. Median time series length is 58 (min=1, max=78). \n"}
+,{"stream_name":"stderr","time":347.689027189,"data":"\tRemoving 2022 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":347.689048293,"data":"\n"}
+,{"stream_name":"stderr","time":347.689052325,"data":"\tRemoving 2022 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":347.757619307,"data":"\tAfter filtering, train_data has 338233 rows, 5247 time series. Median time series length is 72 (min=27, max=78). \n"}
+,{"stream_name":"stderr","time":347.757658844,"data":"\n"}
+,{"stream_name":"stderr","time":347.757665347,"data":"\tAfter filtering, train_data has 338233 rows, 5247 time series. Median time series length is 72 (min=27, max=78). \n"}
+,{"stream_name":"stderr","time":347.759454636,"data":"\n"}
+,{"stream_name":"stderr","time":347.759485608,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":347.75950629,"data":"\n"}
+,{"stream_name":"stderr","time":347.759510152,"data":"\n"}
+,{"stream_name":"stderr","time":347.759513768,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":347.764243502,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":347.764268876,"data":"\n"}
+,{"stream_name":"stderr","time":347.764273799,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":347.787227119,"data":"\n"}
+,{"stream_name":"stderr","time":347.787245168,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":347.787250136,"data":"\n"}
+,{"stream_name":"stderr","time":347.787254184,"data":"\n"}
+,{"stream_name":"stderr","time":347.787258276,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":347.788251572,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":347.788270164,"data":"\n"}
+,{"stream_name":"stderr","time":347.788274976,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":347.78923918,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":347.78926061,"data":"\n"}
+,{"stream_name":"stderr","time":347.789266592,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":347.790040833,"data":"\n"}
+,{"stream_name":"stderr","time":347.79005544,"data":"Starting training. Start time is 2026-10-27 10:24:41\n"}
+,{"stream_name":"stderr","time":347.790061566,"data":"\n"}
+,{"stream_name":"stderr","time":347.790067833,"data":"\n"}
+,{"stream_name":"stderr","time":347.790074015,"data":"Starting training. Start time is 2026-10-27 10:24:41\n"}
+,{"stream_name":"stderr","time":347.809120691,"data":"Models that will be trained: ['Chronos2ZeroShot', 'Chronos2FineTuned', 'ChronosBoltSmall[autogluon__chronos-bolt-small]']\n"}
+,{"stream_name":"stderr","time":347.809143746,"data":"\n"}
+,{"stream_name":"stderr","time":347.809148173,"data":"Models that will be trained: ['Chronos2ZeroShot', 'Chronos2FineTuned', 'ChronosBoltSmall[autogluon__chronos-bolt-small]']\n"}
+,{"stream_name":"stderr","time":347.811270098,"data":"Training timeseries model Chronos2ZeroShot. \n"}
+,{"stream_name":"stderr","time":347.811299039,"data":"\n"}
+,{"stream_name":"stderr","time":347.8113046,"data":"Training timeseries model Chronos2ZeroShot. \n"}
+,{"stream_name":"stderr","time":353.707342266,"data":"\tWarning: Exception caused Chronos2ZeroShot to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":353.707386334,"data":"\n"}
+,{"stream_name":"stderr","time":353.707393704,"data":"\tWarning: Exception caused Chronos2ZeroShot to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":353.720699033,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.720723155,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.720746307,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":353.720750647,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":353.720763526,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":353.720768003,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":353.720772519,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":353.720776419,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.720779937,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":353.720783616,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":353.720787121,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.720790639,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":353.720794701,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":353.720798395,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":353.720802179,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":353.720805763,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":353.720809545,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":353.720813267,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720817386,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":353.720826584,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720845879,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":353.720850355,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.72085486,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":353.720859707,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":353.72086328,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.720867161,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720871214,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":353.720875478,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720879903,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":353.720883936,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.720888091,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.720893291,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720898271,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":353.720906609,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720910786,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":353.72091449,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.720918134,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.720921937,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":353.720925627,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.7209291,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":353.720932955,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":353.720936345,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.720939743,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.720943323,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.720946982,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.720950351,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.720954417,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":353.720958622,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":353.720963326,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.720967199,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.720971321,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":353.720975312,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":353.720979675,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.720982836,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":353.720986107,"data":"\n"}
+,{"stream_name":"stderr","time":353.720989461,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":353.720993034,"data":"\n"}
+,{"stream_name":"stderr","time":353.72099625,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.720999835,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":353.721003347,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.721006827,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721010671,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.721014427,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721018227,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721022066,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":353.721026005,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721034276,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721038627,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721043421,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.721047859,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.721051725,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721055609,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.721059631,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721063344,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721066669,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.721070133,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721074056,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721077829,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721081584,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":353.721085781,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.721089727,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721093664,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":353.721097509,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721101197,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721105275,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":353.721115111,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721119077,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721288283,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721295841,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.721300018,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.721303512,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721307239,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.721311045,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721314357,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721317863,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.721321361,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721324821,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721328254,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721331512,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 147, in _fit\n"}
+,{"stream_name":"stderr","time":353.72133557,"data":"    self.load_model_pipeline()\n"}
+,{"stream_name":"stderr","time":353.721338993,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":353.721342331,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 276, in load_model_pipeline\n"}
+,{"stream_name":"stderr","time":353.721355863,"data":"    from chronos.chronos2.pipeline import Chronos2Pipeline\n"}
+,{"stream_name":"stderr","time":353.721381887,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721398091,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":353.7214016,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721405068,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721408293,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.72141217,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":353.721415649,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721419362,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721422266,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.721425659,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":353.721429085,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":353.721432631,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":353.721436438,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":353.721439975,"data":"\n"}
+,{"stream_name":"stderr","time":353.721443259,"data":"\n"}
+,{"stream_name":"stderr","time":353.721446551,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.721451892,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.721455796,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":353.721459449,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":353.721463206,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":353.721466396,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":353.721469697,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":353.721472888,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721476185,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":353.721482077,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":353.721485134,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721488661,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":353.721492404,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":353.72149691,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":353.721500823,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":353.721504472,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":353.721508037,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":353.721515715,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721519945,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":353.721523237,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721527091,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":353.721530722,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721534753,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":353.72153778,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":353.721541232,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721544225,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721548222,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":353.721551888,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721555622,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":353.721558827,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.72156194,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721565443,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721569559,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":353.721573197,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721577239,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":353.721602308,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721606607,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721610072,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":353.721613244,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721616568,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":353.721620505,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":353.721623607,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721626631,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.721630132,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721633436,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721636532,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721639385,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":353.721651475,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":353.72165478,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.721658253,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721661109,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":353.72166412,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":353.721667069,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721670289,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":353.721673477,"data":"\n"}
+,{"stream_name":"stderr","time":353.721677238,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":353.721680315,"data":"\n"}
+,{"stream_name":"stderr","time":353.721683389,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.721686433,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":353.72169022,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.721693257,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721696503,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.721700034,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721703062,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721706255,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":353.72172665,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721729923,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721733719,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721737119,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.721741223,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.721744456,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.72174868,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.721858615,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721864839,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721869071,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.721879507,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721883424,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721886763,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721890231,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":353.721894045,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.721897359,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721900769,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":353.721903906,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721916765,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721920417,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":353.721923727,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721926909,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721929839,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721933162,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.721937022,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.72194045,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.721943862,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.721947201,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721950553,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721953987,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.721957469,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.721961115,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721964435,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.721967962,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 147, in _fit\n"}
+,{"stream_name":"stderr","time":353.721971544,"data":"    self.load_model_pipeline()\n"}
+,{"stream_name":"stderr","time":353.721975169,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":353.721978467,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 276, in load_model_pipeline\n"}
+,{"stream_name":"stderr","time":353.721982179,"data":"    from chronos.chronos2.pipeline import Chronos2Pipeline\n"}
+,{"stream_name":"stderr","time":353.721985745,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.721989666,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":353.721992861,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.721996326,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.721999606,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.722003187,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":353.722006732,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.722010147,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.722013443,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.722016991,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":353.722020376,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":353.722024047,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":353.722028198,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":353.72203157,"data":"\n"}
+,{"stream_name":"stderr","time":353.722983937,"data":"Training timeseries model Chronos2FineTuned. \n"}
+,{"stream_name":"stderr","time":353.723016667,"data":"\n"}
+,{"stream_name":"stderr","time":353.723020586,"data":"Training timeseries model Chronos2FineTuned. \n"}
+,{"stream_name":"stderr","time":353.738641953,"data":"\tWarning: Exception caused Chronos2FineTuned to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":353.738660999,"data":"\n"}
+,{"stream_name":"stderr","time":353.738666997,"data":"\tWarning: Exception caused Chronos2FineTuned to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":353.743947415,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.743988656,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.743995057,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":353.743999757,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":353.74400407,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":353.744007574,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":353.744012091,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":353.744016387,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.744020194,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":353.744023938,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":353.744027708,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.74403173,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":353.744036058,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":353.744039759,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":353.744049164,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":353.744052314,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":353.744054958,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":353.744057484,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.74406014,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":353.744062489,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744065894,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":353.744082158,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744087544,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":353.744091596,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":353.744095335,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.744108832,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744113602,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":353.744117402,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744121019,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":353.744124255,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.744127793,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.744132102,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744327351,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":353.744353618,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744398292,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":353.744424157,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.74444559,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.744461692,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":353.744479564,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.744502078,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":353.744519449,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":353.744538164,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.744554112,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.744573323,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.744585058,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.744670982,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.744676526,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":353.744680554,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":353.744684019,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.74468741,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.744690685,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":353.744694325,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":353.744697857,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.744701641,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":353.744705423,"data":"\n"}
+,{"stream_name":"stderr","time":353.744719021,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":353.744723061,"data":"\n"}
+,{"stream_name":"stderr","time":353.745755375,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.745768024,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":353.745772215,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.745775689,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.745778877,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.745812021,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745816552,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.745820654,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":353.745824406,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745828305,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.745832636,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.745837771,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.745842743,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.745846827,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.745850867,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.74585447,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745857817,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.745861387,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.745864829,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745868383,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.745871694,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.745875199,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":353.745878993,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.745882327,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.745885699,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":353.745891611,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745895181,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.745911405,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":353.745915513,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745919747,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.745923521,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.745927013,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.745930786,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.74593432,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.745937471,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.745940719,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745944295,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.745956533,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.745960543,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.745964215,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.745968064,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.745971954,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 147, in _fit\n"}
+,{"stream_name":"stderr","time":353.745975785,"data":"    self.load_model_pipeline()\n"}
+,{"stream_name":"stderr","time":353.745979866,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":353.745983266,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 276, in load_model_pipeline\n"}
+,{"stream_name":"stderr","time":353.745987201,"data":"    from chronos.chronos2.pipeline import Chronos2Pipeline\n"}
+,{"stream_name":"stderr","time":353.745991063,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.74599533,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":353.745999263,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746003303,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746006969,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746011447,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":353.746015519,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.74601933,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746023137,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.746027248,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":353.746031107,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":353.746035591,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":353.746038739,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":353.746042813,"data":"\n"}
+,{"stream_name":"stderr","time":353.746046735,"data":"\n"}
+,{"stream_name":"stderr","time":353.746050632,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.74605599,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.746059516,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":353.746063159,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":353.746067992,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":353.74607382,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":353.746078143,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":353.746082067,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746086133,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":353.746095528,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":353.746100101,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746103423,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":353.746107633,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":353.746112155,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":353.746116218,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":353.746120519,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":353.746125149,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":353.746128756,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746132765,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":353.746136944,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746141748,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":353.746145883,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746149957,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":353.746153998,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":353.746157897,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746161756,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746166464,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":353.746170304,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746174455,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":353.746178401,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746184689,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746188725,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746193165,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":353.746196917,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746201459,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":353.746205968,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746209877,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746218051,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":353.746222547,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746226103,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":353.746230349,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":353.746234134,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.746237587,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.746241765,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746245996,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746249631,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.746253563,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":353.746257456,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":353.746261699,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.746265767,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746269548,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":353.74627378,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":353.746277898,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746282015,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":353.746286249,"data":"\n"}
+,{"stream_name":"stderr","time":353.746290007,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":353.746293825,"data":"\n"}
+,{"stream_name":"stderr","time":353.746297664,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.746301378,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":353.746305937,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.746310001,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.746313351,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.74631735,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746320988,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746325245,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":353.746329492,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746333102,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746337073,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.746340754,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.746345414,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.746349591,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.746353771,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.746361249,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746365364,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746384202,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.746388838,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746391914,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746395611,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.7463995,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":353.746403773,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.746406981,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.746411035,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":353.746414937,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746419045,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746423279,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":353.746427514,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746431518,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746434902,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.746438919,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.746443301,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.746447072,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.746461924,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.746465382,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746469162,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746473051,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.746476681,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.746480443,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746483703,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.746487478,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 147, in _fit\n"}
+,{"stream_name":"stderr","time":353.746491529,"data":"    self.load_model_pipeline()\n"}
+,{"stream_name":"stderr","time":353.746495075,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":353.746498754,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 276, in load_model_pipeline\n"}
+,{"stream_name":"stderr","time":353.746502694,"data":"    from chronos.chronos2.pipeline import Chronos2Pipeline\n"}
+,{"stream_name":"stderr","time":353.746506573,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746510874,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":353.746514701,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746518126,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746521723,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.746525821,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":353.746533828,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.746537606,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.746541305,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.746545392,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":353.746548938,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":353.746553084,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":353.746556588,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":353.746560709,"data":"\n"}
+,{"stream_name":"stderr","time":353.746564366,"data":"Training timeseries model ChronosBoltSmall[autogluon__chronos-bolt-small]. \n"}
+,{"stream_name":"stderr","time":353.746568281,"data":"\n"}
+,{"stream_name":"stderr","time":353.746571781,"data":"Training timeseries model ChronosBoltSmall[autogluon__chronos-bolt-small]. \n"}
+,{"stream_name":"stderr","time":353.761014879,"data":"\tWarning: Exception caused ChronosBoltSmall[autogluon__chronos-bolt-small] to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":353.761037868,"data":"\n"}
+,{"stream_name":"stderr","time":353.76104303,"data":"\tWarning: Exception caused ChronosBoltSmall[autogluon__chronos-bolt-small] to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":353.766536675,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.766554463,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.76655979,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":353.766563934,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":353.766568088,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":353.766572471,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":353.766576525,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":353.7665806,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766584778,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":353.76658886,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":353.766592522,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766596454,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":353.766600992,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":353.766605102,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":353.766608951,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":353.766613032,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":353.766625517,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":353.766629704,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766633983,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":353.766638516,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766642803,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":353.766647573,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766651831,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":353.766655591,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":353.766659325,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766663037,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766667108,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":353.766670874,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.76667493,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":353.766678634,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.766682599,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.76668725,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766691472,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":353.766695399,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766699338,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":353.76670317,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.76670702,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766711095,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":353.766714832,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766718645,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":353.766722577,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":353.766726247,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.766729534,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.766733259,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766737159,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766745623,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.76674921,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":353.766753408,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":353.766757039,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.766760706,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766764114,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":353.766768125,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":353.766772098,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766775929,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":353.766779914,"data":"\n"}
+,{"stream_name":"stderr","time":353.766783524,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":353.76678703,"data":"\n"}
+,{"stream_name":"stderr","time":353.766790283,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.76679443,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":353.766798494,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.766802012,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.766805339,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.766808999,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766812644,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.766816359,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":353.766820308,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766824249,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766828212,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.766832451,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.766836881,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.766840532,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.76684426,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.766847877,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766851626,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.766855225,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.766858808,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766862338,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766865779,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.766869297,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":353.76687336,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.766876963,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.766884902,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":353.766888688,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766892443,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.76689633,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":353.766899977,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766903352,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766906681,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.766910259,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.766914572,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.766918086,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.766921613,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.766925134,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766928828,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.766932437,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.7669361,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.766939804,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766943277,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.766946657,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/model.py\", line 454, in _fit\n"}
+,{"stream_name":"stderr","time":353.766950413,"data":"    from chronos import ChronosBoltPipeline, ChronosPipeline\n"}
+,{"stream_name":"stderr","time":353.766954133,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766958119,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":353.766961766,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.76696547,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766968975,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.766972999,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":353.766976734,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.766980668,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.766984306,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.766988341,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":353.766992054,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":353.766996077,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":353.766999825,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":353.767006373,"data":"\n"}
+,{"stream_name":"stderr","time":353.767010125,"data":"\n"}
+,{"stream_name":"stderr","time":353.767013721,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.767017524,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.767021881,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":353.767031447,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":353.767035792,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":353.767039482,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":353.767043348,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":353.767047305,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.76705118,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":353.767055168,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":353.767059022,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767062935,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":353.767067118,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":353.767071079,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":353.767075311,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":353.767079179,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":353.767083137,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":353.767087287,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767091345,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":353.767094997,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.76709912,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":353.767103085,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767107159,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":353.767111032,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":353.76711461,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767118158,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767122336,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":353.767126279,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767130505,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":353.767134302,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.767138008,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767141454,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767149061,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":353.767153132,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767157636,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":353.767161681,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767165492,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767169604,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":353.767173354,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767177061,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":353.767180897,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":353.767184677,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.767188283,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.767192286,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767196392,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767199856,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.767203244,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":353.767207172,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":353.767210774,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":353.767214604,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.76721809,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":353.767222118,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":353.767225971,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767229821,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":353.767233568,"data":"\n"}
+,{"stream_name":"stderr","time":353.767237077,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":353.767250552,"data":"\n"}
+,{"stream_name":"stderr","time":353.767254605,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":353.767258183,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":353.76726237,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.767265996,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.767269594,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.767273203,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767276805,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.767285501,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":353.767289441,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767293107,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767296637,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.767300601,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.767304609,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.767308103,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.767311836,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.767315455,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767319081,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.76732285,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.767327214,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767331094,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767335014,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.767339899,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":353.767344493,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":353.767348102,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.767351906,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":353.767355832,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767374562,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.767384241,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":353.767388001,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767391584,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767395253,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.767398726,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":353.767403052,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":353.767406679,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":353.767410279,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":353.767413792,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767417516,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.767421259,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":353.767425069,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":353.767428734,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767432345,"data":"    ^\n"}
+,{"stream_name":"stderr","time":353.767435948,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/model.py\", line 454, in _fit\n"}
+,{"stream_name":"stderr","time":353.767440173,"data":"    from chronos import ChronosBoltPipeline, ChronosPipeline\n"}
+,{"stream_name":"stderr","time":353.767444102,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767452888,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":353.767456612,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.767460499,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767464081,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":353.767470944,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":353.767474757,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":353.767478525,"data":"    )\n"}
+,{"stream_name":"stderr","time":353.767482141,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":353.767486045,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":353.76748959,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":353.767493548,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":353.767497146,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":353.767501237,"data":"\n"}
+,{"stream_name":"stderr","time":353.767678115,"data":"Training complete. Models trained: []\n"}
+,{"stream_name":"stderr","time":353.767688427,"data":"\n"}
+,{"stream_name":"stderr","time":353.767692576,"data":"Training complete. Models trained: []\n"}
+,{"stream_name":"stderr","time":353.769017957,"data":"Total runtime: 5.98 s\n"}
+,{"stream_name":"stderr","time":353.769038942,"data":"\n"}
+,{"stream_name":"stderr","time":353.769043712,"data":"Total runtime: 5.98 s\n"}
+,{"stream_name":"stderr","time":353.77005483,"data":"Trainer has no fit models that can predict.\n"}
+,{"stream_name":"stderr","time":353.770066727,"data":"\n"}
+,{"stream_name":"stderr","time":353.770070307,"data":"Trainer has no fit models that can predict.\n"}
+,{"stream_name":"stderr","time":353.8774141,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":353.877440725,"data":"\n"}
+,{"stream_name":"stderr","time":353.87744381,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":353.87849778,"data":"AutoGluon will save models to '/kaggle/working/ag_models/co_gia'\n"}
+,{"stream_name":"stderr","time":353.878519912,"data":"\n"}
+,{"stream_name":"stderr","time":353.87852473,"data":"AutoGluon will save models to '/kaggle/working/ag_models/co_gia'\n"}
+,{"stream_name":"stderr","time":353.879527997,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":353.879550767,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":353.879555751,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":353.879565816,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":353.879569789,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":353.879573496,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":353.879577564,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":353.879580984,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":353.879584827,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":353.879588346,"data":"GPU Memory:         GPU 0: 14.56/14.56 GB\n"}
+,{"stream_name":"stderr","time":353.879591996,"data":"Total GPU Memory:   Free: 14.56 GB, Allocated: 0.00 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":353.879608083,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":353.879611789,"data":"Memory Avail:       28.81 GB / 31.35 GB (91.9%)\n"}
+,{"stream_name":"stderr","time":353.879615003,"data":"Disk Space Avail:   19.34 GB / 19.52 GB (99.1%)\n"}
+,{"stream_name":"stderr","time":353.879618201,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":353.879621421,"data":"\n"}
+,{"stream_name":"stderr","time":353.879624466,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":353.87962783,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":353.879630894,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":353.879633915,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":353.879637518,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":353.879641011,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":353.879644899,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":353.879648551,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":353.879652436,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":353.879656478,"data":"GPU Memory:         GPU 0: 14.56/14.56 GB\n"}
+,{"stream_name":"stderr","time":353.879660025,"data":"Total GPU Memory:   Free: 14.56 GB, Allocated: 0.00 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":353.879663973,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":353.87966729,"data":"Memory Avail:       28.81 GB / 31.35 GB (91.9%)\n"}
+,{"stream_name":"stderr","time":353.879670112,"data":"Disk Space Avail:   19.34 GB / 19.52 GB (99.1%)\n"}
+,{"stream_name":"stderr","time":353.879673226,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":353.880336347,"data":"\n"}
+,{"stream_name":"stderr","time":353.880347529,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":353.880351496,"data":"\n"}
+,{"stream_name":"stderr","time":353.880355658,"data":"\n"}
+,{"stream_name":"stderr","time":353.880370401,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":353.882709,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":353.882733207,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":353.882738723,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":353.882743098,"data":" 'hyperparameters': {'Chronos2': [{'ag_args': {'name_suffix': 'ZeroShotPrice'}}]},\n"}
+,{"stream_name":"stderr","time":353.882747335,"data":" 'known_covariates_names': ['price'],\n"}
+,{"stream_name":"stderr","time":353.882751542,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":353.882755845,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":353.88276009,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":353.882764285,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":353.882768095,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":353.882772327,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":353.882775811,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":353.882779203,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":353.882782656,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":353.882786273,"data":"\n"}
+,{"stream_name":"stderr","time":353.882804835,"data":"\n"}
+,{"stream_name":"stderr","time":353.882807394,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":353.882809802,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":353.882812115,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":353.882814466,"data":" 'hyperparameters': {'Chronos2': [{'ag_args': {'name_suffix': 'ZeroShotPrice'}}]},\n"}
+,{"stream_name":"stderr","time":353.882816987,"data":" 'known_covariates_names': ['price'],\n"}
+,{"stream_name":"stderr","time":353.882819979,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":353.882837609,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":353.882841457,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":353.88284522,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":353.882849187,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":353.882853112,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":353.882857292,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":353.882861341,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":353.882864762,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":353.882868134,"data":"\n"}
+,{"stream_name":"stdout","time":354.061489881,"data":"[]\n"}
+,{"stream_name":"stderr","time":354.744323843,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":354.74439389,"data":"\n"}
+,{"stream_name":"stderr","time":354.744402905,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":365.955081777,"data":"Provided train_data has 364179 rows, 7269 time series. Median time series length is 58 (min=1, max=78). \n"}
+,{"stream_name":"stderr","time":365.955122534,"data":"\n"}
+,{"stream_name":"stderr","time":365.955128959,"data":"Provided train_data has 364179 rows, 7269 time series. Median time series length is 58 (min=1, max=78). \n"}
+,{"stream_name":"stderr","time":365.962456348,"data":"\tRemoving 2022 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":365.962482161,"data":"\n"}
+,{"stream_name":"stderr","time":365.96248838,"data":"\tRemoving 2022 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":366.024066819,"data":"\tAfter filtering, train_data has 338233 rows, 5247 time series. Median time series length is 72 (min=27, max=78). \n"}
+,{"stream_name":"stderr","time":366.024097907,"data":"\n"}
+,{"stream_name":"stderr","time":366.02410195,"data":"\tAfter filtering, train_data has 338233 rows, 5247 time series. Median time series length is 72 (min=27, max=78). \n"}
+,{"stream_name":"stderr","time":366.026878575,"data":"\n"}
+,{"stream_name":"stderr","time":366.026973879,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":366.026984579,"data":"\n"}
+,{"stream_name":"stderr","time":366.026990176,"data":"\n"}
+,{"stream_name":"stderr","time":366.026994845,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":366.028069358,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":366.028119102,"data":"\n"}
+,{"stream_name":"stderr","time":366.028125982,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":366.048400878,"data":"\tknown_covariates:\n"}
+,{"stream_name":"stderr","time":366.048452422,"data":"\n"}
+,{"stream_name":"stderr","time":366.04846367,"data":"\tknown_covariates:\n"}
+,{"stream_name":"stderr","time":366.049558235,"data":"\t\tcategorical:        []\n"}
+,{"stream_name":"stderr","time":366.049573705,"data":"\n"}
+,{"stream_name":"stderr","time":366.049578199,"data":"\t\tcategorical:        []\n"}
+,{"stream_name":"stderr","time":366.050614518,"data":"\t\tcontinuous (float): ['price']\n"}
+,{"stream_name":"stderr","time":366.05064154,"data":"\n"}
+,{"stream_name":"stderr","time":366.050645431,"data":"\t\tcontinuous (float): ['price']\n"}
+,{"stream_name":"stderr","time":366.051697447,"data":"\n"}
+,{"stream_name":"stderr","time":366.051730245,"data":"To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit\n"}
+,{"stream_name":"stderr","time":366.051735646,"data":"\n"}
+,{"stream_name":"stderr","time":366.051740376,"data":"\n"}
+,{"stream_name":"stderr","time":366.051744125,"data":"To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit\n"}
+,{"stream_name":"stderr","time":366.077577192,"data":"\n"}
+,{"stream_name":"stderr","time":366.077600769,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":366.077606618,"data":"\n"}
+,{"stream_name":"stderr","time":366.077610862,"data":"\n"}
+,{"stream_name":"stderr","time":366.07761518,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":366.078474766,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":366.078505528,"data":"\n"}
+,{"stream_name":"stderr","time":366.07851139,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":366.079846323,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":366.079861292,"data":"\n"}
+,{"stream_name":"stderr","time":366.079865317,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":366.08139115,"data":"\n"}
+,{"stream_name":"stderr","time":366.081410738,"data":"Starting training. Start time is 2026-10-27 10:25:00\n"}
+,{"stream_name":"stderr","time":366.08141577,"data":"\n"}
+,{"stream_name":"stderr","time":366.081419489,"data":"\n"}
+,{"stream_name":"stderr","time":366.081423588,"data":"Starting training. Start time is 2026-10-27 10:25:00\n"}
+,{"stream_name":"stderr","time":366.101228641,"data":"Models that will be trained: ['Chronos2ZeroShotPrice']\n"}
+,{"stream_name":"stderr","time":366.10125487,"data":"\n"}
+,{"stream_name":"stderr","time":366.101260812,"data":"Models that will be trained: ['Chronos2ZeroShotPrice']\n"}
+,{"stream_name":"stderr","time":366.10307488,"data":"Training timeseries model Chronos2ZeroShotPrice. \n"}
+,{"stream_name":"stderr","time":366.103091178,"data":"\n"}
+,{"stream_name":"stderr","time":366.103095949,"data":"Training timeseries model Chronos2ZeroShotPrice. \n"}
+,{"stream_name":"stderr","time":366.120727127,"data":"\tWarning: Exception caused Chronos2ZeroShotPrice to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":366.120751479,"data":"\n"}
+,{"stream_name":"stderr","time":366.120756305,"data":"\tWarning: Exception caused Chronos2ZeroShotPrice to fail during training... Skipping this model.\n"}
+,{"stream_name":"stderr","time":366.126346862,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":366.12639426,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":366.126402946,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":366.126407986,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":366.126412414,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":366.126416421,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":366.126421486,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":366.126425323,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.12642931,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":366.126433318,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":366.1264372,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126440949,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":366.126445419,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":366.126450084,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":366.126454529,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":366.126459455,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":366.126463423,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":366.126468535,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126473564,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":366.126477589,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.12648213,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":366.126485784,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126496005,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":366.12650039,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":366.126504382,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126508689,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126513651,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":366.126518236,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126534018,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":366.12653844,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.126542735,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126548482,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126553243,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":366.126557577,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126562346,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":366.126567105,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126571838,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126576658,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":366.126581205,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126585214,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":366.126590104,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":366.12659372,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.126597551,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":366.126601561,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.12660528,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126609031,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.126613231,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":366.126617766,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":366.126622031,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":366.126626822,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126631015,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":366.126635331,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":366.126640058,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126644418,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":366.126648249,"data":"\n"}
+,{"stream_name":"stderr","time":366.126651847,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":366.126656217,"data":"\n"}
+,{"stream_name":"stderr","time":366.126660647,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":366.126664955,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":366.126669923,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":366.126682156,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.126686598,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":366.126691106,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126695849,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.126700526,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":366.12670523,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126709759,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126713032,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.126717972,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":366.126722956,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":366.126727578,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.126732598,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":366.126737536,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126741928,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.126747355,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":366.126751849,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126756201,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126760261,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.126764435,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":366.126769358,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":366.126773912,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.126778866,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":366.126783678,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126788194,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.126792715,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":366.1267974,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126801047,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126804481,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.126808814,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":366.126813127,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":366.126817081,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.12682113,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":366.126825668,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126829963,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.126834354,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":366.126838442,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126842207,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126845861,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.126849578,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 147, in _fit\n"}
+,{"stream_name":"stderr","time":366.126861008,"data":"    self.load_model_pipeline()\n"}
+,{"stream_name":"stderr","time":366.126870435,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":366.126873374,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 276, in load_model_pipeline\n"}
+,{"stream_name":"stderr","time":366.126876322,"data":"    from chronos.chronos2.pipeline import Chronos2Pipeline\n"}
+,{"stream_name":"stderr","time":366.126879001,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.12688184,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":366.126884406,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.12688706,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126889601,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126892383,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":366.126894943,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.126897591,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.1269001,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":366.126902873,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":366.126905453,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":366.126908273,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":366.12691082,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":366.126913613,"data":"\n"}
+,{"stream_name":"stderr","time":366.126916063,"data":"\n"}
+,{"stream_name":"stderr","time":366.126918598,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":366.126922523,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2317, in __getattr__\n"}
+,{"stream_name":"stderr","time":366.126925369,"data":"    module = self._get_module(self._class_to_module[name])\n"}
+,{"stream_name":"stderr","time":366.126928015,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2347, in _get_module\n"}
+,{"stream_name":"stderr","time":366.126930783,"data":"    raise e\n"}
+,{"stream_name":"stderr","time":366.126933316,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2345, in _get_module\n"}
+,{"stream_name":"stderr","time":366.126936082,"data":"    return importlib.import_module(\".\" + module_name, self.__name__)\n"}
+,{"stream_name":"stderr","time":366.126938807,"data":"           ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126941481,"data":"  File \"/usr/lib/python3.13/importlib/__init__.py\", line 88, in import_module\n"}
+,{"stream_name":"stderr","time":366.126944192,"data":"    return _bootstrap._gcd_import(name[level:], package, level)\n"}
+,{"stream_name":"stderr","time":366.126946829,"data":"           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.126949466,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1395, in _gcd_import\n"}
+,{"stream_name":"stderr","time":366.126952236,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1360, in _find_and_load\n"}
+,{"stream_name":"stderr","time":366.126957471,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 1331, in _find_and_load_unlocked\n"}
+,{"stream_name":"stderr","time":366.12696034,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 935, in _load_unlocked\n"}
+,{"stream_name":"stderr","time":366.126963049,"data":"  File \"\u003cfrozen importlib._bootstrap_external\u003e\", line 1023, in exec_module\n"}
+,{"stream_name":"stderr","time":366.126965795,"data":"  File \"\u003cfrozen importlib._bootstrap\u003e\", line 488, in _call_with_frames_removed\n"}
+,{"stream_name":"stderr","time":366.126968536,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/modeling_utils.py\", line 70, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126971349,"data":"    from .loss.loss_utils import LOSS_MAPPING\n"}
+,{"stream_name":"stderr","time":366.126973947,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_utils.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126976747,"data":"    from .loss_d_fine import DFineForObjectDetectionLoss\n"}
+,{"stream_name":"stderr","time":366.126979435,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_d_fine.py\", line 21, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126982206,"data":"    from .loss_for_object_detection import (\n"}
+,{"stream_name":"stderr","time":366.126984816,"data":"        box_iou,\n"}
+,{"stream_name":"stderr","time":366.126987391,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.126989868,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/loss/loss_for_object_detection.py\", line 32, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.12699266,"data":"    from transformers.image_transforms import center_to_corners_format\n"}
+,{"stream_name":"stderr","time":366.126995373,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_transforms.py\", line 22, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.126998164,"data":"    from .image_utils import (\n"}
+,{"stream_name":"stderr","time":366.127000718,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127003326,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127006263,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/image_utils.py\", line 55, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.127009198,"data":"    from torchvision.transforms import InterpolationMode\n"}
+,{"stream_name":"stderr","time":366.127011843,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/__init__.py\", line 8, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.127014683,"data":"    from torchvision import _meta_registrations, datasets, io, models, ops, transforms, utils  # usort:skip\n"}
+,{"stream_name":"stderr","time":366.127017394,"data":"    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127020098,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torchvision/_meta_registrations.py\", line 163, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.127022912,"data":"    @torch.library.register_fake(\"torchvision::nms\")\n"}
+,{"stream_name":"stderr","time":366.127025667,"data":"     ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127028287,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 1063, in register\n"}
+,{"stream_name":"stderr","time":366.127031029,"data":"    use_lib._register_fake(\n"}
+,{"stream_name":"stderr","time":366.127035788,"data":"    ~~~~~~~~~~~~~~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.127038552,"data":"        op_name, func, _stacklevel=stacklevel + 1, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":366.127041266,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127043961,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127046444,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.127048977,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/library.py\", line 211, in _register_fake\n"}
+,{"stream_name":"stderr","time":366.127051726,"data":"    handle = entry.fake_impl.register(\n"}
+,{"stream_name":"stderr","time":366.127054306,"data":"        func_to_register, source, lib=self, allow_override=allow_override\n"}
+,{"stream_name":"stderr","time":366.127057002,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127059501,"data":"  File \"/usr/local/lib/python3.13/dist-packages/torch/_library/fake_impl.py\", line 50, in register\n"}
+,{"stream_name":"stderr","time":366.127062219,"data":"    if torch._C._dispatch_has_kernel_for_dispatch_key(self.qualname, \"Meta\"):\n"}
+,{"stream_name":"stderr","time":366.127064918,"data":"       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127067592,"data":"RuntimeError: operator torchvision::nms does not exist\n"}
+,{"stream_name":"stderr","time":366.127070241,"data":"\n"}
+,{"stream_name":"stderr","time":366.127072719,"data":"The above exception was the direct cause of the following exception:\n"}
+,{"stream_name":"stderr","time":366.127075394,"data":"\n"}
+,{"stream_name":"stderr","time":366.127077833,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":366.127080438,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/trainer/trainer.py\", line 353, in _train_and_save\n"}
+,{"stream_name":"stderr","time":366.127083276,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":366.127085854,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.127088386,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":366.127090969,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127093518,"data":"    ...\u003c4 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127096135,"data":"        refit_every_n_windows=self.refit_every_n_windows,\n"}
+,{"stream_name":"stderr","time":366.127098772,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127101383,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127103863,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.127106409,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":366.127109267,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":366.127111808,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.127114696,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":366.127117349,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127120336,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127143422,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":366.127147864,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127151829,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127159544,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.127163875,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/multi_window/multi_window_model.py\", line 141, in _fit\n"}
+,{"stream_name":"stderr","time":366.127168493,"data":"    model.fit(\n"}
+,{"stream_name":"stderr","time":366.127172206,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.127176472,"data":"        train_data=train_fold,\n"}
+,{"stream_name":"stderr","time":366.127180796,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127184588,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127193942,"data":"        **kwargs,\n"}
+,{"stream_name":"stderr","time":366.127197543,"data":"        ^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127200089,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127202557,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.127205084,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/abstract/abstract_timeseries_model.py\", line 529, in fit\n"}
+,{"stream_name":"stderr","time":366.127207924,"data":"    self._fit(\n"}
+,{"stream_name":"stderr","time":366.127210436,"data":"    ~~~~~~~~~^\n"}
+,{"stream_name":"stderr","time":366.127212934,"data":"        train_data=train_data,\n"}
+,{"stream_name":"stderr","time":366.127215485,"data":"        ^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127218026,"data":"    ...\u003c3 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127220625,"data":"        **(self._get_system_resources() | kwargs),\n"}
+,{"stream_name":"stderr","time":366.127223447,"data":"        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":366.127226056,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127228543,"data":"    ^\n"}
+,{"stream_name":"stderr","time":366.127231055,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 147, in _fit\n"}
+,{"stream_name":"stderr","time":366.127233798,"data":"    self.load_model_pipeline()\n"}
+,{"stream_name":"stderr","time":366.127236329,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~^^\n"}
+,{"stream_name":"stderr","time":366.127238923,"data":"  File \"/usr/local/lib/python3.13/dist-packages/autogluon/timeseries/models/chronos/chronos2.py\", line 276, in load_model_pipeline\n"}
+,{"stream_name":"stderr","time":366.127241821,"data":"    from chronos.chronos2.pipeline import Chronos2Pipeline\n"}
+,{"stream_name":"stderr","time":366.127244493,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/__init__.py\", line 6, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.127247297,"data":"    from .chronos import (\n"}
+,{"stream_name":"stderr","time":366.127249838,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127252423,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127254916,"data":"  File \"/usr/local/lib/python3.13/dist-packages/chronos/chronos.py\", line 12, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":366.127257766,"data":"    from transformers import (\n"}
+,{"stream_name":"stderr","time":366.127260309,"data":"    ...\u003c5 lines\u003e...\n"}
+,{"stream_name":"stderr","time":366.127262884,"data":"    )\n"}
+,{"stream_name":"stderr","time":366.127265393,"data":"  File \"/usr/local/lib/python3.13/dist-packages/transformers/utils/import_utils.py\", line 2320, in __getattr__\n"}
+,{"stream_name":"stderr","time":366.127268234,"data":"    raise ModuleNotFoundError(\n"}
+,{"stream_name":"stderr","time":366.127270814,"data":"        f\"Could not import module '{name}'. Are this object's requirements defined correctly?\"\n"}
+,{"stream_name":"stderr","time":366.127276483,"data":"    ) from e\n"}
+,{"stream_name":"stderr","time":366.127279151,"data":"ModuleNotFoundError: Could not import module 'PreTrainedModel'. Are this object's requirements defined correctly?\n"}
+,{"stream_name":"stderr","time":366.127281984,"data":"\n"}
+,{"stream_name":"stderr","time":366.127649447,"data":"Training complete. Models trained: []\n"}
+,{"stream_name":"stderr","time":366.127665862,"data":"\n"}
+,{"stream_name":"stderr","time":366.127670574,"data":"Training complete. Models trained: []\n"}
+,{"stream_name":"stderr","time":366.128547194,"data":"Total runtime: 0.05 s\n"}
+,{"stream_name":"stderr","time":366.128562469,"data":"\n"}
+,{"stream_name":"stderr","time":366.128567641,"data":"Total runtime: 0.05 s\n"}
+,{"stream_name":"stderr","time":366.12970475,"data":"Trainer has no fit models that can predict.\n"}
+,{"stream_name":"stderr","time":366.129715995,"data":"\n"}
+,{"stream_name":"stderr","time":366.129718814,"data":"Trainer has no fit models that can predict.\n"}
+,{"stream_name":"stdout","time":366.135050097,"data":"[]\n"}
+,{"stream_name":"stderr","time":368.873465407,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":368.874195984,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":368.874214069,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":368.874219166,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":368.874223748,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":368.874227834,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":368.874232046,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":368.874236107,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":368.874240552,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":368.874244435,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":368.874248644,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":368.874252378,"data":"Exception encountered at \"In [7]\":\n"}
+,{"stream_name":"stderr","time":368.874256232,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":368.874260555,"data":"StopIteration                             Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":368.87426433,"data":"/tmp/ipykernel_23/395649365.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":368.874268034,"data":"     33     pick = lambda names, key: next(n for n in names if key in n)\n"}
+,{"stream_name":"stderr","time":368.874271473,"data":"     34     MODELS = [  # tên lưu, cách dùng, predictor, tên mô hình trong AutoGluon, có giá\n"}
+,{"stream_name":"stderr","time":368.874276028,"data":"---\u003e 35         (\"bolt_small_zeroshot\", \"zero-shot\", pred_uni, pick(pred_uni.model_names(), \"BoltSmall\"), False),\n"}
+,{"stream_name":"stderr","time":368.874288903,"data":"     36         (\"chronos2_zeroshot\", \"zero-shot\", pred_uni, pick(pred_uni.model_names(), \"ZeroShot\"), False),\n"}
+,{"stream_name":"stderr","time":368.874293111,"data":"     37         (\"chronos2_tinhchinh\", \"tinh chỉnh\", pred_uni, pick(pred_uni.model_names(), \"FineTuned\"), False),\n"}
+,{"stream_name":"stderr","time":368.874303518,"data":"\n"}
+,{"stream_name":"stderr","time":368.874306868,"data":"/tmp/ipykernel_23/395649365.py in \u003clambda\u003e(names, key)\n"}
+,{"stream_name":"stderr","time":368.874310693,"data":"     31     print(pred_gia.model_names())\n"}
+,{"stream_name":"stderr","time":368.874313104,"data":"     32 \n"}
+,{"stream_name":"stderr","time":368.874315495,"data":"---\u003e 33     pick = lambda names, key: next(n for n in names if key in n)\n"}
+,{"stream_name":"stderr","time":368.874318026,"data":"     34     MODELS = [  # tên lưu, cách dùng, predictor, tên mô hình trong AutoGluon, có giá\n"}
+,{"stream_name":"stderr","time":368.87432121,"data":"     35         (\"bolt_small_zeroshot\", \"zero-shot\", pred_uni, pick(pred_uni.model_names(), \"BoltSmall\"), False),\n"}
+,{"stream_name":"stderr","time":368.874323961,"data":"\n"}
+,{"stream_name":"stderr","time":368.874326306,"data":"StopIteration: \n"}
+,{"stream_name":"stderr","time":368.87432865,"data":"\n"}
+,{"stream_name":"stderr","time":371.143484915,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":371.143513,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":371.362303894,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":371.362342123,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":372.253053703,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":372.344427802,"data":"[NbConvertApp] Writing 71266 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":374.902900849,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":375.535159016,"data":"[NbConvertApp] Writing 404226 bytes to __results__.html\n"}
+]

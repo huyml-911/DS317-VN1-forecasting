@@ -1,0 +1,6 @@
+thanh_vien,mo_hinh,cach_dung,diem_chinh_thuc,mae_pct,bias_pct,thoi_gian_du_bao_giay
+Huy,naive,mốc so sánh,50.7,50.13,-0.56,0
+Huy,bolt_small_zeroshot,zero-shot,54.66,44.37,-10.29,7
+Huy,chronos2_zeroshot,zero-shot,51.89,42.69,-9.2,24
+Huy,chronos2_tinhchinh,tinh chỉnh,56.09,42.07,-14.02,23
+Huy,chronos2_gia_zeroshot,zero-shot có biến phụ,54.24,42.92,-11.31,41

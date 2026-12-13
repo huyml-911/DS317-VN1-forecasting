@@ -8,3 +8,12 @@ clean/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+# Dữ liệu thực nghiệm lớn (tạo lại được bằng script)
+thuc_nghiem_huy/du_bao/
+thuc_nghiem_huy/trung_gian/
+thuc_nghiem_huy/chronos2_vi_raw/*.csv
+thu_nghiem_toi_uu/du_bao/
+**/ag_models*/
+*.npz
+*.npy
+*.pkl

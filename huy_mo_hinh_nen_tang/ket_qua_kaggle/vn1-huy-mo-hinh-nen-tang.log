@@ -1,0 +1,1564 @@
+[{"stream_name":"stderr","time":7.434552949,"data":"/usr/local/lib/python3.13/dist-packages/nbformat/validator.py:434: MissingIDFieldWarning: Cell is missing an id field, this will become a hard error in future nbformat versions. You may want to use `normalize()` on your notebooks before validations (available since nbformat 5.1.4). Previous versions of nbformat are fixing this issue transparently, and will stop doing so in the future.\n"}
+,{"stream_name":"stderr","time":7.434602556,"data":"  _validate(nbdict, ref, version, version_minor, relax_add_props)\n"}
+,{"stream_name":"stderr","time":8.511642994,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.511680769,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.511687129,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.511691231,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.18345938,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.183509143,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.183516309,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.183520964,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":18.033562663,"data":"  Installing build dependencies ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":18.591592507,"data":"  Getting requirements to build wheel ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":18.947083775,"data":"  Preparing metadata (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":163.508958857,"data":"  Building wheel for statsforecast (pyproject.toml) ... \u001b[?25l\u001b[?25hdone\r\n"}
+,{"stream_name":"stdout","time":283.527046635,"data":"\u001b[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.\r\n"}
+,{"stream_name":"stdout","time":283.527088975,"data":"bigframes 2.48.0 requires google-cloud-bigquery-storage\u003c3.0.0,\u003e=2.30.0, which is not installed.\r\n"}
+,{"stream_name":"stdout","time":283.527105818,"data":"gradio 6.26.0 requires huggingface-hub\u003c2.0,\u003e=1.16.0, but you have huggingface-hub 0.36.2 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":283.527111637,"data":"gradio 6.26.0 requires pillow\u003c13.0,\u003e=8.0, but you have pillow 13.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":283.527117378,"data":"datasets 4.8.5 requires pyarrow\u003e=21.0.0, but you have pyarrow 20.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":283.527123205,"data":"bigframes 2.48.0 requires pyarrow\u003e=23.0.1, but you have pyarrow 20.0.0 which is incompatible.\r\n"}
+,{"stream_name":"stdout","time":283.527128512,"data":"diffusers 0.40.0 requires huggingface-hub\u003c2.0,\u003e=1.23.0, but you have huggingface-hub 0.36.2 which is incompatible.\u001b[0m\u001b[31m\r\n"}
+,{"stream_name":"stdout","time":286.073693585,"data":"\u001b[0mDữ liệu thô ở: /kaggle/input/datasets/santoshkumarpuvvada/vn1-forecasting-competition-data-set ['Phase 0 - Price.csv', 'Phase 0 - Sales.csv', 'Phase 1 - Price.csv', 'Phase 1 - Sales.csv', 'Phase 2 - Sales.csv']\n"}
+,{"stream_name":"stdout","time":288.813295098,"data":"vn1_long.csv: 1,615,437 dòng, 15,053 chuỗi\n"}
+,{"stream_name":"stderr","time":290.609257544,"data":"/tmp/ipykernel_23/485365879.py:6: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":290.609295368,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stderr","time":290.609301128,"data":"\n"}
+,{"stream_name":"stderr","time":290.609305364,"data":"/tmp/ipykernel_23/485365879.py:6: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`\n"}
+,{"stream_name":"stderr","time":290.609310902,"data":"  F = piv(\"is_flat_period\").fillna(False).to_numpy(dtype=bool)\n"}
+,{"stream_name":"stdout","time":290.930580753,"data":"15053 chuỗi x 183 tuần, từ 2020-07-06 đến 2024-01-01\n"}
+,{"stream_name":"stdout","time":290.930629771,"data":"Các mốc: ['2023-01-09', '2023-04-10', '2023-07-10', '2023-10-09']\n"}
+,{"stream_name":"stdout","time":290.964456433,"data":"Naive: {'diem_vn1': np.float64(65.4), 'mae_pct': np.float64(55.7), 'bias_pct': np.float64(-0.4), 'diem_2023-01-09': np.float64(83.0), 'diem_2023-04-10': np.float64(50.3), 'diem_2023-07-10': np.float64(53.8), 'diem_2023-10-09': np.float64(74.4)}\n"}
+,{"stream_name":"stdout","time":291.261512687,"data":"Đường ống dữ liệu khớp. Ngữ cảnh mốc 1: 841868 dòng, 11326 chuỗi\n"}
+,{"stream_name":"stderr","time":295.195196328,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":295.195229351,"data":"\n"}
+,{"stream_name":"stderr","time":295.195235134,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":295.196263929,"data":"AutoGluon will save models to '/kaggle/working/ag_models/zero_shot'\n"}
+,{"stream_name":"stderr","time":295.196288255,"data":"\n"}
+,{"stream_name":"stderr","time":295.196292806,"data":"AutoGluon will save models to '/kaggle/working/ag_models/zero_shot'\n"}
+,{"stream_name":"stderr","time":301.300898446,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":301.30093681,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":301.30094389,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":301.300950016,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":301.300956227,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":301.300962426,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":301.300968928,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":301.300975412,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":301.300981186,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":301.30098501,"data":"GPU Memory:         GPU 0: 14.56/14.56 GB\n"}
+,{"stream_name":"stderr","time":301.300988176,"data":"Total GPU Memory:   Free: 14.56 GB, Allocated: 0.00 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":301.300991516,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":301.300994654,"data":"Memory Avail:       29.51 GB / 31.35 GB (94.2%)\n"}
+,{"stream_name":"stderr","time":301.300998032,"data":"Disk Space Avail:   19.50 GB / 19.52 GB (99.9%)\n"}
+,{"stream_name":"stderr","time":301.301001557,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":301.301004754,"data":"\n"}
+,{"stream_name":"stderr","time":301.3010208,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":301.30102466,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":301.301027974,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":301.301031383,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":301.301034422,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":301.301037939,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":301.301041384,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":301.301044701,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":301.301048244,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":301.301051537,"data":"GPU Memory:         GPU 0: 14.56/14.56 GB\n"}
+,{"stream_name":"stderr","time":301.301054893,"data":"Total GPU Memory:   Free: 14.56 GB, Allocated: 0.00 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":301.301059014,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":301.301062285,"data":"Memory Avail:       29.51 GB / 31.35 GB (94.2%)\n"}
+,{"stream_name":"stderr","time":301.301065668,"data":"Disk Space Avail:   19.50 GB / 19.52 GB (99.9%)\n"}
+,{"stream_name":"stderr","time":301.301069068,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":301.301072613,"data":"\n"}
+,{"stream_name":"stderr","time":301.301076203,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":301.301079486,"data":"\n"}
+,{"stream_name":"stderr","time":301.301082596,"data":"\n"}
+,{"stream_name":"stderr","time":301.301085883,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":301.301088904,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":301.301092132,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":301.301095632,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":301.301098995,"data":" 'hyperparameters': {'Chronos': {'ag_args': {'name_suffix': 'BoltSmall'},\n"}
+,{"stream_name":"stderr","time":301.301102875,"data":"                                 'model_path': 'autogluon/chronos-bolt-small'},\n"}
+,{"stream_name":"stderr","time":301.30110631,"data":"                     'Chronos2': {'ag_args': {'name_suffix': 'ZeroShot'}}},\n"}
+,{"stream_name":"stderr","time":301.301109688,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":301.301113046,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":301.301116331,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":301.301119925,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":301.30112384,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":301.301127306,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":301.301131132,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":301.301134386,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":301.301137938,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":301.301141442,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":301.301144795,"data":"\n"}
+,{"stream_name":"stderr","time":301.301147966,"data":"\n"}
+,{"stream_name":"stderr","time":301.301151168,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":301.30115447,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":301.30117803,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":301.30118219,"data":" 'hyperparameters': {'Chronos': {'ag_args': {'name_suffix': 'BoltSmall'},\n"}
+,{"stream_name":"stderr","time":301.3011859,"data":"                                 'model_path': 'autogluon/chronos-bolt-small'},\n"}
+,{"stream_name":"stderr","time":301.301191801,"data":"                     'Chronos2': {'ag_args': {'name_suffix': 'ZeroShot'}}},\n"}
+,{"stream_name":"stderr","time":301.301195226,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":301.301198341,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":301.301201513,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":301.301204695,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":301.301208073,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":301.301211546,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":301.301214557,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":301.301218873,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":301.301222195,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":301.301225701,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":301.301229133,"data":"\n"}
+,{"stream_name":"stderr","time":301.980853209,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":301.980885625,"data":"\n"}
+,{"stream_name":"stderr","time":301.980891557,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":317.095635414,"data":"Provided train_data has 371485 rows, 7306 time series. Median time series length is 59 (min=1, max=79). \n"}
+,{"stream_name":"stderr","time":317.095667219,"data":"\n"}
+,{"stream_name":"stderr","time":317.095672874,"data":"Provided train_data has 371485 rows, 7306 time series. Median time series length is 59 (min=1, max=79). \n"}
+,{"stream_name":"stderr","time":317.102433822,"data":"\tRemoving 2008 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":317.102461074,"data":"\n"}
+,{"stream_name":"stderr","time":317.102487208,"data":"\tRemoving 2008 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":319.29155449,"data":"\tAfter filtering, train_data has 344857 rows, 5298 time series. Median time series length is 73 (min=27, max=79). \n"}
+,{"stream_name":"stderr","time":319.291587212,"data":"\n"}
+,{"stream_name":"stderr","time":319.291594001,"data":"\tAfter filtering, train_data has 344857 rows, 5298 time series. Median time series length is 73 (min=27, max=79). \n"}
+,{"stream_name":"stderr","time":319.293319093,"data":"\n"}
+,{"stream_name":"stderr","time":319.293343252,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":319.293350507,"data":"\n"}
+,{"stream_name":"stderr","time":319.293356795,"data":"\n"}
+,{"stream_name":"stderr","time":319.293362943,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":319.294321727,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":319.294334026,"data":"\n"}
+,{"stream_name":"stderr","time":319.294338938,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":319.321133262,"data":"\n"}
+,{"stream_name":"stderr","time":319.321155184,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":319.32117314,"data":"\n"}
+,{"stream_name":"stderr","time":319.321177611,"data":"\n"}
+,{"stream_name":"stderr","time":319.321181736,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":319.32259874,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":319.322616391,"data":"\n"}
+,{"stream_name":"stderr","time":319.322621652,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":319.324390894,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":319.324408117,"data":"\n"}
+,{"stream_name":"stderr","time":319.324411406,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":319.32554823,"data":"\n"}
+,{"stream_name":"stderr","time":319.325560302,"data":"Starting training. Start time is 2026-10-27 11:16:31\n"}
+,{"stream_name":"stderr","time":319.325565259,"data":"\n"}
+,{"stream_name":"stderr","time":319.325568876,"data":"\n"}
+,{"stream_name":"stderr","time":319.32557245,"data":"Starting training. Start time is 2026-10-27 11:16:31\n"}
+,{"stream_name":"stderr","time":319.342990824,"data":"Models that will be trained: ['Chronos2ZeroShot', 'ChronosBoltSmall[autogluon__chronos-bolt-small]']\n"}
+,{"stream_name":"stderr","time":319.343012835,"data":"\n"}
+,{"stream_name":"stderr","time":319.343017525,"data":"Models that will be trained: ['Chronos2ZeroShot', 'ChronosBoltSmall[autogluon__chronos-bolt-small]']\n"}
+,{"stream_name":"stderr","time":319.345436653,"data":"Training timeseries model Chronos2ZeroShot. \n"}
+,{"stream_name":"stderr","time":319.345454075,"data":"\n"}
+,{"stream_name":"stderr","time":319.345458921,"data":"Training timeseries model Chronos2ZeroShot. \n"}
+,{"stream_name":"stderr","time":352.712553249,"data":"\t-0.4673       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":352.712599543,"data":"\n"}
+,{"stream_name":"stderr","time":352.712605827,"data":"\t-0.4673       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":352.713868334,"data":"\t27.91   s     = Training runtime\n"}
+,{"stream_name":"stderr","time":352.713894268,"data":"\n"}
+,{"stream_name":"stderr","time":352.713899679,"data":"\t27.91   s     = Training runtime\n"}
+,{"stream_name":"stderr","time":352.714865643,"data":"\t5.45    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":352.714907366,"data":"\n"}
+,{"stream_name":"stderr","time":352.714913255,"data":"\t5.45    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":352.722508873,"data":"Training timeseries model ChronosBoltSmall[autogluon__chronos-bolt-small]. \n"}
+,{"stream_name":"stderr","time":352.722536251,"data":"\n"}
+,{"stream_name":"stderr","time":352.722541921,"data":"Training timeseries model ChronosBoltSmall[autogluon__chronos-bolt-small]. \n"}
+,{"stream_name":"stderr","time":358.790290477,"data":"\t-0.4898       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":358.790324093,"data":"\n"}
+,{"stream_name":"stderr","time":358.790329699,"data":"\t-0.4898       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":358.791977449,"data":"\t3.25    s     = Training runtime\n"}
+,{"stream_name":"stderr","time":358.791992788,"data":"\n"}
+,{"stream_name":"stderr","time":358.792011078,"data":"\t3.25    s     = Training runtime\n"}
+,{"stream_name":"stderr","time":358.793041302,"data":"\t2.81    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":358.793054808,"data":"\n"}
+,{"stream_name":"stderr","time":358.793058791,"data":"\t2.81    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":358.796099277,"data":"Training complete. Models trained: ['Chronos2ZeroShot', 'ChronosBoltSmall[autogluon__chronos-bolt-small]']\n"}
+,{"stream_name":"stderr","time":358.796116645,"data":"\n"}
+,{"stream_name":"stderr","time":358.796120566,"data":"Training complete. Models trained: ['Chronos2ZeroShot', 'ChronosBoltSmall[autogluon__chronos-bolt-small]']\n"}
+,{"stream_name":"stderr","time":358.797034015,"data":"Total runtime: 39.47 s\n"}
+,{"stream_name":"stderr","time":358.797050753,"data":"\n"}
+,{"stream_name":"stderr","time":358.79705472,"data":"Total runtime: 39.47 s\n"}
+,{"stream_name":"stderr","time":358.798619401,"data":"Best model: Chronos2ZeroShot\n"}
+,{"stream_name":"stderr","time":358.798634914,"data":"\n"}
+,{"stream_name":"stderr","time":358.798638803,"data":"Best model: Chronos2ZeroShot\n"}
+,{"stream_name":"stderr","time":358.799519807,"data":"Best model score: -0.4673\n"}
+,{"stream_name":"stderr","time":358.799531031,"data":"\n"}
+,{"stream_name":"stderr","time":358.799534549,"data":"Best model score: -0.4673\n"}
+,{"stream_name":"stderr","time":358.924802422,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":358.924830721,"data":"\n"}
+,{"stream_name":"stderr","time":358.924835498,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":358.925963286,"data":"AutoGluon will save models to '/kaggle/working/ag_models/co_gia'\n"}
+,{"stream_name":"stderr","time":358.925987899,"data":"\n"}
+,{"stream_name":"stderr","time":358.926140662,"data":"AutoGluon will save models to '/kaggle/working/ag_models/co_gia'\n"}
+,{"stream_name":"stderr","time":358.927236257,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":358.927250947,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":358.92725531,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":358.927258945,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":358.927262619,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":358.927266086,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":358.927269793,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":358.927273243,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":358.927276755,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":358.927280164,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":358.927283334,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.01 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":358.92728675,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":358.927290383,"data":"Memory Avail:       27.88 GB / 31.35 GB (88.9%)\n"}
+,{"stream_name":"stderr","time":358.927293884,"data":"Disk Space Avail:   19.49 GB / 19.52 GB (99.9%)\n"}
+,{"stream_name":"stderr","time":358.927297132,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":358.927300726,"data":"\n"}
+,{"stream_name":"stderr","time":358.927303888,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":358.927318994,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":358.927322652,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":358.927326128,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":358.927329312,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":358.927332568,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":358.927335973,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":358.927339224,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":358.927342532,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":358.927346135,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":358.927349346,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.01 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":358.927352857,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":358.927355906,"data":"Memory Avail:       27.88 GB / 31.35 GB (88.9%)\n"}
+,{"stream_name":"stderr","time":358.9273591,"data":"Disk Space Avail:   19.49 GB / 19.52 GB (99.9%)\n"}
+,{"stream_name":"stderr","time":358.927362763,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":358.928245638,"data":"\n"}
+,{"stream_name":"stderr","time":358.928260236,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":358.928264212,"data":"\n"}
+,{"stream_name":"stderr","time":358.92826767,"data":"\n"}
+,{"stream_name":"stderr","time":358.928271165,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":358.930385342,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":358.930401345,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":358.930405377,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":358.930409916,"data":" 'hyperparameters': {'Chronos2': {'ag_args': {'name_suffix': 'ZeroShotPrice'}}},\n"}
+,{"stream_name":"stderr","time":358.93041387,"data":" 'known_covariates_names': ['price'],\n"}
+,{"stream_name":"stderr","time":358.930417962,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":358.930422373,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":358.930426431,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":358.930430757,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":358.930434316,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":358.930438034,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":358.930441203,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":358.930444379,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":358.930447656,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":358.930450816,"data":"\n"}
+,{"stream_name":"stderr","time":358.930453911,"data":"\n"}
+,{"stream_name":"stderr","time":358.930456981,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":358.930460178,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":358.930463389,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":358.930466551,"data":" 'hyperparameters': {'Chronos2': {'ag_args': {'name_suffix': 'ZeroShotPrice'}}},\n"}
+,{"stream_name":"stderr","time":358.930469941,"data":" 'known_covariates_names': ['price'],\n"}
+,{"stream_name":"stderr","time":358.930473084,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":358.930486518,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":358.930490482,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":358.930495358,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":358.930500865,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":358.930504321,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":358.930509251,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":358.930512474,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":358.930516295,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":358.93051996,"data":"\n"}
+,{"stream_name":"stderr","time":359.699802923,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":359.699832609,"data":"\n"}
+,{"stream_name":"stderr","time":359.699837712,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":372.321115598,"data":"Provided train_data has 371485 rows, 7306 time series. Median time series length is 59 (min=1, max=79). \n"}
+,{"stream_name":"stderr","time":372.32114753,"data":"\n"}
+,{"stream_name":"stderr","time":372.32115209,"data":"Provided train_data has 371485 rows, 7306 time series. Median time series length is 59 (min=1, max=79). \n"}
+,{"stream_name":"stderr","time":372.325401112,"data":"\tRemoving 2008 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":372.325422728,"data":"\n"}
+,{"stream_name":"stderr","time":372.325427222,"data":"\tRemoving 2008 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":372.387455544,"data":"\tAfter filtering, train_data has 344857 rows, 5298 time series. Median time series length is 73 (min=27, max=79). \n"}
+,{"stream_name":"stderr","time":372.387481293,"data":"\n"}
+,{"stream_name":"stderr","time":372.387485908,"data":"\tAfter filtering, train_data has 344857 rows, 5298 time series. Median time series length is 73 (min=27, max=79). \n"}
+,{"stream_name":"stderr","time":372.390516106,"data":"\n"}
+,{"stream_name":"stderr","time":372.390535808,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":372.390540344,"data":"\n"}
+,{"stream_name":"stderr","time":372.390544024,"data":"\n"}
+,{"stream_name":"stderr","time":372.390547642,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":372.391368282,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":372.391385175,"data":"\n"}
+,{"stream_name":"stderr","time":372.391389188,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":372.412445278,"data":"\tknown_covariates:\n"}
+,{"stream_name":"stderr","time":372.41246571,"data":"\n"}
+,{"stream_name":"stderr","time":372.412471695,"data":"\tknown_covariates:\n"}
+,{"stream_name":"stderr","time":372.41346509,"data":"\t\tcategorical:        []\n"}
+,{"stream_name":"stderr","time":372.413481716,"data":"\n"}
+,{"stream_name":"stderr","time":372.413486808,"data":"\t\tcategorical:        []\n"}
+,{"stream_name":"stderr","time":372.414415911,"data":"\t\tcontinuous (float): ['price']\n"}
+,{"stream_name":"stderr","time":372.414431505,"data":"\n"}
+,{"stream_name":"stderr","time":372.414435933,"data":"\t\tcontinuous (float): ['price']\n"}
+,{"stream_name":"stderr","time":372.416367525,"data":"\n"}
+,{"stream_name":"stderr","time":372.416401382,"data":"To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit\n"}
+,{"stream_name":"stderr","time":372.416407252,"data":"\n"}
+,{"stream_name":"stderr","time":372.416415756,"data":"\n"}
+,{"stream_name":"stderr","time":372.416419324,"data":"To learn how to fix incorrectly inferred types, please see documentation for TimeSeriesPredictor.fit\n"}
+,{"stream_name":"stderr","time":372.440641086,"data":"\n"}
+,{"stream_name":"stderr","time":372.440667132,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":372.440672749,"data":"\n"}
+,{"stream_name":"stderr","time":372.440698144,"data":"\n"}
+,{"stream_name":"stderr","time":372.440703344,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":372.442043338,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":372.442063454,"data":"\n"}
+,{"stream_name":"stderr","time":372.442068755,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":372.443841868,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":372.443855791,"data":"\n"}
+,{"stream_name":"stderr","time":372.443859725,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":372.445053555,"data":"\n"}
+,{"stream_name":"stderr","time":372.445064771,"data":"Starting training. Start time is 2026-10-27 11:17:24\n"}
+,{"stream_name":"stderr","time":372.445070455,"data":"\n"}
+,{"stream_name":"stderr","time":372.445077568,"data":"\n"}
+,{"stream_name":"stderr","time":372.445079893,"data":"Starting training. Start time is 2026-10-27 11:17:24\n"}
+,{"stream_name":"stderr","time":372.464332164,"data":"Models that will be trained: ['Chronos2ZeroShotPrice']\n"}
+,{"stream_name":"stderr","time":372.464351634,"data":"\n"}
+,{"stream_name":"stderr","time":372.464356428,"data":"Models that will be trained: ['Chronos2ZeroShotPrice']\n"}
+,{"stream_name":"stderr","time":372.465930509,"data":"Training timeseries model Chronos2ZeroShotPrice. \n"}
+,{"stream_name":"stderr","time":372.465946367,"data":"\n"}
+,{"stream_name":"stderr","time":372.465967859,"data":"Training timeseries model Chronos2ZeroShotPrice. \n"}
+,{"stream_name":"stderr","time":380.674170839,"data":"\t-0.4690       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":380.674202115,"data":"\n"}
+,{"stream_name":"stderr","time":380.674207121,"data":"\t-0.4690       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":380.675364994,"data":"\t0.56    s     = Training runtime\n"}
+,{"stream_name":"stderr","time":380.675385564,"data":"\n"}
+,{"stream_name":"stderr","time":380.675489552,"data":"\t0.56    s     = Training runtime\n"}
+,{"stream_name":"stderr","time":380.676633795,"data":"\t7.64    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":380.676650363,"data":"\n"}
+,{"stream_name":"stderr","time":380.676654543,"data":"\t7.64    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":380.677470754,"data":"Training complete. Models trained: ['Chronos2ZeroShotPrice']\n"}
+,{"stream_name":"stderr","time":380.677485651,"data":"\n"}
+,{"stream_name":"stderr","time":380.677490162,"data":"Training complete. Models trained: ['Chronos2ZeroShotPrice']\n"}
+,{"stream_name":"stderr","time":380.678418656,"data":"Total runtime: 8.23 s\n"}
+,{"stream_name":"stderr","time":380.678434038,"data":"\n"}
+,{"stream_name":"stderr","time":380.678438774,"data":"Total runtime: 8.23 s\n"}
+,{"stream_name":"stderr","time":380.679343543,"data":"Best model: Chronos2ZeroShotPrice\n"}
+,{"stream_name":"stderr","time":380.679358543,"data":"\n"}
+,{"stream_name":"stderr","time":380.679362659,"data":"Best model: Chronos2ZeroShotPrice\n"}
+,{"stream_name":"stderr","time":380.680212809,"data":"Best model score: -0.4690\n"}
+,{"stream_name":"stderr","time":380.680227713,"data":"\n"}
+,{"stream_name":"stderr","time":380.680231738,"data":"Best model score: -0.4690\n"}
+,{"stream_name":"stderr","time":381.532051705,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":381.53208403,"data":"\n"}
+,{"stream_name":"stderr","time":381.532087354,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":395.322218105,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":395.322262777,"data":"\n"}
+,{"stream_name":"stderr","time":395.322267556,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":414.178591169,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":414.17866471,"data":"\n"}
+,{"stream_name":"stderr","time":414.178671264,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":437.150490594,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":437.150530352,"data":"\n"}
+,{"stream_name":"stderr","time":437.150536621,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":437.152091429,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_79'\n"}
+,{"stream_name":"stderr","time":437.152113493,"data":"\n"}
+,{"stream_name":"stderr","time":437.152119684,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_79'\n"}
+,{"stream_name":"stderr","time":437.153469303,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":437.153488492,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":437.153504255,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":437.153510058,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":437.153515605,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":437.15352051,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":437.15352532,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":437.153529982,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":437.153534782,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":437.153539836,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":437.15354937,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.01 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":437.153555125,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":437.153560304,"data":"Memory Avail:       27.92 GB / 31.35 GB (89.1%)\n"}
+,{"stream_name":"stderr","time":437.15356541,"data":"Disk Space Avail:   19.47 GB / 19.52 GB (99.8%)\n"}
+,{"stream_name":"stderr","time":437.153571133,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":437.153591805,"data":"\n"}
+,{"stream_name":"stderr","time":437.153596355,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":437.153601019,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":437.153604772,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":437.153608541,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":437.153612161,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":437.153617475,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":437.153621254,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":437.153624897,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":437.153628594,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":437.15363224,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":437.153636058,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.01 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":437.153640091,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":437.15364386,"data":"Memory Avail:       27.92 GB / 31.35 GB (89.1%)\n"}
+,{"stream_name":"stderr","time":437.153647672,"data":"Disk Space Avail:   19.47 GB / 19.52 GB (99.8%)\n"}
+,{"stream_name":"stderr","time":437.153651632,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":437.15467971,"data":"\n"}
+,{"stream_name":"stderr","time":437.154703903,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":437.154711331,"data":"\n"}
+,{"stream_name":"stderr","time":437.154717625,"data":"\n"}
+,{"stream_name":"stderr","time":437.154933142,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":437.156076047,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":437.156099527,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":437.15610635,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":437.156125952,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":437.156132643,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":437.156138727,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":437.156145862,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":437.156151309,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":437.156155437,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":437.156158974,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":437.156162899,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":437.156166441,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":437.156170183,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":437.156173893,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":437.156177629,"data":"\n"}
+,{"stream_name":"stderr","time":437.156181022,"data":"\n"}
+,{"stream_name":"stderr","time":437.15618474,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":437.156188293,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":437.15619183,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":437.156195533,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":437.156210885,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":437.156214969,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":437.156218844,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":437.156222588,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":437.156226296,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":437.156230311,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":437.156234001,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":437.156238428,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":437.15624215,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":437.156246142,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":437.156249655,"data":"\n"}
+,{"stream_name":"stderr","time":437.859936336,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":437.859969711,"data":"\n"}
+,{"stream_name":"stderr","time":437.859978846,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":449.735676458,"data":"Provided train_data has 371485 rows, 7306 time series. Median time series length is 59 (min=1, max=79). \n"}
+,{"stream_name":"stderr","time":449.735708939,"data":"\n"}
+,{"stream_name":"stderr","time":449.735713405,"data":"Provided train_data has 371485 rows, 7306 time series. Median time series length is 59 (min=1, max=79). \n"}
+,{"stream_name":"stderr","time":449.738060481,"data":"\tRemoving 2008 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":449.738080287,"data":"\n"}
+,{"stream_name":"stderr","time":449.738084263,"data":"\tRemoving 2008 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":449.801251665,"data":"\tAfter filtering, train_data has 344857 rows, 5298 time series. Median time series length is 73 (min=27, max=79). \n"}
+,{"stream_name":"stderr","time":449.801276711,"data":"\n"}
+,{"stream_name":"stderr","time":449.801282262,"data":"\tAfter filtering, train_data has 344857 rows, 5298 time series. Median time series length is 73 (min=27, max=79). \n"}
+,{"stream_name":"stderr","time":449.804908705,"data":"\n"}
+,{"stream_name":"stderr","time":449.804932904,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":449.804939308,"data":"\n"}
+,{"stream_name":"stderr","time":449.804943655,"data":"\n"}
+,{"stream_name":"stderr","time":449.804947639,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":449.806167208,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":449.806181857,"data":"\n"}
+,{"stream_name":"stderr","time":449.806186377,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":449.827308542,"data":"\n"}
+,{"stream_name":"stderr","time":449.827335179,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":449.827340359,"data":"\n"}
+,{"stream_name":"stderr","time":449.827374719,"data":"\n"}
+,{"stream_name":"stderr","time":449.827379594,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":449.828558074,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":449.828608592,"data":"\n"}
+,{"stream_name":"stderr","time":449.828614422,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":449.829836944,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":449.82985949,"data":"\n"}
+,{"stream_name":"stderr","time":449.829864812,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":449.831564288,"data":"\n"}
+,{"stream_name":"stderr","time":449.831588594,"data":"Starting training. Start time is 2026-10-27 11:18:41\n"}
+,{"stream_name":"stderr","time":449.831594816,"data":"\n"}
+,{"stream_name":"stderr","time":449.831599587,"data":"\n"}
+,{"stream_name":"stderr","time":449.831605247,"data":"Starting training. Start time is 2026-10-27 11:18:41\n"}
+,{"stream_name":"stderr","time":449.854500915,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":449.854535235,"data":"\n"}
+,{"stream_name":"stderr","time":449.854540954,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":449.85737165,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":449.857398547,"data":"\n"}
+,{"stream_name":"stderr","time":449.85744495,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":591.330476458,"data":"\t-0.4829       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":591.330524297,"data":"\n"}
+,{"stream_name":"stderr","time":591.330530408,"data":"\t-0.4829       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":591.331773456,"data":"\t136.46  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":591.331796538,"data":"\n"}
+,{"stream_name":"stderr","time":591.331802062,"data":"\t136.46  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":591.332744272,"data":"\t5.01    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":591.332762327,"data":"\n"}
+,{"stream_name":"stderr","time":591.332767301,"data":"\t5.01    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":591.333646934,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":591.333660678,"data":"\n"}
+,{"stream_name":"stderr","time":591.333666166,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":591.334517077,"data":"Total runtime: 141.50 s\n"}
+,{"stream_name":"stderr","time":591.334531081,"data":"\n"}
+,{"stream_name":"stderr","time":591.334535954,"data":"Total runtime: 141.50 s\n"}
+,{"stream_name":"stderr","time":591.33542944,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":591.335441475,"data":"\n"}
+,{"stream_name":"stderr","time":591.335448022,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":591.336325281,"data":"Best model score: -0.4829\n"}
+,{"stream_name":"stderr","time":591.336336559,"data":"\n"}
+,{"stream_name":"stderr","time":591.336340969,"data":"Best model score: -0.4829\n"}
+,{"stream_name":"stderr","time":592.038377073,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":592.038408751,"data":"\n"}
+,{"stream_name":"stderr","time":592.038413859,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":602.397303717,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":602.397361925,"data":"\n"}
+,{"stream_name":"stderr","time":602.397383902,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":609.077018281,"data":"mốc 2022-01-10 xong; {'ChronosBolt_small': 0.8, 'Chronos2': 0.8, 'Chronos2_co_gia': 0.8, 'Chronos2_tinh_chinh': 2.9} phút\n"}
+,{"stream_name":"stderr","time":610.022986546,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":610.02303222,"data":"\n"}
+,{"stream_name":"stderr","time":610.023039638,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":625.771370783,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":625.771406046,"data":"\n"}
+,{"stream_name":"stderr","time":625.771411689,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":647.581881923,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":647.581935353,"data":"\n"}
+,{"stream_name":"stderr","time":647.581942501,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":674.608821643,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":674.608856334,"data":"\n"}
+,{"stream_name":"stderr","time":674.6088623,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":674.609830022,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_92'\n"}
+,{"stream_name":"stderr","time":674.609853983,"data":"\n"}
+,{"stream_name":"stderr","time":674.609859621,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_92'\n"}
+,{"stream_name":"stderr","time":674.610688091,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":674.610704854,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":674.610710227,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":674.610714708,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":674.610719057,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":674.610724399,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":674.610757478,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":674.610763283,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":674.610767982,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":674.610772555,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":674.610777453,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":674.610782662,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":674.610787177,"data":"Memory Avail:       27.80 GB / 31.35 GB (88.7%)\n"}
+,{"stream_name":"stderr","time":674.610791911,"data":"Disk Space Avail:   19.46 GB / 19.52 GB (99.7%)\n"}
+,{"stream_name":"stderr","time":674.610796815,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":674.610801373,"data":"\n"}
+,{"stream_name":"stderr","time":674.610805677,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":674.610828041,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":674.610848784,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":674.610854292,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":674.610858323,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":674.610862336,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":674.610867159,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":674.610871188,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":674.610875267,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":674.610879194,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":674.610883193,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":674.610887339,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":674.610890955,"data":"Memory Avail:       27.80 GB / 31.35 GB (88.7%)\n"}
+,{"stream_name":"stderr","time":674.610895087,"data":"Disk Space Avail:   19.46 GB / 19.52 GB (99.7%)\n"}
+,{"stream_name":"stderr","time":674.610899366,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":674.611656213,"data":"\n"}
+,{"stream_name":"stderr","time":674.611669812,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":674.611674267,"data":"\n"}
+,{"stream_name":"stderr","time":674.611678225,"data":"\n"}
+,{"stream_name":"stderr","time":674.611687038,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":674.612572102,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":674.612590255,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":674.612594993,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":674.612598896,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":674.612602666,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":674.612606475,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":674.612610537,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":674.612626353,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":674.612630359,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":674.612634193,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":674.612638205,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":674.612641597,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":674.612645252,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":674.612648672,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":674.612652094,"data":"\n"}
+,{"stream_name":"stderr","time":674.612655565,"data":"\n"}
+,{"stream_name":"stderr","time":674.612659263,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":674.612662651,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":674.612667818,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":674.612694929,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":674.612698748,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":674.612701244,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":674.612703786,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":674.612706264,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":674.612719719,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":674.612722896,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":674.61276901,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":674.612777264,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":674.612781434,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":674.612785561,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":674.612789411,"data":"\n"}
+,{"stream_name":"stderr","time":675.394898219,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":675.394939808,"data":"\n"}
+,{"stream_name":"stderr","time":675.394945531,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":688.588752831,"data":"Provided train_data has 470622 rows, 7925 time series. Median time series length is 66 (min=1, max=92). \n"}
+,{"stream_name":"stderr","time":688.588790421,"data":"\n"}
+,{"stream_name":"stderr","time":688.588796176,"data":"Provided train_data has 470622 rows, 7925 time series. Median time series length is 66 (min=1, max=92). \n"}
+,{"stream_name":"stderr","time":688.597987522,"data":"\tRemoving 1717 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":688.598016572,"data":"\n"}
+,{"stream_name":"stderr","time":688.598020587,"data":"\tRemoving 1717 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":688.686439874,"data":"\tAfter filtering, train_data has 443127 rows, 6208 time series. Median time series length is 80 (min=27, max=92). \n"}
+,{"stream_name":"stderr","time":688.686518964,"data":"\n"}
+,{"stream_name":"stderr","time":688.686534909,"data":"\tAfter filtering, train_data has 443127 rows, 6208 time series. Median time series length is 80 (min=27, max=92). \n"}
+,{"stream_name":"stderr","time":688.688802208,"data":"\n"}
+,{"stream_name":"stderr","time":688.688866063,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":688.688872923,"data":"\n"}
+,{"stream_name":"stderr","time":688.688877398,"data":"\n"}
+,{"stream_name":"stderr","time":688.688881331,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":688.690294134,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":688.690313969,"data":"\n"}
+,{"stream_name":"stderr","time":688.690318786,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":688.718989174,"data":"\n"}
+,{"stream_name":"stderr","time":688.719015884,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":688.719021664,"data":"\n"}
+,{"stream_name":"stderr","time":688.719025954,"data":"\n"}
+,{"stream_name":"stderr","time":688.719030073,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":688.720308302,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":688.720331709,"data":"\n"}
+,{"stream_name":"stderr","time":688.720337735,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":688.721357498,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":688.721380766,"data":"\n"}
+,{"stream_name":"stderr","time":688.721387847,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":688.722281495,"data":"\n"}
+,{"stream_name":"stderr","time":688.722297865,"data":"Starting training. Start time is 2026-10-27 11:22:40\n"}
+,{"stream_name":"stderr","time":688.722303782,"data":"\n"}
+,{"stream_name":"stderr","time":688.722309497,"data":"\n"}
+,{"stream_name":"stderr","time":688.722314154,"data":"Starting training. Start time is 2026-10-27 11:22:40\n"}
+,{"stream_name":"stderr","time":688.749515171,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":688.749548837,"data":"\n"}
+,{"stream_name":"stderr","time":688.749555294,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":688.751579253,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":688.751606746,"data":"\n"}
+,{"stream_name":"stderr","time":688.75161163,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":830.945419074,"data":"\t-0.3677       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":830.945479726,"data":"\n"}
+,{"stream_name":"stderr","time":830.94548694,"data":"\t-0.3677       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":830.946627392,"data":"\t136.34  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":830.946653996,"data":"\n"}
+,{"stream_name":"stderr","time":830.946674532,"data":"\t136.34  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":830.947718583,"data":"\t5.84    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":830.947774682,"data":"\n"}
+,{"stream_name":"stderr","time":830.9477798,"data":"\t5.84    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":830.948761146,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":830.948774899,"data":"\n"}
+,{"stream_name":"stderr","time":830.948781351,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":830.949818423,"data":"Total runtime: 142.22 s\n"}
+,{"stream_name":"stderr","time":830.949831817,"data":"\n"}
+,{"stream_name":"stderr","time":830.949836405,"data":"Total runtime: 142.22 s\n"}
+,{"stream_name":"stderr","time":830.950893112,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":830.950939112,"data":"\n"}
+,{"stream_name":"stderr","time":830.950946176,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":830.951854221,"data":"Best model score: -0.3677\n"}
+,{"stream_name":"stderr","time":830.951866251,"data":"\n"}
+,{"stream_name":"stderr","time":830.951871074,"data":"Best model score: -0.3677\n"}
+,{"stream_name":"stderr","time":831.763548668,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":831.763586076,"data":"\n"}
+,{"stream_name":"stderr","time":831.763590506,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":844.523459812,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":844.523497644,"data":"\n"}
+,{"stream_name":"stderr","time":844.523517692,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":852.258836575,"data":"mốc 2022-04-11 xong; {'ChronosBolt_small': 1.0, 'Chronos2': 1.2, 'Chronos2_co_gia': 1.2, 'Chronos2_tinh_chinh': 5.8} phút\n"}
+,{"stream_name":"stderr","time":853.310415867,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":853.310452398,"data":"\n"}
+,{"stream_name":"stderr","time":853.310456791,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":871.234838684,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":871.234913658,"data":"\n"}
+,{"stream_name":"stderr","time":871.234921726,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":896.592212062,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":896.592255977,"data":"\n"}
+,{"stream_name":"stderr","time":896.59226215,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":927.938578029,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":927.938620119,"data":"\n"}
+,{"stream_name":"stderr","time":927.938626039,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":927.939589482,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_105'\n"}
+,{"stream_name":"stderr","time":927.939616093,"data":"\n"}
+,{"stream_name":"stderr","time":927.939622314,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_105'\n"}
+,{"stream_name":"stderr","time":927.940580467,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":927.940596876,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":927.940609835,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":927.94061552,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":927.940632895,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":927.940637758,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":927.940642568,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":927.940647358,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":927.940651955,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":927.940656345,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":927.940660873,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":927.940665543,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":927.940670225,"data":"Memory Avail:       27.76 GB / 31.35 GB (88.6%)\n"}
+,{"stream_name":"stderr","time":927.940674884,"data":"Disk Space Avail:   19.45 GB / 19.52 GB (99.6%)\n"}
+,{"stream_name":"stderr","time":927.940679444,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":927.94068496,"data":"\n"}
+,{"stream_name":"stderr","time":927.940689459,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":927.940694971,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":927.940699651,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":927.940704206,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":927.940708731,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":927.940741779,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":927.940747909,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":927.940751847,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":927.940755895,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":927.940759895,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":927.940763521,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":927.940767169,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":927.940770524,"data":"Memory Avail:       27.76 GB / 31.35 GB (88.6%)\n"}
+,{"stream_name":"stderr","time":927.940773865,"data":"Disk Space Avail:   19.45 GB / 19.52 GB (99.6%)\n"}
+,{"stream_name":"stderr","time":927.940777503,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":927.941456756,"data":"\n"}
+,{"stream_name":"stderr","time":927.941469212,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":927.941473729,"data":"\n"}
+,{"stream_name":"stderr","time":927.941477351,"data":"\n"}
+,{"stream_name":"stderr","time":927.941480948,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":927.94241627,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":927.94243201,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":927.942437209,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":927.942441653,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":927.942445997,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":927.942449697,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":927.942453203,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":927.94245687,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":927.942461042,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":927.942464783,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":927.942468764,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":927.942472914,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":927.942484798,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":927.942489341,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":927.942493503,"data":"\n"}
+,{"stream_name":"stderr","time":927.942497445,"data":"\n"}
+,{"stream_name":"stderr","time":927.942501137,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":927.942504933,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":927.942509142,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":927.942513303,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":927.942517133,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":927.942520755,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":927.942524425,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":927.942528105,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":927.942531885,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":927.942535476,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":927.942539201,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":927.942558816,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":927.942561769,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":927.942564317,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":927.942566988,"data":"\n"}
+,{"stream_name":"stderr","time":928.862009873,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":928.862070723,"data":"\n"}
+,{"stream_name":"stderr","time":928.86207725,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":943.920781515,"data":"Provided train_data has 579019 rows, 8675 time series. Median time series length is 73 (min=1, max=105). \n"}
+,{"stream_name":"stderr","time":943.920846665,"data":"\n"}
+,{"stream_name":"stderr","time":943.920853624,"data":"Provided train_data has 579019 rows, 8675 time series. Median time series length is 73 (min=1, max=105). \n"}
+,{"stream_name":"stderr","time":943.932408088,"data":"\tRemoving 1369 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":943.932443533,"data":"\n"}
+,{"stream_name":"stderr","time":943.932447507,"data":"\tRemoving 1369 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":944.050264765,"data":"\tAfter filtering, train_data has 561441 rows, 7306 time series. Median time series length is 85 (min=27, max=105). \n"}
+,{"stream_name":"stderr","time":944.050321346,"data":"\n"}
+,{"stream_name":"stderr","time":944.050328605,"data":"\tAfter filtering, train_data has 561441 rows, 7306 time series. Median time series length is 85 (min=27, max=105). \n"}
+,{"stream_name":"stderr","time":944.054238007,"data":"\n"}
+,{"stream_name":"stderr","time":944.054261172,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":944.054267102,"data":"\n"}
+,{"stream_name":"stderr","time":944.05427165,"data":"\n"}
+,{"stream_name":"stderr","time":944.054275922,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":944.055429842,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":944.055443028,"data":"\n"}
+,{"stream_name":"stderr","time":944.055446965,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":944.082910868,"data":"\n"}
+,{"stream_name":"stderr","time":944.082938842,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":944.082944915,"data":"\n"}
+,{"stream_name":"stderr","time":944.08294893,"data":"\n"}
+,{"stream_name":"stderr","time":944.082952947,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":944.083823629,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":944.083890939,"data":"\n"}
+,{"stream_name":"stderr","time":944.083896786,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":944.085687661,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":944.085704404,"data":"\n"}
+,{"stream_name":"stderr","time":944.085707962,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":944.087210594,"data":"\n"}
+,{"stream_name":"stderr","time":944.087224575,"data":"Starting training. Start time is 2026-10-27 11:26:56\n"}
+,{"stream_name":"stderr","time":944.087232916,"data":"\n"}
+,{"stream_name":"stderr","time":944.087235477,"data":"\n"}
+,{"stream_name":"stderr","time":944.087237923,"data":"Starting training. Start time is 2026-10-27 11:26:56\n"}
+,{"stream_name":"stderr","time":944.111090711,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":944.11111732,"data":"\n"}
+,{"stream_name":"stderr","time":944.111127096,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":944.112664144,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":944.11268185,"data":"\n"}
+,{"stream_name":"stderr","time":944.112687117,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1088.805443295,"data":"\t-0.3593       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1088.805509518,"data":"\n"}
+,{"stream_name":"stderr","time":1088.80551689,"data":"\t-0.3593       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1088.806462188,"data":"\t137.34  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1088.806483248,"data":"\n"}
+,{"stream_name":"stderr","time":1088.806488354,"data":"\t137.34  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1088.807348024,"data":"\t7.34    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1088.807362764,"data":"\n"}
+,{"stream_name":"stderr","time":1088.807367771,"data":"\t7.34    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1088.808209286,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1088.808224684,"data":"\n"}
+,{"stream_name":"stderr","time":1088.808229705,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1088.809174191,"data":"Total runtime: 144.72 s\n"}
+,{"stream_name":"stderr","time":1088.809188743,"data":"\n"}
+,{"stream_name":"stderr","time":1088.809194325,"data":"Total runtime: 144.72 s\n"}
+,{"stream_name":"stderr","time":1088.810020352,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1088.810034666,"data":"\n"}
+,{"stream_name":"stderr","time":1088.810039484,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1088.810807558,"data":"Best model score: -0.3593\n"}
+,{"stream_name":"stderr","time":1088.81081909,"data":"\n"}
+,{"stream_name":"stderr","time":1088.810823642,"data":"Best model score: -0.3593\n"}
+,{"stream_name":"stderr","time":1089.703295164,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1089.70334783,"data":"\n"}
+,{"stream_name":"stderr","time":1089.703356995,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1104.353335568,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":1104.353388171,"data":"\n"}
+,{"stream_name":"stderr","time":1104.353394104,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":1113.691157142,"data":"mốc 2022-07-11 xong; {'ChronosBolt_small': 1.3, 'Chronos2': 1.6, 'Chronos2_co_gia': 1.8, 'Chronos2_tinh_chinh': 8.9} phút\n"}
+,{"stream_name":"stderr","time":1114.99958778,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1114.99965045,"data":"\n"}
+,{"stream_name":"stderr","time":1114.999658148,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1136.435014547,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1136.435049486,"data":"\n"}
+,{"stream_name":"stderr","time":1136.435054983,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1166.021474216,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1166.021520229,"data":"\n"}
+,{"stream_name":"stderr","time":1166.02152477,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1203.14951165,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":1203.14955011,"data":"\n"}
+,{"stream_name":"stderr","time":1203.149555594,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":1203.150844348,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_118'\n"}
+,{"stream_name":"stderr","time":1203.150875113,"data":"\n"}
+,{"stream_name":"stderr","time":1203.150894239,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_118'\n"}
+,{"stream_name":"stderr","time":1203.152059287,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":1203.152087314,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":1203.152093382,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":1203.152098232,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":1203.152103025,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":1203.152108937,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":1203.152113803,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":1203.152118751,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":1203.152124052,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":1203.152128936,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":1203.152133555,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":1203.152138748,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":1203.15214395,"data":"Memory Avail:       27.75 GB / 31.35 GB (88.5%)\n"}
+,{"stream_name":"stderr","time":1203.152148812,"data":"Disk Space Avail:   19.43 GB / 19.52 GB (99.6%)\n"}
+,{"stream_name":"stderr","time":1203.152153966,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1203.152158873,"data":"\n"}
+,{"stream_name":"stderr","time":1203.15216344,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":1203.152168209,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":1203.15217301,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":1203.152177882,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":1203.152183578,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":1203.152188754,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":1203.15219428,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":1203.152199659,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":1203.152224523,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":1203.152228616,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":1203.152232628,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":1203.152236956,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":1203.152240953,"data":"Memory Avail:       27.75 GB / 31.35 GB (88.5%)\n"}
+,{"stream_name":"stderr","time":1203.152245063,"data":"Disk Space Avail:   19.43 GB / 19.52 GB (99.6%)\n"}
+,{"stream_name":"stderr","time":1203.15224915,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1203.153211072,"data":"\n"}
+,{"stream_name":"stderr","time":1203.15323473,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":1203.153239305,"data":"\n"}
+,{"stream_name":"stderr","time":1203.153243355,"data":"\n"}
+,{"stream_name":"stderr","time":1203.153246995,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":1203.154277451,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":1203.154303084,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":1203.15430729,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":1203.154311399,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":1203.154315376,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":1203.154319654,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":1203.154323554,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":1203.154327827,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":1203.154332127,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":1203.154335763,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":1203.154339463,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":1203.15434365,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":1203.154347725,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":1203.154351535,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":1203.154354912,"data":"\n"}
+,{"stream_name":"stderr","time":1203.154358303,"data":"\n"}
+,{"stream_name":"stderr","time":1203.15436197,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":1203.154366099,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":1203.154370036,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":1203.154373738,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":1203.154377958,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":1203.154381981,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":1203.154385437,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":1203.15438888,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":1203.154392542,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":1203.154395779,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":1203.15439963,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":1203.154403012,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":1203.15440615,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":1203.154409424,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":1203.154438421,"data":"\n"}
+,{"stream_name":"stderr","time":1204.303839059,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1204.303888757,"data":"\n"}
+,{"stream_name":"stderr","time":1204.303894591,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1222.203748602,"data":"Provided train_data has 701169 rows, 10158 time series. Median time series length is 71 (min=1, max=118). \n"}
+,{"stream_name":"stderr","time":1222.203782973,"data":"\n"}
+,{"stream_name":"stderr","time":1222.203788252,"data":"Provided train_data has 701169 rows, 10158 time series. Median time series length is 71 (min=1, max=118). \n"}
+,{"stream_name":"stderr","time":1222.213350955,"data":"\tRemoving 2233 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":1222.213373541,"data":"\n"}
+,{"stream_name":"stderr","time":1222.213378247,"data":"\tRemoving 2233 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":1222.326194365,"data":"\tAfter filtering, train_data has 676672 rows, 7925 time series. Median time series length is 92 (min=27, max=118). \n"}
+,{"stream_name":"stderr","time":1222.326224321,"data":"\n"}
+,{"stream_name":"stderr","time":1222.326253354,"data":"\tAfter filtering, train_data has 676672 rows, 7925 time series. Median time series length is 92 (min=27, max=118). \n"}
+,{"stream_name":"stderr","time":1222.330187915,"data":"\n"}
+,{"stream_name":"stderr","time":1222.33021057,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":1222.330216092,"data":"\n"}
+,{"stream_name":"stderr","time":1222.330219825,"data":"\n"}
+,{"stream_name":"stderr","time":1222.330224105,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":1222.332382173,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":1222.332400378,"data":"\n"}
+,{"stream_name":"stderr","time":1222.33240554,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":1222.359569517,"data":"\n"}
+,{"stream_name":"stderr","time":1222.359590122,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":1222.359595117,"data":"\n"}
+,{"stream_name":"stderr","time":1222.3595989,"data":"\n"}
+,{"stream_name":"stderr","time":1222.359602454,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":1222.361337273,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":1222.361352576,"data":"\n"}
+,{"stream_name":"stderr","time":1222.361356768,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":1222.362532059,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1222.362553285,"data":"\n"}
+,{"stream_name":"stderr","time":1222.362560388,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1222.363518992,"data":"\n"}
+,{"stream_name":"stderr","time":1222.363538015,"data":"Starting training. Start time is 2026-10-27 11:31:34\n"}
+,{"stream_name":"stderr","time":1222.36354428,"data":"\n"}
+,{"stream_name":"stderr","time":1222.363550857,"data":"\n"}
+,{"stream_name":"stderr","time":1222.363592868,"data":"Starting training. Start time is 2026-10-27 11:31:34\n"}
+,{"stream_name":"stderr","time":1222.390419264,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1222.390451095,"data":"\n"}
+,{"stream_name":"stderr","time":1222.390455763,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1222.392297843,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1222.392315617,"data":"\n"}
+,{"stream_name":"stderr","time":1222.39232148,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1366.793993952,"data":"\t-0.3798       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1366.794035974,"data":"\n"}
+,{"stream_name":"stderr","time":1366.794040965,"data":"\t-0.3798       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1366.795194614,"data":"\t135.64  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1366.795214825,"data":"\n"}
+,{"stream_name":"stderr","time":1366.795219691,"data":"\t135.64  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1366.796035469,"data":"\t8.75    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1366.796050293,"data":"\n"}
+,{"stream_name":"stderr","time":1366.796054758,"data":"\t8.75    s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1366.798394201,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1366.798458453,"data":"\n"}
+,{"stream_name":"stderr","time":1366.798464376,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1366.798469359,"data":"Total runtime: 144.43 s\n"}
+,{"stream_name":"stderr","time":1366.798473785,"data":"\n"}
+,{"stream_name":"stderr","time":1366.798478303,"data":"Total runtime: 144.43 s\n"}
+,{"stream_name":"stderr","time":1366.799457715,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1366.79947731,"data":"\n"}
+,{"stream_name":"stderr","time":1366.799493901,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1366.800710388,"data":"Best model score: -0.3798\n"}
+,{"stream_name":"stderr","time":1366.800763422,"data":"\n"}
+,{"stream_name":"stderr","time":1366.800771057,"data":"Best model score: -0.3798\n"}
+,{"stream_name":"stderr","time":1367.873557637,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1367.873589119,"data":"\n"}
+,{"stream_name":"stderr","time":1367.873597472,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1383.880048592,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":1383.880081838,"data":"\n"}
+,{"stream_name":"stderr","time":1383.880086944,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":1395.014437981,"data":"mốc 2022-10-10 xong; {'ChronosBolt_small': 1.7, 'Chronos2': 2.1, 'Chronos2_co_gia': 2.4, 'Chronos2_tinh_chinh': 12.1} phút\n"}
+,{"stream_name":"stderr","time":1396.312966137,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1396.312995873,"data":"\n"}
+,{"stream_name":"stderr","time":1396.313001925,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1419.314665477,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1419.314739121,"data":"\n"}
+,{"stream_name":"stderr","time":1419.314745351,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1453.686934871,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1453.686975296,"data":"\n"}
+,{"stream_name":"stderr","time":1453.686981685,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1498.140353673,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":1498.140387953,"data":"\n"}
+,{"stream_name":"stderr","time":1498.14039413,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":1498.141525005,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_131'\n"}
+,{"stream_name":"stderr","time":1498.141547935,"data":"\n"}
+,{"stream_name":"stderr","time":1498.141553212,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_131'\n"}
+,{"stream_name":"stderr","time":1498.142577239,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":1498.142597632,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":1498.142635003,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":1498.142641874,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":1498.142647561,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":1498.142653508,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":1498.142659279,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":1498.142664449,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":1498.142669836,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":1498.142674993,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":1498.142680549,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":1498.142686175,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":1498.142715887,"data":"Memory Avail:       27.70 GB / 31.35 GB (88.4%)\n"}
+,{"stream_name":"stderr","time":1498.142738379,"data":"Disk Space Avail:   19.41 GB / 19.52 GB (99.5%)\n"}
+,{"stream_name":"stderr","time":1498.142744829,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1498.142750173,"data":"\n"}
+,{"stream_name":"stderr","time":1498.142755551,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":1498.142761357,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":1498.142766933,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":1498.142772672,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":1498.142778093,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":1498.142796269,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":1498.142802116,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":1498.142809144,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":1498.142814527,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":1498.142819997,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":1498.142825245,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":1498.14284305,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":1498.142847445,"data":"Memory Avail:       27.70 GB / 31.35 GB (88.4%)\n"}
+,{"stream_name":"stderr","time":1498.142851784,"data":"Disk Space Avail:   19.41 GB / 19.52 GB (99.5%)\n"}
+,{"stream_name":"stderr","time":1498.142856201,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1498.143538054,"data":"\n"}
+,{"stream_name":"stderr","time":1498.143549515,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":1498.143554459,"data":"\n"}
+,{"stream_name":"stderr","time":1498.143558147,"data":"\n"}
+,{"stream_name":"stderr","time":1498.14356174,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":1498.144370409,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":1498.144387761,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":1498.144392944,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":1498.144396996,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":1498.14440088,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":1498.144404521,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":1498.144407996,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":1498.144411566,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":1498.144415134,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":1498.144418807,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":1498.144422469,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":1498.144426424,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":1498.144430554,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":1498.14443465,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":1498.144438163,"data":"\n"}
+,{"stream_name":"stderr","time":1498.144441608,"data":"\n"}
+,{"stream_name":"stderr","time":1498.144445036,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":1498.144448631,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":1498.144452088,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":1498.14445567,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":1498.144459524,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":1498.144463218,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":1498.144468443,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":1498.144476797,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":1498.14448096,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":1498.144485066,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":1498.1444878,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":1498.144490254,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":1498.144492623,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":1498.14449502,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":1498.144497441,"data":"\n"}
+,{"stream_name":"stderr","time":1499.201129611,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1499.201168205,"data":"\n"}
+,{"stream_name":"stderr","time":1499.201191393,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1518.998651403,"data":"Provided train_data has 841868 rows, 11326 time series. Median time series length is 72 (min=1, max=131). \n"}
+,{"stream_name":"stderr","time":1518.998685628,"data":"\n"}
+,{"stream_name":"stderr","time":1518.998694825,"data":"Provided train_data has 841868 rows, 11326 time series. Median time series length is 72 (min=1, max=131). \n"}
+,{"stream_name":"stderr","time":1519.010760917,"data":"\tRemoving 2651 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":1519.010787751,"data":"\n"}
+,{"stream_name":"stderr","time":1519.010794257,"data":"\tRemoving 2651 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":1519.175035651,"data":"\tAfter filtering, train_data has 804569 rows, 8675 time series. Median time series length is 99 (min=27, max=131). \n"}
+,{"stream_name":"stderr","time":1519.175072477,"data":"\n"}
+,{"stream_name":"stderr","time":1519.17507829,"data":"\tAfter filtering, train_data has 804569 rows, 8675 time series. Median time series length is 99 (min=27, max=131). \n"}
+,{"stream_name":"stderr","time":1519.180413621,"data":"\n"}
+,{"stream_name":"stderr","time":1519.18044063,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":1519.180445402,"data":"\n"}
+,{"stream_name":"stderr","time":1519.180449051,"data":"\n"}
+,{"stream_name":"stderr","time":1519.180452949,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":1519.181512145,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":1519.18153667,"data":"\n"}
+,{"stream_name":"stderr","time":1519.181542015,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":1519.216819447,"data":"\n"}
+,{"stream_name":"stderr","time":1519.216851195,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":1519.216857596,"data":"\n"}
+,{"stream_name":"stderr","time":1519.216862451,"data":"\n"}
+,{"stream_name":"stderr","time":1519.216866253,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":1519.218023993,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":1519.21805015,"data":"\n"}
+,{"stream_name":"stderr","time":1519.218054682,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":1519.219105555,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1519.219133286,"data":"\n"}
+,{"stream_name":"stderr","time":1519.219140936,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1519.220001009,"data":"\n"}
+,{"stream_name":"stderr","time":1519.220022548,"data":"Starting training. Start time is 2026-10-27 11:36:31\n"}
+,{"stream_name":"stderr","time":1519.220029737,"data":"\n"}
+,{"stream_name":"stderr","time":1519.220035791,"data":"\n"}
+,{"stream_name":"stderr","time":1519.220041511,"data":"Starting training. Start time is 2026-10-27 11:36:31\n"}
+,{"stream_name":"stderr","time":1519.254989412,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1519.255021152,"data":"\n"}
+,{"stream_name":"stderr","time":1519.255047377,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1519.257818242,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1519.257848274,"data":"\n"}
+,{"stream_name":"stderr","time":1519.257852667,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1667.114999839,"data":"\t-0.4548       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1667.115034399,"data":"\n"}
+,{"stream_name":"stderr","time":1667.115040433,"data":"\t-0.4548       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1667.116081992,"data":"\t137.60  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1667.116102159,"data":"\n"}
+,{"stream_name":"stderr","time":1667.116107214,"data":"\t137.60  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1667.116913228,"data":"\t10.24   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1667.116928472,"data":"\n"}
+,{"stream_name":"stderr","time":1667.116933211,"data":"\t10.24   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1667.117702957,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1667.117713319,"data":"\n"}
+,{"stream_name":"stderr","time":1667.117717726,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1667.11842898,"data":"Total runtime: 147.89 s\n"}
+,{"stream_name":"stderr","time":1667.118439843,"data":"\n"}
+,{"stream_name":"stderr","time":1667.118444557,"data":"Total runtime: 147.89 s\n"}
+,{"stream_name":"stderr","time":1667.119235675,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1667.11924705,"data":"\n"}
+,{"stream_name":"stderr","time":1667.119251628,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1667.120043619,"data":"Best model score: -0.4548\n"}
+,{"stream_name":"stderr","time":1667.120058095,"data":"\n"}
+,{"stream_name":"stderr","time":1667.120062399,"data":"Best model score: -0.4548\n"}
+,{"stream_name":"stderr","time":1668.18603623,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1668.186069296,"data":"\n"}
+,{"stream_name":"stderr","time":1668.186078939,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1687.725616635,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":1687.725658222,"data":"\n"}
+,{"stream_name":"stderr","time":1687.72566356,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":1701.46033571,"data":"mốc 2023-01-09 xong; {'ChronosBolt_small': 2.1, 'Chronos2': 2.7, 'Chronos2_co_gia': 3.2, 'Chronos2_tinh_chinh': 15.5} phút\n"}
+,{"stream_name":"stdout","time":1701.461432498,"data":"   điểm kỳ này: {'ChronosBolt_small': np.float64(58.9), 'Chronos2': np.float64(55.9), 'Chronos2_co_gia': np.float64(53.4), 'Chronos2_tinh_chinh': np.float64(61.4)}\n"}
+,{"stream_name":"stderr","time":1703.025060522,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1703.025125227,"data":"\n"}
+,{"stream_name":"stderr","time":1703.025133455,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1729.57730382,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1729.577360274,"data":"\n"}
+,{"stream_name":"stderr","time":1729.577364433,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1768.102892861,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1768.102930669,"data":"\n"}
+,{"stream_name":"stderr","time":1768.10293613,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1818.080315796,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":1818.080355562,"data":"\n"}
+,{"stream_name":"stderr","time":1818.080361731,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":1818.081474683,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_144'\n"}
+,{"stream_name":"stderr","time":1818.081498752,"data":"\n"}
+,{"stream_name":"stderr","time":1818.081504354,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_144'\n"}
+,{"stream_name":"stderr","time":1818.082547325,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":1818.082569812,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":1818.082575572,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":1818.082580401,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":1818.082585183,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":1818.082590689,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":1818.082595952,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":1818.082601008,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":1818.082606482,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":1818.082611415,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":1818.08261637,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":1818.082622065,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":1818.082627067,"data":"Memory Avail:       27.68 GB / 31.35 GB (88.3%)\n"}
+,{"stream_name":"stderr","time":1818.082631864,"data":"Disk Space Avail:   19.39 GB / 19.52 GB (99.4%)\n"}
+,{"stream_name":"stderr","time":1818.082636843,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1818.082641875,"data":"\n"}
+,{"stream_name":"stderr","time":1818.082646685,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":1818.082651568,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":1818.082656417,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":1818.082661969,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":1818.082666894,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":1818.08267257,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":1818.082677621,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":1818.082682377,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":1818.082687179,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":1818.082692229,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":1818.082697062,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":1818.082702001,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":1818.082738963,"data":"Memory Avail:       27.68 GB / 31.35 GB (88.3%)\n"}
+,{"stream_name":"stderr","time":1818.082745506,"data":"Disk Space Avail:   19.39 GB / 19.52 GB (99.4%)\n"}
+,{"stream_name":"stderr","time":1818.082749508,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1818.083473796,"data":"\n"}
+,{"stream_name":"stderr","time":1818.083487838,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":1818.083491914,"data":"\n"}
+,{"stream_name":"stderr","time":1818.083496136,"data":"\n"}
+,{"stream_name":"stderr","time":1818.083499376,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":1818.084388623,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":1818.0844061130001,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":1818.084410865,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":1818.084414664,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":1818.084418484,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":1818.084421716,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":1818.084425108,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":1818.084428714,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":1818.084432235,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":1818.084435651,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":1818.084439449,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":1818.084443194,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":1818.084447094,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":1818.084450751,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":1818.084454147,"data":"\n"}
+,{"stream_name":"stderr","time":1818.084457447,"data":"\n"}
+,{"stream_name":"stderr","time":1818.084460791,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":1818.084464137,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":1818.084467519,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":1818.084470767,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":1818.084476355,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":1818.084484561,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":1818.084487355,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":1818.084489729,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":1818.084492301,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":1818.084494571,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":1818.084496885,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":1818.084499165,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":1818.084501533,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":1818.084503855,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":1818.084506256,"data":"\n"}
+,{"stream_name":"stderr","time":1819.323164948,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1819.32320235,"data":"\n"}
+,{"stream_name":"stderr","time":1819.323208809,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1841.503848825,"data":"Provided train_data has 997002 rows, 12437 time series. Median time series length is 78 (min=1, max=144). \n"}
+,{"stream_name":"stderr","time":1841.503881104,"data":"\n"}
+,{"stream_name":"stderr","time":1841.503885435,"data":"Provided train_data has 997002 rows, 12437 time series. Median time series length is 78 (min=1, max=144). \n"}
+,{"stream_name":"stderr","time":1841.518841816,"data":"\tRemoving 2279 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":1841.518877331,"data":"\n"}
+,{"stream_name":"stderr","time":1841.518881849,"data":"\tRemoving 2279 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":1841.696925516,"data":"\tAfter filtering, train_data has 965277 rows, 10158 time series. Median time series length is 97 (min=27, max=144). \n"}
+,{"stream_name":"stderr","time":1841.696986496,"data":"\n"}
+,{"stream_name":"stderr","time":1841.696993819,"data":"\tAfter filtering, train_data has 965277 rows, 10158 time series. Median time series length is 97 (min=27, max=144). \n"}
+,{"stream_name":"stderr","time":1841.702037908,"data":"\n"}
+,{"stream_name":"stderr","time":1841.702061835,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":1841.702067002,"data":"\n"}
+,{"stream_name":"stderr","time":1841.702070662,"data":"\n"}
+,{"stream_name":"stderr","time":1841.702074198,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":1841.703169576,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":1841.703182175,"data":"\n"}
+,{"stream_name":"stderr","time":1841.703186405,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":1841.739382496,"data":"\n"}
+,{"stream_name":"stderr","time":1841.73941096,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":1841.739416345,"data":"\n"}
+,{"stream_name":"stderr","time":1841.739420083,"data":"\n"}
+,{"stream_name":"stderr","time":1841.739423832,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":1841.740692843,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":1841.740716484,"data":"\n"}
+,{"stream_name":"stderr","time":1841.740737869,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":1841.742778283,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1841.742795521,"data":"\n"}
+,{"stream_name":"stderr","time":1841.742799668,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":1841.744833358,"data":"\n"}
+,{"stream_name":"stderr","time":1841.744848877,"data":"Starting training. Start time is 2026-10-27 11:41:53\n"}
+,{"stream_name":"stderr","time":1841.744853926,"data":"\n"}
+,{"stream_name":"stderr","time":1841.744857985,"data":"\n"}
+,{"stream_name":"stderr","time":1841.744861559,"data":"Starting training. Start time is 2026-10-27 11:41:53\n"}
+,{"stream_name":"stderr","time":1841.782639172,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1841.78267509,"data":"\n"}
+,{"stream_name":"stderr","time":1841.78268414,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1841.785559428,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1841.785594374,"data":"\n"}
+,{"stream_name":"stderr","time":1841.78560018,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":1992.139640941,"data":"\t-0.3646       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1992.139677835,"data":"\n"}
+,{"stream_name":"stderr","time":1992.139683521,"data":"\t-0.3646       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":1992.140832689,"data":"\t137.53  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1992.140855456,"data":"\n"}
+,{"stream_name":"stderr","time":1992.140861893,"data":"\t137.53  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":1992.14178029,"data":"\t12.80   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1992.141801871,"data":"\n"}
+,{"stream_name":"stderr","time":1992.141807259,"data":"\t12.80   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":1992.142699411,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1992.142740705,"data":"\n"}
+,{"stream_name":"stderr","time":1992.142747457,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":1992.143584818,"data":"Total runtime: 150.39 s\n"}
+,{"stream_name":"stderr","time":1992.143599672,"data":"\n"}
+,{"stream_name":"stderr","time":1992.143604811,"data":"Total runtime: 150.39 s\n"}
+,{"stream_name":"stderr","time":1992.144624184,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1992.144638946,"data":"\n"}
+,{"stream_name":"stderr","time":1992.144644316,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":1992.145647679,"data":"Best model score: -0.3646\n"}
+,{"stream_name":"stderr","time":1992.14566376,"data":"\n"}
+,{"stream_name":"stderr","time":1992.145669077,"data":"Best model score: -0.3646\n"}
+,{"stream_name":"stderr","time":1993.413105788,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":1993.413134092,"data":"\n"}
+,{"stream_name":"stderr","time":1993.413140321,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2015.418511638,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":2015.41856447,"data":"\n"}
+,{"stream_name":"stderr","time":2015.418575192,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":2030.104098252,"data":"mốc 2023-04-10 xong; {'ChronosBolt_small': 2.5, 'Chronos2': 3.3, 'Chronos2_co_gia': 4.0, 'Chronos2_tinh_chinh': 19.0} phút\n"}
+,{"stream_name":"stdout","time":2030.105057427,"data":"   điểm kỳ này: {'ChronosBolt_small': np.float64(54.0), 'Chronos2': np.float64(51.7), 'Chronos2_co_gia': np.float64(52.0), 'Chronos2_tinh_chinh': np.float64(55.5)}\n"}
+,{"stream_name":"stderr","time":2031.876788461,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2031.876824385,"data":"\n"}
+,{"stream_name":"stderr","time":2031.876829765,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2062.475787339,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2062.475820902,"data":"\n"}
+,{"stream_name":"stderr","time":2062.475853069,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2106.583632338,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2106.583670764,"data":"\n"}
+,{"stream_name":"stderr","time":2106.583676599,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2162.512934613,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":2162.512981485,"data":"\n"}
+,{"stream_name":"stderr","time":2162.512989483,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":2162.514264883,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_157'\n"}
+,{"stream_name":"stderr","time":2162.514321465,"data":"\n"}
+,{"stream_name":"stderr","time":2162.514331441,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_157'\n"}
+,{"stream_name":"stderr","time":2162.515320081,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":2162.515344385,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":2162.515351155,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":2162.515355978,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":2162.515360907,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":2162.515365785,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":2162.515370846,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":2162.515376625,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":2162.515381795,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":2162.515386676,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":2162.51539212,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":2162.515397189,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":2162.51540267,"data":"Memory Avail:       27.65 GB / 31.35 GB (88.2%)\n"}
+,{"stream_name":"stderr","time":2162.515408074,"data":"Disk Space Avail:   19.37 GB / 19.52 GB (99.2%)\n"}
+,{"stream_name":"stderr","time":2162.51541309,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2162.515417877,"data":"\n"}
+,{"stream_name":"stderr","time":2162.515422533,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":2162.51542738,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":2162.515432165,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":2162.515437039,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":2162.515441808,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":2162.515447485,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":2162.515452834,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":2162.515458163,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":2162.515463848,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":2162.515468971,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":2162.515474168,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":2162.515479108,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":2162.515484206,"data":"Memory Avail:       27.65 GB / 31.35 GB (88.2%)\n"}
+,{"stream_name":"stderr","time":2162.515504038,"data":"Disk Space Avail:   19.37 GB / 19.52 GB (99.2%)\n"}
+,{"stream_name":"stderr","time":2162.51550842,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2162.516505226,"data":"\n"}
+,{"stream_name":"stderr","time":2162.516551021,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":2162.516558534,"data":"\n"}
+,{"stream_name":"stderr","time":2162.516564529,"data":"\n"}
+,{"stream_name":"stderr","time":2162.516569995,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":2162.517497342,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":2162.517518954,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":2162.517524231,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":2162.517528195,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":2162.517532015,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":2162.517535804,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":2162.517539487,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":2162.51754294,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":2162.517546893,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":2162.517550645,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":2162.51755494,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":2162.51755909,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":2162.517563274,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":2162.517567388,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":2162.517571192,"data":"\n"}
+,{"stream_name":"stderr","time":2162.517575282,"data":"\n"}
+,{"stream_name":"stderr","time":2162.517578905,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":2162.517582678,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":2162.517586486,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":2162.517590144,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":2162.51759605,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":2162.51760466,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":2162.517607577,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":2162.517610337,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":2162.517613097,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":2162.517615532,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":2162.517618181,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":2162.517620739,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":2162.517623214,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":2162.517625773,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":2162.51762835,"data":"\n"}
+,{"stream_name":"stderr","time":2163.934419782,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2163.934446812,"data":"\n"}
+,{"stream_name":"stderr","time":2163.934451048,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2188.986894928,"data":"Provided train_data has 1167279 rows, 13736 time series. Median time series length is 85 (min=1, max=157). \n"}
+,{"stream_name":"stderr","time":2188.986934785,"data":"\n"}
+,{"stream_name":"stderr","time":2188.986940453,"data":"Provided train_data has 1167279 rows, 13736 time series. Median time series length is 85 (min=1, max=157). \n"}
+,{"stream_name":"stderr","time":2189.005127016,"data":"\tRemoving 2410 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":2189.005160626,"data":"\n"}
+,{"stream_name":"stderr","time":2189.005165288,"data":"\tRemoving 2410 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":2189.213121416,"data":"\tAfter filtering, train_data has 1136344 rows, 11326 time series. Median time series length is 98 (min=27, max=157). \n"}
+,{"stream_name":"stderr","time":2189.213150534,"data":"\n"}
+,{"stream_name":"stderr","time":2189.213155359,"data":"\tAfter filtering, train_data has 1136344 rows, 11326 time series. Median time series length is 98 (min=27, max=157). \n"}
+,{"stream_name":"stderr","time":2189.219189919,"data":"\n"}
+,{"stream_name":"stderr","time":2189.219216485,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":2189.219221568,"data":"\n"}
+,{"stream_name":"stderr","time":2189.219225921,"data":"\n"}
+,{"stream_name":"stderr","time":2189.219230537,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":2189.220165831,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":2189.220187377,"data":"\n"}
+,{"stream_name":"stderr","time":2189.220192254,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":2189.256205408,"data":"\n"}
+,{"stream_name":"stderr","time":2189.25623306,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":2189.256237959,"data":"\n"}
+,{"stream_name":"stderr","time":2189.256241503,"data":"\n"}
+,{"stream_name":"stderr","time":2189.256244936,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":2189.257272599,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":2189.257353538,"data":"\n"}
+,{"stream_name":"stderr","time":2189.257359975,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":2189.258459281,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2189.258473752,"data":"\n"}
+,{"stream_name":"stderr","time":2189.258478148,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2189.259431673,"data":"\n"}
+,{"stream_name":"stderr","time":2189.259450823,"data":"Starting training. Start time is 2026-10-27 11:47:41\n"}
+,{"stream_name":"stderr","time":2189.259457181,"data":"\n"}
+,{"stream_name":"stderr","time":2189.259469247,"data":"\n"}
+,{"stream_name":"stderr","time":2189.259472991,"data":"Starting training. Start time is 2026-10-27 11:47:41\n"}
+,{"stream_name":"stderr","time":2189.299737975,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2189.299793156,"data":"\n"}
+,{"stream_name":"stderr","time":2189.29980262,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2189.302285751,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":2189.302323375,"data":"\n"}
+,{"stream_name":"stderr","time":2189.30232873,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":2341.395942332,"data":"\t-0.3333       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":2341.39601146,"data":"\n"}
+,{"stream_name":"stderr","time":2341.396018121,"data":"\t-0.3333       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":2341.397018405,"data":"\t137.77  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":2341.397037858,"data":"\n"}
+,{"stream_name":"stderr","time":2341.397042796,"data":"\t137.77  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":2341.397857795,"data":"\t14.30   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":2341.397871808,"data":"\n"}
+,{"stream_name":"stderr","time":2341.397876242,"data":"\t14.30   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":2341.398643605,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2341.398653532,"data":"\n"}
+,{"stream_name":"stderr","time":2341.398657861,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2341.399403353,"data":"Total runtime: 152.13 s\n"}
+,{"stream_name":"stderr","time":2341.399415581,"data":"\n"}
+,{"stream_name":"stderr","time":2341.399420713,"data":"Total runtime: 152.13 s\n"}
+,{"stream_name":"stderr","time":2341.400240038,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":2341.400252305,"data":"\n"}
+,{"stream_name":"stderr","time":2341.400256813,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":2341.401049523,"data":"Best model score: -0.3333\n"}
+,{"stream_name":"stderr","time":2341.401060879,"data":"\n"}
+,{"stream_name":"stderr","time":2341.401065227,"data":"Best model score: -0.3333\n"}
+,{"stream_name":"stderr","time":2342.953876181,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2342.953909358,"data":"\n"}
+,{"stream_name":"stderr","time":2342.953915185,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2368.050206781,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":2368.050246503,"data":"\n"}
+,{"stream_name":"stderr","time":2368.050258381,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":2385.490040926,"data":"mốc 2023-07-10 xong; {'ChronosBolt_small': 3.0, 'Chronos2': 4.0, 'Chronos2_co_gia': 5.0, 'Chronos2_tinh_chinh': 22.8} phút\n"}
+,{"stream_name":"stdout","time":2385.491091839,"data":"   điểm kỳ này: {'ChronosBolt_small': np.float64(58.7), 'Chronos2': np.float64(57.5), 'Chronos2_co_gia': np.float64(56.6), 'Chronos2_tinh_chinh': np.float64(61.4)}\n"}
+,{"stream_name":"stderr","time":2387.531679348,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2387.531712807,"data":"\n"}
+,{"stream_name":"stderr","time":2387.531718532,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2421.753855642,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2421.753891887,"data":"\n"}
+,{"stream_name":"stderr","time":2421.753898156,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2471.554276234,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2471.55431531,"data":"\n"}
+,{"stream_name":"stderr","time":2471.554321324,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2537.081379572,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":2537.081420387,"data":"\n"}
+,{"stream_name":"stderr","time":2537.081426977,"data":"Beginning AutoGluon training...\n"}
+,{"stream_name":"stderr","time":2537.082606004,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_170'\n"}
+,{"stream_name":"stderr","time":2537.082631383,"data":"\n"}
+,{"stream_name":"stderr","time":2537.082637336,"data":"AutoGluon will save models to '/kaggle/working/ag_models/tinh_chinh_170'\n"}
+,{"stream_name":"stderr","time":2537.083676245,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":2537.083699361,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":2537.083705984,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":2537.083711575,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":2537.083716856,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":2537.083742048,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":2537.083748604,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":2537.08375581,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":2537.083761845,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":2537.083768177,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":2537.083773844,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":2537.083779365,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":2537.083784596,"data":"Memory Avail:       27.59 GB / 31.35 GB (88.0%)\n"}
+,{"stream_name":"stderr","time":2537.08379084,"data":"Disk Space Avail:   19.35 GB / 19.52 GB (99.1%)\n"}
+,{"stream_name":"stderr","time":2537.083796232,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2537.083801649,"data":"\n"}
+,{"stream_name":"stderr","time":2537.083806715,"data":"=================== System Info ===================\n"}
+,{"stream_name":"stderr","time":2537.083812312,"data":"AutoGluon Version:  1.5.0\n"}
+,{"stream_name":"stderr","time":2537.08381772,"data":"Python Version:     3.13.15\n"}
+,{"stream_name":"stderr","time":2537.083823064,"data":"Operating System:   Linux\n"}
+,{"stream_name":"stderr","time":2537.083828517,"data":"Platform Machine:   x86_64\n"}
+,{"stream_name":"stderr","time":2537.083834664,"data":"Platform Version:   #1 SMP Thu Oct 22 16:37:21 UTC 2026\n"}
+,{"stream_name":"stderr","time":2537.08384058,"data":"CPU Count:          4\n"}
+,{"stream_name":"stderr","time":2537.083845945,"data":"Pytorch Version:    2.9.1+cu128\n"}
+,{"stream_name":"stderr","time":2537.083852206,"data":"CUDA Version:       12.8\n"}
+,{"stream_name":"stderr","time":2537.083857685,"data":"GPU Memory:         GPU 0: 14.55/14.56 GB\n"}
+,{"stream_name":"stderr","time":2537.083863661,"data":"Total GPU Memory:   Free: 14.55 GB, Allocated: 0.02 GB, Total: 14.56 GB\n"}
+,{"stream_name":"stderr","time":2537.083869569,"data":"GPU Count:          1\n"}
+,{"stream_name":"stderr","time":2537.083874732,"data":"Memory Avail:       27.59 GB / 31.35 GB (88.0%)\n"}
+,{"stream_name":"stderr","time":2537.083893976,"data":"Disk Space Avail:   19.35 GB / 19.52 GB (99.1%)\n"}
+,{"stream_name":"stderr","time":2537.083898838,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2537.08474501,"data":"\n"}
+,{"stream_name":"stderr","time":2537.084767848,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":2537.084773412,"data":"\n"}
+,{"stream_name":"stderr","time":2537.08477757,"data":"\n"}
+,{"stream_name":"stderr","time":2537.084781577,"data":"Fitting with arguments:\n"}
+,{"stream_name":"stderr","time":2537.085746373,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":2537.085767665,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":2537.085773157,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":2537.085777694,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":2537.085782271,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":2537.085786697,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":2537.085790798,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":2537.085795351,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":2537.085799749,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":2537.085804244,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":2537.08580909,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":2537.085813878,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":2537.085818143,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":2537.085822421,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":2537.085826743,"data":"\n"}
+,{"stream_name":"stderr","time":2537.085830834,"data":"\n"}
+,{"stream_name":"stderr","time":2537.085834939,"data":"{'enable_ensemble': False,\n"}
+,{"stream_name":"stderr","time":2537.085839284,"data":" 'eval_metric': WQL,\n"}
+,{"stream_name":"stderr","time":2537.085843803,"data":" 'freq': 'W-MON',\n"}
+,{"stream_name":"stderr","time":2537.085848171,"data":" 'hyperparameters': {'Chronos2': {'fine_tune': True}},\n"}
+,{"stream_name":"stderr","time":2537.085852505,"data":" 'known_covariates_names': [],\n"}
+,{"stream_name":"stderr","time":2537.085856694,"data":" 'num_val_windows': 1,\n"}
+,{"stream_name":"stderr","time":2537.085860842,"data":" 'prediction_length': 13,\n"}
+,{"stream_name":"stderr","time":2537.085865105,"data":" 'quantile_levels': [0.1, 0.2, 0.3, 0.4, 0.5, 0.6, 0.7, 0.8, 0.9],\n"}
+,{"stream_name":"stderr","time":2537.085869506,"data":" 'random_seed': 123,\n"}
+,{"stream_name":"stderr","time":2537.085873467,"data":" 'refit_every_n_windows': 1,\n"}
+,{"stream_name":"stderr","time":2537.085878009,"data":" 'refit_full': False,\n"}
+,{"stream_name":"stderr","time":2537.085884064,"data":" 'skip_model_selection': False,\n"}
+,{"stream_name":"stderr","time":2537.08589465,"data":" 'target': 'target',\n"}
+,{"stream_name":"stderr","time":2537.085898094,"data":" 'verbosity': 2}\n"}
+,{"stream_name":"stderr","time":2537.085901038,"data":"\n"}
+,{"stream_name":"stderr","time":2538.717632567,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2538.717670157,"data":"\n"}
+,{"stream_name":"stderr","time":2538.717674136,"data":"train_data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2566.551116367,"data":"Provided train_data has 1355420 rows, 15053 time series. Median time series length is 87 (min=1, max=170). \n"}
+,{"stream_name":"stderr","time":2566.551168038,"data":"\n"}
+,{"stream_name":"stderr","time":2566.551172759,"data":"Provided train_data has 1355420 rows, 15053 time series. Median time series length is 87 (min=1, max=170). \n"}
+,{"stream_name":"stderr","time":2566.57220609,"data":"\tRemoving 2616 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":2566.572243281,"data":"\n"}
+,{"stream_name":"stderr","time":2566.572250016,"data":"\tRemoving 2616 short time series from train_data. Only series with length \u003e= 27 will be used for training.\n"}
+,{"stream_name":"stderr","time":2566.830562295,"data":"\tAfter filtering, train_data has 1320364 rows, 12437 time series. Median time series length is 104 (min=27, max=170). \n"}
+,{"stream_name":"stderr","time":2566.830591085,"data":"\n"}
+,{"stream_name":"stderr","time":2566.830596149,"data":"\tAfter filtering, train_data has 1320364 rows, 12437 time series. Median time series length is 104 (min=27, max=170). \n"}
+,{"stream_name":"stderr","time":2566.836591965,"data":"\n"}
+,{"stream_name":"stderr","time":2566.83661591,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":2566.836620233,"data":"\n"}
+,{"stream_name":"stderr","time":2566.836623489,"data":"\n"}
+,{"stream_name":"stderr","time":2566.836626457,"data":"Provided data contains following columns:\n"}
+,{"stream_name":"stderr","time":2566.837501121,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":2566.837519795,"data":"\n"}
+,{"stream_name":"stderr","time":2566.837524474,"data":"\ttarget: 'target'\n"}
+,{"stream_name":"stderr","time":2566.877232051,"data":"\n"}
+,{"stream_name":"stderr","time":2566.87725726,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":2566.877262375,"data":"\n"}
+,{"stream_name":"stderr","time":2566.877266194,"data":"\n"}
+,{"stream_name":"stderr","time":2566.877270047,"data":"AutoGluon will gauge predictive performance using evaluation metric: 'WQL'\n"}
+,{"stream_name":"stderr","time":2566.87845434,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":2566.878487443,"data":"\n"}
+,{"stream_name":"stderr","time":2566.87849341,"data":"\tThis metric's sign has been flipped to adhere to being higher_is_better. The metric score can be multiplied by -1 to get the metric value.\n"}
+,{"stream_name":"stderr","time":2566.879553581,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2566.879572568,"data":"\n"}
+,{"stream_name":"stderr","time":2566.879578276,"data":"===================================================\n"}
+,{"stream_name":"stderr","time":2566.881173782,"data":"\n"}
+,{"stream_name":"stderr","time":2566.881186909,"data":"Starting training. Start time is 2026-10-27 11:53:58\n"}
+,{"stream_name":"stderr","time":2566.881191021,"data":"\n"}
+,{"stream_name":"stderr","time":2566.881194606,"data":"\n"}
+,{"stream_name":"stderr","time":2566.881197999,"data":"Starting training. Start time is 2026-10-27 11:53:58\n"}
+,{"stream_name":"stderr","time":2566.926496935,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2566.926525649,"data":"\n"}
+,{"stream_name":"stderr","time":2566.926530479,"data":"Models that will be trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2566.928093669,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":2566.928145742,"data":"\n"}
+,{"stream_name":"stderr","time":2566.928151839,"data":"Training timeseries model Chronos2. \n"}
+,{"stream_name":"stderr","time":2720.343461316,"data":"\t-0.3475       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":2720.34349492,"data":"\n"}
+,{"stream_name":"stderr","time":2720.343500258,"data":"\t-0.3475       = Validation score (-WQL)\n"}
+,{"stream_name":"stderr","time":2720.34451951,"data":"\t136.28  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":2720.344550653,"data":"\n"}
+,{"stream_name":"stderr","time":2720.344556334,"data":"\t136.28  s     = Training runtime\n"}
+,{"stream_name":"stderr","time":2720.345480621,"data":"\t17.12   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":2720.345496951,"data":"\n"}
+,{"stream_name":"stderr","time":2720.345501616,"data":"\t17.12   s     = Validation (prediction) runtime\n"}
+,{"stream_name":"stderr","time":2720.346316238,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2720.34633153,"data":"\n"}
+,{"stream_name":"stderr","time":2720.346336266,"data":"Training complete. Models trained: ['Chronos2']\n"}
+,{"stream_name":"stderr","time":2720.347053037,"data":"Total runtime: 153.46 s\n"}
+,{"stream_name":"stderr","time":2720.347066143,"data":"\n"}
+,{"stream_name":"stderr","time":2720.347070709,"data":"Total runtime: 153.46 s\n"}
+,{"stream_name":"stderr","time":2720.347787608,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":2720.347799554,"data":"\n"}
+,{"stream_name":"stderr","time":2720.347804086,"data":"Best model: Chronos2\n"}
+,{"stream_name":"stderr","time":2720.348517068,"data":"Best model score: -0.3475\n"}
+,{"stream_name":"stderr","time":2720.348532609,"data":"\n"}
+,{"stream_name":"stderr","time":2720.34853719,"data":"Best model score: -0.3475\n"}
+,{"stream_name":"stderr","time":2722.057625849,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2722.057677479,"data":"\n"}
+,{"stream_name":"stderr","time":2722.057684291,"data":"data with frequency 'IRREG' has been resampled to frequency 'W-MON'.\n"}
+,{"stream_name":"stderr","time":2750.055900785,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stderr","time":2750.055944797,"data":"\n"}
+,{"stream_name":"stderr","time":2750.055949032,"data":"Model not specified in predict, will default to the model with the best validation score: Chronos2\n"}
+,{"stream_name":"stdout","time":2769.960947477,"data":"mốc 2023-10-09 xong; {'ChronosBolt_small': 3.6, 'Chronos2': 4.9, 'Chronos2_co_gia': 6.1, 'Chronos2_tinh_chinh': 26.6} phút\n"}
+,{"stream_name":"stdout","time":2769.962252367,"data":"   điểm kỳ này: {'ChronosBolt_small': np.float64(66.7), 'Chronos2': np.float64(62.8), 'Chronos2_co_gia': np.float64(67.1), 'Chronos2_tinh_chinh': np.float64(68.1)}\n"}
+,{"stream_name":"stdout","time":2771.579787715,"data":"['du_bao_Chronos2.parquet', 'du_bao_Chronos2_co_gia.parquet', 'du_bao_Chronos2_tinh_chinh.parquet', 'du_bao_ChronosBolt_small.parquet', 'thoi_gian.json']\n"}
+,{"stream_name":"stderr","time":2776.815253561,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":2776.815290143,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":2776.9982464,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":2776.998307693,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":2777.954801728,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":2778.102551582,"data":"[NbConvertApp] Writing 112159 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":2780.917203198,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":2781.597061775,"data":"[NbConvertApp] Writing 435996 bytes to __results__.html\n"}
+]

@@ -1,0 +1,36 @@
+﻿> kaggle kernels push -p C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\_kaggle_push_phase2
+Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+Kernel version 1 successfully pushed.  Please check progress at https://www.kaggle.com/code/huyml911/vn1-huy-nen-tang-phase2
+ 
+Pushed: https://www.kaggle.com/code/huyml911/vn1-huy-nen-tang-phase2
+> kaggle kernels status huyml911/vn1-huy-nen-tang-phase2
+19:01 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-nen-tang-phase2 has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-nen-tang-phase2
+19:03 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-nen-tang-phase2 has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-nen-tang-phase2
+19:05 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-nen-tang-phase2 has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-nen-tang-phase2
+19:07 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-nen-tang-phase2 has status "KernelWorkerStatus.RUNNING"
+> kaggle kernels status huyml911/vn1-huy-nen-tang-phase2
+19:09 Warning: Looks like you're using an outdated `kaggle` version (installed: 2.2.4), please consider upgrading to the latest version (2.2.5)
+huyml911/vn1-huy-nen-tang-phase2 has status "KernelWorkerStatus.COMPLETE"
+> kaggle kernels output huyml911/vn1-huy-nen-tang-phase2 -p C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2
+osBoltSmall[autogluon__chronos-bolt-small]/utils/oof.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ag_models_phase2/khong_gia/models/cached_predictions.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ag_models_phase2/khong_gia/models/trainer.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ag_models_phase2/khong_gia/predictor.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ag_models_phase2/khong_gia/utils/data/train.pkl
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ag_models_phase2/khong_gia/version.txt
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ket_qua/Huy_phase2/du_bao_phase2_bolt_small_zeroshot.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ket_qua/Huy_phase2/du_bao_phase2_chronos2_gia_zeroshot.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ket_qua/Huy_phase2/du_bao_phase2_chronos2_tinhchinh.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ket_qua/Huy_phase2/du_bao_phase2_chronos2_zeroshot.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ket_qua/Huy_phase2/du_bao_phase2_naive.parquet
+Output file downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\ket_qua/Huy_phase2/ket_qua_phase2.csv
+Kernel log downloaded to C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2\vn1-huy-nen-tang-phase2.log 
+ 
+Output: C:\Users\Public\Documents\UIT\UIT\DS317\VN1\huy_mo_hinh_nen_tang\ket_qua_kaggle_phase2

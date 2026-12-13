@@ -1,0 +1,51 @@
+{
+ "L": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "V2",
+  "chenh_voi_V2": 0.0,
+  "so_quy_tot_hon": null,
+  "chon": "V2"
+ },
+ "Z": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "V2",
+  "chenh_voi_V2": 0.0,
+  "so_quy_tot_hon": null,
+  "chon": "V2"
+ },
+ "P": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "P4",
+  "chenh_voi_V2": 0.5,
+  "so_quy_tot_hon": 3,
+  "chon": "V2"
+ },
+ "O": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "V2",
+  "chenh_voi_V2": 0.0,
+  "so_quy_tot_hon": null,
+  "chon": "V2"
+ },
+ "F": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "V2",
+  "chenh_voi_V2": 0.0,
+  "so_quy_tot_hon": null,
+  "chon": "V2"
+ },
+ "T": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "T1",
+  "chenh_voi_V2": 0.23,
+  "so_quy_tot_hon": 2,
+  "chon": "V2"
+ },
+ "N": {
+  "thieu": [],
+  "tot_nhat_xac_thuc": "N1",
+  "chenh_voi_V2": 0.44,
+  "so_quy_tot_hon": 3,
+  "chon": "V2"
+ }
+}
