@@ -1,4 +1,0 @@
-D:\DS317-VN1-forecasting\third_party\TweedieGP\src\tweediegp\gp_models.py:38: UserWarning: Large training size: consider to use inducing points
-  warnings.warn("Large training size: consider to use inducing points")
-D:\DS317-VN1-forecasting\third_party\TweedieGP\src\tweediegp\gp_models.py:38: UserWarning: Large training size: consider to use inducing points
-  warnings.warn("Large training size: consider to use inducing points")
