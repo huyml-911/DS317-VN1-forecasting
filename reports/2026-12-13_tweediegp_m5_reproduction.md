@@ -107,22 +107,33 @@ The variant will be called a bounded compatibility improvement only if it comple
 If both runs fail, the observed failure step and exception type will be reported without a causal claim.
 The diagnostic JSON and command logs remain uncommitted.
 
-The control reran under Python 3.11.5 in `.venv-m5-311` and imported `linear_operator` 0.6.1 from `.venv-m5-311/Lib/site-packages/linear_operator/__init__.py`.
-The unchanged wrapper reproduced the prior failure.
+The initial 0.5.1 overlay import raised `ModuleNotFoundError: No module named 'jaxtyping'` before any model execution.
+That attempt was an incomplete environment, not a model outcome.
+The installed `linear_operator` 0.5.1 metadata declares four mandatory requirements: `torch>=1.11`, `scipy`, `jaxtyping>=0.2.9`, and `typeguard~=2.13.3`.
+Torch 2.2.0 and scipy 1.17.1 were already satisfied in `.venv-m5-311`.
+The missing mandatory packages, `jaxtyping==0.2.9` and `typeguard==2.13.3`, were installed with `--no-deps --target .m5-reproduction/linear_operator_051` without changing the venv or upstream code.
+The installed jaxtyping metadata additionally requires NumPy, typeguard, and typing-extensions; all three were satisfied by the active environment.
+No optional packages were installed for this comparison.
 
-| Diagnostic | Before: installed 0.6.1 | After: target 0.5.1 overlay |
+The variant imported `linear_operator` 0.5.1, jaxtyping 0.2.9, and typeguard 2.13.3 from `.m5-reproduction/linear_operator_051`.
+The same Python 3.11.5 executable imported torch 2.2.0, gpytorch 1.11, scipy 1.17.1, NumPy 1.26.4, and typing-extensions 4.16.0 from `.venv-m5-311`.
+The control imported `linear_operator` 0.6.1 from `.venv-m5-311/Lib/site-packages/linear_operator/__init__.py`.
+Exact loaded module paths, versions, satisfied package requirements, wrapper SHA256, and both diagnostic records are saved in ignored/untracked `.m5-reproduction/linear_operator_051_compare.json`.
+The original baseline `.m5-reproduction/diagnostic_20261213.json` was restored byte for byte after the unchanged wrapper wrote the variant diagnostic.
+
+| Diagnostic metric | Before: 0.6.1 | After: 0.5.1 overlay |
 | --- | --- | --- |
-| Import | Succeeded from the venv path | Failed from `.m5-reproduction/linear_operator_051/linear_operator/__init__.py` |
-| Step 1 loss / gradients / parameters | All finite | Not reached |
-| Step 2 loss | Positive infinity | Not reached |
-| Step 2 gradient | `likelihood.raw_phi` negative infinity | Not reached |
-| Step 2 parameter after Adam | `likelihood.raw_phi` NaN | Not reached |
-| Step 3 | `NanError` before loss or optimizer step | Not reached |
-| Completed optimizer steps | 2 of 3 | Not run after failed import |
+| Import | Succeeded | Succeeded with mandatory dependencies |
+| Step 1 loss | 2.37721586227417, finite | 2.37721586227417, finite |
+| Step 1 gradients and parameters | All finite | All finite |
+| First nonfinite loss | Step 2, positive infinity | Step 2, positive infinity |
+| First nonfinite gradient | Step 2, `likelihood.raw_phi` negative infinity | Step 2, `likelihood.raw_phi` negative infinity |
+| First nonfinite parameter after Adam | Step 2, `likelihood.raw_phi` NaN | Step 2, `likelihood.raw_phi` NaN |
+| Exception before step 3 loss | `NanError`: 3,767,481/3,767,481 covariance elements NaN | `NanError`: 3,767,481/3,767,481 covariance elements NaN |
+| Completed optimizer steps | 2 of 3 | 2 of 3 |
 
-The overlay was installed with `.venv-m5-311/Scripts/python.exe -m pip install --no-deps --target .m5-reproduction/linear_operator_051 linear_operator==0.5.1` without modifying the venv.
-With `PYTHONPATH` set to that target, the separate import check raised `ModuleNotFoundError: No module named 'jaxtyping'` while importing `linear_operator.operators.added_diag_linear_operator`.
-The traceback proves that Python entered the overlay path, and pip reported installation of 0.5.1, but import failed before the runtime version check could print a version.
-Per the preregistered stop condition, the overlay diagnostic was not run; compatibility improvement remains unmeasured, and the numerical root cause remains unresolved.
-The control and import evidence remain in ignored/untracked `.m5-reproduction/compat_control_20261213.*`, `compat_install_051_20261213.log`, and `compat_overlay_051_20261213.log`.
-No full M5 run or valid M5 forecast metric was produced.
+The one-factor comparison did not help: the first nonfinite values and exception were identical under both `linear_operator` versions.
+Because the variant failed the preregistered three-step gate, no new stock CLI smoke, retry, tuning, or full M5 run was launched.
+The earlier stock single-series smoke remains a separate failed observation with 0/1 completed predictions and no checkpoint.
+M5 reproduction is not completed, and no valid M5 forecast, accuracy metric, or numerical concordance result exists.
+The remaining blocker is the step-2 TweedieGP loss overflow and resulting NaN `likelihood.raw_phi`; this diagnostic does not establish the calculation that causes the overflow.
