@@ -58,11 +58,34 @@ The primary comparison metric is the mean `srps0.5+` over all M5 series and all 
 A future completed run will be considered numerically concordant only when every listed aggregate metric differs from its published two-decimal value by at most 0.02 absolute units.
 This fixed operational tolerance allows 0.005 for publication rounding and modest Monte Carlo and software or hardware variation from 50,000 predictive samples; it is not a confidence interval.
 
-The stock command would be `python src/tweediegp/main.py -log --dataset_name M5 --likelihood tweedie --scaling median-demand` from the upstream repository root.
+The stock command is `python src/tweediegp/main.py -log --dataset_name M5 --likelihood tweedie --scaling median-demand`, run against a working directory containing `data/M5/data.csv`.
 Its defaults include seed 42, 50,000 predictive samples, 100 maximum and 25 minimum training iterations, and up to 100 retry attempts.
-No model run was started and no M5 forecast metric is claimed.
+No valid M5 forecast metric is claimed.
 The paper reports a mean TweedieGP M5 runtime of 2.12 seconds per series on an Apple M3 CPU, implying about 17.95 hours for 30,490 series before host-specific differences.
 The stock CLI writes final forecast arrays only after all series finish and has no resume mechanism, so a large background run cannot meet the requested restartability and precise progress/ETA conditions without changing upstream behavior.
-Model dependencies beyond those needed for the data protocol were therefore not installed.
+The separate smoke runs below used the project-local `.venv-m5-311` with PyTorch 2.2.0+cpu, GPyTorch 1.11, and linear_operator 0.6.1.
 
 The task log is `task_2026-12-13_quyen_m5_reproduction.log`.
+
+## Fixed single-series smoke outcome
+
+The first fixed series and a predeclared retry with original series index 2 were each run with the stock command and a 600-second timeout.
+The second series was copied byte for byte with the original header into fresh scratch; its row SHA256 was `53eea0b23132112cbfe1dee5ccf39fd11256339a25bd7810f02175225195a767` at both locations.
+
+| Measure | First fixed series | Original series index 2 |
+| --- | ---: | ---: |
+| UTC duration, seconds | 466.75 | 447.888 |
+| Exit code / timed out | 0 / no | 0 / no |
+| Retry attempts | 100 | 100 |
+| Completed predictions | 0/1 | 0/1 |
+| Checkpoint files / bytes | 0 / 0 | 0 / 0 |
+
+Both author log tails report `NanError` at training iteration 3, and both runs exhausted 100 retry attempts.
+For series index 2, free disk was 63,507,083,264 bytes before and 63,506,927,616 bytes after; free physical memory was 3,162,583,040 bytes before and 3,663,175,680 bytes after.
+The second run wrote 13 forecast array files totaling 4,360 bytes, but the author log explicitly reports zero completed predictions; these arrays are not usable forecasts.
+The pinned author training loop catches the exception and logs only its class, while linear_operator raises `NanError` when a matrix passed to Cholesky contains NaNs.
+This identifies the numerical failure point, but the swallowed exception does not establish which upstream calculation introduced the NaNs.
+The full stock M5 run was not launched because both fixed series failed and no successful per-series runtime or checkpoint size was measured.
+Its completion, numerical concordance, and disk requirement cannot be inferred reliably from the failed runs.
+
+The exact second command, UTC timings, resource measurements, author log tail, and file counts are recorded in `.m5-reproduction/smoke_series2_status.json`.
