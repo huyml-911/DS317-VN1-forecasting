@@ -1,0 +1,121 @@
+Chấm điểm tập con ADI (chia cũ, tách val)
+
+Hàng C2: seeds [0], số mốc theo seed {0: 4}
+| Nhóm | MAE% | Bias% | VN1 | VN1 theo seed |
+| --- | ---: | ---: | ---: | --- |
+| Toàn bộ tập con |  52.41 | -10.81 |  63.22 | [63.22] |
+| Client 0 |  62.46 |  17.75 |  80.21 | [80.21] |
+| Các client còn lại |  51.72 | -14.39 |  66.11 | [66.11] |
+| Quý mục tiêu | Nhóm | Số mốc | Mốc cắt ngang quý | MAE% | VN1 | Cảnh báo |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022Q1 | full | 1 | 1 |  50.31 |  53.36 | ít hơn 3 mốc |
+| 2022Q1 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q1 | other | 1 | 1 |  50.31 |  53.36 | ít hơn 3 mốc |
+| 2022Q2 | full | 2 | 2 |  53.92 |  60.13 | ít hơn 3 mốc |
+| 2022Q2 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q2 | other | 2 | 2 |  53.92 |  60.13 | ít hơn 3 mốc |
+| 2022Q3 | full | 2 | 2 |  54.96 |  65.67 | ít hơn 3 mốc |
+| 2022Q3 | client0 | 1 | 1 |  67.54 |  92.58 | ít hơn 3 mốc |
+| 2022Q3 | other | 2 | 2 |  53.90 |  66.99 | ít hơn 3 mốc |
+| 2022Q4 | full | 2 | 2 |  55.13 |  71.14 | ít hơn 3 mốc |
+| 2022Q4 | client0 | 2 | 2 |  53.88 |  64.30 | ít hơn 3 mốc |
+| 2022Q4 | other | 2 | 2 |  56.34 |  78.69 | ít hơn 3 mốc |
+| 2023Q1 | full | 1 | 1 |  57.13 |  89.09 | ít hơn 3 mốc |
+| 2023Q1 | client0 | 1 | 1 |  41.99 |  42.55 | ít hơn 3 mốc |
+| 2023Q1 | other | 1 | 1 |  60.89 | 100.93 | ít hơn 3 mốc |
+
+Hàng GBM: seeds [0, 1, 2], số mốc theo seed {0: 4, 1: 4, 2: 4}
+| Nhóm | MAE% | Bias% | VN1 | VN1 theo seed |
+| --- | ---: | ---: | ---: | --- |
+| Toàn bộ tập con |  52.97 |  -3.97 |  57.86 | [58.08, 58.07, 57.41] |
+| Client 0 |  63.71 |  20.55 |  84.26 | [90.15, 81.16, 81.48] |
+| Các client còn lại |  52.22 |  -6.75 |  59.89 | [60.29, 59.98, 59.4] |
+| Quý mục tiêu | Nhóm | Số mốc | Mốc cắt ngang quý | MAE% | VN1 | Cảnh báo |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022Q1 | full | 1 | 1 |  50.88 |  52.53 | ít hơn 3 mốc |
+| 2022Q1 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q1 | other | 1 | 1 |  50.88 |  52.53 | ít hơn 3 mốc |
+| 2022Q2 | full | 2 | 2 |  53.12 |  58.20 | ít hơn 3 mốc |
+| 2022Q2 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q2 | other | 2 | 2 |  53.12 |  58.20 | ít hơn 3 mốc |
+| 2022Q3 | full | 2 | 2 |  54.61 |  61.95 | ít hơn 3 mốc |
+| 2022Q3 | client0 | 1 | 1 |  65.06 |  87.49 | ít hơn 3 mốc |
+| 2022Q3 | other | 2 | 2 |  53.82 |  63.02 | ít hơn 3 mốc |
+| 2022Q4 | full | 2 | 2 |  56.90 |  61.68 | ít hơn 3 mốc |
+| 2022Q4 | client0 | 2 | 2 |  56.84 |  73.64 | ít hơn 3 mốc |
+| 2022Q4 | other | 2 | 2 |  57.87 |  66.02 | ít hơn 3 mốc |
+| 2023Q1 | full | 1 | 1 |  57.04 |  79.97 | ít hơn 3 mốc |
+| 2023Q1 | client0 | 1 | 1 |  45.20 |  48.67 | ít hơn 3 mốc |
+| 2023Q1 | other | 1 | 1 |  59.99 |  88.48 | ít hơn 3 mốc |
+
+Hàng NAIVE: seeds [0], số mốc theo seed {0: 4}
+| Nhóm | MAE% | Bias% | VN1 | VN1 theo seed |
+| --- | ---: | ---: | ---: | --- |
+| Toàn bộ tập con |  57.90 |  -4.73 |  68.62 | [68.62] |
+| Client 0 |  69.06 |  11.74 |  80.80 | [80.8] |
+| Các client còn lại |  57.11 |  -7.70 |  70.79 | [70.79] |
+| Quý mục tiêu | Nhóm | Số mốc | Mốc cắt ngang quý | MAE% | VN1 | Cảnh báo |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022Q1 | full | 1 | 1 |  56.49 |  68.25 | ít hơn 3 mốc |
+| 2022Q1 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q1 | other | 1 | 1 |  56.49 |  68.25 | ít hơn 3 mốc |
+| 2022Q2 | full | 2 | 2 |  60.51 |  69.30 | ít hơn 3 mốc |
+| 2022Q2 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q2 | other | 2 | 2 |  60.51 |  69.30 | ít hơn 3 mốc |
+| 2022Q3 | full | 2 | 2 |  58.51 |  61.00 | ít hơn 3 mốc |
+| 2022Q3 | client0 | 1 | 1 |  64.15 |  76.18 | ít hơn 3 mốc |
+| 2022Q3 | other | 2 | 2 |  58.04 |  61.46 | ít hơn 3 mốc |
+| 2022Q4 | full | 2 | 2 |  64.01 |  78.92 | ít hơn 3 mốc |
+| 2022Q4 | client0 | 2 | 2 |  63.63 |  79.53 | ít hơn 3 mốc |
+| 2022Q4 | other | 2 | 2 |  65.40 |  83.82 | ít hơn 3 mốc |
+| 2023Q1 | full | 1 | 1 |  65.84 |  96.16 | ít hơn 3 mốc |
+| 2023Q1 | client0 | 1 | 1 |  64.47 |  73.28 | ít hơn 3 mốc |
+| 2023Q1 | other | 1 | 1 |  66.18 | 106.22 | ít hơn 3 mốc |
+
+Hàng TRON: seeds [0], số mốc theo seed {0: 4}
+| Nhóm | MAE% | Bias% | VN1 | VN1 theo seed |
+| --- | ---: | ---: | ---: | --- |
+| Toàn bộ tập con |  51.43 |  -5.61 |  57.85 | [57.85] |
+| Client 0 |  62.58 |  18.37 |  80.95 | [80.95] |
+| Các client còn lại |  50.67 |  -8.48 |  59.96 | [59.96] |
+| Quý mục tiêu | Nhóm | Số mốc | Mốc cắt ngang quý | MAE% | VN1 | Cảnh báo |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022Q1 | full | 1 | 1 |  49.05 |  50.59 | ít hơn 3 mốc |
+| 2022Q1 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q1 | other | 1 | 1 |  49.05 |  50.59 | ít hơn 3 mốc |
+| 2022Q2 | full | 2 | 2 |  52.01 |  56.34 | ít hơn 3 mốc |
+| 2022Q2 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q2 | other | 2 | 2 |  52.01 |  56.34 | ít hơn 3 mốc |
+| 2022Q3 | full | 2 | 2 |  53.37 |  61.26 | ít hơn 3 mốc |
+| 2022Q3 | client0 | 1 | 1 |  65.29 |  88.23 | ít hơn 3 mốc |
+| 2022Q3 | other | 2 | 2 |  52.48 |  62.33 | ít hơn 3 mốc |
+| 2022Q4 | full | 2 | 2 |  55.35 |  63.66 | ít hơn 3 mốc |
+| 2022Q4 | client0 | 2 | 2 |  55.26 |  68.93 | ít hơn 3 mốc |
+| 2022Q4 | other | 2 | 2 |  56.26 |  68.41 | ít hơn 3 mốc |
+| 2023Q1 | full | 1 | 1 |  56.74 |  81.50 | ít hơn 3 mốc |
+| 2023Q1 | client0 | 1 | 1 |  46.31 |  48.10 | ít hơn 3 mốc |
+| 2023Q1 | other | 1 | 1 |  59.33 |  90.69 | ít hơn 3 mốc |
+
+Hàng TSB: seeds [0], số mốc theo seed {0: 4}
+| Nhóm | MAE% | Bias% | VN1 | VN1 theo seed |
+| --- | ---: | ---: | ---: | --- |
+| Toàn bộ tập con |  61.90 |   3.29 |  77.52 | [77.52] |
+| Client 0 |  64.19 |  14.96 |  79.15 | [79.15] |
+| Các client còn lại |  61.61 |   0.40 |  79.80 | [79.8] |
+| Quý mục tiêu | Nhóm | Số mốc | Mốc cắt ngang quý | MAE% | VN1 | Cảnh báo |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022Q1 | full | 1 | 1 |  75.63 | 109.77 | ít hơn 3 mốc |
+| 2022Q1 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q1 | other | 1 | 1 |  75.63 | 109.77 | ít hơn 3 mốc |
+| 2022Q2 | full | 2 | 2 |  68.69 |  88.89 | ít hơn 3 mốc |
+| 2022Q2 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q2 | other | 2 | 2 |  68.69 |  88.89 | ít hơn 3 mốc |
+| 2022Q3 | full | 2 | 2 |  57.78 |  59.31 | ít hơn 3 mốc |
+| 2022Q3 | client0 | 1 | 1 |  72.46 |  98.85 | ít hơn 3 mốc |
+| 2022Q3 | other | 2 | 2 |  56.68 |  59.25 | ít hơn 3 mốc |
+| 2022Q4 | full | 2 | 2 |  60.01 |  72.26 | ít hơn 3 mốc |
+| 2022Q4 | client0 | 2 | 2 |  52.95 |  59.72 | ít hơn 3 mốc |
+| 2022Q4 | other | 2 | 2 |  63.12 |  80.06 | ít hơn 3 mốc |
+| 2023Q1 | full | 1 | 1 |  61.54 |  90.48 | ít hơn 3 mốc |
+| 2023Q1 | client0 | 1 | 1 |  48.42 |  50.50 | ít hơn 3 mốc |
+| 2023Q1 | other | 1 | 1 |  64.80 | 101.45 | ít hơn 3 mốc |

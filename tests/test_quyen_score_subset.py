@@ -87,6 +87,31 @@ class ScorerTests(unittest.TestCase):
                 ref.append(100 * (s["wmape"] + abs(s["bias"])))
             self.assertAlmostEqual(summary["groups"]["full"]["vn1"], np.mean(ref), places=6)
 
+    def test_no_subset_scores_all_series_and_custom_model_token(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            weeks, rev, flat, long_path, manifest = make_world(tmp)
+            rng = np.random.default_rng(2)
+            fc = {u: rng.integers(0, 60, 13).astype(float) for u in IDS}
+            os.makedirs(os.path.join(tmp, "f"))
+            o = 79
+            with open(os.path.join(tmp, "f", "GBM_V2_2022Q1_0.csv"), "w") as f:
+                f.write("id,origin,week,yhat\n")
+                for u, v in fc.items():
+                    for d, y in zip(weeks[o:o + 13], v):
+                        f.write(f"{u},{o},{d.date()},{y:.4f}\n")
+            # The default model token must not match this file.
+            self.assertEqual(qs.run(os.path.join(tmp, "f"), "val", manifest, long_path)[1], {})
+            origins, per = qs.run(os.path.join(tmp, "f"), "val", manifest, long_path, model="V2", no_subset=True)
+            self.assertEqual(list(per), [("GBM", 0)])
+            ae = e = a = 0.0
+            for u in IDS:  # the manifest of origin 79 holds only 3 of the 4 series; no_subset must use all 4
+                i = IDS.index(u)
+                valid = ~flat[i, o:o + 13]
+                err = np.where(valid, fc[u] - rev[i, o:o + 13], 0.0)
+                ae += abs(err).sum(); e += err.sum(); a += np.where(valid, rev[i, o:o + 13], 0.0).sum()
+            got = per[("GBM", 0)]["origin"][o]["full"]
+            self.assertAlmostEqual(got[2], 100 * ae / a + abs(100 * e / a), places=9)
+
     def test_val_mode_never_loads_test_labels(self):
         with tempfile.TemporaryDirectory() as tmp:
             weeks, _rev, _flat, long_path, _m = make_world(tmp)

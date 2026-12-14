@@ -1,0 +1,752 @@
+{
+ "C2": {
+  "seeds": [
+   0
+  ],
+  "origins_present": {
+   "0": [
+    79,
+    92,
+    105,
+    118
+   ]
+  },
+  "groups": {
+   "full": {
+    "per_seed_vn1": [
+     63.2193478665384
+    ],
+    "mae": 52.41225113077374,
+    "bias": -10.80709673576466,
+    "vn1": 63.2193478665384
+   },
+   "client0": {
+    "per_seed_vn1": [
+     80.21254586387737
+    ],
+    "mae": 62.45907521847281,
+    "bias": 17.753470645404555,
+    "vn1": 80.21254586387737
+   },
+   "other": {
+    "per_seed_vn1": [
+     66.11114182655078
+    ],
+    "mae": 51.71844462369263,
+    "bias": -14.39269720285813,
+    "vn1": 66.11114182655078
+   }
+  },
+  "quarters": {
+   "2022Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 50.31467586978269,
+    "vn1": 53.36319648057281
+   },
+   "2022Q1/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 50.31467586978269,
+    "vn1": 53.36319648057281
+   },
+   "2022Q2/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.916039468369746,
+    "vn1": 60.12662385489034
+   },
+   "2022Q2/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q2/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.916039468369746,
+    "vn1": 60.12662385489034
+   },
+   "2022Q3/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 54.95797612195996,
+    "vn1": 65.6687853302919
+   },
+   "2022Q3/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 67.54360987632988,
+    "vn1": 92.57579580501434
+   },
+   "2022Q3/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.895942181007,
+    "vn1": 66.99476269730556
+   },
+   "2022Q4/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 55.12699958460756,
+    "vn1": 71.14150807212722
+   },
+   "2022Q4/client0": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.88205877835405,
+    "vn1": 64.30041174577715
+   },
+   "2022Q4/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 56.335685347755245,
+    "vn1": 78.68570842402133
+   },
+   "2023Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 57.127209580506594,
+    "vn1": 89.08604393641619
+   },
+   "2023Q1/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 41.99015851027732,
+    "vn1": 42.54980558156789
+   },
+   "2023Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 60.888009344582215,
+    "vn1": 100.92605917727963
+   }
+  }
+ },
+ "GBM": {
+  "seeds": [
+   0,
+   1,
+   2
+  ],
+  "origins_present": {
+   "0": [
+    79,
+    92,
+    105,
+    118
+   ],
+   "1": [
+    79,
+    92,
+    105,
+    118
+   ],
+   "2": [
+    79,
+    92,
+    105,
+    118
+   ]
+  },
+  "groups": {
+   "full": {
+    "per_seed_vn1": [
+     58.083320164740414,
+     58.06728700809839,
+     57.4148276498502
+    ],
+    "mae": 52.965108206128065,
+    "bias": -3.9726166713802065,
+    "vn1": 57.85514494089634
+   },
+   "client0": {
+    "per_seed_vn1": [
+     90.14805140392198,
+     81.15558928582648,
+     81.47782826318098
+    ],
+    "mae": 63.7107906217365,
+    "bias": 20.54969902923997,
+    "vn1": 84.26048965097648
+   },
+   "other": {
+    "per_seed_vn1": [
+     60.290816388012935,
+     59.97710086342944,
+     59.39611742357408
+    ],
+    "mae": 52.22281879112986,
+    "bias": -6.7477727038208934,
+    "vn1": 59.888011558338825
+   }
+  },
+  "quarters": {
+   "2022Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 50.88059593155963,
+    "vn1": 52.52813854588721
+   },
+   "2022Q1/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 50.88059593155963,
+    "vn1": 52.52813854588721
+   },
+   "2022Q2/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.11913273233611,
+    "vn1": 58.19703025628849
+   },
+   "2022Q2/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q2/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.11913273233611,
+    "vn1": 58.19703025628849
+   },
+   "2022Q3/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 54.60710790750063,
+    "vn1": 61.945775538307466
+   },
+   "2022Q3/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 65.06289831612358,
+    "vn1": 87.49042587614116
+   },
+   "2022Q3/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.82344688249193,
+    "vn1": 63.01758506867273
+   },
+   "2022Q4/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 56.898448244778415,
+    "vn1": 61.68047891540181
+   },
+   "2022Q4/client0": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 56.8363998108015,
+    "vn1": 73.63741147402605
+   },
+   "2022Q4/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 57.872816058640915,
+    "vn1": 66.02429303580641
+   },
+   "2023Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 57.044060274481446,
+    "vn1": 79.9667926903486
+   },
+   "2023Q1/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 45.19739392034602,
+    "vn1": 48.674603028636234
+   },
+   "2023Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 59.987364080685666,
+    "vn1": 88.4840322874424
+   }
+  }
+ },
+ "NAIVE": {
+  "seeds": [
+   0
+  ],
+  "origins_present": {
+   "0": [
+    79,
+    92,
+    105,
+    118
+   ]
+  },
+  "groups": {
+   "full": {
+    "per_seed_vn1": [
+     68.61517132673814
+    ],
+    "mae": 57.895039992265175,
+    "bias": -4.730717476295256,
+    "vn1": 68.61517132673814
+   },
+   "client0": {
+    "per_seed_vn1": [
+     80.79602761275274
+    ],
+    "mae": 69.05653248986688,
+    "bias": 11.73949512288586,
+    "vn1": 80.79602761275274
+   },
+   "other": {
+    "per_seed_vn1": [
+     70.79248500041385
+    ],
+    "mae": 57.105892603993134,
+    "bias": -7.6971785382430005,
+    "vn1": 70.79248500041385
+   }
+  },
+  "quarters": {
+   "2022Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 56.48545254929287,
+    "vn1": 68.24847061012355
+   },
+   "2022Q1/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 56.48545254929287,
+    "vn1": 68.24847061012355
+   },
+   "2022Q2/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 60.51068168560322,
+    "vn1": 69.29778179602793
+   },
+   "2022Q2/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q2/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 60.51068168560322,
+    "vn1": 69.29778179602793
+   },
+   "2022Q3/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 58.51460963723582,
+    "vn1": 60.995953808952095
+   },
+   "2022Q3/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 64.14873249385035,
+    "vn1": 76.1803789945896
+   },
+   "2022Q3/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 58.040121487852836,
+    "vn1": 61.460998780251415
+   },
+   "2022Q4/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 64.01148284524416,
+    "vn1": 78.92495882249884
+   },
+   "2022Q4/client0": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 63.63253534735114,
+    "vn1": 79.52995580170497
+   },
+   "2022Q4/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 65.4027192416479,
+    "vn1": 83.82475695310428
+   },
+   "2023Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 65.84336904538962,
+    "vn1": 96.1582528386638
+   },
+   "2023Q1/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 64.46985250528633,
+    "vn1": 73.27802731683077
+   },
+   "2023Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 66.18461917766433,
+    "vn1": 106.21962539691808
+   }
+  }
+ },
+ "TRON": {
+  "seeds": [
+   0
+  ],
+  "origins_present": {
+   "0": [
+    79,
+    92,
+    105,
+    118
+   ]
+  },
+  "groups": {
+   "full": {
+    "per_seed_vn1": [
+     57.8523060064017
+    ],
+    "mae": 51.42687335352262,
+    "bias": -5.607312452377621,
+    "vn1": 57.8523060064017
+   },
+   "client0": {
+    "per_seed_vn1": [
+     80.9452610477226
+    ],
+    "mae": 62.57503983188331,
+    "bias": 18.3702212158393,
+    "vn1": 80.9452610477226
+   },
+   "other": {
+    "per_seed_vn1": [
+     59.96158081750001
+    ],
+    "mae": 50.66831645217865,
+    "bias": -8.475144164819898,
+    "vn1": 59.96158081750001
+   }
+  },
+  "quarters": {
+   "2022Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 49.046535453794235,
+    "vn1": 50.59478009542578
+   },
+   "2022Q1/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 49.046535453794235,
+    "vn1": 50.59478009542578
+   },
+   "2022Q2/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 52.01077084228854,
+    "vn1": 56.34429552938866
+   },
+   "2022Q2/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q2/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 52.01077084228854,
+    "vn1": 56.34429552938866
+   },
+   "2022Q3/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 53.366387447526364,
+    "vn1": 61.26090308854837
+   },
+   "2022Q3/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 65.28554635651578,
+    "vn1": 88.2340055898591
+   },
+   "2022Q3/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 52.48469091475755,
+    "vn1": 62.333813017155975
+   },
+   "2022Q4/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 55.35457997138194,
+    "vn1": 63.65864247747981
+   },
+   "2022Q4/client0": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 55.26229817801531,
+    "vn1": 68.9274480608406
+   },
+   "2022Q4/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 56.26467063950241,
+    "vn1": 68.41031367771328
+   },
+   "2023Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 56.74194798770608,
+    "vn1": 81.50136746492925
+   },
+   "2023Q1/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 46.31262615334675,
+    "vn1": 48.10296401522208
+   },
+   "2023Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 59.33311260174814,
+    "vn1": 90.6888182825326
+   }
+  }
+ },
+ "TSB": {
+  "seeds": [
+   0
+  ],
+  "origins_present": {
+   "0": [
+    79,
+    92,
+    105,
+    118
+   ]
+  },
+  "groups": {
+   "full": {
+    "per_seed_vn1": [
+     77.52201989428582
+    ],
+    "mae": 61.896962574170544,
+    "bias": 3.2868506291474864,
+    "vn1": 77.52201989428582
+   },
+   "client0": {
+    "per_seed_vn1": [
+     79.14546184914269
+    ],
+    "mae": 64.18658665366809,
+    "bias": 14.958875195474604,
+    "vn1": 79.14546184914269
+   },
+   "other": {
+    "per_seed_vn1": [
+     79.801693823818
+    ],
+    "mae": 61.60968834538846,
+    "bias": 0.39778370536813057,
+    "vn1": 79.801693823818
+   }
+  },
+  "quarters": {
+   "2022Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 75.630680007495,
+    "vn1": 109.77318933074983
+   },
+   "2022Q1/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 75.630680007495,
+    "vn1": 109.77318933074983
+   },
+   "2022Q2/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 68.68905456494366,
+    "vn1": 88.89181495906307
+   },
+   "2022Q2/client0": {
+    "n_origins": 0,
+    "n_partial": 0,
+    "low_n_flag": true,
+    "mae": null,
+    "vn1": null
+   },
+   "2022Q2/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 68.68905456494366,
+    "vn1": 88.89181495906307
+   },
+   "2022Q3/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 57.78002824063081,
+    "vn1": 59.308615024981314
+   },
+   "2022Q3/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 72.46317946392315,
+    "vn1": 98.85234632967752
+   },
+   "2022Q3/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 56.68078921165637,
+    "vn1": 59.25242965260925
+   },
+   "2022Q4/full": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 60.00947824023261,
+    "vn1": 72.25832876920937
+   },
+   "2022Q4/client0": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 52.95419913652055,
+    "vn1": 59.71924445514155
+   },
+   "2022Q4/other": {
+    "n_origins": 2,
+    "n_partial": 2,
+    "low_n_flag": true,
+    "mae": 63.11518571870995,
+    "vn1": 80.06477967804302
+   },
+   "2023Q1/full": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 61.53981657026673,
+    "vn1": 90.4803726843866
+   },
+   "2023Q1/client0": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 48.42012214549959,
+    "vn1": 50.50400627150873
+   },
+   "2023Q1/other": {
+    "n_origins": 1,
+    "n_partial": 1,
+    "low_n_flag": true,
+    "mae": 64.79940415231887,
+    "vn1": 101.44798126698487
+   }
+  }
+ }
+}

@@ -26,7 +26,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 H = 13
 SPLITS = {"val": (79, 92, 105, 118), "test": (131, 144, 157, 170)}
 PROTOCOL = {"val": "old_validation", "test": "old_test"}
-NAME = re.compile(r"^(?P<row>[A-Za-z0-9]+)_TweedieGP_(?P<q>\d{4}Q[1-4])_(?P<seed>\d+)\.csv$")
+
+
+def name_pattern(model):
+    return re.compile(r"^(?P<row>[A-Za-z0-9]+)_" + re.escape(model) + r"_(?P<q>\d{4}Q[1-4])_(?P<seed>\d+)\.csv$")
+
+
+NAME = name_pattern("TweedieGP")
 GROUPS = ("full", "client0", "other")
 
 
@@ -97,13 +103,15 @@ def read_forecast(path):
     return origin, out, dates
 
 
-def run(forecast_dir, split, manifest_path, long_path):
+def run(forecast_dir, split, manifest_path, long_path, model="TweedieGP", no_subset=False):
+    """no_subset=True scores every series of the long table at every origin (full-set reproduction check) instead of the manifest subset."""
     origins = SPLITS[split]
-    manifest = load_manifest(manifest_path, PROTOCOL[split])
     weeks, index, rev, flat = load_actuals(long_path, max(origins) + H - 1)
+    manifest = {o: sorted(index) for o in origins} if no_subset else load_manifest(manifest_path, PROTOCOL[split])
+    name_re = name_pattern(model)
     files = defaultdict(dict)  # (row, seed) -> {origin: path}
     for p in sorted(glob.glob(os.path.join(forecast_dir, "*.csv"))):
-        m = NAME.match(os.path.basename(p))
+        m = name_re.match(os.path.basename(p))
         if not m:
             continue
         with open(p, newline="") as f:
@@ -129,6 +137,12 @@ def run(forecast_dir, split, manifest_path, long_path):
                 res["quarter"][(q, g)].append((o, metrics(*v), qcount[q] < H))
         per[(row, seed)] = res
     return origins, per
+
+
+def per_origin_table(per):
+    """{"<ROW>_<seed>": {origin: {group: [mae, bias, vn1] or None}}} for the per-origin json."""
+    return {f"{row}_{seed}": {str(o): {g: (None if m is None else list(m)) for g, m in groups.items()} for o, groups in res["origin"].items()}
+            for (row, seed), res in per.items()}
 
 
 def mean_valid(vals):
@@ -197,17 +211,23 @@ def main():
     ap.add_argument("--manifest", default=os.path.join(ROOT, "results", "quyen_tweediegp_subset", "t2_eligible_by_origin.csv"))
     ap.add_argument("--long", default=os.path.join(ROOT, "clean", "vn1_long.parquet"))
     ap.add_argument("--json-out", default=None)
+    ap.add_argument("--per-origin-out", default=None, help="optional json with MAE%%, Bias%%, VN1 per row/seed/origin/group")
+    ap.add_argument("--model", default="TweedieGP", help="model token in <ROW>_<MODEL>_<YYYYQn>_<seed>.csv")
+    ap.add_argument("--no-subset", action="store_true", help="score all series instead of the ADI subset manifest (reproduction check)")
     a = ap.parse_args()
     if a.split == "test" and not a.i_understand_holdout:
         sys.exit("Refusing to score the 2023 test origins without --i-understand-holdout.")
-    origins, per = run(a.forecast_dir, a.split, a.manifest, a.long)
+    origins, per = run(a.forecast_dir, a.split, a.manifest, a.long, a.model, a.no_subset)
     if not per:
-        sys.exit("No forecast files matched <ROW>_TweedieGP_<YYYYQn>_<seed>.csv for this split.")
+        sys.exit("No forecast files matched <ROW>_<MODEL>_<YYYYQn>_<seed>.csv for this split.")
     summary = summarize(origins, per)
     print_vi(a.split, summary)
     if a.json_out:
         with open(a.json_out, "w") as f:
             json.dump(summary, f, indent=1)
+    if a.per_origin_out:
+        with open(a.per_origin_out, "w") as f:
+            json.dump(per_origin_table(per), f, indent=1)
 
 
 if __name__ == "__main__":
