@@ -1,0 +1,8 @@
+k0: blocks 39/39 series_ok 3890/3890 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 15.60 early_stop False wall_h 4.34 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+k1: blocks 38/38 series_ok 3800/3800 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 16.48 early_stop False wall_h 4.48 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+k2: blocks 38/38 series_ok 3800/3800 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 15.80 early_stop False wall_h 4.32 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+k3: blocks 38/38 series_ok 3800/3800 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 10.85 early_stop False wall_h 2.98 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+k4: blocks 38/38 series_ok 3800/3800 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 16.38 early_stop False wall_h 4.51 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+k5: blocks 38/38 series_ok 3800/3800 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 14.85 early_stop False wall_h 4.09 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+k6: blocks 38/38 series_ok 3800/3800 nan_finished 0 failed(-1) 0 attempts>1: 0 max_attempt 1 mean_s 16.48 early_stop False wall_h 4.52 py3.13.18 torch2.11.0+cpu gpytorch1.11 linop0.6.1 cpus4 log_err_lines 0 deadline_h 10.5
+TOTAL 26690 26690

@@ -1,0 +1,12 @@
+{"blocks_found": 267, "blocks_total": 305, "series_with_forecasts": 26690, "series_total": 30490, "failed_series": 0} missing blocks: 38
+--- PARTIAL k0-k6, not a result ---
+series with forecasts: 26690 / 30490
+evaluated intermittent (ADI>1) series: 26690 (cohort total 30490)
+metric          ours   paper    diff  within 0.02
+q0.5           1.759    1.75  +0.009  True
+q0.8           1.451    1.45  +0.001  True
+q0.9           1.254    1.26  -0.006  True
+q0.95          1.157    1.16  -0.003  True
+q0.99          1.159    1.16  -0.001  True
+approx_rps     1.481    1.47  +0.011  True
+rmsse          0.935    0.93  +0.005  True

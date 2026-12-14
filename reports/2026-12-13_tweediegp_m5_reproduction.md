@@ -230,3 +230,49 @@ This is an extrapolation from 10 and 20 series; the real figure should be re-mea
 The paper reports 2.12 s per series on an Apple M3, so this host and, likely, Kaggle are slower by a factor of about 3 to 7.
 Disk need is small: about 28 x 12 x 8 bytes per series for the quantiles, under 100 MB in total.
 The exact Kaggle commands, dataset packaging, and launch need the project owner's decision.
+
+## Kaggle pull status 2026-12-14 (k0 to k6 complete, k7 running)
+
+Kernels k0 to k6 finished on Kaggle and were pulled into `kaggle_m5_tweediegp/pulled/<name>` (not committed).
+Log of the checks: `task_2026-12-14_quyen_m5pull_check.log`.
+
+| Kernel | Blocks | Series with finite forecasts | Failed (attempts = -1) | Retries (attempts > 1) | Stopped by deadline | Wall hours |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| k0 | 39/39 | 3,890/3,890 | 0 | 0 | no | 4.34 |
+| k1 | 38/38 | 3,800/3,800 | 0 | 0 | no | 4.48 |
+| k2 | 38/38 | 3,800/3,800 | 0 | 0 | no | 4.32 |
+| k3 | 38/38 | 3,800/3,800 | 0 | 0 | no | 2.98 |
+| k4 | 38/38 | 3,800/3,800 | 0 | 0 | no | 4.51 |
+| k5 | 38/38 | 3,800/3,800 | 0 | 0 | no | 4.09 |
+| k6 | 38/38 | 3,800/3,800 | 0 | 0 | no | 4.52 |
+
+All seven ran Python 3.13.18, torch 2.11.0+cpu, gpytorch 1.11, linear_operator 0.6.1, 4 CPUs, deadline 10.5 h, with no error lines in the logs.
+The Kaggle torch (2.11.0) differs from the local smoke-test torch (2.2.0); this is an environment difference to state in the final report.
+Assembly of k0 to k6 gives 267/305 blocks and 26,690/30,490 series with forecasts (38 blocks missing, all belonging to k7).
+
+PARTIAL k0 to k6, not a result (scorer end-to-end check only, 26,690 of 30,490 series, log `task_2026-12-14_quyen_m5pull_assemble_score_partial.log`):
+
+| Metric | Partial | Paper |
+| --- | ---: | ---: |
+| sQ0.5 | 1.759 | 1.75 |
+| sQ0.8 | 1.451 | 1.45 |
+| sQ0.9 | 1.254 | 1.26 |
+| sQ0.95 | 1.157 | 1.16 |
+| sQ0.99 | 1.159 | 1.16 |
+| srps0.5+ | 1.481 | 1.47 |
+| RMSSE | 0.935 | 0.93 |
+
+### Final commands once k7 completes
+
+```bash
+cd /d/DS317-VN1-forecasting
+export PYTHONUTF8=1
+python kaggle_m5_tweediegp/launch.py --status          # k7 must read COMPLETE
+mkdir -p kaggle_m5_tweediegp/pulled/m5-tweediegp-k7of8
+kaggle kernels output quyenuit24/m5-tweediegp-k7of8 -p "$(pwd)/kaggle_m5_tweediegp/pulled/m5-tweediegp-k7of8" -o
+.venv-m5-311/Scripts/python.exe -I kaggle_m5_tweediegp/assemble.py kaggle_m5_tweediegp/pulled kaggle_m5_tweediegp/assembled_full   # expect 305/305 blocks, 30490 series, failed_series 0
+.venv-m5-311/Scripts/python.exe -I scripts/m5_tweediegp_score.py kaggle_m5_tweediegp/assembled_full 2>&1 | tee task_2026-12-14_quyen_m5_final_score.log
+```
+
+Pass criterion (pre-registered): every metric within +/-0.02 of Table 2 (sQ0.5 1.75, sQ0.8 1.45, sQ0.9 1.26, sQ0.95 1.16, sQ0.99 1.16, srps0.5+ 1.47, RMSSE 0.93) with all 30,490 series scored.
+Remove the stale `kaggle_m5_tweediegp/partial_k0_k6_assembled` directory before the final assembly so it cannot be confused with the result.
