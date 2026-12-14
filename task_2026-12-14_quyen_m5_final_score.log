@@ -1,0 +1,10 @@
+series with forecasts: 30490 / 30490
+evaluated intermittent (ADI>1) series: 30490 (cohort total 30490)
+metric          ours   paper    diff  within 0.02
+q0.5           1.749    1.75  -0.001  True
+q0.8           1.444    1.45  -0.006  True
+q0.9           1.252    1.26  -0.008  True
+q0.95          1.157    1.16  -0.003  True
+q0.99          1.159    1.16  -0.001  True
+approx_rps     1.475    1.47  +0.005  True
+rmsse          0.933    0.93  +0.003  True

@@ -276,3 +276,27 @@ kaggle kernels output quyenuit24/m5-tweediegp-k7of8 -p "$(pwd)/kaggle_m5_tweedie
 
 Pass criterion (pre-registered): every metric within +/-0.02 of Table 2 (sQ0.5 1.75, sQ0.8 1.45, sQ0.9 1.26, sQ0.95 1.16, sQ0.99 1.16, srps0.5+ 1.47, RMSSE 0.93) with all 30,490 series scored.
 Remove the stale `kaggle_m5_tweediegp/partial_k0_k6_assembled` directory before the final assembly so it cannot be confused with the result.
+
+## Final full M5 reproduction result (2026-12-14)
+
+All 8 Kaggle kernels completed; kernel k7 (`quyenuit24/m5-tweediegp-k7of8`) was pushed manually at 18:41 after the launcher stopped.
+Assembly found 305/305 blocks and forecasts for 30,490/30,490 series, with 0 failed series (`task_2026-12-14_quyen_m5_final_assemble.log`).
+Every series completed on its first attempt; no kernel hit its deadline guard.
+All kernels ran Python 3.13.18, torch 2.11.0+cpu, gpytorch 1.11, linear_operator 0.6.1 on 4 CPUs; torch differs from the pinned 2.2.0, which Kaggle's image cannot install.
+The only model setting that differs from the stock CLI is `--num_inducing_points 200`, which is the paper's Appendix A setting for series longer than 200 points.
+The per-series seed is 42 plus the series index, instead of one RNG stream for the whole run.
+The evaluated cohort is all 30,490 series, since every M5 series has ADI > 1.
+Scoring used `scripts/m5_tweediegp_score.py` (`task_2026-12-14_quyen_m5_final_score.log`) against the pre-registered tolerance of 0.02 absolute units.
+
+| Metric | Ours | Paper Table 2 | Difference | Within 0.02 |
+| --- | ---: | ---: | ---: | --- |
+| sQ0.5 | 1.749 | 1.75 | -0.001 | Yes |
+| sQ0.8 | 1.444 | 1.45 | -0.006 | Yes |
+| sQ0.9 | 1.252 | 1.26 | -0.008 | Yes |
+| sQ0.95 | 1.157 | 1.16 | -0.003 | Yes |
+| sQ0.99 | 1.159 | 1.16 | -0.001 | Yes |
+| srps0.5+ | 1.475 | 1.47 | +0.005 | Yes |
+| RMSSE | 0.933 | 0.93 | +0.003 | Yes |
+
+Conclusion: the M5 reproduction is numerically concordant with the published TweedieGP results on all seven pre-registered metrics.
+The ★ S3 check passes.
