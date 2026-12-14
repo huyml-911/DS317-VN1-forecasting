@@ -20,8 +20,10 @@ def kernel_name(k, nk=NKERNELS):
 
 
 def remote_slug(k, nk=NKERNELS):
-    """Real Kaggle slug. Kaggle derives it from the kernel title "M5 TweedieGP <name>", so it is m5-tweediegp-<name>."""
-    return f"m5-tweediegp-{kernel_name(k, nk)}"
+    """Real Kaggle slug. k0/k1 were pushed with title "M5 TweedieGP <name>" (double-prefix slug);
+    from k2 on the title equals the name, so the slug is the name itself."""
+    name = kernel_name(k, nk)
+    return f"m5-tweediegp-{name}" if k in (0, 1) else name
 
 
 def kernel_blocks(k, nk=NKERNELS):

@@ -55,7 +55,7 @@ def main():
     run_args = ["--kernel", str(a.kernel), "--nkernels", str(a.nkernels), "--deadline-hours", str(a.deadline_hours)]
     (d / "runner.py").write_text(STUB.replace("__CONFIG__", json.dumps({"args": run_args})), encoding="utf-8")
     sources = [plan.DATASET] + ([a.resume_dataset] if a.resume_dataset else [])
-    meta = {"id": f"{plan.OWNER}/{name}", "title": f"M5 TweedieGP {name}", "code_file": "runner.py", "language": "python",
+    meta = {"id": f"{plan.OWNER}/{name}", "title": name, "code_file": "runner.py", "language": "python",
             "kernel_type": "script", "is_private": True, "enable_gpu": False, "enable_internet": True, "machine_shape": "",
             "dataset_sources": sources, "competition_sources": [], "kernel_sources": [], "model_sources": []}
     (d / "kernel-metadata.json").write_text(json.dumps(meta, indent=2), encoding="utf-8")

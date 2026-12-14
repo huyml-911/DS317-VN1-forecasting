@@ -43,8 +43,10 @@ def load():
 
 
 def remote_status(slug):
-    if slug.startswith("m5-tweediegp-k"):
-        slug = "m5-tweediegp-" + slug  # Kaggle derives the real slug from the title "M5 TweedieGP <name>"
+    if slug in ("m5-tweediegp-k0of8", "m5-tweediegp-k1of8"):
+        # k0/k1 were pushed with title "M5 TweedieGP <name>", so Kaggle gave them a double-prefix slug.
+        # From k2 on, the title equals the id, so the slug is the name itself.
+        slug = "m5-tweediegp-" + slug
     ref = slug if "/" in slug else f"{OWNER}/{slug}"
     _, out = run(["kaggle", "kernels", "status", ref])
     return out.splitlines()[-1] if out else "?"
