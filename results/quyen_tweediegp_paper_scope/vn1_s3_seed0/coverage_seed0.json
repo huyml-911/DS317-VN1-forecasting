@@ -1,0 +1,16 @@
+{
+ "files": [
+  "S3_TweedieGP_2022Q1_0.csv",
+  "S3_TweedieGP_2022Q2_0.csv",
+  "S3_TweedieGP_2022Q3_0.csv",
+  "S3_TweedieGP_2022Q4_0.csv",
+  "S3_TweedieGP_2023Q1_0.csv",
+  "S3_TweedieGP_2023Q2_0.csv",
+  "S3_TweedieGP_2023Q3_0.csv",
+  "S3_TweedieGP_2023Q4_0.csv"
+ ],
+ "rows": 951379,
+ "expected_rows": 951379,
+ "unique_keys": 951379,
+ "complete": true
+}

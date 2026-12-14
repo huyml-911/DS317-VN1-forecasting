@@ -1,0 +1,4 @@
+S3_0 131 {'full': [np.float64(73.88), np.float64(-0.95), np.float64(74.84)], 'client0': [np.float64(58.37), np.float64(-14.14), np.float64(72.51)], 'other': [np.float64(74.75), np.float64(-0.22), np.float64(74.97)]}
+S3_0 144 {'full': [np.float64(60.91), np.float64(-8.23), np.float64(69.14)], 'client0': [np.float64(63.98), np.float64(-10.32), np.float64(74.3)], 'other': [np.float64(60.73), np.float64(-8.11), np.float64(68.84)]}
+S3_0 157 {'full': [np.float64(59.98), np.float64(-27.7), np.float64(87.68)], 'client0': [np.float64(59.75), np.float64(-17.83), np.float64(77.58)], 'other': [np.float64(59.99), np.float64(-28.21), np.float64(88.2)]}
+S3_0 170 {'full': [np.float64(62.73), np.float64(-35.02), np.float64(97.75)], 'client0': [np.float64(60.37), np.float64(-16.49), np.float64(76.86)], 'other': [np.float64(62.82), np.float64(-35.7), np.float64(98.52)]}

@@ -1,0 +1,25 @@
+Chấm điểm tập con ADI (chia cũ, tách val)
+
+Hàng S3: seeds [0], số mốc theo seed {0: 4}
+| Nhóm | MAE% | Bias% | VN1 | VN1 theo seed |
+| --- | ---: | ---: | ---: | --- |
+| Toàn bộ tập con |  69.59 | -21.72 |  94.36 | [94.36] |
+| Client 0 |  84.23 | -11.39 |  96.98 | [96.98] |
+| Các client còn lại |  69.37 | -22.22 |  94.64 | [94.64] |
+| Quý mục tiêu | Nhóm | Số mốc | Mốc cắt ngang quý | MAE% | VN1 | Cảnh báo |
+| --- | --- | ---: | ---: | ---: | ---: | --- |
+| 2022Q1 | full | 1 | 1 |  75.00 |  82.69 | ít hơn 3 mốc |
+| 2022Q1 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q1 | other | 1 | 1 |  75.00 |  82.69 | ít hơn 3 mốc |
+| 2022Q2 | full | 2 | 2 |  70.09 |  87.73 | ít hơn 3 mốc |
+| 2022Q2 | client0 | 0 | 0 |   n/a  |   n/a  | ít hơn 3 mốc |
+| 2022Q2 | other | 2 | 2 |  70.09 |  87.73 | ít hơn 3 mốc |
+| 2022Q3 | full | 2 | 2 |  68.84 |  97.61 | ít hơn 3 mốc |
+| 2022Q3 | client0 | 1 | 1 |  93.35 |  94.88 | ít hơn 3 mốc |
+| 2022Q3 | other | 2 | 2 |  68.48 |  97.56 | ít hơn 3 mốc |
+| 2022Q4 | full | 2 | 2 |  74.16 | 111.77 | ít hơn 3 mốc |
+| 2022Q4 | client0 | 2 | 2 |  82.81 | 104.35 | ít hơn 3 mốc |
+| 2022Q4 | other | 2 | 2 |  73.70 | 113.27 | ít hơn 3 mốc |
+| 2023Q1 | full | 1 | 1 |  76.61 | 130.16 | ít hơn 3 mốc |
+| 2023Q1 | client0 | 1 | 1 |  76.26 | 114.25 | ít hơn 3 mốc |
+| 2023Q1 | other | 1 | 1 |  76.63 | 131.10 | ít hơn 3 mốc |
