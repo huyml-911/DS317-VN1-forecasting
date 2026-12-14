@@ -49,6 +49,7 @@ for i in 5 6 7; do kaggle kernels output quyenuit24/vn1-tweediegp-s3-s${i}of8-se
 - The assemble step keeps only `S3_o*_s0_c*.npz` checkpoints and writes `S3_TweedieGP_{2022Q1..2023Q4}_0.csv`.
 - It exits non-zero unless there are 8 files, 951,379 rows, no duplicate (id, origin, week) and no non-finite yhat.
 - M5: pull with `python kaggle_m5_tweediegp/launch.py --pull`, then `python kaggle_m5_tweediegp/assemble.py <pulled> <out>`, then `scripts/m5_tweediegp_score.py`.
+- M5 real Kaggle slugs are `quyenuit24/m5-tweediegp-m5-tweediegp-k{K}of8` (double prefix, because Kaggle derives the slug from the title "M5 TweedieGP <name>"); `launch.py --status/--pull` use `plan.remote_slug`. The launcher state file keeps the single-prefix names.
 - Do not run `kaggle_m5_tweediegp/launch.py --watch` or `kaggle_tweediegp/launch.py --watch`; they were deliberately stopped and are replaced by the new launcher.
 
 ## Execution status

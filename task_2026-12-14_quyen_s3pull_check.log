@@ -1,0 +1,9 @@
+shard 0: pairs 10002/10002 missing_chunks=[] bad_chunks=0 status={'ok': 10002}
+shard 1: pairs 9750/9750 missing_chunks=[] bad_chunks=0 status={'ok': 9750}
+shard 2: pairs 9413/9413 missing_chunks=[] bad_chunks=0 status={'ok': 9413}
+shard 3: pairs 9250/9250 missing_chunks=[] bad_chunks=0 status={'ok': 9250}
+shard 4: pairs 9166/9166 missing_chunks=[] bad_chunks=0 status={'ok': 9166}
+shard 5 not pulled
+shard 6 not pulled
+shard 7 not pulled
+total seed0 pairs 47581

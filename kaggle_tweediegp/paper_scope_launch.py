@@ -43,6 +43,8 @@ def load():
 
 
 def remote_status(slug):
+    if slug.startswith("m5-tweediegp-k"):
+        slug = "m5-tweediegp-" + slug  # Kaggle derives the real slug from the title "M5 TweedieGP <name>"
     ref = slug if "/" in slug else f"{OWNER}/{slug}"
     _, out = run(["kaggle", "kernels", "status", ref])
     return out.splitlines()[-1] if out else "?"

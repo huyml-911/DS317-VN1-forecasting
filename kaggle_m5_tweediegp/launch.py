@@ -57,17 +57,18 @@ def main():
     ap.add_argument("--pull", action="store_true")
     a = ap.parse_args()
     names = [plan.kernel_name(k) for k in range(plan.NKERNELS)]
+    remote = [plan.remote_slug(k) for k in range(plan.NKERNELS)]  # real Kaggle slugs (double prefix, see plan.remote_slug)
     if a.status:
         miss = vn1_missing()
         print(f"VN1 kernels not yet pushed: {len(miss)} {miss[:3]}{'...' if len(miss) > 3 else ''}")
         print("M5 pushed (launcher state):", load_state()["pushed"])
-        for n in names:
-            _, out = run(["kaggle", "kernels", "status", f"{plan.OWNER}/{n}"], ROOT)
-            print(n, "->", out.splitlines()[-1] if out else "?")
+        for n, r in zip(names, remote):
+            _, out = run(["kaggle", "kernels", "status", f"{plan.OWNER}/{r}"], ROOT)
+            print(r, "->", out.splitlines()[-1] if out else "?")
         return
     if a.pull:
-        for n in names:
-            print(n, run(["kaggle", "kernels", "output", f"{plan.OWNER}/{n}", "-p", str(HERE / "pulled" / n), "-o"], ROOT)[1][-200:])
+        for n, r in zip(names, remote):
+            print(r, run(["kaggle", "kernels", "output", f"{plan.OWNER}/{r}", "-p", str(HERE / "pulled" / n), "-o"], ROOT)[1][-200:])
         return
     while True:
         state = load_state()

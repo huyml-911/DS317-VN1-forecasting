@@ -1,0 +1,10 @@
+collected 193 new seed-0 checkpoints; total 193
+INCOMPLETE S3/o79/s0: 16/25 chunks
+INCOMPLETE S3/o92/s0: 18/27 chunks
+INCOMPLETE S3/o105/s0: 20/30 chunks
+INCOMPLETE S3/o118/s0: 21/33 chunks
+INCOMPLETE S3/o131/s0: 25/38 chunks
+INCOMPLETE S3/o144/s0: 28/43 chunks
+INCOMPLETE S3/o157/s0: 30/48 chunks
+INCOMPLETE S3/o170/s0: 35/53 chunks
+{"files": [], "rows": 0, "expected_rows": 951379, "unique_keys": 0, "complete": false}
