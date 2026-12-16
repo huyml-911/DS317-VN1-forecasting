@@ -8,8 +8,11 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 R = os.path.join(ROOT, "results", "quyen_v2_subset_rescore")
 S3 = os.path.join(ROOT, "results", "quyen_tweediegp_paper_scope")
 # team sheet V2 row, "test (val)"
-SHEET = {"NAIVE": (65.38, 68.62), "TSB": (70.32, 77.52), "GBM": (57.58, 57.85), "C2": (55.16, 63.22), "TRON": (52.54, 57.85)}
-LABEL = {"NAIVE": "Naive", "TSB": "TSB", "GBM": "GBM", "C2": "Chronos-2", "TRON": "Trộn"}
+SHEET = {"NAIVE": (65.38, 68.62), "TSB": (70.32, 77.52), "GBM": (57.58, 57.85), "C2": (55.16, 63.22),
+         "TIREX": (55.86, 64.15), "MOIRAI": (58.96, 67.24), "TRON": (52.54, 57.85)}
+LABEL = {"NAIVE": "Naive", "TSB": "TSB", "GBM": "GBM", "C2": "Chronos-2", "TIREX": "TiRex", "MOIRAI": "Moirai FT", "TRON": "Trộn"}
+# columns scored from teammate files: row -> file suffix; the scorer wrote them under the row name "V2"
+EXTERNAL = {"TIREX": "tirex", "MOIRAI": "moirai"}
 ORIGIN_QUARTER = {"79": "2022Q1", "92": "2022Q2", "105": "2022Q3", "118": "2022Q4", "131": "2023Q1", "144": "2023Q2", "157": "2023Q3", "170": "2023Q4"}
 TOL = 0.02
 
@@ -39,6 +42,11 @@ def main():
     sub_po = {s: load(f"subset_{s}_per_origin.json") for s in ("val", "test")}
     s3 = {s: load(f"score_{s}_s3_seed0.json", S3)["S3"] for s in ("val", "test")}
     s3_po = {s: load(f"score_{s}_s3_seed0_per_origin.json", S3)["S3_0"] for s in ("val", "test")}
+    for row, suf in EXTERNAL.items():
+        for s in ("val", "test"):
+            full[s][row] = load(f"full_{s}_{suf}.json")["V2"]
+            sub[s][row] = load(f"subset_{s}_{suf}.json")["V2"]
+            sub_po[s][f"{row}_0"] = load(f"subset_{s}_{suf}_per_origin.json")["V2_0"]
     rows, notes = {}, []
     for row in SHEET:
         rec = {"column": LABEL[row], "sheet_test_val": SHEET[row]}

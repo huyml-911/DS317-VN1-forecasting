@@ -106,3 +106,75 @@ The subset is harder than the full set for every column (for example Trộn 52.5
 - `scripts/quyen_score_subset.py` gained `--no-subset`, `--model` and `--per-origin-out`; test in `tests/test_quyen_score_subset.py`.
 - `scripts/quyen_v2_build_report.py` builds the per-column JSONs and tables.
 - `results/quyen_v2_subset_rescore/`: `full_*.json` (reproduction), `subset_*.json`, `V2_<COLUMN>.json`, `S3_reference.json`, `tables.md`.
+
+## Update 2026-12-16: team forecasts for Chronos-2 (Vi), TiRex (Vi) and Moirai FT (Dang)
+Three teammate zips were extracted as untrusted data into `external/team_forecasts/{vi_chronos2,vi_tirex,dang_moirai}/` (local only, excluded via `.git/info/exclude`, not committed).
+Extraction used `scripts/quyen_safe_unzip.py` (rejects `..`, absolute paths and symlinks); no entry was unsafe, and no file from the zips was executed or imported.
+Only CSV and JSON files were read as data, with `python -I`.
+
+### Inventory
+| Zip | Entries | Format | Rows present | V2 files |
+| --- | ---: | --- | --- | --- |
+| Vi Chronos-2 | 146 | wide: `unique_id` + 13 date columns, revenue units, 15053 series | F1, F2, L1, O1-O5, P1-P5, S1-S3, V2, Z1 (8 quarters each, seed 0) plus `scores.json`, `log_chronos2.txt` | `V2_Chronos-2_<YYYYQn>_0.csv`, 8 origins |
+| Vi TiRex | 156 | wide, same layout | same 19 rows as Chronos-2 plus 5 score JSONs, `star_S2.json`, 5 logs | `V2_TiRex_<YYYYQn>_0.csv`, 8 origins |
+| Dang Moirai FT | 16 | long: `id, origin (date), week, yhat`, revenue units | S1 and V2 only | `V2_MoiraiFT_<YYYYQn>_0.csv`, 8 origins |
+
+Other rows (F*, L1, O*, P*, S*, Z1) were noted but not scored here.
+`scripts/quyen_v2_convert_team.py` validates and converts each V2 file to the scorer format (integer origin index) and checks, per origin: series set equals `meta.npz` (15053), the 13 dates equal origin..origin+12, yhat is finite and non-negative.
+All 24 files (3 sources x 8 origins) passed every check (15053 series, minimum yhat 0, no negatives, no missing or extra ids).
+
+### Reproduction check (full series set, old split)
+| Column | Sheet test (val) | Recomputed test (val) | Diff test / val | Verdict |
+| --- | ---: | ---: | ---: | --- |
+| Chronos-2 (Vi file) | 55.16 (63.22) | 55.190 (63.178) | +0.030 / -0.042 | FAIL (tolerance 0.02) |
+| TiRex | 55.86 (64.15) | 55.863 (64.155) | +0.003 / +0.005 | PASS |
+| Moirai FT | 58.96 (67.24) | 58.963 (67.239) | +0.003 / -0.001 | PASS |
+
+Vi's Chronos-2 V2 file reproduces Vi's own `scores.json` (55.19 and 63.18) but not the team sheet.
+It is not identical to the `c2` forecast already used for the Chronos-2 column (which reproduces the sheet at 55.158 and 63.219): per-origin relative L1 difference is 0.03% to 1.5%, up to 69% of cells differ by more than 0.01 at late origins, and the largest absolute difference is 38620 revenue units (origin 118).
+This looks like a re-run with different numerics rather than a units or alignment problem, since ids, dates and scale all match.
+The Vi Chronos-2 file is therefore not used for any subset score, and the Chronos-2 column keeps the existing `c2` result.
+
+### Subset scores (VN1, lower is better)
+Same manifest, scorer and cell mask as the earlier columns.
+The Moirai FT and TiRex cells are single seed 0 runs.
+
+Subset, test (2023 holdout):
+
+| Column | Full subset | Client 0 | Other 45 | o131 | o144 | o157 | o170 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Naive | 70.30 | 91.09 | 70.50 | 93.20 | 53.92 | 59.71 | 74.37 |
+| TSB | 77.36 | 93.09 | 77.85 | 109.37 | 70.42 | 57.62 | 72.01 |
+| GBM | 65.06 | 76.91 | 64.66 | 59.38 | 68.12 | 54.09 | 78.64 |
+| Chronos-2 | 62.40 | 67.66 | 62.72 | 61.24 | 53.78 | 63.84 | 70.73 |
+| TiRex | 63.46 | 65.56 | 64.02 | 63.29 | 55.09 | 63.79 | 71.65 |
+| Moirai FT | 64.39 | 67.34 | 64.83 | 66.44 | 52.83 | 63.60 | 74.67 |
+| Trộn | 58.91 | 69.11 | 58.65 | 58.87 | 60.15 | 55.14 | 61.47 |
+| TweedieGP S3 (seed 0) | 82.35 | 75.31 | 82.63 | 74.84 | 69.14 | 87.68 | 97.75 |
+
+Subset, val (2022 validation):
+
+| Column | Full subset | Client 0 | Other 45 | o79 | o92 | o105 | o118 |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Naive | 79.32 | 137.81 | 78.56 | 87.15 | 60.21 | 67.74 | 102.18 |
+| TSB | 87.86 | 121.63 | 87.47 | 120.95 | 63.37 | 66.68 | 100.43 |
+| GBM | 66.89 | 117.37 | 67.07 | 64.71 | 61.23 | 62.43 | 79.17 |
+| Chronos-2 | 75.42 | 138.38 | 75.83 | 66.54 | 65.05 | 70.71 | 99.40 |
+| TiRex | 76.26 | 115.43 | 76.47 | 65.83 | 67.66 | 69.76 | 101.79 |
+| Moirai FT | 78.52 | 116.35 | 78.71 | 74.44 | 68.42 | 67.03 | 104.20 |
+| Trộn | 67.34 | 114.27 | 67.53 | 63.41 | 59.01 | 62.43 | 84.50 |
+| TweedieGP S3 (seed 0) | 94.36 | 96.98 | 94.64 | 81.43 | 84.49 | 92.45 | 119.05 |
+
+Val Client 0 is weak evidence (origins 105 and 118 only); at the trusted origin 118 alone TiRex scores 86.35 and Moirai FT 90.08 (Chronos-2 73.32, Trộn 69.22, TweedieGP S3 99.68).
+Calendar target-quarter MAE and VN1 are in `results/quyen_v2_subset_rescore/V2_TIREX.json` and `V2_MOIRAI.json`.
+No `V2_C2_vi.json` was written because that column failed the reproduction check.
+
+Reading: all seven columns beat TweedieGP S3 on the full subset in both splits (test 58.91 to 77.36 against 82.35, val 66.89 to 87.86 against 94.36).
+TiRex and Moirai FT sit between Chronos-2 and the baselines on the subset, and neither beats the group blend Trộn.
+Only Client 0 on test has S3 (75.31) competitive with the weaker columns, and TiRex (65.56) and Moirai FT (67.34) beat it there.
+
+## Ghi chú cho Sheet (cột mới)
+- TiRex: V2 chấm trên tập con †: 63,46 (76,26). Theo quý (mốc cắt) test: 2023Q1: 63,29; 2023Q2: 55,09; 2023Q3: 63,79; 2023Q4: 71,65. Theo quý (mốc cắt) val: 2022Q1: 65,83; 2022Q2: 67,66; 2022Q3: 69,76; 2022Q4: 101,79.
+- Moirai FT: V2 chấm trên tập con †: 64,39 (78,52). Theo quý (mốc cắt) test: 2023Q1: 66,44; 2023Q2: 52,83; 2023Q3: 63,60; 2023Q4: 74,67. Theo quý (mốc cắt) val: 2022Q1: 74,44; 2022Q2: 68,42; 2022Q3: 67,03; 2022Q4: 104,20.
+
+The "Missing columns" section above is superseded: TiRex and Moirai FT are now scored.

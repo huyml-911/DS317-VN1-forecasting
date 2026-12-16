@@ -1,0 +1,8 @@
+o79 2022Q1: max abs diff 165.3276, mean abs diff 0.17703, rel L1 0.0347%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.0377
+o92 2022Q2: max abs diff 4446.4590, mean abs diff 1.39354, rel L1 0.2708%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.2062
+o105 2022Q3: max abs diff 1186.6953, mean abs diff 1.14415, rel L1 0.2362%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.3366
+o118 2022Q4: max abs diff 38619.8125, mean abs diff 8.32612, rel L1 1.5115%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.4738
+o131 2023Q1: max abs diff 2450.2712, mean abs diff 5.18811, rel L1 0.8286%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.5169
+o144 2023Q2: max abs diff 3445.9532, mean abs diff 3.75833, rel L1 0.6303%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.5591
+o157 2023Q3: max abs diff 2429.3838, mean abs diff 3.32728, rel L1 0.5710%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.5927
+o170 2023Q4: max abs diff 13632.5156, mean abs diff 5.65360, rel L1 0.8877%, identical(<1e-3 abs) False, share of cells differing >0.01: 0.6686
