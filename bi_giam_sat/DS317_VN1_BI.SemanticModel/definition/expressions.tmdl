@@ -1,0 +1,5 @@
+expression ThuMucDuLieu = "C:\DS317-VN1-forecasting\bi_giam_sat\du_lieu\" meta [IsParameterQuery=true, Type="Text", IsParameterQueryRequired=true]
+	lineageTag: d472a09e-6ea6-5aaf-8591-424b9c91ed35
+
+	annotation PBI_ResultType = Text
+

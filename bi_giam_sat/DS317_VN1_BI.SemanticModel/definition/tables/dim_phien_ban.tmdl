@@ -1,0 +1,39 @@
+table dim_phien_ban
+	lineageTag: 323e5635-aaeb-5fd0-99d9-462b0cea8535
+
+	column phien_ban
+		dataType: string
+		lineageTag: 9cb77afa-2b23-515b-8dde-9ba2c17b6070
+		summarizeBy: none
+		sourceColumn: phien_ban
+		sortByColumn: thu_tu_phien_ban
+
+		annotation SummarizationSetBy = User
+
+	column thu_tu_phien_ban
+		dataType: int64
+		formatString: 0
+		lineageTag: 2d2d0270-0918-5c6c-843e-ff9bbc53df8e
+		summarizeBy: none
+		sourceColumn: thu_tu_phien_ban
+
+		annotation SummarizationSetBy = User
+
+	column mo_ta
+		dataType: string
+		lineageTag: ee697ab5-5e28-532f-82cd-fce9257e9452
+		summarizeBy: none
+		sourceColumn: mo_ta
+
+		annotation SummarizationSetBy = User
+
+	partition dim_phien_ban = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "dim_phien_ban.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,74 @@
+table dim_nha_ban_hang
+	lineageTag: 99ec67b6-d64a-5972-a90b-94cb2bf3af5d
+
+	column ma_nha_ban_hang
+		dataType: int64
+		formatString: 0
+		lineageTag: a2744719-8fa4-5cbb-a54a-c50035932c29
+		summarizeBy: none
+		sourceColumn: ma_nha_ban_hang
+
+		annotation SummarizationSetBy = User
+
+	column nha_ban_hang
+		dataType: string
+		lineageTag: 496f3e08-7cbe-5fa3-8c67-1089bd455c9b
+		summarizeBy: none
+		sourceColumn: nha_ban_hang
+		sortByColumn: ma_nha_ban_hang
+
+		annotation SummarizationSetBy = User
+
+	column so_chuoi
+		dataType: int64
+		formatString: 0
+		lineageTag: bc52d481-8c46-5dae-ae49-8040f575071d
+		summarizeBy: none
+		sourceColumn: so_chuoi
+
+		annotation SummarizationSetBy = User
+
+	column so_kho
+		dataType: int64
+		formatString: 0
+		lineageTag: 86efed3d-9517-504b-8ec6-886774428629
+		summarizeBy: none
+		sourceColumn: so_kho
+
+		annotation SummarizationSetBy = User
+
+	column hang_doanh_thu
+		dataType: int64
+		formatString: 0
+		lineageTag: 554e29fb-fbe2-53d5-b447-f27dfbd47daf
+		summarizeBy: none
+		sourceColumn: hang_doanh_thu
+
+		annotation SummarizationSetBy = User
+
+	column quy_mo
+		dataType: string
+		lineageTag: d9085525-e513-56cc-9f7d-a502c0bf3b47
+		summarizeBy: none
+		sourceColumn: quy_mo
+
+		annotation SummarizationSetBy = User
+
+	column co_giai_doan_phang
+		dataType: string
+		lineageTag: 0addfc33-2508-52dc-bc57-f5a5bc704a7b
+		summarizeBy: none
+		sourceColumn: co_giai_doan_phang
+
+		annotation SummarizationSetBy = User
+
+	partition dim_nha_ban_hang = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "dim_nha_ban_hang.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

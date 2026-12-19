@@ -1,0 +1,508 @@
+{
+ "params": {
+  "min_support": 0.01,
+  "min_confidence": 0.3,
+  "min_lift": 1.5,
+  "max_len": 3,
+  "mine_origins": [
+   "2021-07-12",
+   "2021-10-11",
+   "2022-01-10",
+   "2022-04-11",
+   "2022-07-11",
+   "2022-10-10"
+  ],
+  "test_origins": [
+   "2023-01-09",
+   "2023-04-10",
+   "2023-07-10",
+   "2023-10-09"
+  ]
+ },
+ "A_base_rates": {
+  "khai_pha": {
+   "KQ: không bán": 0.2499231950844854,
+   "KQ: tăng ≥50%": 0.2271450515690147,
+   "KQ: giảm ≥50%": 0.12130787798990564
+  },
+  "kiem_tra": {
+   "KQ: không bán": 0.2844611051910489,
+   "KQ: tăng ≥50%": 0.1874524280712437,
+   "KQ: giảm ≥50%": 0.11843507383163343
+  },
+  "n_khai_pha": 45570,
+  "n_kiem_tra": 52552,
+  "n_items": 25
+ },
+ "A_stats": {
+  "n_transactions": 45570,
+  "frequent_by_size": {
+   "1": 21,
+   "2": 126,
+   "3": 194
+  }
+ },
+ "A_n_rules": {
+  "KQ: không bán": 7,
+  "KQ: tăng ≥50%": 26,
+  "KQ: giảm ≥50%": 4
+ },
+ "A_stability": {
+  "share_kept": 0.8378378378378378,
+  "median_conf_drop": 0.05102706297074605,
+  "corr_conf": 0.5571686412488117,
+  "by_consequent": {
+   "KQ: không bán": {
+    "n": 7,
+    "kept": 1.0,
+    "median_conf": 0.44438902743142145,
+    "median_conf_new": 0.46233894945490583
+   },
+   "KQ: tăng ≥50%": {
+    "n": 26,
+    "kept": 0.7692307692307693,
+    "median_conf": 0.4352910451052382,
+    "median_conf_new": 0.34649330409210516
+   },
+   "KQ: giảm ≥50%": {
+    "n": 4,
+    "kept": 1.0,
+    "median_conf": 0.3359756427814273,
+    "median_conf_new": 0.35096338158902973
+   }
+  }
+ },
+ "A_top_rules": {
+  "KQ: không bán": [
+   {
+    "luat_id": "TT-0004",
+    "antecedent": "Kiểu: ngừng bán",
+    "support": 0.10847048496818082,
+    "confidence": 0.8257601069161375,
+    "lift": 3.3040554984782147,
+    "kulc": 0.6298876924079326,
+    "ir": 0.434604247104247,
+    "n_match": 5986,
+    "confidence_new": 0.8517851109359162,
+    "lift_new": 2.9943816409060315,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0005",
+    "antecedent": "Kiểu: hàng mới & Ngừng bán 13–25 tuần",
+    "support": 0.013737107746324336,
+    "confidence": 0.7236994219653179,
+    "lift": 2.8956872999349845,
+    "kulc": 0.38933236968842766,
+    "ir": 0.9050567595459237,
+    "n_match": 865,
+    "confidence_new": 0.7385474860335196,
+    "lift_new": 2.5963039324391946,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0006",
+    "antecedent": "Ngừng bán 13–25 tuần",
+    "support": 0.05200789993416721,
+    "confidence": 0.6345381526104417,
+    "lift": 2.5389326204634144,
+    "kulc": 0.4213168416928756,
+    "ir": 0.6001254508389525,
+    "n_match": 3735,
+    "confidence_new": 0.6464445549477872,
+    "lift_new": 2.272523530110115,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0007",
+    "antecedent": "Kiểu: hàng mới & Ngừng bán 4–12 tuần",
+    "support": 0.0195523370638578,
+    "confidence": 0.44438902743142145,
+    "lift": 1.7781023777372795,
+    "kulc": 0.2613112052601835,
+    "ir": 0.7505398704310964,
+    "n_match": 2005,
+    "confidence_new": 0.46233894945490583,
+    "lift_new": 1.6253151696939065,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0008",
+    "antecedent": "Tuổi 26–52 tuần & Xu hướng: giảm",
+    "support": 0.055387316216809306,
+    "confidence": 0.4196176226101413,
+    "lift": 1.678986308046724,
+    "kulc": 0.32061748634238735,
+    "ir": 0.3611559139784946,
+    "n_match": 6015,
+    "confidence_new": 0.4209662288930582,
+    "lift_new": 1.4798727179602644,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0009",
+    "antecedent": "Ngừng bán 4–12 tuần",
+    "support": 0.05554092604783849,
+    "confidence": 0.3903454657618754,
+    "lift": 1.5618616976704418,
+    "kulc": 0.30628872199323903,
+    "ir": 0.3197105983574502,
+    "n_match": 6484,
+    "confidence_new": 0.4084487340886837,
+    "lift_new": 1.4358684777462376,
+    "giu": true
+   }
+  ],
+  "KQ: tăng ≥50%": [
+   {
+    "luat_id": "TT-0011",
+    "antecedent": "Nhà bán hàng 0 & Xu hướng: giảm",
+    "support": 0.011696291419793723,
+    "confidence": 0.781524926686217,
+    "lift": 3.440642537831215,
+    "kulc": 0.41650876804796794,
+    "ir": 0.9208571428571429,
+    "n_match": 682,
+    "confidence_new": 0.2729083665338645,
+    "lift_new": 1.4558806697886153,
+    "giu": false
+   },
+   {
+    "luat_id": "TT-0012",
+    "antecedent": "Nhà bán hàng 0",
+    "support": 0.011696291419793723,
+    "confidence": 0.6940104166666667,
+    "lift": 3.0553622536469907,
+    "kulc": 0.3727515130381928,
+    "ir": 0.9052522199130929,
+    "n_match": 768,
+    "confidence_new": 0.13602520045819014,
+    "lift_new": 0.7256518459525743,
+    "giu": false
+   },
+   {
+    "luat_id": "TT-0013",
+    "antecedent": "Kiểu: hàng mới & Quy mô: top 20% doanh thu & Xu hướng: giảm",
+    "support": 0.012749615975422427,
+    "confidence": 0.6602272727272728,
+    "lift": 2.9066328681462488,
+    "kulc": 0.3581785576272824,
+    "ir": 0.8892957746478872,
+    "n_match": 880,
+    "confidence_new": 0.43310344827586206,
+    "lift_new": 2.3104712632010056,
+    "giu": false
+   },
+   {
+    "luat_id": "TT-0014",
+    "antecedent": "Kiểu: hàng mới & Ngừng bán 0 tuần & Xu hướng: giảm",
+    "support": 0.038292736449418475,
+    "confidence": 0.6486988847583643,
+    "lift": 2.855879449177728,
+    "kulc": 0.408640815193403,
+    "ir": 0.6782046742209633,
+    "n_match": 2690,
+    "confidence_new": 0.5822898032200358,
+    "lift_new": 3.1063337467078793,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0015",
+    "antecedent": "Kiểu: lumpy & Ngừng bán 0 tuần & Xu hướng: giảm",
+    "support": 0.015229317533464999,
+    "confidence": 0.5788156797331109,
+    "lift": 2.54822051255317,
+    "kulc": 0.32293117094567825,
+    "ir": 0.843036109064112,
+    "n_match": 1199,
+    "confidence_new": 0.5073977371627503,
+    "lift_new": 2.706808027954203,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0016",
+    "antecedent": "Giá: đang tăng ≥10% & Ngừng bán 0 tuần & Xu hướng: giảm",
+    "support": 0.012091288128154487,
+    "confidence": 0.5554435483870968,
+    "lift": 2.4453253308859044,
+    "kulc": 0.30433756010795276,
+    "ir": 0.8672164566345442,
+    "n_match": 992,
+    "confidence_new": 0.3992015968063872,
+    "lift_new": 2.129615502524542,
+    "giu": false
+   }
+  ],
+  "KQ: giảm ≥50%": [
+   {
+    "luat_id": "TT-0000",
+    "antecedent": "Mùa vụ Q4 (≥40% doanh thu ở Q4) & Xu hướng: tăng",
+    "support": 0.010664911125740618,
+    "confidence": 0.42744063324538256,
+    "lift": 3.5236016022055145,
+    "kulc": 0.25767834846060733,
+    "ir": 0.7106327884770999,
+    "n_match": 1137,
+    "confidence_new": 0.3764135702746365,
+    "lift_new": 3.1782271762648935,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0001",
+    "antecedent": "Kiểu: erratic & Xu hướng: tăng",
+    "support": 0.011103796357252579,
+    "confidence": 0.3432835820895523,
+    "lift": 2.82985398621941,
+    "kulc": 0.21740879538631014,
+    "ir": 0.624076354679803,
+    "n_match": 1474,
+    "confidence_new": 0.3680864589955499,
+    "lift_new": 3.1079176724187243,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0002",
+    "antecedent": "Kiểu: lumpy & Xu hướng: tăng",
+    "support": 0.01391266183892912,
+    "confidence": 0.32866770347330226,
+    "lift": 2.709368170636466,
+    "kulc": 0.22167828010134,
+    "ir": 0.5274805803898578,
+    "n_match": 1929,
+    "confidence_new": 0.3338403041825095,
+    "lift_new": 2.8187621570371526,
+    "giu": true
+   },
+   {
+    "luat_id": "TT-0003",
+    "antecedent": "Ngừng bán 1–3 tuần & Xu hướng: tăng",
+    "support": 0.012530173359666448,
+    "confidence": 0.3120218579234973,
+    "lift": 2.5721483476074116,
+    "kulc": 0.20765709394004098,
+    "ir": 0.5448651834389274,
+    "n_match": 1830,
+    "confidence_new": 0.30273175100761307,
+    "lift_new": 2.5560988076722495,
+    "giu": true
+   }
+  ]
+ },
+ "A2_so_sanh_thuat_toan": [
+  {
+   "minsup": 0.1,
+   "apriori_tu_viet_s": 1.8594088554382324,
+   "so_luat_kq_tu_viet": 1,
+   "apriori_mlxtend_s": 0.31989336013793945,
+   "apriori_mlxtend_so_tap": 595,
+   "fpgrowth_mlxtend_s": 1.30068039894104,
+   "fpgrowth_mlxtend_so_tap": 595,
+   "so_luat_moi_ve_phai": 258
+  },
+  {
+   "minsup": 0.05,
+   "apriori_tu_viet_s": 3.4274401664733887,
+   "so_luat_kq_tu_viet": 8,
+   "apriori_mlxtend_s": 0.538121223449707,
+   "apriori_mlxtend_so_tap": 1196,
+   "fpgrowth_mlxtend_s": 1.2924339771270752,
+   "fpgrowth_mlxtend_so_tap": 1196,
+   "so_luat_moi_ve_phai": 1269
+  },
+  {
+   "minsup": 0.02,
+   "apriori_tu_viet_s": 8.137326717376709,
+   "so_luat_kq_tu_viet": 17,
+   "apriori_mlxtend_s": 1.3890306949615479,
+   "apriori_mlxtend_so_tap": 2703,
+   "fpgrowth_mlxtend_s": 1.2774436473846436,
+   "fpgrowth_mlxtend_so_tap": 2703,
+   "so_luat_moi_ve_phai": 2676
+  },
+  {
+   "minsup": 0.01,
+   "apriori_tu_viet_s": 11.957374334335327,
+   "so_luat_kq_tu_viet": 37,
+   "apriori_mlxtend_s": 1.6310639381408691,
+   "apriori_mlxtend_so_tap": 4056,
+   "fpgrowth_mlxtend_s": 0.8639328479766846,
+   "fpgrowth_mlxtend_so_tap": 4056,
+   "so_luat_moi_ve_phai": 4153
+  },
+  {
+   "minsup": 0.005,
+   "apriori_tu_viet_s": 15.386906862258911,
+   "so_luat_kq_tu_viet": 62,
+   "apriori_mlxtend_s": 2.529228687286377,
+   "apriori_mlxtend_so_tap": 5422,
+   "fpgrowth_mlxtend_s": 1.3627984523773193,
+   "fpgrowth_mlxtend_so_tap": 5422,
+   "so_luat_moi_ve_phai": 5815
+  }
+ ],
+ "A3_rule_override": {
+  "n_rules_used": 3,
+  "rules": [
+   "Kiểu: ngừng bán",
+   "Kiểu: hàng mới & Ngừng bán 13–25 tuần",
+   "Ngừng bán 13–25 tuần"
+  ],
+  "vn1_truoc": 0.5670386364591389,
+  "vn1_sau": 0.564995740431925,
+  "theo_moc_truoc": [
+   0.529142302303042,
+   0.5042267779780714,
+   0.5031766150846844,
+   0.7316088504707576
+  ],
+  "theo_moc_sau": [
+   0.5276795361069063,
+   0.5017897975175034,
+   0.5038710890868441,
+   0.7266425390164465
+  ],
+  "chi_tiet": [
+   {
+    "moc": "2023-01-09",
+    "so_chuoi_dat_0": 2584,
+    "du_bao_bi_xoa_pct": 0.0008076416225159559,
+    "doanh_thu_that_cua_chuoi_bi_xoa_pct": 0.002771985662063633
+   },
+   {
+    "moc": "2023-04-10",
+    "so_chuoi_dat_0": 2989,
+    "du_bao_bi_xoa_pct": 0.0013234409051886302,
+    "doanh_thu_that_cua_chuoi_bi_xoa_pct": 0.0030372535879252364
+   },
+   {
+    "moc": "2023-07-10",
+    "so_chuoi_dat_0": 3511,
+    "du_bao_bi_xoa_pct": 0.00247449185681644,
+    "doanh_thu_that_cua_chuoi_bi_xoa_pct": 0.003970333393758602
+   },
+   {
+    "moc": "2023-10-09",
+    "so_chuoi_dat_0": 3817,
+    "du_bao_bi_xoa_pct": 0.0024674134731940177,
+    "doanh_thu_that_cua_chuoi_bi_xoa_pct": 0.004088370639224484
+   }
+  ]
+ },
+ "B": {
+  "n_rules": 8211,
+  "n_warehouses": 61,
+  "n_clients": 24,
+  "n_products_in_rules": 1375,
+  "median_support": 0.3153846153846154,
+  "median_conf": 0.9166666666666666,
+  "median_lift": 1.775,
+  "share_kept_2023": 0.07502131287297528,
+  "median_conf_new": 0.7142857142857143,
+  "share_same_product_other_wh": null,
+  "top": [
+   {
+    "luat_id": "SP-08191",
+    "warehouse": 329,
+    "client": 16,
+    "A": "16_329_11921",
+    "B": "16_329_12320",
+    "support": 0.2076923076923077,
+    "confidence": 0.9642857142857143,
+    "lift": 4.4770408163265305,
+    "confidence_new": NaN,
+    "lift_new": NaN
+   },
+   {
+    "luat_id": "SP-08193",
+    "warehouse": 329,
+    "client": 16,
+    "A": "16_329_12320",
+    "B": "16_329_11921",
+    "support": 0.2076923076923077,
+    "confidence": 0.9642857142857143,
+    "lift": 4.4770408163265305,
+    "confidence_new": NaN,
+    "lift_new": NaN
+   },
+   {
+    "luat_id": "SP-05571",
+    "warehouse": 177,
+    "client": 18,
+    "A": "18_177_1966",
+    "B": "18_177_5884",
+    "support": 0.2,
+    "confidence": 0.9629629629629629,
+    "lift": 4.470899470899471,
+    "confidence_new": NaN,
+    "lift_new": NaN
+   },
+   {
+    "luat_id": "SP-05780",
+    "warehouse": 177,
+    "client": 18,
+    "A": "18_177_5884",
+    "B": "18_177_1966",
+    "support": 0.2,
+    "confidence": 0.9285714285714286,
+    "lift": 4.470899470899471,
+    "confidence_new": NaN,
+    "lift_new": NaN
+   },
+   {
+    "luat_id": "SP-06036",
+    "warehouse": 192,
+    "client": 16,
+    "A": "16_192_12379",
+    "B": "16_192_3410",
+    "support": 0.2054794520547945,
+    "confidence": 0.9375,
+    "lift": 4.27734375,
+    "confidence_new": NaN,
+    "lift_new": NaN
+   },
+   {
+    "luat_id": "SP-06041",
+    "warehouse": 192,
+    "client": 16,
+    "A": "16_192_3410",
+    "B": "16_192_12379",
+    "support": 0.2054794520547945,
+    "confidence": 0.9375,
+    "lift": 4.27734375,
+    "confidence_new": NaN,
+    "lift_new": NaN
+   },
+   {
+    "luat_id": "SP-07698",
+    "warehouse": 251,
+    "client": 2,
+    "A": "2_251_885",
+    "B": "2_251_13546",
+    "support": 0.2,
+    "confidence": 1.0,
+    "lift": 4.090909090909091,
+    "confidence_new": 0.8679245283018868,
+    "lift_new": 1.0
+   },
+   {
+    "luat_id": "SP-07757",
+    "warehouse": 265,
+    "client": 22,
+    "A": "22_265_6059",
+    "B": "22_265_2875",
+    "support": 0.2,
+    "confidence": 1.0,
+    "lift": 4.090909090909091,
+    "confidence_new": 0.8928571428571429,
+    "lift_new": 1.006838905775076
+   }
+  ],
+  "rules_per_client": {
+   "24": 3384,
+   "2": 1599,
+   "5": 969,
+   "18": 671,
+   "16": 381
+  }
+ }
+}

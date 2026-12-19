@@ -1,0 +1,55 @@
+table dim_kieu_ban
+	lineageTag: 9677df5a-fe50-5fb2-b664-8fe61ef51f22
+
+	column ma_kieu_ban
+		dataType: int64
+		formatString: 0
+		lineageTag: f6190efa-0034-5b5f-bbc9-17809097fa3e
+		summarizeBy: none
+		sourceColumn: ma_kieu_ban
+
+		annotation SummarizationSetBy = User
+
+	column kieu_ban
+		dataType: string
+		lineageTag: c24d5d88-15d7-5cd1-957f-b19e24e755b7
+		summarizeBy: none
+		sourceColumn: kieu_ban
+		sortByColumn: ma_kieu_ban
+
+		annotation SummarizationSetBy = User
+
+	column mo_ta
+		dataType: string
+		lineageTag: d1fe55b0-f499-5396-ab5a-037de269e520
+		summarizeBy: none
+		sourceColumn: mo_ta
+
+		annotation SummarizationSetBy = User
+
+	column quy_tac
+		dataType: string
+		lineageTag: 9b842822-d211-52f8-80fb-a8b78f1843c0
+		summarizeBy: none
+		sourceColumn: quy_tac
+
+		annotation SummarizationSetBy = User
+
+	column nhom_lon
+		dataType: string
+		lineageTag: 18278758-95bf-5349-9b88-81679272fa97
+		summarizeBy: none
+		sourceColumn: nhom_lon
+
+		annotation SummarizationSetBy = User
+
+	partition dim_kieu_ban = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "dim_kieu_ban.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

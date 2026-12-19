@@ -1,0 +1,426 @@
+[26/11 19:32:40 |    0.0 phút] ==============================================================================
+[26/11 19:32:40 |    0.0 phút] Bắt đầu: scikit-learn 1.8.0, python 3.11.9, seed [0, 1, 2]
+[26/11 19:32:46 |    0.1 phút] Dữ liệu: 15,053 chuỗi x 183 tuần; xác thực ['2022-01-10', '2022-04-11', '2022-07-11', '2022-10-10']; kiểm tra ['2023-01-09', '2023-04-10', '2023-07-10', '2023-10-09']
+[26/11 19:32:51 |    0.2 phút] Đã nạp Chronos-2, GPU: False
+[26/11 19:33:35 |    0.9 phút] Chronos-2 mốc 2022-01-10: 49s
+[26/11 19:34:30 |    1.8 phút] Chronos-2 mốc 2022-04-11: 55s
+[26/11 19:35:36 |    2.9 phút] Chronos-2 mốc 2022-07-11: 66s
+[26/11 19:37:58 |    5.3 phút] Chronos-2 mốc 2022-10-10: 142s
+[26/11 19:37:59 |    5.3 phút] B0 bản gốc: 3 seed x 8 mốc
+[26/11 19:38:01 |    5.3 phút] Cache đặc trưng 'goc': 14 mốc, 54 cột, 2s
+[26/11 19:38:25 |    5.8 phút] B0_goc seed 0 mốc 2022-01-10: VN1 trộn 51.33, GBM 53.19 (25s)
+[26/11 19:38:26 |    5.8 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[26/11 19:38:51 |    6.2 phút] B0_goc seed 0 mốc 2022-04-11: VN1 trộn 52.76, GBM 54.26 (25s)
+[26/11 19:38:52 |    6.2 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[26/11 19:39:17 |    6.6 phút] B0_goc seed 0 mốc 2022-07-11: VN1 trộn 57.99, GBM 58.19 (25s)
+[26/11 19:39:18 |    6.6 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[26/11 19:39:40 |    7.0 phút] B0_goc seed 0 mốc 2022-10-10: VN1 trộn 70.40, GBM 66.70 (22s)
+[26/11 19:39:41 |    7.0 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[26/11 19:40:05 |    7.4 phút] B0_goc seed 0 mốc 2023-01-09: VN1 trộn 53.15, GBM 56.11 (24s)
+[26/11 19:40:06 |    7.4 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[26/11 19:40:30 |    7.8 phút] B0_goc seed 0 mốc 2023-04-10: VN1 trộn 46.77, GBM 50.41 (24s)
+[26/11 19:40:31 |    7.9 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[26/11 19:40:58 |    8.3 phút] B0_goc seed 0 mốc 2023-07-10: VN1 trộn 51.67, GBM 51.07 (27s)
+[26/11 19:41:00 |    8.3 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 2s
+[26/11 19:41:27 |    8.8 phút] B0_goc seed 0 mốc 2023-10-09: VN1 trộn 56.96, GBM 68.87 (27s)
+[26/11 19:41:46 |    9.1 phút] B0_goc seed 1 mốc 2022-01-10: VN1 trộn 52.50, GBM 54.87 (19s)
+[26/11 19:42:10 |    9.5 phút] B0_goc seed 1 mốc 2022-04-11: VN1 trộn 52.36, GBM 53.74 (25s)
+[26/11 19:42:37 |   10.0 phút] B0_goc seed 1 mốc 2022-07-11: VN1 trộn 58.01, GBM 58.04 (27s)
+[26/11 19:43:05 |   10.4 phút] B0_goc seed 1 mốc 2022-10-10: VN1 trộn 69.68, GBM 65.62 (28s)
+[26/11 19:43:33 |   10.9 phút] B0_goc seed 1 mốc 2023-01-09: VN1 trộn 51.12, GBM 52.35 (27s)
+[26/11 19:44:00 |   11.3 phút] B0_goc seed 1 mốc 2023-04-10: VN1 trộn 48.29, GBM 52.86 (27s)
+[26/11 19:44:28 |   11.8 phút] B0_goc seed 1 mốc 2023-07-10: VN1 trộn 51.32, GBM 50.75 (28s)
+[26/11 19:44:54 |   12.2 phút] B0_goc seed 1 mốc 2023-10-09: VN1 trộn 59.76, GBM 73.17 (26s)
+[26/11 19:45:13 |   12.5 phút] B0_goc seed 2 mốc 2022-01-10: VN1 trộn 50.82, GBM 52.02 (19s)
+[26/11 19:45:36 |   12.9 phút] B0_goc seed 2 mốc 2022-04-11: VN1 trộn 52.33, GBM 53.53 (24s)
+[26/11 19:46:01 |   13.3 phút] B0_goc seed 2 mốc 2022-07-11: VN1 trộn 58.07, GBM 58.32 (24s)
+[26/11 19:46:27 |   13.8 phút] B0_goc seed 2 mốc 2022-10-10: VN1 trộn 69.54, GBM 65.79 (27s)
+[26/11 19:46:57 |   14.3 phút] B0_goc seed 2 mốc 2023-01-09: VN1 trộn 52.22, GBM 55.10 (30s)
+[26/11 19:47:26 |   14.8 phút] B0_goc seed 2 mốc 2023-04-10: VN1 trộn 49.63, GBM 55.21 (29s)
+[26/11 19:47:55 |   15.3 phút] B0_goc seed 2 mốc 2023-07-10: VN1 trộn 51.51, GBM 50.85 (29s)
+[26/11 19:48:20 |   15.7 phút] B0_goc seed 2 mốc 2023-10-09: VN1 trộn 60.40, GBM 74.22 (25s)
+[26/11 19:48:20 |   15.7 phút] A1 tầm dự báo (VN1 bản trộn): tuần 1-4 45.93; tuần 5-8 50.00; tuần 9-13 60.32
+[26/11 19:48:52 |   16.2 phút] A2 huấn luyện lại (VN1 bản trộn, trung bình các quý 2023): train lại mỗi quý 52.73; train lại mỗi 2 quý 51.72; không train lại từ đầu 2023 52.30
+[26/11 19:49:15 |   16.6 phút] Kiểm tra rò rỉ: 204/204 (cột x mốc) giống hệt khi xóa dữ liệu sau mốc
+[26/11 19:49:15 |   16.6 phút] B3 Chung hay riêng: chạy đủ 2 biến thể x 3 seed x 8 mốc
+[26/11 19:49:33 |   16.9 phút] B3_bo_cot_nhom seed 0 mốc 2022-01-10: VN1 trộn 51.98, GBM 54.21 (18s)
+[26/11 19:49:59 |   17.3 phút] B3_bo_cot_nhom seed 0 mốc 2022-04-11: VN1 trộn 52.20, GBM 53.53 (26s)
+[26/11 19:50:24 |   17.7 phút] B3_bo_cot_nhom seed 0 mốc 2022-07-11: VN1 trộn 57.79, GBM 57.78 (25s)
+[26/11 19:50:48 |   18.1 phút] B3_bo_cot_nhom seed 0 mốc 2022-10-10: VN1 trộn 70.49, GBM 67.25 (24s)
+[26/11 19:51:13 |   18.6 phút] B3_bo_cot_nhom seed 0 mốc 2023-01-09: VN1 trộn 51.99, GBM 53.86 (25s)
+[26/11 19:51:40 |   19.0 phút] B3_bo_cot_nhom seed 0 mốc 2023-04-10: VN1 trộn 46.51, GBM 49.29 (27s)
+[26/11 19:52:07 |   19.4 phút] B3_bo_cot_nhom seed 0 mốc 2023-07-10: VN1 trộn 50.80, GBM 49.99 (26s)
+[26/11 19:52:35 |   19.9 phút] B3_bo_cot_nhom seed 0 mốc 2023-10-09: VN1 trộn 60.59, GBM 74.38 (28s)
+[26/11 19:52:54 |   20.2 phút] B3_bo_cot_nhom seed 1 mốc 2022-01-10: VN1 trộn 51.91, GBM 54.30 (20s)
+[26/11 19:53:18 |   20.6 phút] B3_bo_cot_nhom seed 1 mốc 2022-04-11: VN1 trộn 51.92, GBM 53.12 (24s)
+[26/11 19:53:43 |   21.1 phút] B3_bo_cot_nhom seed 1 mốc 2022-07-11: VN1 trộn 57.06, GBM 56.88 (25s)
+[26/11 19:54:09 |   21.5 phút] B3_bo_cot_nhom seed 1 mốc 2022-10-10: VN1 trộn 69.03, GBM 65.01 (26s)
+[26/11 19:54:35 |   21.9 phút] B3_bo_cot_nhom seed 1 mốc 2023-01-09: VN1 trộn 51.48, GBM 53.04 (26s)
+[26/11 19:55:00 |   22.3 phút] B3_bo_cot_nhom seed 1 mốc 2023-04-10: VN1 trộn 48.36, GBM 53.13 (26s)
+[26/11 19:55:27 |   22.8 phút] B3_bo_cot_nhom seed 1 mốc 2023-07-10: VN1 trộn 51.49, GBM 50.94 (27s)
+[26/11 19:55:53 |   23.2 phút] B3_bo_cot_nhom seed 1 mốc 2023-10-09: VN1 trộn 60.71, GBM 74.42 (26s)
+[26/11 19:56:14 |   23.6 phút] B3_bo_cot_nhom seed 2 mốc 2022-01-10: VN1 trộn 51.50, GBM 53.11 (20s)
+[26/11 19:56:38 |   24.0 phút] B3_bo_cot_nhom seed 2 mốc 2022-04-11: VN1 trộn 52.81, GBM 54.42 (25s)
+[26/11 19:57:03 |   24.4 phút] B3_bo_cot_nhom seed 2 mốc 2022-07-11: VN1 trộn 58.44, GBM 58.87 (24s)
+[26/11 19:57:30 |   24.8 phút] B3_bo_cot_nhom seed 2 mốc 2022-10-10: VN1 trộn 69.82, GBM 65.99 (27s)
+[26/11 19:57:54 |   25.2 phút] B3_bo_cot_nhom seed 2 mốc 2023-01-09: VN1 trộn 51.65, GBM 54.05 (25s)
+[26/11 19:58:20 |   25.7 phút] B3_bo_cot_nhom seed 2 mốc 2023-04-10: VN1 trộn 47.58, GBM 51.83 (25s)
+[26/11 19:58:49 |   26.1 phút] B3_bo_cot_nhom seed 2 mốc 2023-07-10: VN1 trộn 51.71, GBM 50.95 (29s)
+[26/11 19:59:14 |   26.6 phút] B3_bo_cot_nhom seed 2 mốc 2023-10-09: VN1 trộn 62.89, GBM 77.52 (26s)
+[26/11 19:59:45 |   27.1 phút] B3_moi_nhom seed 0 mốc 2022-01-10: VN1 trộn 51.59, GBM 53.24 (31s)
+[26/11 20:00:24 |   27.7 phút] B3_moi_nhom seed 0 mốc 2022-04-11: VN1 trộn 54.13, GBM 56.71 (39s)
+[26/11 20:00:53 |   28.2 phút] B3_moi_nhom seed 0 mốc 2022-07-11: VN1 trộn 58.90, GBM 59.65 (29s)
+[26/11 20:01:23 |   28.7 phút] B3_moi_nhom seed 0 mốc 2022-10-10: VN1 trộn 72.58, GBM 70.49 (30s)
+[26/11 20:01:59 |   29.3 phút] B3_moi_nhom seed 0 mốc 2023-01-09: VN1 trộn 49.18, GBM 50.87 (36s)
+[26/11 20:02:32 |   29.9 phút] B3_moi_nhom seed 0 mốc 2023-04-10: VN1 trộn 47.40, GBM 48.01 (33s)
+[26/11 20:03:03 |   30.4 phút] B3_moi_nhom seed 0 mốc 2023-07-10: VN1 trộn 52.45, GBM 52.28 (31s)
+[26/11 20:03:32 |   30.9 phút] B3_moi_nhom seed 0 mốc 2023-10-09: VN1 trộn 57.43, GBM 69.22 (29s)
+[26/11 20:04:01 |   31.3 phút] B3_moi_nhom seed 1 mốc 2022-01-10: VN1 trộn 52.10, GBM 54.24 (29s)
+[26/11 20:04:42 |   32.0 phút] B3_moi_nhom seed 1 mốc 2022-04-11: VN1 trộn 53.93, GBM 56.34 (41s)
+[26/11 20:05:21 |   32.7 phút] B3_moi_nhom seed 1 mốc 2022-07-11: VN1 trộn 58.37, GBM 58.87 (39s)
+[26/11 20:06:26 |   33.8 phút] B3_moi_nhom seed 1 mốc 2022-10-10: VN1 trộn 72.49, GBM 70.10 (65s)
+[26/11 20:07:01 |   34.3 phút] B3_moi_nhom seed 1 mốc 2023-01-09: VN1 trộn 50.67, GBM 53.33 (35s)
+[26/11 20:07:34 |   34.9 phút] B3_moi_nhom seed 1 mốc 2023-04-10: VN1 trộn 47.02, GBM 50.71 (33s)
+[26/11 20:08:16 |   35.6 phút] B3_moi_nhom seed 1 mốc 2023-07-10: VN1 trộn 52.94, GBM 53.25 (43s)
+[26/11 20:08:49 |   36.2 phút] B3_moi_nhom seed 1 mốc 2023-10-09: VN1 trộn 53.52, GBM 64.44 (33s)
+[26/11 20:09:15 |   36.6 phút] B3_moi_nhom seed 2 mốc 2022-01-10: VN1 trộn 50.68, GBM 51.82 (26s)
+[26/11 20:09:48 |   37.1 phút] B3_moi_nhom seed 2 mốc 2022-04-11: VN1 trộn 53.99, GBM 56.44 (33s)
+[26/11 20:10:20 |   37.7 phút] B3_moi_nhom seed 2 mốc 2022-07-11: VN1 trộn 59.13, GBM 59.83 (32s)
+[26/11 20:10:55 |   38.2 phút] B3_moi_nhom seed 2 mốc 2022-10-10: VN1 trộn 72.78, GBM 70.29 (35s)
+[26/11 20:11:29 |   38.8 phút] B3_moi_nhom seed 2 mốc 2023-01-09: VN1 trộn 49.63, GBM 50.91 (34s)
+[26/11 20:12:01 |   39.4 phút] B3_moi_nhom seed 2 mốc 2023-04-10: VN1 trộn 47.07, GBM 50.55 (33s)
+[26/11 20:12:37 |   40.0 phút] B3_moi_nhom seed 2 mốc 2023-07-10: VN1 trộn 51.96, GBM 51.69 (36s)
+[26/11 20:13:08 |   40.5 phút] B3_moi_nhom seed 2 mốc 2023-10-09: VN1 trộn 56.44, GBM 68.05 (31s)
+[26/11 20:13:09 |   40.5 phút] B1 Điền khuyết giá: chạy đủ 3 biến thể x 3 seed x 8 mốc
+[26/11 20:13:09 |   40.5 phút] gia_khong_dien: giá để trống; doanh thu lịch sử tính lại từ giá này
+[26/11 20:13:10 |   40.5 phút] Cache đặc trưng 'gia_khong_dien': 14 mốc, 54 cột, 1s
+[26/11 20:13:31 |   40.9 phút] B1_khong_dien seed 0 mốc 2022-01-10: VN1 trộn 50.87, GBM 52.18 (21s)
+[26/11 20:13:32 |   40.9 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 1s
+[26/11 20:13:59 |   41.3 phút] B1_khong_dien seed 0 mốc 2022-04-11: VN1 trộn 52.15, GBM 53.44 (27s)
+[26/11 20:14:00 |   41.3 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 1s
+[26/11 20:14:26 |   41.8 phút] B1_khong_dien seed 0 mốc 2022-07-11: VN1 trộn 58.02, GBM 58.03 (26s)
+[26/11 20:14:27 |   41.8 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 1s
+[26/11 20:14:56 |   42.3 phút] B1_khong_dien seed 0 mốc 2022-10-10: VN1 trộn 70.66, GBM 67.01 (29s)
+[26/11 20:14:57 |   42.3 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 1s
+[26/11 20:15:26 |   42.8 phút] B1_khong_dien seed 0 mốc 2023-01-09: VN1 trộn 52.27, GBM 54.84 (29s)
+[26/11 20:15:27 |   42.8 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 1s
+[26/11 20:15:55 |   43.3 phút] B1_khong_dien seed 0 mốc 2023-04-10: VN1 trộn 47.03, GBM 51.13 (28s)
+[26/11 20:15:56 |   43.3 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 1s
+[26/11 20:16:24 |   43.7 phút] B1_khong_dien seed 0 mốc 2023-07-10: VN1 trộn 51.65, GBM 51.19 (28s)
+[26/11 20:16:26 |   43.8 phút] Cache đặc trưng 'gia_khong_dien': 5 mốc, 54 cột, 2s
+[26/11 20:16:54 |   44.2 phút] B1_khong_dien seed 0 mốc 2023-10-09: VN1 trộn 55.60, GBM 66.55 (28s)
+[26/11 20:17:16 |   44.6 phút] B1_khong_dien seed 1 mốc 2022-01-10: VN1 trộn 52.25, GBM 54.03 (23s)
+[26/11 20:17:44 |   45.1 phút] B1_khong_dien seed 1 mốc 2022-04-11: VN1 trộn 52.25, GBM 53.63 (28s)
+[26/11 20:18:11 |   45.5 phút] B1_khong_dien seed 1 mốc 2022-07-11: VN1 trộn 57.96, GBM 58.17 (27s)
+[26/11 20:18:38 |   46.0 phút] B1_khong_dien seed 1 mốc 2022-10-10: VN1 trộn 70.33, GBM 66.66 (27s)
+[26/11 20:19:05 |   46.4 phút] B1_khong_dien seed 1 mốc 2023-01-09: VN1 trộn 50.63, GBM 51.86 (27s)
+[26/11 20:19:32 |   46.9 phút] B1_khong_dien seed 1 mốc 2023-04-10: VN1 trộn 46.61, GBM 50.19 (27s)
+[26/11 20:20:00 |   47.3 phút] B1_khong_dien seed 1 mốc 2023-07-10: VN1 trộn 51.88, GBM 51.41 (28s)
+[26/11 20:20:27 |   47.8 phút] B1_khong_dien seed 1 mốc 2023-10-09: VN1 trộn 58.73, GBM 71.75 (27s)
+[26/11 20:20:49 |   48.1 phút] B1_khong_dien seed 2 mốc 2022-01-10: VN1 trộn 50.87, GBM 52.09 (21s)
+[26/11 20:21:16 |   48.6 phút] B1_khong_dien seed 2 mốc 2022-04-11: VN1 trộn 51.70, GBM 52.69 (27s)
+[26/11 20:21:43 |   49.1 phút] B1_khong_dien seed 2 mốc 2022-07-11: VN1 trộn 58.51, GBM 58.86 (27s)
+[26/11 20:22:11 |   49.5 phút] B1_khong_dien seed 2 mốc 2022-10-10: VN1 trộn 69.53, GBM 65.71 (27s)
+[26/11 20:22:38 |   50.0 phút] B1_khong_dien seed 2 mốc 2023-01-09: VN1 trộn 51.59, GBM 53.41 (27s)
+[26/11 20:23:02 |   50.4 phút] B1_khong_dien seed 2 mốc 2023-04-10: VN1 trộn 47.44, GBM 51.59 (24s)
+[26/11 20:23:30 |   50.8 phút] B1_khong_dien seed 2 mốc 2023-07-10: VN1 trộn 51.79, GBM 51.36 (28s)
+[26/11 20:23:54 |   51.2 phút] B1_khong_dien seed 2 mốc 2023-10-09: VN1 trộn 62.70, GBM 76.91 (24s)
+[26/11 20:23:54 |   51.2 phút] gia_chi_dien_toi: giá chỉ điền tới; doanh thu lịch sử tính lại từ giá này
+[26/11 20:23:55 |   51.3 phút] Cache đặc trưng 'gia_chi_dien_toi': 14 mốc, 54 cột, 1s
+[26/11 20:24:14 |   51.6 phút] B1_chi_dien_toi seed 0 mốc 2022-01-10: VN1 trộn 52.97, GBM 55.44 (19s)
+[26/11 20:24:15 |   51.6 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:24:38 |   52.0 phút] B1_chi_dien_toi seed 0 mốc 2022-04-11: VN1 trộn 52.33, GBM 53.63 (24s)
+[26/11 20:24:39 |   52.0 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:25:03 |   52.4 phút] B1_chi_dien_toi seed 0 mốc 2022-07-11: VN1 trộn 57.27, GBM 57.22 (24s)
+[26/11 20:25:03 |   52.4 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:25:30 |   52.8 phút] B1_chi_dien_toi seed 0 mốc 2022-10-10: VN1 trộn 69.18, GBM 65.24 (26s)
+[26/11 20:25:30 |   52.8 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:25:55 |   53.2 phút] B1_chi_dien_toi seed 0 mốc 2023-01-09: VN1 trộn 51.36, GBM 52.74 (24s)
+[26/11 20:25:56 |   53.3 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:26:21 |   53.7 phút] B1_chi_dien_toi seed 0 mốc 2023-04-10: VN1 trộn 48.12, GBM 52.73 (26s)
+[26/11 20:26:23 |   53.7 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:26:55 |   54.3 phút] B1_chi_dien_toi seed 0 mốc 2023-07-10: VN1 trộn 51.90, GBM 51.46 (32s)
+[26/11 20:26:56 |   54.3 phút] Cache đặc trưng 'gia_chi_dien_toi': 5 mốc, 54 cột, 1s
+[26/11 20:27:24 |   54.7 phút] B1_chi_dien_toi seed 0 mốc 2023-10-09: VN1 trộn 56.67, GBM 68.59 (28s)
+[26/11 20:27:48 |   55.1 phút] B1_chi_dien_toi seed 1 mốc 2022-01-10: VN1 trộn 50.17, GBM 52.21 (24s)
+[26/11 20:28:17 |   55.6 phút] B1_chi_dien_toi seed 1 mốc 2022-04-11: VN1 trộn 52.53, GBM 53.91 (30s)
+[26/11 20:28:46 |   56.1 phút] B1_chi_dien_toi seed 1 mốc 2022-07-11: VN1 trộn 58.35, GBM 58.47 (28s)
+[26/11 20:29:13 |   56.6 phút] B1_chi_dien_toi seed 1 mốc 2022-10-10: VN1 trộn 71.16, GBM 67.99 (27s)
+[26/11 20:29:39 |   57.0 phút] B1_chi_dien_toi seed 1 mốc 2023-01-09: VN1 trộn 53.01, GBM 57.28 (26s)
+[26/11 20:30:03 |   57.4 phút] B1_chi_dien_toi seed 1 mốc 2023-04-10: VN1 trộn 50.51, GBM 56.26 (25s)
+[26/11 20:30:34 |   57.9 phút] B1_chi_dien_toi seed 1 mốc 2023-07-10: VN1 trộn 51.07, GBM 50.18 (30s)
+[26/11 20:31:00 |   58.3 phút] B1_chi_dien_toi seed 1 mốc 2023-10-09: VN1 trộn 55.77, GBM 67.09 (26s)
+[26/11 20:31:21 |   58.7 phút] B1_chi_dien_toi seed 2 mốc 2022-01-10: VN1 trộn 52.97, GBM 55.19 (20s)
+[26/11 20:31:47 |   59.1 phút] B1_chi_dien_toi seed 2 mốc 2022-04-11: VN1 trộn 52.14, GBM 53.42 (26s)
+[26/11 20:32:15 |   59.6 phút] B1_chi_dien_toi seed 2 mốc 2022-07-11: VN1 trộn 58.04, GBM 58.26 (28s)
+[26/11 20:32:42 |   60.0 phút] B1_chi_dien_toi seed 2 mốc 2022-10-10: VN1 trộn 69.58, GBM 65.96 (27s)
+[26/11 20:33:12 |   60.5 phút] B1_chi_dien_toi seed 2 mốc 2023-01-09: VN1 trộn 50.96, GBM 51.67 (30s)
+[26/11 20:33:40 |   61.0 phút] B1_chi_dien_toi seed 2 mốc 2023-04-10: VN1 trộn 48.62, GBM 53.49 (28s)
+[26/11 20:34:10 |   61.5 phút] B1_chi_dien_toi seed 2 mốc 2023-07-10: VN1 trộn 52.15, GBM 51.80 (30s)
+[26/11 20:34:34 |   61.9 phút] B1_chi_dien_toi seed 2 mốc 2023-10-09: VN1 trộn 55.59, GBM 66.84 (24s)
+[26/11 20:34:34 |   61.9 phút] gia_trung_vi: giá trung vị các giá trước đó; doanh thu lịch sử tính lại từ giá này
+[26/11 20:34:35 |   61.9 phút] Cache đặc trưng 'gia_trung_vi': 14 mốc, 54 cột, 1s
+[26/11 20:34:54 |   62.2 phút] B1_trung_vi seed 0 mốc 2022-01-10: VN1 trộn 53.75, GBM 55.99 (19s)
+[26/11 20:34:55 |   62.3 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 1s
+[26/11 20:35:21 |   62.7 phút] B1_trung_vi seed 0 mốc 2022-04-11: VN1 trộn 51.44, GBM 52.57 (26s)
+[26/11 20:35:22 |   62.7 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 1s
+[26/11 20:35:47 |   63.1 phút] B1_trung_vi seed 0 mốc 2022-07-11: VN1 trộn 57.77, GBM 57.70 (25s)
+[26/11 20:35:47 |   63.1 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 1s
+[26/11 20:36:14 |   63.6 phút] B1_trung_vi seed 0 mốc 2022-10-10: VN1 trộn 69.50, GBM 65.72 (27s)
+[26/11 20:36:15 |   63.6 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 1s
+[26/11 20:36:45 |   64.1 phút] B1_trung_vi seed 0 mốc 2023-01-09: VN1 trộn 52.35, GBM 54.88 (30s)
+[26/11 20:36:46 |   64.1 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 1s
+[26/11 20:37:17 |   64.6 phút] B1_trung_vi seed 0 mốc 2023-04-10: VN1 trộn 49.20, GBM 54.10 (31s)
+[26/11 20:37:18 |   64.6 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 1s
+[26/11 20:37:46 |   65.1 phút] B1_trung_vi seed 0 mốc 2023-07-10: VN1 trộn 51.85, GBM 51.41 (28s)
+[26/11 20:37:48 |   65.1 phút] Cache đặc trưng 'gia_trung_vi': 5 mốc, 54 cột, 2s
+[26/11 20:38:13 |   65.6 phút] B1_trung_vi seed 0 mốc 2023-10-09: VN1 trộn 55.85, GBM 67.18 (25s)
+[26/11 20:38:33 |   65.9 phút] B1_trung_vi seed 1 mốc 2022-01-10: VN1 trộn 52.48, GBM 54.22 (19s)
+[26/11 20:38:58 |   66.3 phút] B1_trung_vi seed 1 mốc 2022-04-11: VN1 trộn 52.28, GBM 53.59 (26s)
+[26/11 20:39:25 |   66.8 phút] B1_trung_vi seed 1 mốc 2022-07-11: VN1 trộn 57.65, GBM 57.59 (27s)
+[26/11 20:39:52 |   67.2 phút] B1_trung_vi seed 1 mốc 2022-10-10: VN1 trộn 70.70, GBM 67.25 (27s)
+[26/11 20:40:18 |   67.6 phút] B1_trung_vi seed 1 mốc 2023-01-09: VN1 trộn 53.03, GBM 56.77 (27s)
+[26/11 20:40:47 |   68.1 phút] B1_trung_vi seed 1 mốc 2023-04-10: VN1 trộn 47.17, GBM 51.91 (28s)
+[26/11 20:41:16 |   68.6 phút] B1_trung_vi seed 1 mốc 2023-07-10: VN1 trộn 51.22, GBM 50.46 (29s)
+[26/11 20:41:45 |   69.1 phút] B1_trung_vi seed 1 mốc 2023-10-09: VN1 trộn 55.39, GBM 66.72 (29s)
+[26/11 20:42:07 |   69.5 phút] B1_trung_vi seed 2 mốc 2022-01-10: VN1 trộn 50.14, GBM 51.21 (22s)
+[26/11 20:42:36 |   69.9 phút] B1_trung_vi seed 2 mốc 2022-04-11: VN1 trộn 52.21, GBM 53.43 (29s)
+[26/11 20:43:09 |   70.5 phút] B1_trung_vi seed 2 mốc 2022-07-11: VN1 trộn 57.68, GBM 57.65 (33s)
+[26/11 20:43:40 |   71.0 phút] B1_trung_vi seed 2 mốc 2022-10-10: VN1 trộn 69.74, GBM 65.79 (31s)
+[26/11 20:44:11 |   71.5 phút] B1_trung_vi seed 2 mốc 2023-01-09: VN1 trộn 50.74, GBM 51.54 (31s)
+[26/11 20:44:35 |   71.9 phút] B1_trung_vi seed 2 mốc 2023-04-10: VN1 trộn 47.37, GBM 52.00 (24s)
+[26/11 20:45:00 |   72.3 phút] B1_trung_vi seed 2 mốc 2023-07-10: VN1 trộn 51.45, GBM 50.84 (25s)
+[26/11 20:45:27 |   72.8 phút] B1_trung_vi seed 2 mốc 2023-10-09: VN1 trộn 56.63, GBM 68.65 (27s)
+[26/11 20:45:28 |   72.8 phút] B2 Ngoại lai: chạy đủ 2 biến thể x 3 seed x 8 mốc
+[26/11 20:45:28 |   72.8 phút] nl_thay_tb13: sửa 2,438 tuần đột biến trong dữ liệu đầu vào và nhãn huấn luyện
+[26/11 20:45:29 |   72.8 phút] Cache đặc trưng 'nl_thay_tb13': 14 mốc, 54 cột, 1s
+[26/11 20:45:53 |   73.2 phút] B2_thay_tb13 seed 0 mốc 2022-01-10: VN1 trộn 51.04, GBM 52.32 (24s)
+[26/11 20:45:54 |   73.2 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:46:22 |   73.7 phút] B2_thay_tb13 seed 0 mốc 2022-04-11: VN1 trộn 52.66, GBM 54.07 (28s)
+[26/11 20:46:23 |   73.7 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:46:51 |   74.2 phút] B2_thay_tb13 seed 0 mốc 2022-07-11: VN1 trộn 57.89, GBM 58.00 (28s)
+[26/11 20:46:52 |   74.2 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:47:21 |   74.7 phút] B2_thay_tb13 seed 0 mốc 2022-10-10: VN1 trộn 71.81, GBM 69.01 (30s)
+[26/11 20:47:22 |   74.7 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:47:52 |   75.2 phút] B2_thay_tb13 seed 0 mốc 2023-01-09: VN1 trộn 53.71, GBM 59.37 (30s)
+[26/11 20:47:53 |   75.2 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:48:22 |   75.7 phút] B2_thay_tb13 seed 0 mốc 2023-04-10: VN1 trộn 49.20, GBM 54.20 (29s)
+[26/11 20:48:23 |   75.7 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:48:49 |   76.2 phút] B2_thay_tb13 seed 0 mốc 2023-07-10: VN1 trộn 52.04, GBM 51.65 (26s)
+[26/11 20:48:51 |   76.2 phút] Cache đặc trưng 'nl_thay_tb13': 5 mốc, 54 cột, 1s
+[26/11 20:49:14 |   76.6 phút] B2_thay_tb13 seed 0 mốc 2023-10-09: VN1 trộn 58.28, GBM 70.52 (23s)
+[26/11 20:49:33 |   76.9 phút] B2_thay_tb13 seed 1 mốc 2022-01-10: VN1 trộn 49.48, GBM 51.08 (19s)
+[26/11 20:49:57 |   77.3 phút] B2_thay_tb13 seed 1 mốc 2022-04-11: VN1 trộn 52.64, GBM 54.12 (24s)
+[26/11 20:50:22 |   77.7 phút] B2_thay_tb13 seed 1 mốc 2022-07-11: VN1 trộn 57.78, GBM 57.86 (25s)
+[26/11 20:50:47 |   78.1 phút] B2_thay_tb13 seed 1 mốc 2022-10-10: VN1 trộn 71.26, GBM 68.38 (24s)
+[26/11 20:51:10 |   78.5 phút] B2_thay_tb13 seed 1 mốc 2023-01-09: VN1 trộn 49.73, GBM 50.85 (23s)
+[26/11 20:51:37 |   78.9 phút] B2_thay_tb13 seed 1 mốc 2023-04-10: VN1 trộn 49.99, GBM 55.73 (27s)
+[26/11 20:52:04 |   79.4 phút] B2_thay_tb13 seed 1 mốc 2023-07-10: VN1 trộn 50.92, GBM 49.91 (27s)
+[26/11 20:52:30 |   79.8 phút] B2_thay_tb13 seed 1 mốc 2023-10-09: VN1 trộn 57.20, GBM 68.19 (27s)
+[26/11 20:52:50 |   80.2 phút] B2_thay_tb13 seed 2 mốc 2022-01-10: VN1 trộn 50.36, GBM 51.68 (19s)
+[26/11 20:53:14 |   80.6 phút] B2_thay_tb13 seed 2 mốc 2022-04-11: VN1 trộn 53.15, GBM 54.67 (24s)
+[26/11 20:53:37 |   81.0 phút] B2_thay_tb13 seed 2 mốc 2022-07-11: VN1 trộn 58.33, GBM 58.54 (23s)
+[26/11 20:54:01 |   81.4 phút] B2_thay_tb13 seed 2 mốc 2022-10-10: VN1 trộn 71.12, GBM 67.75 (24s)
+[26/11 20:54:25 |   81.8 phút] B2_thay_tb13 seed 2 mốc 2023-01-09: VN1 trộn 53.76, GBM 56.72 (24s)
+[26/11 20:54:49 |   82.2 phút] B2_thay_tb13 seed 2 mốc 2023-04-10: VN1 trộn 48.63, GBM 54.08 (24s)
+[26/11 20:55:14 |   82.6 phút] B2_thay_tb13 seed 2 mốc 2023-07-10: VN1 trộn 51.58, GBM 50.90 (25s)
+[26/11 20:55:39 |   83.0 phút] B2_thay_tb13 seed 2 mốc 2023-10-09: VN1 trộn 58.12, GBM 70.03 (25s)
+[26/11 20:55:39 |   83.0 phút] nl_kep_nguong: sửa 2,438 tuần đột biến trong dữ liệu đầu vào và nhãn huấn luyện
+[26/11 20:55:40 |   83.0 phút] Cache đặc trưng 'nl_kep_nguong': 14 mốc, 54 cột, 1s
+[26/11 20:55:59 |   83.3 phút] B2_kep_nguong seed 0 mốc 2022-01-10: VN1 trộn 52.87, GBM 55.34 (19s)
+[26/11 20:56:00 |   83.3 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:56:25 |   83.8 phút] B2_kep_nguong seed 0 mốc 2022-04-11: VN1 trộn 52.08, GBM 53.25 (25s)
+[26/11 20:56:26 |   83.8 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:56:50 |   84.2 phút] B2_kep_nguong seed 0 mốc 2022-07-11: VN1 trộn 58.57, GBM 58.87 (25s)
+[26/11 20:56:51 |   84.2 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:57:15 |   84.6 phút] B2_kep_nguong seed 0 mốc 2022-10-10: VN1 trộn 71.40, GBM 68.29 (24s)
+[26/11 20:57:16 |   84.6 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:57:43 |   85.1 phút] B2_kep_nguong seed 0 mốc 2023-01-09: VN1 trộn 50.77, GBM 52.02 (28s)
+[26/11 20:57:45 |   85.1 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:58:10 |   85.5 phút] B2_kep_nguong seed 0 mốc 2023-04-10: VN1 trộn 47.30, GBM 51.31 (26s)
+[26/11 20:58:11 |   85.5 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:58:37 |   85.9 phút] B2_kep_nguong seed 0 mốc 2023-07-10: VN1 trộn 52.27, GBM 51.86 (25s)
+[26/11 20:58:38 |   86.0 phút] Cache đặc trưng 'nl_kep_nguong': 5 mốc, 54 cột, 1s
+[26/11 20:59:03 |   86.4 phút] B2_kep_nguong seed 0 mốc 2023-10-09: VN1 trộn 60.09, GBM 72.68 (25s)
+[26/11 20:59:25 |   86.8 phút] B2_kep_nguong seed 1 mốc 2022-01-10: VN1 trộn 51.03, GBM 52.79 (22s)
+[26/11 20:59:49 |   87.2 phút] B2_kep_nguong seed 1 mốc 2022-04-11: VN1 trộn 52.47, GBM 53.71 (24s)
+[26/11 21:00:13 |   87.6 phút] B2_kep_nguong seed 1 mốc 2022-07-11: VN1 trộn 57.21, GBM 57.00 (24s)
+[26/11 21:00:38 |   88.0 phút] B2_kep_nguong seed 1 mốc 2022-10-10: VN1 trộn 70.92, GBM 67.52 (25s)
+[26/11 21:01:02 |   88.4 phút] B2_kep_nguong seed 1 mốc 2023-01-09: VN1 trộn 52.59, GBM 56.30 (23s)
+[26/11 21:01:25 |   88.8 phút] B2_kep_nguong seed 1 mốc 2023-04-10: VN1 trộn 47.68, GBM 51.95 (24s)
+[26/11 21:01:51 |   89.2 phút] B2_kep_nguong seed 1 mốc 2023-07-10: VN1 trộn 51.87, GBM 51.53 (26s)
+[26/11 21:02:18 |   89.6 phút] B2_kep_nguong seed 1 mốc 2023-10-09: VN1 trộn 53.96, GBM 64.19 (26s)
+[26/11 21:02:39 |   90.0 phút] B2_kep_nguong seed 2 mốc 2022-01-10: VN1 trộn 51.32, GBM 53.34 (21s)
+[26/11 21:03:04 |   90.4 phút] B2_kep_nguong seed 2 mốc 2022-04-11: VN1 trộn 52.53, GBM 53.93 (25s)
+[26/11 21:03:28 |   90.8 phút] B2_kep_nguong seed 2 mốc 2022-07-11: VN1 trộn 58.78, GBM 59.29 (24s)
+[26/11 21:03:52 |   91.2 phút] B2_kep_nguong seed 2 mốc 2022-10-10: VN1 trộn 70.03, GBM 66.44 (24s)
+[26/11 21:04:19 |   91.7 phút] B2_kep_nguong seed 2 mốc 2023-01-09: VN1 trộn 52.23, GBM 54.70 (27s)
+[26/11 21:04:46 |   92.1 phút] B2_kep_nguong seed 2 mốc 2023-04-10: VN1 trộn 46.88, GBM 50.84 (27s)
+[26/11 21:05:11 |   92.5 phút] B2_kep_nguong seed 2 mốc 2023-07-10: VN1 trộn 52.42, GBM 52.13 (25s)
+[26/11 21:05:38 |   93.0 phút] B2_kep_nguong seed 2 mốc 2023-10-09: VN1 trộn 58.23, GBM 70.79 (27s)
+[26/11 21:05:39 |   93.0 phút] B4 Làm giàu (BT6): chạy đủ 3 biến thể x 3 seed x 8 mốc
+[26/11 21:05:42 |   93.0 phút] Cache đặc trưng 'lam_giau': 14 mốc, 68 cột, 3s
+[26/11 21:06:06 |   93.4 phút] B4_them_N seed 0 mốc 2022-01-10: VN1 trộn 50.24, GBM 51.28 (24s)
+[26/11 21:06:08 |   93.5 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 2s
+[26/11 21:06:39 |   94.0 phút] B4_them_N seed 0 mốc 2022-04-11: VN1 trộn 52.36, GBM 53.73 (30s)
+[26/11 21:06:40 |   94.0 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 2s
+[26/11 21:07:09 |   94.5 phút] B4_them_N seed 0 mốc 2022-07-11: VN1 trộn 57.38, GBM 56.97 (29s)
+[26/11 21:07:11 |   94.5 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 2s
+[26/11 21:07:40 |   95.0 phút] B4_them_N seed 0 mốc 2022-10-10: VN1 trộn 70.34, GBM 66.78 (29s)
+[26/11 21:07:42 |   95.0 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 2s
+[26/11 21:08:12 |   95.5 phút] B4_them_N seed 0 mốc 2023-01-09: VN1 trộn 50.51, GBM 51.22 (30s)
+[26/11 21:08:14 |   95.6 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 2s
+[26/11 21:08:43 |   96.1 phút] B4_them_N seed 0 mốc 2023-04-10: VN1 trộn 46.68, GBM 50.29 (29s)
+[26/11 21:08:46 |   96.1 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 3s
+[26/11 21:09:20 |   96.7 phút] B4_them_N seed 0 mốc 2023-07-10: VN1 trộn 50.68, GBM 49.68 (34s)
+[26/11 21:09:23 |   96.7 phút] Cache đặc trưng 'lam_giau': 5 mốc, 68 cột, 3s
+[26/11 21:09:57 |   97.3 phút] B4_them_N seed 0 mốc 2023-10-09: VN1 trộn 56.29, GBM 67.86 (34s)
+[26/11 21:10:24 |   97.7 phút] B4_them_N seed 1 mốc 2022-01-10: VN1 trộn 50.08, GBM 52.55 (26s)
+[26/11 21:10:52 |   98.2 phút] B4_them_N seed 1 mốc 2022-04-11: VN1 trộn 52.48, GBM 53.93 (29s)
+[26/11 21:11:21 |   98.7 phút] B4_them_N seed 1 mốc 2022-07-11: VN1 trộn 57.60, GBM 57.74 (29s)
+[26/11 21:11:52 |   99.2 phút] B4_them_N seed 1 mốc 2022-10-10: VN1 trộn 69.67, GBM 65.71 (31s)
+[26/11 21:12:21 |   99.7 phút] B4_them_N seed 1 mốc 2023-01-09: VN1 trộn 51.51, GBM 53.63 (29s)
+[26/11 21:12:49 |  100.2 phút] B4_them_N seed 1 mốc 2023-04-10: VN1 trộn 48.53, GBM 53.28 (28s)
+[26/11 21:13:19 |  100.7 phút] B4_them_N seed 1 mốc 2023-07-10: VN1 trộn 51.43, GBM 50.76 (30s)
+[26/11 21:13:50 |  101.2 phút] B4_them_N seed 1 mốc 2023-10-09: VN1 trộn 57.89, GBM 70.70 (31s)
+[26/11 21:14:15 |  101.6 phút] B4_them_N seed 2 mốc 2022-01-10: VN1 trộn 51.50, GBM 53.61 (25s)
+[26/11 21:14:43 |  102.1 phút] B4_them_N seed 2 mốc 2022-04-11: VN1 trộn 52.36, GBM 53.82 (29s)
+[26/11 21:15:12 |  102.5 phút] B4_them_N seed 2 mốc 2022-07-11: VN1 trộn 57.85, GBM 57.99 (28s)
+[26/11 21:15:39 |  103.0 phút] B4_them_N seed 2 mốc 2022-10-10: VN1 trộn 69.70, GBM 66.24 (28s)
+[26/11 21:16:08 |  103.5 phút] B4_them_N seed 2 mốc 2023-01-09: VN1 trộn 53.63, GBM 56.48 (29s)
+[26/11 21:16:35 |  103.9 phút] B4_them_N seed 2 mốc 2023-04-10: VN1 trộn 47.75, GBM 52.29 (27s)
+[26/11 21:17:06 |  104.4 phút] B4_them_N seed 2 mốc 2023-07-10: VN1 trộn 51.43, GBM 50.76 (31s)
+[26/11 21:17:39 |  105.0 phút] B4_them_N seed 2 mốc 2023-10-09: VN1 trộn 58.79, GBM 71.35 (33s)
+[26/11 21:18:08 |  105.5 phút] B4_them_H seed 0 mốc 2022-01-10: VN1 trộn 55.29, GBM 58.88 (29s)
+[26/11 21:18:39 |  106.0 phút] B4_them_H seed 0 mốc 2022-04-11: VN1 trộn 51.86, GBM 52.90 (32s)
+[26/11 21:19:06 |  106.4 phút] B4_them_H seed 0 mốc 2022-07-11: VN1 trộn 57.37, GBM 57.27 (26s)
+[26/11 21:19:38 |  107.0 phút] B4_them_H seed 0 mốc 2022-10-10: VN1 trộn 70.95, GBM 67.58 (32s)
+[26/11 21:20:12 |  107.5 phút] B4_them_H seed 0 mốc 2023-01-09: VN1 trộn 51.41, GBM 52.79 (34s)
+[26/11 21:20:45 |  108.1 phút] B4_them_H seed 0 mốc 2023-04-10: VN1 trộn 48.27, GBM 52.89 (33s)
+[26/11 21:21:14 |  108.6 phút] B4_them_H seed 0 mốc 2023-07-10: VN1 trộn 51.33, GBM 50.57 (30s)
+[26/11 21:21:45 |  109.1 phút] B4_them_H seed 0 mốc 2023-10-09: VN1 trộn 61.08, GBM 74.56 (31s)
+[26/11 21:22:10 |  109.5 phút] B4_them_H seed 1 mốc 2022-01-10: VN1 trộn 52.43, GBM 54.65 (24s)
+[26/11 21:22:37 |  110.0 phút] B4_them_H seed 1 mốc 2022-04-11: VN1 trộn 52.81, GBM 54.29 (28s)
+[26/11 21:23:09 |  110.5 phút] B4_them_H seed 1 mốc 2022-07-11: VN1 trộn 57.06, GBM 56.89 (31s)
+[26/11 21:23:40 |  111.0 phút] B4_them_H seed 1 mốc 2022-10-10: VN1 trộn 70.90, GBM 67.74 (31s)
+[26/11 21:24:17 |  111.6 phút] B4_them_H seed 1 mốc 2023-01-09: VN1 trộn 51.01, GBM 52.28 (37s)
+[26/11 21:25:04 |  112.4 phút] B4_them_H seed 1 mốc 2023-04-10: VN1 trộn 47.60, GBM 51.66 (47s)
+[26/11 21:25:46 |  113.1 phút] B4_them_H seed 1 mốc 2023-07-10: VN1 trộn 51.36, GBM 50.78 (41s)
+[26/11 21:26:18 |  113.6 phút] B4_them_H seed 1 mốc 2023-10-09: VN1 trộn 59.24, GBM 73.07 (32s)
+[26/11 21:26:40 |  114.0 phút] B4_them_H seed 2 mốc 2022-01-10: VN1 trộn 53.52, GBM 56.41 (22s)
+[26/11 21:27:11 |  114.5 phút] B4_them_H seed 2 mốc 2022-04-11: VN1 trộn 52.75, GBM 54.14 (31s)
+[26/11 21:27:42 |  115.0 phút] B4_them_H seed 2 mốc 2022-07-11: VN1 trộn 58.25, GBM 58.60 (31s)
+[26/11 21:28:15 |  115.6 phút] B4_them_H seed 2 mốc 2022-10-10: VN1 trộn 68.70, GBM 64.54 (33s)
+[26/11 21:28:44 |  116.1 phút] B4_them_H seed 2 mốc 2023-01-09: VN1 trộn 51.87, GBM 53.73 (29s)
+[26/11 21:29:18 |  116.6 phút] B4_them_H seed 2 mốc 2023-04-10: VN1 trộn 49.59, GBM 55.10 (34s)
+[26/11 21:30:04 |  117.4 phút] B4_them_H seed 2 mốc 2023-07-10: VN1 trộn 51.07, GBM 50.20 (46s)
+[26/11 21:30:53 |  118.2 phút] B4_them_H seed 2 mốc 2023-10-09: VN1 trộn 62.21, GBM 76.43 (49s)
+[26/11 21:31:37 |  119.0 phút] B4_them_NH seed 0 mốc 2022-01-10: VN1 trộn 55.20, GBM 58.86 (44s)
+[26/11 21:32:29 |  119.8 phút] B4_them_NH seed 0 mốc 2022-04-11: VN1 trộn 51.41, GBM 52.24 (52s)
+[26/11 21:33:22 |  120.7 phút] B4_them_NH seed 0 mốc 2022-07-11: VN1 trộn 58.17, GBM 58.24 (52s)
+[26/11 21:34:10 |  121.5 phút] B4_them_NH seed 0 mốc 2022-10-10: VN1 trộn 70.02, GBM 66.34 (49s)
+[26/11 21:35:01 |  122.4 phút] B4_them_NH seed 0 mốc 2023-01-09: VN1 trộn 53.71, GBM 58.57 (51s)
+[26/11 21:35:43 |  123.1 phút] B4_them_NH seed 0 mốc 2023-04-10: VN1 trộn 47.03, GBM 48.55 (42s)
+[26/11 21:36:16 |  123.6 phút] B4_them_NH seed 0 mốc 2023-07-10: VN1 trộn 50.84, GBM 50.03 (32s)
+[26/11 21:36:49 |  124.1 phút] B4_them_NH seed 0 mốc 2023-10-09: VN1 trộn 61.74, GBM 75.22 (33s)
+[26/11 21:37:16 |  124.6 phút] B4_them_NH seed 1 mốc 2022-01-10: VN1 trộn 53.65, GBM 56.95 (27s)
+[26/11 21:37:51 |  125.2 phút] B4_them_NH seed 1 mốc 2022-04-11: VN1 trộn 52.21, GBM 53.55 (35s)
+[26/11 21:38:21 |  125.7 phút] B4_them_NH seed 1 mốc 2022-07-11: VN1 trộn 57.38, GBM 57.29 (30s)
+[26/11 21:38:51 |  126.2 phút] B4_them_NH seed 1 mốc 2022-10-10: VN1 trộn 70.85, GBM 67.76 (30s)
+[26/11 21:39:21 |  126.7 phút] B4_them_NH seed 1 mốc 2023-01-09: VN1 trộn 51.49, GBM 54.07 (30s)
+[26/11 21:39:51 |  127.2 phút] B4_them_NH seed 1 mốc 2023-04-10: VN1 trộn 47.79, GBM 52.16 (30s)
+[26/11 21:40:21 |  127.7 phút] B4_them_NH seed 1 mốc 2023-07-10: VN1 trộn 51.63, GBM 51.13 (30s)
+[26/11 21:40:51 |  128.2 phút] B4_them_NH seed 1 mốc 2023-10-09: VN1 trộn 56.52, GBM 68.20 (30s)
+[26/11 21:41:15 |  128.6 phút] B4_them_NH seed 2 mốc 2022-01-10: VN1 trộn 53.85, GBM 57.10 (24s)
+[26/11 21:41:46 |  129.1 phút] B4_them_NH seed 2 mốc 2022-04-11: VN1 trộn 53.32, GBM 55.11 (30s)
+[26/11 21:42:16 |  129.6 phút] B4_them_NH seed 2 mốc 2022-07-11: VN1 trộn 58.14, GBM 58.33 (30s)
+[26/11 21:42:47 |  130.1 phút] B4_them_NH seed 2 mốc 2022-10-10: VN1 trộn 70.43, GBM 67.17 (31s)
+[26/11 21:43:17 |  130.6 phút] B4_them_NH seed 2 mốc 2023-01-09: VN1 trộn 52.54, GBM 55.45 (30s)
+[26/11 21:43:47 |  131.1 phút] B4_them_NH seed 2 mốc 2023-04-10: VN1 trộn 48.08, GBM 52.73 (30s)
+[26/11 21:44:18 |  131.6 phút] B4_them_NH seed 2 mốc 2023-07-10: VN1 trộn 51.54, GBM 50.90 (31s)
+[26/11 21:44:49 |  132.2 phút] B4_them_NH seed 2 mốc 2023-10-09: VN1 trộn 62.15, GBM 76.05 (31s)
+[26/11 21:47:47 |  135.1 phút] Chronos-2 có biến đồng hành, mốc 2022-01-10: 177s
+[26/11 21:51:24 |  138.7 phút] Chronos-2 có biến đồng hành, mốc 2022-04-11: 218s
+[26/11 21:55:48 |  143.1 phút] Chronos-2 có biến đồng hành, mốc 2022-07-11: 264s
+[26/11 22:01:07 |  148.4 phút] Chronos-2 có biến đồng hành, mốc 2022-10-10: 318s
+[26/11 22:07:44 |  155.1 phút] Chronos-2 có biến đồng hành, mốc 2023-01-09: 397s
+[26/11 22:15:00 |  162.3 phút] Chronos-2 có biến đồng hành, mốc 2023-04-10: 436s
+[26/11 22:23:50 |  171.2 phút] Chronos-2 có biến đồng hành, mốc 2023-07-10: 530s
+[26/11 22:35:19 |  182.7 phút] Chronos-2 có biến đồng hành, mốc 2023-10-09: 689s
+[26/11 22:35:19 |  182.7 phút] Chronos-2 có biến đồng hành: xong 8 mốc
+[26/11 22:35:20 |  182.7 phút] XONG sau 183 phút. Bảng kết quả: E:\HK5\DATA_MINING\new\goi_kich_ban_VN1_1\goi_kich_ban_VN1\ket_qua_kich_ban\BANG_TONG_HOP.md
+[26/11 22:35:20 |  182.7 phút] File cần gửi lại: E:\HK5\DATA_MINING\new\goi_kich_ban_VN1_1\goi_kich_ban_VN1\ket_qua_kich_ban\ket_qua_gui_lai.zip
+[27/11 17:54:35 |    0.0 phút] ==============================================================================
+[27/11 17:54:35 |    0.0 phút] Bắt đầu: scikit-learn 1.8.0, python 3.11.9, seed [0, 1, 2]
+[27/11 17:54:42 |    0.1 phút] Dữ liệu: 15,053 chuỗi x 183 tuần; xác thực ['2022-01-10', '2022-04-11', '2022-07-11', '2022-10-10']; kiểm tra ['2023-01-09', '2023-04-10', '2023-07-10', '2023-10-09']
+[27/11 17:54:42 |    0.1 phút] B0 bản gốc: 3 seed x 8 mốc
+[27/11 17:54:42 |    0.1 phút] A1 tầm dự báo (VN1 bản trộn): tuần 1-4 45.93; tuần 5-8 50.00; tuần 9-13 60.32
+[27/11 17:54:43 |    0.1 phút] B3 Chung hay riêng: chạy đủ 3 biến thể x 3 seed x 8 mốc
+[27/11 17:54:44 |    0.2 phút] Cache đặc trưng 'goc': 14 mốc, 54 cột, 1s
+[27/11 17:55:07 |    0.6 phút] B3_hai_mo_hinh seed 0 mốc 2022-01-10: VN1 trộn 51.11, GBM 52.31 (24s)
+[27/11 17:55:08 |    0.6 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[27/11 17:55:37 |    1.1 phút] B3_hai_mo_hinh seed 0 mốc 2022-04-11: VN1 trộn 52.66, GBM 54.12 (29s)
+[27/11 17:55:38 |    1.1 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[27/11 17:56:07 |    1.5 phút] B3_hai_mo_hinh seed 0 mốc 2022-07-11: VN1 trộn 57.02, GBM 56.84 (29s)
+[27/11 17:56:08 |    1.6 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[27/11 17:56:43 |    2.1 phút] B3_hai_mo_hinh seed 0 mốc 2022-10-10: VN1 trộn 71.57, GBM 68.42 (35s)
+[27/11 17:56:44 |    2.2 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[27/11 17:57:16 |    2.7 phút] B3_hai_mo_hinh seed 0 mốc 2023-01-09: VN1 trộn 49.75, GBM 50.87 (32s)
+[27/11 17:57:17 |    2.7 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 1s
+[27/11 17:57:46 |    3.2 phút] B3_hai_mo_hinh seed 0 mốc 2023-04-10: VN1 trộn 46.76, GBM 48.42 (29s)
+[27/11 17:57:48 |    3.2 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 2s
+[27/11 17:58:18 |    3.7 phút] B3_hai_mo_hinh seed 0 mốc 2023-07-10: VN1 trộn 52.45, GBM 52.30 (30s)
+[27/11 17:58:19 |    3.8 phút] Cache đặc trưng 'goc': 5 mốc, 54 cột, 2s
+[27/11 17:58:49 |    4.2 phút] B3_hai_mo_hinh seed 0 mốc 2023-10-09: VN1 trộn 54.86, GBM 66.14 (30s)
+[27/11 17:59:13 |    4.7 phút] B3_hai_mo_hinh seed 1 mốc 2022-01-10: VN1 trộn 51.89, GBM 53.93 (24s)
+[27/11 17:59:44 |    5.2 phút] B3_hai_mo_hinh seed 1 mốc 2022-04-11: VN1 trộn 52.28, GBM 53.85 (31s)
+[27/11 18:00:17 |    5.7 phút] B3_hai_mo_hinh seed 1 mốc 2022-07-11: VN1 trộn 56.95, GBM 56.82 (34s)
+[27/11 18:00:48 |    6.2 phút] B3_hai_mo_hinh seed 1 mốc 2022-10-10: VN1 trộn 71.36, GBM 68.30 (30s)
+[27/11 18:01:18 |    6.7 phút] B3_hai_mo_hinh seed 1 mốc 2023-01-09: VN1 trộn 49.13, GBM 51.67 (30s)
+[27/11 18:01:48 |    7.2 phút] B3_hai_mo_hinh seed 1 mốc 2023-04-10: VN1 trộn 46.17, GBM 49.34 (30s)
+[27/11 18:02:18 |    7.7 phút] B3_hai_mo_hinh seed 1 mốc 2023-07-10: VN1 trộn 51.91, GBM 51.50 (30s)
+[27/11 18:02:48 |    8.2 phút] B3_hai_mo_hinh seed 1 mốc 2023-10-09: VN1 trộn 59.70, GBM 73.10 (29s)
+[27/11 18:03:11 |    8.6 phút] B3_hai_mo_hinh seed 2 mốc 2022-01-10: VN1 trộn 52.08, GBM 53.91 (24s)
+[27/11 18:03:41 |    9.1 phút] B3_hai_mo_hinh seed 2 mốc 2022-04-11: VN1 trộn 53.10, GBM 54.54 (30s)
+[27/11 18:04:12 |    9.6 phút] B3_hai_mo_hinh seed 2 mốc 2022-07-11: VN1 trộn 57.78, GBM 57.99 (31s)
+[27/11 18:04:42 |   10.1 phút] B3_hai_mo_hinh seed 2 mốc 2022-10-10: VN1 trộn 70.66, GBM 67.29 (29s)
+[27/11 18:05:12 |   10.6 phút] B3_hai_mo_hinh seed 2 mốc 2023-01-09: VN1 trộn 50.17, GBM 51.95 (30s)
+[27/11 18:05:42 |   11.1 phút] B3_hai_mo_hinh seed 2 mốc 2023-04-10: VN1 trộn 47.51, GBM 51.95 (30s)
+[27/11 18:06:12 |   11.6 phút] B3_hai_mo_hinh seed 2 mốc 2023-07-10: VN1 trộn 51.38, GBM 50.88 (30s)
+[27/11 18:06:42 |   12.1 phút] B3_hai_mo_hinh seed 2 mốc 2023-10-09: VN1 trộn 60.63, GBM 74.12 (30s)
+[27/11 18:06:42 |   12.1 phút] B2 Ngoại lai: chạy đủ 3 biến thể x 3 seed x 8 mốc
+[27/11 18:06:45 |   12.2 phút] nl_thay_ngoai_mua: sửa 1,419 tuần đột biến trong dữ liệu đầu vào và nhãn huấn luyện
+[27/11 18:06:46 |   12.2 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 14 mốc, 54 cột, 5s
+[27/11 18:07:09 |   12.6 phút] B2_thay_ngoai_mua seed 0 mốc 2022-01-10: VN1 trộn 51.73, GBM 53.51 (23s)
+[27/11 18:07:10 |   12.6 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 1s
+[27/11 18:07:39 |   13.1 phút] B2_thay_ngoai_mua seed 0 mốc 2022-04-11: VN1 trộn 52.09, GBM 53.27 (29s)
+[27/11 18:07:40 |   13.1 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 1s
+[27/11 18:08:09 |   13.6 phút] B2_thay_ngoai_mua seed 0 mốc 2022-07-11: VN1 trộn 57.33, GBM 57.06 (29s)
+[27/11 18:08:10 |   13.6 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 1s
+[27/11 18:08:40 |   14.1 phút] B2_thay_ngoai_mua seed 0 mốc 2022-10-10: VN1 trộn 70.30, GBM 66.81 (30s)
+[27/11 18:08:41 |   14.1 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 1s
+[27/11 18:09:09 |   14.6 phút] B2_thay_ngoai_mua seed 0 mốc 2023-01-09: VN1 trộn 53.74, GBM 59.03 (29s)
+[27/11 18:09:11 |   14.6 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 1s
+[27/11 18:09:41 |   15.1 phút] B2_thay_ngoai_mua seed 0 mốc 2023-04-10: VN1 trộn 48.98, GBM 53.68 (30s)
+[27/11 18:09:42 |   15.1 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 1s
+[27/11 18:10:12 |   15.6 phút] B2_thay_ngoai_mua seed 0 mốc 2023-07-10: VN1 trộn 51.96, GBM 51.59 (30s)
+[27/11 18:10:14 |   15.7 phút] Cache đặc trưng 'nl_thay_ngoai_mua': 5 mốc, 54 cột, 2s
+[27/11 18:10:47 |   16.2 phút] B2_thay_ngoai_mua seed 0 mốc 2023-10-09: VN1 trộn 57.97, GBM 70.32 (33s)
+[27/11 18:11:09 |   16.6 phút] B2_thay_ngoai_mua seed 1 mốc 2022-01-10: VN1 trộn 50.29, GBM 51.90 (23s)
+[27/11 18:11:39 |   17.1 phút] B2_thay_ngoai_mua seed 1 mốc 2022-04-11: VN1 trộn 53.62, GBM 55.61 (29s)
+[27/11 18:12:08 |   17.6 phút] B2_thay_ngoai_mua seed 1 mốc 2022-07-11: VN1 trộn 57.41, GBM 57.27 (29s)
+[27/11 18:12:38 |   18.1 phút] B2_thay_ngoai_mua seed 1 mốc 2022-10-10: VN1 trộn 70.44, GBM 66.66 (30s)
+[27/11 18:13:06 |   18.5 phút] B2_thay_ngoai_mua seed 1 mốc 2023-01-09: VN1 trộn 49.40, GBM 51.05 (28s)
+[27/11 18:13:35 |   19.0 phút] B2_thay_ngoai_mua seed 1 mốc 2023-04-10: VN1 trộn 46.58, GBM 50.09 (28s)
+[27/11 18:14:04 |   19.5 phút] B2_thay_ngoai_mua seed 1 mốc 2023-07-10: VN1 trộn 51.79, GBM 51.12 (30s)
+[27/11 18:14:33 |   20.0 phút] B2_thay_ngoai_mua seed 1 mốc 2023-10-09: VN1 trộn 58.56, GBM 70.87 (29s)
+[27/11 18:14:56 |   20.4 phút] B2_thay_ngoai_mua seed 2 mốc 2022-01-10: VN1 trộn 49.99, GBM 51.87 (23s)
+[27/11 18:15:25 |   20.9 phút] B2_thay_ngoai_mua seed 2 mốc 2022-04-11: VN1 trộn 51.75, GBM 52.82 (29s)
+[27/11 18:15:54 |   21.3 phút] B2_thay_ngoai_mua seed 2 mốc 2022-07-11: VN1 trộn 58.44, GBM 58.62 (29s)
+[27/11 18:16:23 |   21.8 phút] B2_thay_ngoai_mua seed 2 mốc 2022-10-10: VN1 trộn 71.17, GBM 68.13 (29s)
+[27/11 18:16:52 |   22.3 phút] B2_thay_ngoai_mua seed 2 mốc 2023-01-09: VN1 trộn 54.62, GBM 58.84 (29s)
+[27/11 18:17:21 |   22.8 phút] B2_thay_ngoai_mua seed 2 mốc 2023-04-10: VN1 trộn 47.24, GBM 51.93 (29s)
+[27/11 18:17:50 |   23.3 phút] B2_thay_ngoai_mua seed 2 mốc 2023-07-10: VN1 trộn 51.78, GBM 51.13 (30s)
+[27/11 18:18:20 |   23.8 phút] B2_thay_ngoai_mua seed 2 mốc 2023-10-09: VN1 trộn 62.21, GBM 76.26 (30s)
+[27/11 18:18:20 |   23.8 phút] XONG sau 24 phút. Bảng kết quả: E:\HK5\DATA_MINING\new\goi_kich_ban_VN1_1\goi_kich_ban_VN1_bo_sung\ket_qua_kich_ban\BANG_TONG_HOP.md
+[27/11 18:18:20 |   23.8 phút] File cần gửi lại: E:\HK5\DATA_MINING\new\goi_kich_ban_VN1_1\goi_kich_ban_VN1_bo_sung\ket_qua_kich_ban\ket_qua_gui_lai.zip

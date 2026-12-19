@@ -1,0 +1,87 @@
+table cldl_cot
+	lineageTag: fde629f7-c01a-5acd-93f7-88c451dc0812
+
+	column ma_tuan
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: d559c580-0c0b-539b-80f0-612c1a46f56c
+		summarizeBy: none
+		sourceColumn: ma_tuan
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column phien_ban
+		dataType: string
+		isHidden
+		lineageTag: 0da02ff1-d647-5f7e-be6c-299fea57ed46
+		summarizeBy: none
+		sourceColumn: phien_ban
+
+		annotation SummarizationSetBy = User
+
+	column cot
+		dataType: string
+		lineageTag: 68974843-ebdd-5564-93a9-f1326e902197
+		summarizeBy: none
+		sourceColumn: cot
+		sortByColumn: thu_tu_cot
+
+		annotation SummarizationSetBy = User
+
+	column thu_tu_cot
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f49aa9e-2b3e-54b9-9cff-7967a1f8cb7f
+		summarizeBy: none
+		sourceColumn: thu_tu_cot
+
+		annotation SummarizationSetBy = User
+
+	column ma_khia_canh
+		dataType: string
+		isHidden
+		lineageTag: 7867f894-ebb9-57d4-b8c8-ab3ef6fc84f0
+		summarizeBy: none
+		sourceColumn: ma_khia_canh
+
+		annotation SummarizationSetBy = User
+
+	column quy_tac
+		dataType: string
+		lineageTag: 5e468a40-f9b7-59bf-ab02-b0d6b32255fa
+		summarizeBy: none
+		sourceColumn: quy_tac
+
+		annotation SummarizationSetBy = User
+
+	column dat
+		dataType: int64
+		formatString: 0
+		lineageTag: 6ad7381a-6bc8-5066-bcfd-772f97cd2455
+		summarizeBy: sum
+		sourceColumn: dat
+
+		annotation SummarizationSetBy = User
+
+	column tong
+		dataType: int64
+		formatString: 0
+		lineageTag: c8d67206-662e-51fb-a8f4-b4c35ea1b56e
+		summarizeBy: sum
+		sourceColumn: tong
+
+		annotation SummarizationSetBy = User
+
+	partition cldl_cot = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "cldl_cot.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

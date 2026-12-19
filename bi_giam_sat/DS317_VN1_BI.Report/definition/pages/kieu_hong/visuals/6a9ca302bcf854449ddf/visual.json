@@ -1,0 +1,93 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "6a9ca302bcf854449ddf",
+  "position": {
+    "x": 724,
+    "y": 492,
+    "z": 8000,
+    "height": 220,
+    "width": 540,
+    "tabOrder": 8000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Đọc kết quả",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "F1: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "giá đã điền cho AUC khoảng 0,500 ở mọi mốc, không còn rò rỉ; giá thô cho AUC 1,0.",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "F2: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "tỷ lệ ô có bán thiếu giá tăng dần từ 0,3% (01/2022) lên 1,2% (10/2023), vượt ngưỡng 1% từ mốc 07/2023: cần báo nguồn dữ liệu.",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "F3: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "phân phối doanh thu và giá ổn định (PSI dưới 0,02), nhưng Bias% của 2 đến 3 nhóm vượt ±5 hai kỳ liền hoặc đổi dấu ở mốc 04 và 10 mỗi năm (lệch nhất thường là Lumpy và hàng Mới): lý do huấn luyện lại mỗi quý.",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "F4: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "đoạn lặp của NBH 00 chiếm 2,6 đến 5,9% ô có bán ở các mốc 2022, về 0 từ 2023.",
+                    "textStyle": {}
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

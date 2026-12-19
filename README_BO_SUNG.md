@@ -12,6 +12,11 @@ Nhánh này thêm phần mã nguồn và kết quả nhóm làm sau bản trên 
 | `thu_nghiem_toi_uu/` | `b1_thanh_phan.py` (thành phần mô hình cuối), `so_sanh_cong_bang.json` (so sánh V1/V2), `b2_hoi_quy_tuyen_tinh.py` và kết quả hồi quy tuyến tính, Ridge, Lasso (19/12) |
 | `kich_ban_bo_sung/` | Gói kịch bản bổ sung chạy 26–27/11 (12 biến thể × 3 hạt giống × 8 quý): script, hướng dẫn, bảng tổng hợp |
 | `thuc_nghiem_sota/` | Bảng thực nghiệm SOTA 16/12 (pipeline × mô hình), script bootstrap, kết quả kiểm ★S1 và bootstrap ngày 18/12 |
+| `bi_giam_sat/DS317_VN1_BI.*` | Dự án Power BI (PBIP) giám sát chất lượng dữ liệu và dự báo; `tao_pbip_bi.py` sinh lại file PBIP. Dữ liệu `du_lieu/*.parquet` tạo bằng `scripts/13_du_lieu_bi.py`; sửa tham số `ThuMucDuLieu` khi mở |
+| `bt7_bt10/ket_qua/` | Hình, `results.json`, file SQL của BT7–BT10 (bỏ `luat_san_pham.csv` 1 MB, tạo lại bằng `12_luat_ket_hop.py`) |
+| `kich_ban_bo_sung/ket_qua_gui_lai_2/` | Kết quả lần chạy kịch bản bổ sung thứ hai (28/11): bảng tổng hợp, chi tiết, kiểm tra rò rỉ, nhật ký |
+| `mo_hinh/` | Thông tin mô hình, trọng số trộn, mức quan trọng đặc trưng. File `.joblib`/`.npz` không đưa lên, tạo bằng `scripts/14_luu_mo_hinh.py` |
+| `notebooks/01_DS317.R11_DeXuat_Code_VN1.ipynb`, `outputs/de_xuat/` | Notebook giai đoạn đề xuất đề tài (đã chạy) và hình, bảng của nó |
 
 ## Chạy hồi quy tuyến tính
 

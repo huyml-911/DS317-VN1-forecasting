@@ -1,0 +1,339 @@
+{
+ "nho": {
+  "points": [
+   {
+    "unique_id": "18_177_11331",
+    "x": 4.3,
+    "y": 0.1,
+    "name": "P1",
+    "kieu_ban": "smooth",
+    "cum_kmeans": 1
+   },
+   {
+    "unique_id": "21_215_10052",
+    "x": 4.3,
+    "y": 0.0,
+    "name": "P2",
+    "kieu_ban": "smooth",
+    "cum_kmeans": 1
+   },
+   {
+    "unique_id": "37_214_1223",
+    "x": 4.0,
+    "y": 0.0,
+    "name": "P3",
+    "kieu_ban": "erratic",
+    "cum_kmeans": 1
+   },
+   {
+    "unique_id": "32_6_7268",
+    "x": 0.8,
+    "y": 0.8,
+    "name": "P4",
+    "kieu_ban": "intermittent",
+    "cum_kmeans": 2
+   },
+   {
+    "unique_id": "14_198_10831",
+    "x": 0.8,
+    "y": 0.8,
+    "name": "P5",
+    "kieu_ban": "lumpy",
+    "cum_kmeans": 2
+   },
+   {
+    "unique_id": "2_251_5404",
+    "x": 0.9,
+    "y": 0.8,
+    "name": "P6",
+    "kieu_ban": "lumpy",
+    "cum_kmeans": 2
+   },
+   {
+    "unique_id": "21_113_5466",
+    "x": 7.0,
+    "y": 0.3,
+    "name": "P7",
+    "kieu_ban": "intermittent",
+    "cum_kmeans": 3
+   },
+   {
+    "unique_id": "30_186_470",
+    "x": 2.8,
+    "y": 0.4,
+    "name": "P8",
+    "kieu_ban": "lumpy",
+    "cum_kmeans": 1
+   }
+  ],
+  "kmeans_k": 3,
+  "silhouette": [
+   {
+    "diem": "P1",
+    "cum": 1,
+    "a": 0.6486445400315577,
+    "b": 2.7073972741361767,
+    "cum_gan_nhat": 3,
+    "s": 0.7604176726378223,
+    "khoang_cach_cung_cum": [
+     0.1,
+     0.32,
+     1.53
+    ],
+    "khoang_cach_cum_gan": [
+     2.71
+    ]
+   },
+   {
+    "diem": "P2",
+    "cum": 1,
+    "a": 0.6508058232086674,
+    "b": 2.716615541441225,
+    "cum_gan_nhat": 3,
+    "s": 0.7604350658822329,
+    "khoang_cach_cung_cum": [
+     0.1,
+     0.3,
+     1.55
+    ],
+    "khoang_cach_cum_gan": [
+     2.72
+    ]
+   },
+   {
+    "diem": "P3",
+    "cum": 1,
+    "a": 0.6270462766947299,
+    "b": 3.014962686336267,
+    "cum_gan_nhat": 3,
+    "s": 0.7920218782353466,
+    "khoang_cach_cung_cum": [
+     0.32,
+     0.3,
+     1.26
+    ],
+    "khoang_cach_cum_gan": [
+     3.01
+    ]
+   },
+   {
+    "diem": "P4",
+    "cum": 2,
+    "a": 0.04999999999999999,
+    "b": 3.12441764491236,
+    "cum_gan_nhat": 1,
+    "s": 0.9839970177862047,
+    "khoang_cach_cung_cum": [
+     0.0,
+     0.1
+    ],
+    "khoang_cach_cum_gan": [
+     3.57,
+     3.59,
+     3.3,
+     2.04
+    ]
+   },
+   {
+    "diem": "P5",
+    "cum": 2,
+    "a": 0.04999999999999999,
+    "b": 3.12441764491236,
+    "cum_gan_nhat": 1,
+    "s": 0.9839970177862047,
+    "khoang_cach_cung_cum": [
+     0.0,
+     0.1
+    ],
+    "khoang_cach_cum_gan": [
+     3.57,
+     3.59,
+     3.3,
+     2.04
+    ]
+   },
+   {
+    "diem": "P6",
+    "cum": 2,
+    "a": 0.09999999999999998,
+    "b": 3.026842933366934,
+    "cum_gan_nhat": 1,
+    "s": 0.9669622764704328,
+    "khoang_cach_cung_cum": [
+     0.1,
+     0.1
+    ],
+    "khoang_cach_cum_gan": [
+     3.47,
+     3.49,
+     3.2,
+     1.94
+    ]
+   },
+   {
+    "diem": "P7",
+    "cum": 3,
+    "a": 0.0,
+    "b": 3.1600414523584175,
+    "cum_gan_nhat": 1,
+    "s": 0.0,
+    "khoang_cach_cung_cum": [],
+    "khoang_cach_cum_gan": [
+     2.71,
+     2.72,
+     3.01,
+     4.2
+    ]
+   },
+   {
+    "diem": "P8",
+    "cum": 1,
+    "a": 1.4490114625903967,
+    "b": 2.006954798256329,
+    "cum_gan_nhat": 2,
+    "s": 0.2780049337188269,
+    "khoang_cach_cung_cum": [
+     1.53,
+     1.55,
+     1.26
+    ],
+    "khoang_cach_cum_gan": [
+     2.04,
+     2.04,
+     1.94
+    ]
+   }
+  ],
+  "silhouette_tb": 0.6907294828146338,
+  "purity": 0.625,
+  "entropy": 1.0943609377704335,
+  "bang_cheo": {
+   "erratic": {
+    "1": 1,
+    "2": 0,
+    "3": 0
+   },
+   "intermittent": {
+    "1": 0,
+    "2": 1,
+    "3": 1
+   },
+   "lumpy": {
+    "1": 1,
+    "2": 2,
+    "3": 0
+   },
+   "smooth": {
+    "1": 2,
+    "2": 0,
+    "3": 0
+   }
+  },
+  "H_cum": {
+   "1": 1.5,
+   "2": 0.9182958340544896,
+   "3": -0.0
+  },
+  "centers": [
+   [
+    0.83,
+    0.8
+   ],
+   [
+    7.0,
+    0.3
+   ],
+   [
+    3.85,
+    0.12
+   ]
+  ]
+ },
+ "psi_kieu_ban": {
+  "nhom": [
+   "smooth",
+   "erratic",
+   "intermittent",
+   "lumpy"
+  ],
+  "E_moc1": [
+   0.1989,
+   0.1849,
+   0.368,
+   0.2482
+  ],
+  "A_moc4": [
+   0.2126,
+   0.1864,
+   0.3736,
+   0.2274
+  ],
+  "thanh_phan": [
+   0.0009141276217078252,
+   1.1439914113709225e-05,
+   8.466769211215308e-05,
+   0.001815399950433989
+  ],
+  "psi": 0.0028256351783676765
+ },
+ "psi_cum_kmeans": {
+  "psi": 0.008297911268340947,
+  "E": {
+   "B4 Bán ngắt quãng, quy mô nhỏ": 0.3087,
+   "B1 Chủ lực bán đều": 0.2774,
+   "B5 Bán thưa, lượng nhỏ": 0.2597,
+   "B3 Mùa vụ cuối năm": 0.0889,
+   "B2 Sản phẩm giá cao": 0.0653
+  },
+  "A": {
+   "B4 Bán ngắt quãng, quy mô nhỏ": 0.3072,
+   "B1 Chủ lực bán đều": 0.2955,
+   "B5 Bán thưa, lượng nhỏ": 0.264,
+   "B3 Mùa vụ cuối năm": 0.0657,
+   "B2 Sản phẩm giá cao": 0.0677
+  }
+ },
+ "so_sanh": {
+  "K-means, k = 5": {
+   "thoi_gian_s": 0.10594058036804199,
+   "so_cum": 5,
+   "ty_le_nhieu": 0.0,
+   "silhouette": 0.17725054117557412,
+   "davies_bouldin": 1.5982218806829944,
+   "calinski_harabasz": 1402.2989984760331,
+   "purity_vs_kieu_ban": 0.5972102387115329,
+   "entropy_vs_kieu_ban": 1.2772356964330298,
+   "ari_vs_kieu_ban": 0.29563171861081505
+  },
+  "K-means, k = 3": {
+   "thoi_gian_s": 0.11370706558227539,
+   "so_cum": 3,
+   "ty_le_nhieu": 0.0,
+   "silhouette": 0.23589178303088237,
+   "davies_bouldin": 1.823823410954943,
+   "calinski_harabasz": 1820.5461009050282,
+   "purity_vs_kieu_ban": 0.5789473684210527,
+   "entropy_vs_kieu_ban": 1.3598995889452266,
+   "ari_vs_kieu_ban": 0.30493208305206443
+  },
+  "DBSCAN, eps = 2.49, minPts = 22": {
+   "thoi_gian_s": 1.9107873439788818,
+   "so_cum": 1,
+   "ty_le_nhieu": 0.008628127696289905,
+   "purity_vs_kieu_ban": 0.3649400058530875,
+   "entropy_vs_kieu_ban": 1.9470491396379508,
+   "ari_vs_kieu_ban": 0.0
+  },
+  "DBSCAN, eps = 1.82, minPts = 22": {
+   "thoi_gian_s": 1.4405710697174072,
+   "so_cum": 2,
+   "ty_le_nhieu": 0.06773080241587576,
+   "silhouette": 0.3868439157327629,
+   "davies_bouldin": 0.7244207135893727,
+   "calinski_harabasz": 249.45893895902617,
+   "purity_vs_kieu_ban": 0.38093662088366703,
+   "entropy_vs_kieu_ban": 1.9355971710474067,
+   "ari_vs_kieu_ban": 0.002239745338564393
+  }
+ }
+}

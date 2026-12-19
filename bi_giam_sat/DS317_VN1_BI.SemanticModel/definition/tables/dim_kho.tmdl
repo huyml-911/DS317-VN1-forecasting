@@ -1,0 +1,57 @@
+table dim_kho
+	lineageTag: eb3b8892-8ac3-58e1-8f8e-c44022cee4de
+
+	column ma_kho
+		dataType: int64
+		formatString: 0
+		lineageTag: 11db3dc7-fc9c-58c2-887c-c1967669568f
+		summarizeBy: none
+		sourceColumn: ma_kho
+
+		annotation SummarizationSetBy = User
+
+	column kho
+		dataType: string
+		lineageTag: eef79465-9efb-5acf-9cbd-3617fd738e8d
+		summarizeBy: none
+		sourceColumn: kho
+
+		annotation SummarizationSetBy = User
+
+	column ma_nha_ban_hang_quan_ly
+		dataType: int64
+		formatString: 0
+		lineageTag: 79e461f8-04a4-5b57-b91d-a5cdb7c871ca
+		summarizeBy: none
+		sourceColumn: ma_nha_ban_hang_quan_ly
+
+		annotation SummarizationSetBy = User
+
+	column so_chuoi
+		dataType: int64
+		formatString: 0
+		lineageTag: ab7d055b-5e3d-55ab-83d5-d87b9c018bf9
+		summarizeBy: none
+		sourceColumn: so_chuoi
+
+		annotation SummarizationSetBy = User
+
+	column so_san_pham
+		dataType: int64
+		formatString: 0
+		lineageTag: 1b7dcdc6-f2c0-512d-9267-d9287171ef42
+		summarizeBy: none
+		sourceColumn: so_san_pham
+
+		annotation SummarizationSetBy = User
+
+	partition dim_kho = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "dim_kho.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

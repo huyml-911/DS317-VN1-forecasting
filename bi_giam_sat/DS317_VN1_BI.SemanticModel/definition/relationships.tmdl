@@ -1,0 +1,84 @@
+relationship c60a81cc-ee94-58fe-a3a5-4fd281cd986d
+	fromColumn: fact_doanh_thu.ma_tuan
+	toColumn: dim_thoi_gian.ma_tuan
+
+relationship d2fec3f6-0276-5d07-b38c-a1c0060d7570
+	fromColumn: fact_doanh_thu.ma_san_pham
+	toColumn: dim_san_pham.ma_san_pham
+
+relationship b276a0d5-633c-5bc9-94c3-9b5bc1d6bf06
+	fromColumn: fact_doanh_thu.ma_kho
+	toColumn: dim_kho.ma_kho
+
+relationship 3a889a05-950d-508f-bff4-587bb367e411
+	fromColumn: fact_doanh_thu.ma_nha_ban_hang
+	toColumn: dim_nha_ban_hang.ma_nha_ban_hang
+
+relationship 46e7d2a4-1b6a-5ede-931d-dfc04f1d3bbe
+	fromColumn: fact_doanh_thu.ma_kieu_ban
+	toColumn: dim_kieu_ban.ma_kieu_ban
+
+relationship 5482da1e-3867-54f3-abfd-cbd7d71b592b
+	fromColumn: fact_cldl.ma_tuan
+	toColumn: dim_thoi_gian.ma_tuan
+
+relationship 912b6dd6-0fc8-50e0-b373-56e687b89ef3
+	fromColumn: fact_cldl.ma_nha_ban_hang
+	toColumn: dim_nha_ban_hang.ma_nha_ban_hang
+
+relationship c690e73d-5f6b-532c-9b23-cabd299b7597
+	fromColumn: fact_cldl.ma_khia_canh
+	toColumn: dim_khia_canh.ma_khia_canh
+
+relationship d9c3b2c1-f57e-5244-a437-4df85d8c2ef4
+	fromColumn: fact_cldl.phien_ban
+	toColumn: dim_phien_ban.phien_ban
+
+relationship 3519c318-88f7-5f3a-86cf-e0fc64536cf7
+	fromColumn: cldl_cot.ma_tuan
+	toColumn: dim_thoi_gian.ma_tuan
+
+relationship 62893dc8-6087-57de-a6ea-9bda8b41d1f2
+	fromColumn: cldl_cot.ma_khia_canh
+	toColumn: dim_khia_canh.ma_khia_canh
+
+relationship e07302ae-b880-58a0-b0e3-8a41078adaff
+	fromColumn: cldl_cot.phien_ban
+	toColumn: dim_phien_ban.phien_ban
+
+relationship 3888a1df-edc5-5abe-afbc-b292bbfedf75
+	fromColumn: fact_du_bao.ma_tuan
+	toColumn: dim_thoi_gian.ma_tuan
+
+relationship 293e29e0-a8d8-5004-9418-ed7fc9665cc2
+	fromColumn: fact_du_bao.ma_san_pham
+	toColumn: dim_san_pham.ma_san_pham
+
+relationship 554c02b7-1afe-52e9-9175-ce539a32033d
+	fromColumn: fact_du_bao.ma_kho
+	toColumn: dim_kho.ma_kho
+
+relationship fb7d3ea2-bd9e-524d-969c-74e928cf0aa8
+	fromColumn: fact_du_bao.ma_nha_ban_hang
+	toColumn: dim_nha_ban_hang.ma_nha_ban_hang
+
+relationship 51cc4b9e-b10a-5273-9411-1e502c3d8c12
+	fromColumn: fact_du_bao.ma_kieu_ban
+	toColumn: dim_kieu_ban.ma_kieu_ban
+
+relationship c67c2e8d-c2f0-5feb-ac29-d58acfbf26a5
+	fromColumn: uu_tien_nhap.ma_san_pham
+	toColumn: dim_san_pham.ma_san_pham
+
+relationship db2e70bc-5f54-5b08-bb1f-074bdb9f6520
+	fromColumn: uu_tien_nhap.ma_kho
+	toColumn: dim_kho.ma_kho
+
+relationship 6a85cb1d-3861-57dd-82ea-e4db3ff078d1
+	fromColumn: uu_tien_nhap.ma_nha_ban_hang
+	toColumn: dim_nha_ban_hang.ma_nha_ban_hang
+
+relationship 6e5ad5fe-450d-5efa-9673-7c2d8caa30cb
+	fromColumn: uu_tien_nhap.ma_kieu_ban
+	toColumn: dim_kieu_ban.ma_kieu_ban
+

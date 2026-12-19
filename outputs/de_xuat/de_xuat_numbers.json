@@ -1,0 +1,1174 @@
+{
+  "quy_mo": {
+    "so_chuoi": 15053,
+    "tong_MB": 21.38
+  },
+  "cau_truc": {
+    "so_client": 46,
+    "so_warehouse": 328,
+    "so_product": 11171,
+    "so_chuoi": 15053,
+    "kho_thuoc_nhieu_client": 0,
+    "san_pham_thuoc_nhieu_client": 0,
+    "kho_moi_client_trung_vi": 3.5,
+    "kho_moi_client_max": 61,
+    "client_chi_1_kho": 14,
+    "chuoi_moi_client_trung_vi_min_max": [
+      246.0,
+      3,
+      930
+    ],
+    "chuoi_moi_kho_trung_vi_max": [
+      17.0,
+      603
+    ],
+    "san_pham_o_tu_2_kho": 2063,
+    "pct_san_pham_o_tu_2_kho": 18.5
+  },
+  "thieu": {
+    "pct_gia_trong": {
+      "Phase 0 - Price.csv": 71.76,
+      "Phase 1 - Price.csv": 56.24
+    }
+  },
+  "gia_0": {
+    "o_gia_0_co_ban": 5605,
+    "pct_o_co_ban": 0.69,
+    "so_chuoi_co_gia_0": 1657,
+    "chuoi_khong_co_gia_hop_le": 64
+  },
+  "thoi_gian": {
+    "tuan_dau": "2020-07-06",
+    "tuan_cuoi_co_gia": "2024-01-01",
+    "so_tuan_co_gia": 183,
+    "tuan_cuoi_phase2": "2024-04-01",
+    "so_tuan_huan_luyen": 131,
+    "so_tuan_kiem_tra": 52,
+    "moc_validation": [
+      "2022-01-10",
+      "2022-04-11",
+      "2022-07-11",
+      "2022-10-10"
+    ],
+    "moc_kiem_tra": [
+      "2023-01-09",
+      "2023-04-10",
+      "2023-07-10",
+      "2023-10-09"
+    ],
+    "chuoi_ban_tu_tuan_dau": 2224,
+    "chuoi_ra_mat_trong_tap_kiem_tra": 3727
+  },
+  "client0": {
+    "so_chuoi": 930,
+    "tuan_cuoi_giai_doan_phang": "2022-08-22",
+    "lich_su_bat_dau": "2022-08-29",
+    "pct_boi_so_7_truoc_cat": 86.3,
+    "pct_boi_so_7_sau_cat": 10.0,
+    "pct_boi_so_7_nha_khac": 8.3,
+    "so_dong_giai_doan_phang": 64328,
+    "pct_boi_so_7_trung_vi_theo_tuan_truoc_cat": 99.8,
+    "so_tuan_truoc_cat": 112,
+    "so_tuan_tren_90pct": 84,
+    "so_tuan_duoi_70pct": 28
+  },
+  "ro_ri_AUC": {
+    "ô giá gốc có giá trị": 1.0,
+    "giá đã điền (giá hợp lệ gần nhất) có giá trị": 0.5007
+  },
+  "gia": {
+    "phan_vi_1_10_50_90_99": [
+      2.63,
+      11.59,
+      29.99,
+      129.0,
+      1366.84
+    ],
+    "gia_trung_vi_theo_client_min_max": [
+      9.95,
+      1333.22
+    ],
+    "chenh_lech_lan": 134.0,
+    "pct_gia_toi_da_2_chu_so_thap_phan": 54.6
+  },
+  "dq_theo_tuan": {
+    "Đầy đủ": {
+      "cả bộ": 1.0,
+      "tuần thấp nhất": 1.0,
+      "trung bình các tuần": 1.0,
+      "tuần cao nhất": 1.0,
+      "số tuần dưới 0,95": 0
+    },
+    "Duy nhất": {
+      "cả bộ": 1.0,
+      "tuần thấp nhất": 1.0,
+      "trung bình các tuần": 1.0,
+      "tuần cao nhất": 1.0,
+      "số tuần dưới 0,95": 0
+    },
+    "Hợp lệ": {
+      "cả bộ": 0.9984,
+      "tuần thấp nhất": 0.9949,
+      "trung bình các tuần": 0.9985,
+      "tuần cao nhất": 0.9999,
+      "số tuần dưới 0,95": 0
+    },
+    "Nhất quán": {
+      "cả bộ": 1.0,
+      "tuần thấp nhất": 1.0,
+      "trung bình các tuần": 1.0,
+      "tuần cao nhất": 1.0,
+      "số tuần dưới 0,95": 0
+    },
+    "Kịp thời": {
+      "cả bộ": 1.0,
+      "tuần thấp nhất": 1.0,
+      "trung bình các tuần": 1.0,
+      "tuần cao nhất": 1.0,
+      "số tuần dưới 0,95": 0
+    },
+    "Chính xác (ước lượng)": {
+      "cả bộ": 0.9723,
+      "tuần thấp nhất": 0.9134,
+      "trung bình các tuần": 0.9652,
+      "tuần cao nhất": 0.9997,
+      "số tuần dưới 0,95": 91
+    }
+  },
+  "dq_theo_tuan_tuan_thap_nhat_chinh_xac": "2020-12-14",
+  "dq_theo_file": {
+    "Phase 0 - Sales.csv": {
+      "ô được xét": 2559010,
+      "Đầy đủ": 1.0,
+      "Duy nhất": 1.0,
+      "Hợp lệ": 1.0,
+      "Nhất quán": NaN,
+      "ô lỗi Hợp lệ": 0
+    },
+    "Phase 0 - Price.csv": {
+      "ô được xét": 722573,
+      "Đầy đủ": 1.0,
+      "Duy nhất": 1.0,
+      "Hợp lệ": 0.9934,
+      "Nhất quán": 1.0,
+      "ô lỗi Hợp lệ": 4755
+    },
+    "Phase 1 - Sales.csv": {
+      "ô được xét": 195689,
+      "Đầy đủ": 1.0,
+      "Duy nhất": 1.0,
+      "Hợp lệ": 1.0,
+      "Nhất quán": NaN,
+      "ô lỗi Hợp lệ": 0
+    },
+    "Phase 1 - Price.csv": {
+      "ô được xét": 85630,
+      "Đầy đủ": 1.0,
+      "Duy nhất": 1.0,
+      "Hợp lệ": 0.9901,
+      "Nhất quán": 1.0,
+      "ô lỗi Hợp lệ": 850
+    },
+    "Phase 2 - Sales.csv": {
+      "ô được xét": 195689,
+      "Đầy đủ": 1.0,
+      "Duy nhất": 1.0,
+      "Hợp lệ": 1.0,
+      "Nhất quán": NaN,
+      "ô lỗi Hợp lệ": 0
+    }
+  },
+  "o_chat_luong": "Không có dòng hay khóa trùng; 5 file có cùng 15,053 khóa. Sales không có ô trống. Price trống 71.76% (Phase 0) và 56.24% (Phase 1), đều mang nghĩa 'không áp dụng': giá trống khi và chỉ khi tuần đó không bán (AUC = 1.00, không được dùng làm biến). Lỗi thật: 5,605 ô có bán nhưng giá bằng 0 (0.69%, 1,657 chuỗi), trong đó 64 chuỗi không có giá hợp lệ nào; 2.54% ô có bán nằm trong đoạn số lặp từ 13 tuần, gần như toàn bộ của nhà bán hàng 0, có số liệu phẳng (bội số của 7) đến 2022-08-22. Đơn vị tiền: không rõ; giá trung vị theo nhà bán hàng chênh 134 lần.",
+  "o_thoi_gian": "Theo tuần, 2020-07-06 – 2024-01-01: 183 tuần có cả số lượng và giá, mọi tuần là thứ Hai, cách nhau đúng 7 ngày. Phase 2 (đến 2024-04-01) chỉ có số lượng. Huấn luyện 131 tuần đến 2023-01-02, kiểm tra 52 tuần với 4 mốc 13 tuần; validation là 4 mốc 13 tuần trong năm 2022. 2,224 chuỗi đã bán từ tuần đầu (không biết ngày ra mắt thật); 3,727 chuỗi ra mắt trong tập kiểm tra.",
+  "nhan": {
+    "so_dong_chuoi_tuan_tu_lan_ban_dau": 1615437,
+    "o_doanh_thu_uoc_luong_do_gia_0": 5605,
+    "pct_tuan_doanh_thu_0_sau_ra_mat": 50.0,
+    "doanh_thu_tuan_khi_co_ban_phan_vi_50_90_99": [
+      231.1,
+      3659.0,
+      27583.1
+    ],
+    "tong_doanh_thu_theo_nam": {
+      "2020": 164.1,
+      "2021": 371.2,
+      "2022": 451.2,
+      "2023": 517.0
+    }
+  },
+  "tap_trung": {
+    "so_chuoi_co_doanh_thu_huan_luyen": 11298,
+    "top_1_5_20_pct_chuoi": [
+      44.1,
+      73.8,
+      94.8
+    ],
+    "gini_chuoi": 0.91,
+    "top_1_5_10_client": [
+      32.0,
+      66.2,
+      86.4
+    ],
+    "client_lon_nhat": 0,
+    "top_5_20_pct_kho": [
+      69.5,
+      92.7
+    ],
+    "doanh_thu_trung_vi_mot_chuoi": 3431.0
+  },
+  "mua_vu": {
+    "chi_so_thang_khong_client0": {
+      "1": 1.06,
+      "2": 0.96,
+      "3": 0.97,
+      "4": 0.95,
+      "5": 0.93,
+      "6": 0.89,
+      "7": 0.93,
+      "8": 0.84,
+      "9": 0.82,
+      "10": 0.86,
+      "11": 1.33,
+      "12": 1.52
+    },
+    "black_friday_so_4_tuan_truoc_pct": {
+      "2020": 31.0,
+      "2021": 75.0,
+      "2022": 90.0,
+      "2023": 67.0
+    }
+  },
+  "pa1_nhan_theo_moc": [
+    {
+      "tập": "validation",
+      "mốc": "1: 2022-01-10",
+      "eligible": 4497,
+      "new": 9707,
+      "dormant": 841,
+      "no_price": 8,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 51.4,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 27.3
+    },
+    {
+      "tập": "validation",
+      "mốc": "2: 2022-04-11",
+      "eligible": 5247,
+      "new": 8726,
+      "dormant": 1072,
+      "no_price": 8,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 55.8,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 24.9
+    },
+    {
+      "tập": "validation",
+      "mốc": "3: 2022-07-11",
+      "eligible": 5987,
+      "new": 7712,
+      "dormant": 1347,
+      "no_price": 7,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 57.1,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 22.7
+    },
+    {
+      "tập": "validation",
+      "mốc": "4: 2022-10-10",
+      "eligible": 6355,
+      "new": 7072,
+      "dormant": 1619,
+      "no_price": 7,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 56.9,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 21.3
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "1: 2023-01-09",
+      "eligible": 6954,
+      "new": 6318,
+      "dormant": 1773,
+      "no_price": 8,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 56.8,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 21.3
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "2: 2023-04-10",
+      "eligible": 8168,
+      "new": 4825,
+      "dormant": 2030,
+      "no_price": 30,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 80.7,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 21.1
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "3: 2023-07-10",
+      "eligible": 9077,
+      "new": 3611,
+      "dormant": 2334,
+      "no_price": 31,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 85.4,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 21.0
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "4: 2023-10-09",
+      "eligible": 9770,
+      "new": 2534,
+      "dormant": 2716,
+      "no_price": 33,
+      "% doanh thu sau mốc ≤52 tuần (eligible)": 90.3,
+      "% doanh thu sau mốc ≤52 tuần (client 0)": 19.7
+    }
+  ],
+  "pa1_sb_moc1": [
+    {
+      "nhóm": "smooth",
+      "số chuỗi": 1383,
+      "% chuỗi": 19.9,
+      "% doanh thu 52 tuần trước mốc": 50.4,
+      "% doanh thu 52 tuần sau mốc": 50.5
+    },
+    {
+      "nhóm": "erratic",
+      "số chuỗi": 1286,
+      "% chuỗi": 18.5,
+      "% doanh thu 52 tuần trước mốc": 35.8,
+      "% doanh thu 52 tuần sau mốc": 32.5
+    },
+    {
+      "nhóm": "intermittent",
+      "số chuỗi": 2559,
+      "% chuỗi": 36.8,
+      "% doanh thu 52 tuần trước mốc": 5.0,
+      "% doanh thu 52 tuần sau mốc": 5.2
+    },
+    {
+      "nhóm": "lumpy",
+      "số chuỗi": 1726,
+      "% chuỗi": 24.8,
+      "% doanh thu 52 tuần trước mốc": 8.8,
+      "% doanh thu 52 tuần sau mốc": 11.8
+    }
+  ],
+  "pa1_baseline_validation": [
+    {
+      "baseline": "naive",
+      "nhóm": "toàn bộ",
+      "Điểm": 63.0,
+      "MAE%": 53.5,
+      "Bias%": -6.2,
+      "Điểm gộp (tham khảo)": 62.3,
+      "MAE% tổng": 12.6
+    },
+    {
+      "baseline": "naive",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 59.6,
+      "MAE%": 46.8,
+      "Bias%": 2.1,
+      "Điểm gộp (tham khảo)": 47.3,
+      "MAE% tổng": 18.8
+    },
+    {
+      "baseline": "naive",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 70.8,
+      "MAE%": 57.1,
+      "Bias%": -7.7,
+      "Điểm gộp (tham khảo)": 69.3,
+      "MAE% tổng": 17.3
+    },
+    {
+      "baseline": "TB13",
+      "nhóm": "toàn bộ",
+      "Điểm": 68.6,
+      "MAE%": 56.2,
+      "Bias%": -0.8,
+      "Điểm gộp (tham khảo)": 59.6,
+      "MAE% tổng": 16.3
+    },
+    {
+      "baseline": "TB13",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 48.2,
+      "MAE%": 42.3,
+      "Bias%": 3.3,
+      "Điểm gộp (tham khảo)": 45.2,
+      "MAE% tổng": 14.9
+    },
+    {
+      "baseline": "TB13",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 77.4,
+      "MAE%": 62.0,
+      "Bias%": -1.4,
+      "Điểm gộp (tham khảo)": 67.6,
+      "MAE% tổng": 18.9
+    },
+    {
+      "baseline": "TB52",
+      "nhóm": "toàn bộ",
+      "Điểm": 69.3,
+      "MAE%": 59.5,
+      "Bias%": -0.6,
+      "Điểm gộp (tham khảo)": 62.3,
+      "MAE% tổng": 12.5
+    },
+    {
+      "baseline": "TB52",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 49.0,
+      "MAE%": 43.2,
+      "Bias%": 3.2,
+      "Điểm gộp (tham khảo)": 45.8,
+      "MAE% tổng": 14.3
+    },
+    {
+      "baseline": "TB52",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 77.1,
+      "MAE%": 66.3,
+      "Bias%": -1.5,
+      "Điểm gộp (tham khảo)": 71.0,
+      "MAE% tổng": 15.1
+    },
+    {
+      "baseline": "seasonal naive",
+      "nhóm": "toàn bộ",
+      "Điểm": 78.0,
+      "MAE%": 71.7,
+      "Bias%": -1.2,
+      "Điểm gộp (tham khảo)": 73.7,
+      "MAE% tổng": 11.2
+    },
+    {
+      "baseline": "seasonal naive",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 64.8,
+      "MAE%": 54.1,
+      "Bias%": 0.4,
+      "Điểm gộp (tham khảo)": 54.3,
+      "MAE% tổng": 30.0
+    },
+    {
+      "baseline": "seasonal naive",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 86.9,
+      "MAE%": 78.7,
+      "Bias%": -1.6,
+      "Điểm gộp (tham khảo)": 81.2,
+      "MAE% tổng": 10.4
+    },
+    {
+      "baseline": "TSB",
+      "nhóm": "toàn bộ",
+      "Điểm": 69.5,
+      "MAE%": 55.8,
+      "Bias%": -0.4,
+      "Điểm gộp (tham khảo)": 58.9,
+      "MAE% tổng": 17.2
+    },
+    {
+      "baseline": "TSB",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 44.3,
+      "MAE%": 42.5,
+      "Bias%": 0.8,
+      "Điểm gộp (tham khảo)": 42.6,
+      "MAE% tổng": 13.7
+    },
+    {
+      "baseline": "TSB",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 79.8,
+      "MAE%": 61.6,
+      "Bias%": 0.4,
+      "Điểm gộp (tham khảo)": 65.7,
+      "MAE% tổng": 20.9
+    }
+  ],
+  "pa1_thoi_gian_baseline_giay": 0.94,
+  "pa1_theo_moc_validation": [
+    {
+      "baseline": "naive",
+      "kỳ": "2022-01-10",
+      "Điểm": 51.5,
+      "MAE%": 47.0,
+      "Bias%": 4.5,
+      "MAE% tổng": 4.6
+    },
+    {
+      "baseline": "naive",
+      "kỳ": "2022-04-11",
+      "Điểm": 48.9,
+      "MAE%": 46.9,
+      "Bias%": 2.0,
+      "MAE% tổng": 2.9
+    },
+    {
+      "baseline": "naive",
+      "kỳ": "2022-07-11",
+      "Điểm": 58.9,
+      "MAE%": 53.8,
+      "Bias%": -5.1,
+      "MAE% tổng": 9.9
+    },
+    {
+      "baseline": "naive",
+      "kỳ": "2022-10-10",
+      "Điểm": 92.5,
+      "MAE%": 66.4,
+      "Bias%": -26.1,
+      "MAE% tổng": 27.7
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2022-01-10",
+      "Điểm": 80.8,
+      "MAE%": 59.1,
+      "Bias%": 21.7,
+      "MAE% tổng": 21.7
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2022-04-11",
+      "Điểm": 47.0,
+      "MAE%": 46.4,
+      "Bias%": 0.6,
+      "MAE% tổng": 2.3
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2022-07-11",
+      "Điểm": 56.8,
+      "MAE%": 55.8,
+      "Bias%": 1.0,
+      "MAE% tổng": 9.5
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2022-10-10",
+      "Điểm": 89.8,
+      "MAE%": 63.4,
+      "Bias%": -26.4,
+      "MAE% tổng": 27.8
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2022-01-10",
+      "Điểm": 58.4,
+      "MAE%": 52.3,
+      "Bias%": 6.1,
+      "MAE% tổng": 6.1
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2022-04-11",
+      "Điểm": 59.8,
+      "MAE%": 55.2,
+      "Bias%": 4.6,
+      "MAE% tổng": 5.0
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2022-07-11",
+      "Điểm": 72.0,
+      "MAE%": 64.4,
+      "Bias%": 7.6,
+      "MAE% tổng": 10.8
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2022-10-10",
+      "Điểm": 86.8,
+      "MAE%": 66.0,
+      "Bias%": -20.9,
+      "MAE% tổng": 24.0
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2022-01-10",
+      "Điểm": 84.2,
+      "MAE%": 74.0,
+      "Bias%": 10.1,
+      "MAE% tổng": 17.2
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2022-04-11",
+      "Điểm": 73.5,
+      "MAE%": 68.7,
+      "Bias%": -4.8,
+      "MAE% tổng": 11.0
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2022-07-11",
+      "Điểm": 72.3,
+      "MAE%": 70.8,
+      "Bias%": -1.5,
+      "MAE% tổng": 7.9
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2022-10-10",
+      "Điểm": 82.0,
+      "MAE%": 73.3,
+      "Bias%": -8.7,
+      "MAE% tổng": 9.5
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2022-01-10",
+      "Điểm": 85.5,
+      "MAE%": 61.0,
+      "Bias%": 24.5,
+      "MAE% tổng": 24.5
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2022-04-11",
+      "Điểm": 47.1,
+      "MAE%": 45.1,
+      "Bias%": 1.9,
+      "MAE% tổng": 2.9
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2022-07-11",
+      "Điểm": 55.4,
+      "MAE%": 54.1,
+      "Bias%": -1.2,
+      "MAE% tổng": 9.3
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2022-10-10",
+      "Điểm": 90.0,
+      "MAE%": 63.0,
+      "Bias%": -27.0,
+      "MAE% tổng": 28.2
+    }
+  ],
+  "pa1_baseline_kiem_tra_tham_khao": [
+    {
+      "baseline": "naive",
+      "nhóm": "toàn bộ",
+      "Điểm": 65.4,
+      "MAE%": 55.7,
+      "Bias%": -0.4,
+      "Điểm gộp (tham khảo)": 56.7,
+      "MAE% tổng": 13.5
+    },
+    {
+      "baseline": "naive",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 70.0,
+      "MAE%": 55.8,
+      "Bias%": 4.7,
+      "Điểm gộp (tham khảo)": 60.3,
+      "MAE% tổng": 26.6
+    },
+    {
+      "baseline": "naive",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 68.1,
+      "MAE%": 55.6,
+      "Bias%": -1.8,
+      "Điểm gộp (tham khảo)": 58.1,
+      "MAE% tổng": 13.1
+    },
+    {
+      "baseline": "TB13",
+      "nhóm": "toàn bộ",
+      "Điểm": 65.5,
+      "MAE%": 57.2,
+      "Bias%": 2.6,
+      "Điểm gộp (tham khảo)": 59.5,
+      "MAE% tổng": 11.9
+    },
+    {
+      "baseline": "TB13",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 55.0,
+      "MAE%": 49.6,
+      "Bias%": 0.9,
+      "Điểm gộp (tham khảo)": 50.2,
+      "MAE% tổng": 24.7
+    },
+    {
+      "baseline": "TB13",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 68.9,
+      "MAE%": 59.3,
+      "Bias%": 3.2,
+      "Điểm gộp (tham khảo)": 62.0,
+      "MAE% tổng": 12.2
+    },
+    {
+      "baseline": "TB52",
+      "nhóm": "toàn bộ",
+      "Điểm": 68.5,
+      "MAE%": 64.1,
+      "Bias%": 3.4,
+      "Điểm gộp (tham khảo)": 67.2,
+      "MAE% tổng": 11.2
+    },
+    {
+      "baseline": "TB52",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 53.1,
+      "MAE%": 49.8,
+      "Bias%": 1.1,
+      "Điểm gộp (tham khảo)": 50.8,
+      "MAE% tổng": 24.4
+    },
+    {
+      "baseline": "TB52",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 73.4,
+      "MAE%": 67.9,
+      "Bias%": 4.1,
+      "Điểm gộp (tham khảo)": 71.7,
+      "MAE% tổng": 11.7
+    },
+    {
+      "baseline": "seasonal naive",
+      "nhóm": "toàn bộ",
+      "Điểm": 82.2,
+      "MAE%": 75.8,
+      "Bias%": 4.0,
+      "Điểm gộp (tham khảo)": 80.4,
+      "MAE% tổng": 9.5
+    },
+    {
+      "baseline": "seasonal naive",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 58.1,
+      "MAE%": 53.3,
+      "Bias%": 1.0,
+      "Điểm gộp (tham khảo)": 54.3,
+      "MAE% tổng": 25.2
+    },
+    {
+      "baseline": "seasonal naive",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 88.9,
+      "MAE%": 81.9,
+      "Bias%": 4.7,
+      "Điểm gộp (tham khảo)": 87.4,
+      "MAE% tổng": 8.1
+    },
+    {
+      "baseline": "TSB",
+      "nhóm": "toàn bộ",
+      "Điểm": 70.3,
+      "MAE%": 58.6,
+      "Bias%": 5.7,
+      "Điểm gộp (tham khảo)": 63.7,
+      "MAE% tổng": 15.0
+    },
+    {
+      "baseline": "TSB",
+      "nhóm": "nhà bán hàng 0",
+      "Điểm": 57.8,
+      "MAE%": 51.4,
+      "Bias%": 6.4,
+      "Điểm gộp (tham khảo)": 57.5,
+      "MAE% tổng": 26.2
+    },
+    {
+      "baseline": "TSB",
+      "nhóm": "45 nhà còn lại",
+      "Điểm": 74.5,
+      "MAE%": 60.6,
+      "Bias%": 5.7,
+      "Điểm gộp (tham khảo)": 65.4,
+      "MAE% tổng": 15.5
+    }
+  ],
+  "pa1_theo_moc_kiem_tra": [
+    {
+      "baseline": "naive",
+      "kỳ": "2023-01-09",
+      "Điểm": 83.0,
+      "MAE%": 64.3,
+      "Bias%": 18.6,
+      "MAE% tổng": 18.6
+    },
+    {
+      "baseline": "naive",
+      "kỳ": "2023-04-10",
+      "Điểm": 50.3,
+      "MAE%": 50.1,
+      "Bias%": -0.2,
+      "MAE% tổng": 5.8
+    },
+    {
+      "baseline": "naive",
+      "kỳ": "2023-07-10",
+      "Điểm": 53.8,
+      "MAE%": 52.9,
+      "Bias%": -1.0,
+      "MAE% tổng": 9.3
+    },
+    {
+      "baseline": "naive",
+      "kỳ": "2023-10-09",
+      "Điểm": 74.4,
+      "MAE%": 55.4,
+      "Bias%": -19.0,
+      "MAE% tổng": 19.4
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2023-01-09",
+      "Điểm": 82.7,
+      "MAE%": 68.2,
+      "Bias%": 14.5,
+      "MAE% tổng": 14.6
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2023-04-10",
+      "Điểm": 60.8,
+      "MAE%": 53.5,
+      "Bias%": 7.3,
+      "MAE% tổng": 8.2
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2023-07-10",
+      "Điểm": 52.5,
+      "MAE%": 49.2,
+      "Bias%": -3.3,
+      "MAE% tổng": 8.7
+    },
+    {
+      "baseline": "TB13",
+      "kỳ": "2023-10-09",
+      "Điểm": 66.1,
+      "MAE%": 58.1,
+      "Bias%": -8.0,
+      "MAE% tổng": 15.3
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2023-01-09",
+      "Điểm": 63.9,
+      "MAE%": 62.2,
+      "Bias%": -1.7,
+      "MAE% tổng": 6.1
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2023-04-10",
+      "Điểm": 76.2,
+      "MAE%": 67.0,
+      "Bias%": 9.2,
+      "MAE% tổng": 9.5
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2023-07-10",
+      "Điểm": 69.2,
+      "MAE%": 62.8,
+      "Bias%": 6.4,
+      "MAE% tổng": 12.9
+    },
+    {
+      "baseline": "TB52",
+      "kỳ": "2023-10-09",
+      "Điểm": 64.5,
+      "MAE%": 64.2,
+      "Bias%": -0.3,
+      "MAE% tổng": 15.7
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2023-01-09",
+      "Điểm": 73.9,
+      "MAE%": 72.8,
+      "Bias%": -1.1,
+      "MAE% tổng": 5.9
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2023-04-10",
+      "Điểm": 78.7,
+      "MAE%": 75.0,
+      "Bias%": 3.7,
+      "MAE% tổng": 5.9
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2023-07-10",
+      "Điểm": 78.1,
+      "MAE%": 74.4,
+      "Bias%": -3.7,
+      "MAE% tổng": 7.3
+    },
+    {
+      "baseline": "seasonal naive",
+      "kỳ": "2023-10-09",
+      "Điểm": 98.3,
+      "MAE%": 81.2,
+      "Bias%": 17.1,
+      "MAE% tổng": 17.9
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2023-01-09",
+      "Điểm": 101.0,
+      "MAE%": 75.2,
+      "Bias%": 25.8,
+      "MAE% tổng": 25.8
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2023-04-10",
+      "Điểm": 62.0,
+      "MAE%": 52.9,
+      "Bias%": 9.1,
+      "MAE% tổng": 9.4
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2023-07-10",
+      "Điểm": 51.1,
+      "MAE%": 49.8,
+      "Bias%": -1.3,
+      "MAE% tổng": 9.2
+    },
+    {
+      "baseline": "TSB",
+      "kỳ": "2023-10-09",
+      "Điểm": 67.0,
+      "MAE%": 56.4,
+      "Bias%": -10.6,
+      "MAE% tổng": 15.5
+    }
+  ],
+  "pa2_chon_k": [
+    {
+      "k": 3,
+      "silhouette": 0.169,
+      "Davies-Bouldin": 1.78,
+      "cụm nhỏ nhất (% chuỗi)": 16.4
+    },
+    {
+      "k": 4,
+      "silhouette": 0.186,
+      "Davies-Bouldin": 1.69,
+      "cụm nhỏ nhất (% chuỗi)": 8.8
+    },
+    {
+      "k": 5,
+      "silhouette": 0.196,
+      "Davies-Bouldin": 1.59,
+      "cụm nhỏ nhất (% chuỗi)": 8.3
+    },
+    {
+      "k": 6,
+      "silhouette": 0.186,
+      "Davies-Bouldin": 1.61,
+      "cụm nhỏ nhất (% chuỗi)": 7.7
+    },
+    {
+      "k": 7,
+      "silhouette": 0.162,
+      "Davies-Bouldin": 1.54,
+      "cụm nhỏ nhất (% chuỗi)": 5.5
+    },
+    {
+      "k": 8,
+      "silhouette": 0.173,
+      "Davies-Bouldin": 1.5,
+      "cụm nhỏ nhất (% chuỗi)": 3.6
+    }
+  ],
+  "pa2_thoi_gian_giay": 14.3,
+  "pa2_ho_so_k5": [
+    {
+      "cụm": 2,
+      "số_chuỗi": 2198,
+      "tỷ_lệ_tuần_0": 0.05,
+      "q4_share": 0.25,
+      "giá_trung_vị": 24.99,
+      "% chuỗi": 31.6,
+      "% doanh thu trước mốc": 69.7,
+      "% doanh thu sau mốc": 76.5
+    },
+    {
+      "cụm": 1,
+      "số_chuỗi": 576,
+      "tỷ_lệ_tuần_0": 0.25,
+      "q4_share": 0.2,
+      "giá_trung_vị": 279.0,
+      "% chuỗi": 8.3,
+      "% doanh thu trước mốc": 23.5,
+      "% doanh thu sau mốc": 13.7
+    },
+    {
+      "cụm": 4,
+      "số_chuỗi": 574,
+      "tỷ_lệ_tuần_0": 0.45,
+      "q4_share": 0.68,
+      "giá_trung_vị": 22.21,
+      "% chuỗi": 8.3,
+      "% doanh thu trước mốc": 5.1,
+      "% doanh thu sau mốc": 7.5
+    },
+    {
+      "cụm": 0,
+      "số_chuỗi": 2652,
+      "tỷ_lệ_tuần_0": 0.58,
+      "q4_share": 0.26,
+      "giá_trung_vị": 28.0,
+      "% chuỗi": 38.1,
+      "% doanh thu trước mốc": 1.5,
+      "% doanh thu sau mốc": 2.1
+    },
+    {
+      "cụm": 3,
+      "số_chuỗi": 954,
+      "tỷ_lệ_tuần_0": 0.9,
+      "q4_share": 0.0,
+      "giá_trung_vị": 31.76,
+      "% chuỗi": 13.7,
+      "% doanh thu trước mốc": 0.1,
+      "% doanh thu sau mốc": 0.4
+    }
+  ],
+  "pa2_ari_SB_vs_KMeans_moc1": 0.24,
+  "pa2_on_dinh": [
+    {
+      "cặp mốc": "2023-01-09 → 2023-04-10",
+      "chuỗi ở cả hai mốc": 6593,
+      "% đổi nhãn Syntetos–Boylan": 8.3,
+      "% đổi nhãn K-means": 15.0,
+      "ARI Syntetos–Boylan": 0.8,
+      "ARI K-means": 0.68
+    },
+    {
+      "cặp mốc": "2023-04-10 → 2023-07-10",
+      "chuỗi ở cả hai mốc": 7736,
+      "% đổi nhãn Syntetos–Boylan": 9.1,
+      "% đổi nhãn K-means": 14.2,
+      "ARI Syntetos–Boylan": 0.78,
+      "ARI K-means": 0.7
+    },
+    {
+      "cặp mốc": "2023-07-10 → 2023-10-09",
+      "chuỗi ở cả hai mốc": 8472,
+      "% đổi nhãn Syntetos–Boylan": 7.8,
+      "% đổi nhãn K-means": 13.4,
+      "ARI Syntetos–Boylan": 0.81,
+      "ARI K-means": 0.72
+    }
+  ],
+  "pa3_nhan": [
+    {
+      "tập": "validation",
+      "mốc": "2022-01-10",
+      "số chuỗi": 7911,
+      "ngung_ban = 1": 1773,
+      "% ngung_ban": 22.4,
+      "AUC của zero_run": 0.913
+    },
+    {
+      "tập": "validation",
+      "mốc": "2022-04-11",
+      "số chuỗi": 8539,
+      "ngung_ban = 1": 2133,
+      "% ngung_ban": 25.0,
+      "AUC của zero_run": 0.918
+    },
+    {
+      "tập": "validation",
+      "mốc": "2022-07-11",
+      "số chuỗi": 9306,
+      "ngung_ban = 1": 2392,
+      "% ngung_ban": 25.7,
+      "AUC của zero_run": 0.922
+    },
+    {
+      "tập": "validation",
+      "mốc": "2022-10-10",
+      "số chuỗi": 10118,
+      "ngung_ban = 1": 2577,
+      "% ngung_ban": 25.5,
+      "AUC của zero_run": 0.913
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "2023-01-09",
+      "số chuỗi": 11275,
+      "ngung_ban = 1": 2978,
+      "% ngung_ban": 26.4,
+      "AUC của zero_run": 0.922
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "2023-04-10",
+      "số chuỗi": 12387,
+      "ngung_ban = 1": 3495,
+      "% ngung_ban": 28.2,
+      "AUC của zero_run": 0.918
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "2023-07-10",
+      "số chuỗi": 13673,
+      "ngung_ban = 1": 3805,
+      "% ngung_ban": 27.8,
+      "AUC của zero_run": 0.913
+    },
+    {
+      "tập": "kiểm tra",
+      "mốc": "2023-10-09",
+      "số chuỗi": 14969,
+      "ngung_ban = 1": 4494,
+      "% ngung_ban": 30.0,
+      "AUC của zero_run": 0.917
+    }
+  ],
+  "pa3_quy_tac_validation": [
+    {
+      "quy tắc": "zero_run ≥ 4",
+      "precision": 0.619,
+      "recall": 0.875,
+      "F1": 0.725,
+      "% chuỗi bị gắn ngừng": 35.0
+    },
+    {
+      "quy tắc": "zero_run ≥ 8",
+      "precision": 0.708,
+      "recall": 0.771,
+      "F1": 0.738,
+      "% chuỗi bị gắn ngừng": 27.0
+    },
+    {
+      "quy tắc": "zero_run ≥ 13",
+      "precision": 0.765,
+      "recall": 0.667,
+      "F1": 0.712,
+      "% chuỗi bị gắn ngừng": 21.6
+    },
+    {
+      "quy tắc": "zero_run ≥ 26",
+      "precision": 0.834,
+      "recall": 0.467,
+      "F1": 0.599,
+      "% chuỗi bị gắn ngừng": 13.9
+    }
+  ],
+  "pa3_AUC_zero_run_validation": 0.917,
+  "thong_tin_chay": {
+    "thoi_diem": "2026-10-18T08:38:04",
+    "python": "3.13.16",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "tong_thoi_gian_giay": 57.4
+  }
+}

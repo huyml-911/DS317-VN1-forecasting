@@ -1,0 +1,15 @@
+luật,vi phạm,tổng kiểm tra,khía cạnh,%
+R1 sales < 0,0,2754699,Hợp lệ,0.0
+R2 sales không nguyên,0,2754699,Hợp lệ,0.0
+R3 giá ≤ 0 khi có bán,5605,808203,Hợp lệ,0.69
+R4 có giá khi sales = 0,0,1946496,Nhất quán,0.0
+R5 giá trống khi có bán,0,808203,Nhất quán,0.0
+"R6 cùng sản phẩm, cùng tuần, giá chênh >10 lần giữa các kho",3357,108983,"Nhất quán, Chính xác",3.08
+R7 giá nhảy >10 lần so với tuần liền trước,351,669492,Chính xác,0.05
+R8 sales >20 lần trung vị các tuần có bán,1495,808203,Chính xác,0.18
+R9 sales lặp y hệt từ 13 tuần liên tiếp,20557,808203,Chính xác,2.54
+R10 tuần không cách nhau đúng 7 ngày (cả 3 phase),0,195,Kịp thời,0.0
+R11 tên cột tuần không phải thứ Hai,0,196,Kịp thời,0.0
+R12 khóa khác nhau giữa các file,0,5,Nhất quán,0.0
+R13 khóa trùng trong một file,0,75265,Duy nhất,0.0
+R14 chuỗi không bán gì trong Phase 0 + 1,0,15053,Đầy đủ,0.0

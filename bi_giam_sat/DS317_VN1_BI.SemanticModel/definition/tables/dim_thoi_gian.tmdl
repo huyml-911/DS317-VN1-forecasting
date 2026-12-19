@@ -1,0 +1,113 @@
+table dim_thoi_gian
+	lineageTag: 2123a0ca-3bc8-5296-a230-88f3a9af9a52
+
+	column ma_tuan
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: f5d99eae-3f1f-5a75-aea9-e9837253887d
+		summarizeBy: none
+		sourceColumn: ma_tuan
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column nam
+		dataType: int64
+		formatString: 0
+		lineageTag: a564b5e1-fa10-5569-a37d-e48db102e4c9
+		summarizeBy: none
+		sourceColumn: nam
+
+		annotation SummarizationSetBy = User
+
+	column quy
+		dataType: int64
+		formatString: 0
+		lineageTag: 8ad42674-c674-56a3-b737-a33212780cf6
+		summarizeBy: none
+		sourceColumn: quy
+
+		annotation SummarizationSetBy = User
+
+	column ten_quy
+		dataType: string
+		lineageTag: f5f124fb-ff58-5013-a44b-55e0063d8ce4
+		summarizeBy: none
+		sourceColumn: ten_quy
+		sortByColumn: quy
+
+		annotation SummarizationSetBy = User
+
+	column thang
+		dataType: int64
+		formatString: 0
+		lineageTag: 14894638-7c5c-59d0-91ba-ed3a58b4cb68
+		summarizeBy: none
+		sourceColumn: thang
+
+		annotation SummarizationSetBy = User
+
+	column ten_thang
+		dataType: string
+		lineageTag: 056a051e-9640-512a-b602-347b081303cb
+		summarizeBy: none
+		sourceColumn: ten_thang
+		sortByColumn: thang
+
+		annotation SummarizationSetBy = User
+
+	column tuan_iso
+		dataType: int64
+		formatString: 0
+		lineageTag: da8eeca3-2bed-52f6-a20e-09f5e8c539c5
+		summarizeBy: none
+		sourceColumn: tuan_iso
+
+		annotation SummarizationSetBy = User
+
+	column la_cao_diem
+		dataType: int64
+		formatString: 0
+		lineageTag: ccdb569f-659a-5df0-8fc7-fbad269d7403
+		summarizeBy: none
+		sourceColumn: la_cao_diem
+
+		annotation SummarizationSetBy = User
+
+	column ky_du_bao
+		dataType: string
+		lineageTag: 9c56cb47-3aa0-53e5-a51b-3c84297ab77d
+		summarizeBy: none
+		sourceColumn: ky_du_bao
+
+		annotation SummarizationSetBy = User
+
+	column so_thu_tu_tuan
+		dataType: int64
+		formatString: 0
+		lineageTag: e8428720-2ef4-55b6-9298-4838ddb24730
+		summarizeBy: none
+		sourceColumn: so_thu_tu_tuan
+
+		annotation SummarizationSetBy = User
+
+	column la_tuong_lai
+		dataType: int64
+		formatString: 0
+		lineageTag: 9ca16d82-9bb5-5264-99eb-a679ef626c8a
+		summarizeBy: none
+		sourceColumn: la_tuong_lai
+
+		annotation SummarizationSetBy = User
+
+	partition dim_thoi_gian = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "dim_thoi_gian.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

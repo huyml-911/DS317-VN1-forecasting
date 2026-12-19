@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "9e6e2a24e9b75dd9a0ff",
+  "position": {
+    "x": 16,
+    "y": 2,
+    "z": 0,
+    "height": 64,
+    "width": 870,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Chỉ số kiểu AccTEMPO: dữ liệu có phù hợp cho dự báo không",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "15pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "M3 = Sperf^0,6 · Ssan+^0,4 cho mỗi (phiên bản, mô hình, mốc); M2 gộp theo mô hình; M1 = Σ wp · M2 với wp = 0,4; 0,3; 0,2; 0,1.",
+                    "textStyle": {
+                      "fontSize": "9pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
