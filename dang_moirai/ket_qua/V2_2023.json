@@ -1,0 +1,1 @@
+{"job": "V2_2023", "o_ft": 131, "origins": [131, 144, 157, 170], "stats": {"row": "V2", "o": 131, "n_tap_hoc": 8159, "n_val": 5772, "n_ctx": 11326}, "giay_huan_luyen": 5827.051829576492, "ckpt": "epoch=13-step=1400.ckpt", "cfg": {"N_GPU": 2, "MICRO_BATCH": 32, "ACCUM": 8, "BATCHES_PER_EPOCH": 100, "MAX_EPOCHS": 25, "PATIENCE": 5, "SEED": 0}}

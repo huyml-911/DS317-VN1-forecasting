@@ -1,0 +1,1 @@
+{"job": "S1_2022", "o_ft": 79, "origins": [79, 92, 105, 118], "stats": {"row": "S1", "o": 79, "n_loc_T1": 12314, "n_tap_hoc": 2739, "window": [0, 79], "n_ctx": 7919}, "giay_huan_luyen": 6755.7142124176025, "ckpt": "epoch=19-step=2000.ckpt", "cfg": {"N_GPU": 2, "MICRO_BATCH": 32, "ACCUM": 8, "BATCHES_PER_EPOCH": 100, "MAX_EPOCHS": 25, "PATIENCE": 5, "SEED": 0}}
