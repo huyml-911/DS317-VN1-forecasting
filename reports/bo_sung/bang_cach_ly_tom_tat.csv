@@ -1,0 +1,7 @@
+﻿luat,noi_dung,so_o,so_chuoi,pct_o_co_ban,xu_ly_trong_pipeline
+R3,Giá ≤ 0 ở tuần có bán,5605,1657,0.6935138820321133,"Coi là thiếu, điền bằng giá hợp lệ gần nhất của chuỗi"
+R6,"Cùng sản phẩm, cùng tuần, giá chênh > 10 lần giữa các chuỗi",25874,557,3.2014234047634074,"Giữ nguyên, chỉ theo dõi"
+R7,Giá nhảy > 10 lần so với tuần liền trước,354,232,0.04380087675992294,"Giữ nguyên, chỉ theo dõi"
+R8,Số lượng > 20 lần trung vị các tuần có bán của chuỗi,1495,547,0.18497827897199093,"Giữ nguyên, gắn cờ is_spike"
+R9,Số lượng lặp lại y hệt ≥ 13 tuần liên tiếp,20557,374,2.543544134332587,Nhà bán hàng 0: cắt khỏi lịch sử và tập chấm (đang thử cách khác)
+Tổng (ô khác nhau),Ô vi phạm ít nhất một luật,38961,2745,4.820694800687451,

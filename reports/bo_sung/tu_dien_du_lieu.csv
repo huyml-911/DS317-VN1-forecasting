@@ -1,0 +1,78 @@
+﻿bang,cot,y_nghia,kieu,thoi_diem_biet,dung_lam_dac_trung
+Thô: Phase 0 - Sales.csv,"Client, Warehouse, Product","Khóa chuỗi: nhà bán hàng, kho, sản phẩm",số nguyên,Khóa,Không
+Thô: Phase 0 - Sales.csv,"<thứ Hai đầu tuần> (170 cột, 2020-07-06 → 2023-10-02)",Số lượng bán trong tuần,số nguyên ≥ 0,Cuối tuần đó,Qua đặc trưng tính sẵn
+Thô: Phase 0 - Price.csv,<thứ Hai đầu tuần> (170 cột),Giá bán trung bình tuần; trống khi không bán,số thực,Cuối tuần đó,Không dùng trực tiếp: ô trống trùng với tuần không bán nên lộ đáp án
+Thô: Phase 1 - Sales.csv / Price.csv,"<thứ Hai đầu tuần> (13 cột, 2023-10-09 → 2024-01-01)","Như Phase 0, 13 tuần tiếp theo",,Cuối tuần đó,Như Phase 0
+Thô: Phase 2 - Sales.csv,"<thứ Hai đầu tuần> (13 cột, 2024-01-08 → 2024-04-01)","Số lượng bán, không có giá; đáp án của cuộc thi",số nguyên ≥ 0,Cuối tuần đó,Chỉ dùng để chấm bài toán của cuộc thi
+Sạch: clean/vn1_long.parquet,client,Mã nhà bán hàng,số nguyên,Khóa,Có (dạng nhóm)
+Sạch: clean/vn1_long.parquet,warehouse,Mã kho,số nguyên,Khóa,Qua đặc trưng cấp kho
+Sạch: clean/vn1_long.parquet,product,Mã sản phẩm,số nguyên,Khóa,Qua đặc trưng cấp sản phẩm
+Sạch: clean/vn1_long.parquet,unique_id,Mã chuỗi = client_warehouse_product,chuỗi ký tự,Khóa,Không
+Sạch: clean/vn1_long.parquet,week,Thứ Hai đầu tuần,ngày,Biết trước (lịch),Qua tuần trong năm
+Sạch: clean/vn1_long.parquet,sales,Số lượng bán,số nguyên,Cuối tuần đó,Qua đặc trưng tính sẵn
+Sạch: clean/vn1_long.parquet,price_raw,"Giá gốc, trống khi không bán; 0 khi có bán được coi là thiếu",số thực,Cuối tuần đó,Không (trống ⇔ không bán)
+Sạch: clean/vn1_long.parquet,price,Giá đã điền: forward fill rồi backward fill trong chuỗi,số thực,"Tại mốc o; riêng chuỗi chưa có giá hợp lệ trước o thì giá lấy từ tuần sau o (điền ngược, 0,14% dòng huấn luyện)",Qua đặc trưng giá
+Sạch: clean/vn1_long.parquet,revenue,Doanh thu = sales × price (biến mục tiêu),số thực,Cuối tuần đó,Là mục tiêu; quá khứ dùng làm đặc trưng
+Sạch: clean/vn1_long.parquet,first_sale_week,Tuần bán đầu tiên của chuỗi,ngày,Từ tuần bán đầu tiên,Qua tuổi chuỗi
+Sạch: clean/vn1_long.parquet,weeks_since_first_sale,Số tuần kể từ lần bán đầu,số nguyên,Cuối tuần đó,Qua tuổi chuỗi
+Sạch: clean/vn1_long.parquet,zero_run,Số tuần liên tiếp bằng 0 ngay trước tuần hiện tại,số nguyên,Đầu tuần đó,Có (tính lại tại mốc)
+Sạch: clean/vn1_long.parquet,is_spike,Đột biến: sales > 20 × trung vị các tuần có bán trong 131 tuần đầu,đúng/sai,Sau 2023-01-02 (dùng trung vị của 131 tuần đầu),"Không, chỉ là cờ"
+Sạch: clean/vn1_long.parquet,price_was_zero,Giá ≤ 0 khi có bán,đúng/sai,Cuối tuần đó,"Không, chỉ là cờ"
+Sạch: clean/vn1_long.parquet,is_test,Tuần thuộc 52 tuần cuối (tập kiểm tra),đúng/sai,Theo thiết kế chia tập,Không
+Sạch: clean/vn1_long.parquet,is_flat_period,Tuần thuộc giai đoạn phẳng của nhà bán hàng 0 (đến 2022-08-22),đúng/sai,Sau 2022-08-29; các mốc xác thực trước ngày này dùng thông tin này sớm hơn thực tế,Không; dùng để cắt lịch sử và bỏ khỏi tập chấm
+Sạch: clean/vn1_long.parquet,history_start_week,Tuần đầu của lịch sử dùng được (sau giai đoạn phẳng),ngày,Như is_flat_period,Không; dùng để cắt lịch sử
+Đặc trưng mô hình (07_forecast_v2.py),age,Số tuần lịch sử dùng được của chuỗi (tối đa 156),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),zero_run,Số tuần liên tiếp không bán tính đến mốc,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),group,"Nhóm kiểu nhu cầu tại mốc (Syntetos–Boylan, mới, không giá)",số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),client,Mã nhà bán hàng,số thực,Khóa,"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),log_scale,"log(1 + mức doanh thu 13 tuần gần nhất), dùng để chuẩn hóa",số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),last,Doanh thu tuần gần nhất ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),m4,Doanh thu trung bình 4 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),m13,Trung bình 13 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),m26,Trung bình 26 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),m52,Trung bình 52 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),max13,Doanh thu lớn nhất 13 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),nz4,Tỷ lệ tuần có bán trong 4 tuần,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),nz13,Tỷ lệ tuần có bán trong 13 tuần,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),nz52,Tỷ lệ tuần có bán trong 52 tuần,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),adi,Khoảng cách trung bình giữa hai lần bán (ADI),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),cv2,Bình phương hệ số biến thiên của lượng bán khi có bán (CV²),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),q4_share,Tỷ trọng doanh thu quý 4 trong 52 tuần,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),log_price,log(giá tuần gần nhất),số thực,"Tại mốc o; riêng chuỗi chưa có giá hợp lệ trước o thì giá lấy từ tuần sau o (điền ngược, 0,14% dòng huấn luyện)","Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),price_rel,Giá gần nhất ÷ trung vị giá các tuần có bán,số thực,"Tại mốc o; riêng chuỗi chưa có giá hợp lệ trước o thì giá lấy từ tuần sau o (điền ngược, 0,14% dòng huấn luyện)","Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),lag2,Doanh thu tuần o−2 ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),lag3,Doanh thu tuần o−3 ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),lag4,Doanh thu tuần o−4 ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),m8,Trung bình 8 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),std13,Độ lệch chuẩn 13 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),max52,Lớn nhất 52 tuần ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),trend_4_13,log(m4 ÷ m13): đà ngắn hạn,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),trend_13_52,log(m13 ÷ m52): đà dài hạn,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),nz26,Tỷ lệ tuần có bán trong 26 tuần,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),price_chg,log(giá gần nhất ÷ giá trung bình 13 tuần),số thực,"Tại mốc o; riêng chuỗi chưa có giá hợp lệ trước o thì giá lấy từ tuần sau o (điền ngược, 0,14% dòng huấn luyện)","Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),flag_q4,Cờ mùa vụ cuối năm: q4_share ≥ 40%,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),client_log13,log(1 + doanh thu 13 tuần của nhà bán hàng),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),client_mom_4_13,Đà ngắn hạn của nhà bán hàng: log(4 tuần ÷ 13 tuần),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),client_mom_13_52,Đà dài hạn của nhà bán hàng: log(13 tuần ÷ 52 tuần),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),client_n,Số chuỗi đang hoạt động của nhà bán hàng,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),client_share,Tỷ trọng của chuỗi trong doanh thu 13 tuần của nhà bán hàng,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),wh_log13,log(1 + doanh thu 13 tuần của kho),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),wh_mom_4_13,Đà ngắn hạn của kho: log(4 tuần ÷ 13 tuần),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),wh_mom_13_52,Đà dài hạn của kho: log(13 tuần ÷ 52 tuần),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),wh_n,Số chuỗi đang hoạt động của kho,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),wh_share,Tỷ trọng của chuỗi trong doanh thu 13 tuần của kho,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),prod_log13,log(1 + doanh thu 13 tuần của sản phẩm),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),prod_mom_4_13,Đà ngắn hạn của sản phẩm: log(4 tuần ÷ 13 tuần),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),prod_mom_13_52,Đà dài hạn của sản phẩm: log(13 tuần ÷ 52 tuần),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),prod_n,Số chuỗi đang hoạt động của sản phẩm,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),prod_share,Tỷ trọng của chuỗi trong doanh thu 13 tuần của sản phẩm,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),prod_sibling_level,Mức bán của cùng sản phẩm ở các kho khác ÷ mức chuẩn hóa,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),season_own_h13,Doanh thu 13 tuần cùng kỳ năm trước ÷ mức nền năm trước,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),h,Tầm dự báo: tuần thứ mấy trong quý tới (1–13),số thực,Biết trước (lịch),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),woy,Tuần trong năm của tuần cần dự báo,số thực,Biết trước (lịch),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),is_bf,Tuần 47–48 (Black Friday),số thực,Biết trước (lịch),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),season_global,Hệ số mùa vụ toàn bộ từ cùng kỳ năm trước,số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),season_client,Hệ số mùa vụ của nhà bán hàng (co về toàn bộ),số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, bản đầu"
+Đặc trưng mô hình (07_forecast_v2.py),season_own,"Hệ số mùa vụ của chính chuỗi, 3 tuần quanh cùng kỳ năm trước",số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),season_global_2y,"Hệ số mùa vụ toàn bộ, trung bình hai năm",số thực,Tại mốc o (chỉ dùng các tuần trước o),"Có, thêm ở bản cải tiến"
+Đặc trưng mô hình (07_forecast_v2.py),y (mục tiêu),Doanh thu tuần o+h−1 ÷ mức chuẩn hóa,số thực,Cuối tuần o+h−1 (tương lai so với mốc),Là nhãn

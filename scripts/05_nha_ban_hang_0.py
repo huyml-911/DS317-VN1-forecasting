@@ -18,7 +18,7 @@ import pandas as pd
 from matplotlib.colors import ListedColormap
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW = os.path.join(ROOT, "raw")
+RAW = os.environ.get("VN1_DATA_DIR") or next((p for p in (os.path.join(ROOT, "raw"), os.path.join(ROOT, "..", "data", "raw", "vn1-forecasting")) if os.path.isdir(p)), os.path.join(ROOT, "raw"))  # raw/ trong repo, hoặc data dùng chung của VN1
 OUT = os.path.join(ROOT, "reports", "dq")
 KEYS = ["Client", "Warehouse", "Product"]
 MIN_RUN, N_TRAIN, SELLER = 13, 131, 0

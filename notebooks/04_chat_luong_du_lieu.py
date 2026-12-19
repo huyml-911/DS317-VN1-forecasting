@@ -31,7 +31,8 @@ from IPython.display import Markdown, display
 
 warnings.filterwarnings("ignore")
 ROOT = os.path.abspath(os.path.join(os.getcwd(), "..")) if os.path.basename(os.getcwd()) == "notebooks" else os.getcwd()
-RAW, CLEAN, OUT = os.path.join(ROOT, "raw"), os.path.join(ROOT, "clean"), os.path.join(ROOT, "reports", "dq")
+RAW = os.environ.get("VN1_DATA_DIR") or next((p for p in (os.path.join(ROOT, "raw"), os.path.join(ROOT, "..", "data", "raw", "vn1-forecasting")) if os.path.isdir(p)), os.path.join(ROOT, "raw"))  # raw/ trong repo, hoặc data dùng chung của VN1
+CLEAN, OUT = os.path.join(ROOT, "clean"), os.path.join(ROOT, "reports", "dq")
 os.makedirs(OUT, exist_ok=True)
 KEYS = ["Client", "Warehouse", "Product"]
 FILES = ["Phase 0 - Sales.csv", "Phase 0 - Price.csv", "Phase 1 - Sales.csv", "Phase 1 - Price.csv", "Phase 2 - Sales.csv"]

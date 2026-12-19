@@ -20,7 +20,7 @@ import numpy as np
 import pandas as pd
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-RAW = os.path.join(ROOT, "raw")
+RAW = os.environ.get("VN1_DATA_DIR") or next((p for p in (os.path.join(ROOT, "raw"), os.path.join(ROOT, "..", "data", "raw", "vn1-forecasting")) if os.path.isdir(p)), os.path.join(ROOT, "raw"))  # raw/ trong repo, hoặc data dùng chung của VN1
 OUT = os.path.join(ROOT, "clean")
 KEYS = ["Client", "Warehouse", "Product"]
 TEST_WEEKS = 52      # 52 tuần cuối của Phase 0+1 là tập kiểm tra doanh thu

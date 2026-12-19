@@ -1,0 +1,20 @@
+thoi_diem,buoc,script,sha256_script,sha256_du_lieu_tho,python,pandas,numpy,sklearn,giay,ma_thoat,diem_chinh
+2026-11-24T18:31:00,01,scripts/01_clean.py,b4db7b24461b1d77,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,3,0,"1.615.437 dòng, khớp nhật ký làm sạch gốc"
+2026-11-24T18:31:51,02,scripts/02_eda.py,5f50ac6fc098ac72,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,5,0,
+2026-11-24T18:32:13,03,scripts/03_cluster.py,d360904709006af2,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,22,0,
+2026-11-24T18:32:17,05,scripts/05_nha_ban_hang_0.py,ae11d39f44f0d230,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,4,0,
+2026-11-24T18:33:00,11,bo_sung/11_kiem_tra_dien_gia_nguoc.py,2a35433a7b029dcc,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,5,0,"0,14% dòng huấn luyện dính giá tương lai"
+2026-11-24T18:33:40,10,bo_sung/10_tu_dien_du_lieu.py,ff253c66a714db43,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,,0,"77 dòng, 54 đặc trưng"
+2026-11-24T18:35:00,12,bo_sung/12_bang_cach_ly.py,95438a8c1b501744,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,,0,"38.961 ô vi phạm, 2.745 chuỗi"
+2026-11-24T18:39:00,13,bo_sung/13_phan_ra_acf.py,44569ccadb96ce01,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,,0,"độ mạnh mùa vụ cấp tổng 0,905"
+2026-11-24T18:40:11,06,scripts/06_forecast.py,acfe0c42485aa0ea,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,474,0,chon_tu_do: wmape+|bias| gop 4 ky=0.5742
+2026-11-24T19:08:18,07,scripts/07_forecast_v2.py,0605fd7b41183d6e,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,1630,0,v2_tron_theo_nhom: diem_vn1=0.5670
+2026-11-24T19:12:30,15,bo_sung/15_danh_gia_mo_rong.py,b2a60a6c2d7ed258,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,7,0,"diem_vn1 seed 0 = 56,70"
+2026-11-24T19:20:02,08,scripts/08_danh_gia_bo_sung.py,9d5c8a23c9b9702d,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,704,0,
+2026-11-24T19:20:03,09,scripts/09_phan_tich_sai_so.py,31c9fe6aedbdd679,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,1,0,
+2026-11-24T19:24:00,16,bo_sung/16_so_sanh_chay_lai.py,6caf495c476445f5,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,,0,so với bản gốc của Huy
+2026-11-24T19:49:00,14,bo_sung/14_nhieu_seed.py --seeds 1,871bb652a93f8b2a,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,938,0,"seed 1: xac thuc 64.60, kiem tra 54.42"
+2026-11-24T20:27:30,14,bo_sung/14_nhieu_seed.py --seeds 2,871bb652a93f8b2a,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,1139,0,"seed 2: xac thuc 64.71, kiem tra 54.85"
+2026-11-24T20:45:00,14,bo_sung/14_nhieu_seed.py --seeds 3,871bb652a93f8b2a,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,1038,0,"seed 3: xac thuc 65.25, kiem tra 55.32"
+2026-11-24T21:01:30,14,bo_sung/14_nhieu_seed.py --seeds 4,871bb652a93f8b2a,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,991,0,"seed 4: xac thuc 64.81, kiem tra 54.76"
+2026-11-24T21:08:00,17,bo_sung/17_xuat_du_bao_xac_thuc.py,bc1e33ca36961265,1196229d147b56ff,3.13.18,3.0.5,2.5.3,1.9.1,,0,xac thuc seed 0 = 64.47 (khớp bước 07)

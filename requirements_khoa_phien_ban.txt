@@ -1,0 +1,10 @@
+# Phiên bản đã dùng khi chạy lại toàn bộ pipeline ngày 24/11/2026 (Python 3.13.18).
+# Cài các phiên bản này rồi chạy run_all.py để so với số trong reports/nhat_ky_thuc_nghiem.csv.
+# Khác phiên bản scikit-learn thì phần mô hình cây có thể lệch (các phương pháp không dùng học máy vẫn khớp từng số).
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.11.2
+pyarrow==26.0.1
+statsmodels==0.15.0

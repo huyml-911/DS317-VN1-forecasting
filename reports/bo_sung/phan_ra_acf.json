@@ -1,0 +1,108 @@
+{
+ "cap_tong": [
+  {
+   "chuoi_tong": "Toàn bộ",
+   "so_chuoi": 15053,
+   "do_manh_xu_huong": 0.902,
+   "do_manh_mua_vu": 0.905,
+   "acf_lag1": 0.799,
+   "acf_lag4": 0.514,
+   "acf_lag13": 0.317,
+   "acf_lag26": 0.224,
+   "acf_lag52": 0.429
+  },
+  {
+   "chuoi_tong": "Nhà bán hàng 0",
+   "so_chuoi": 930,
+   "do_manh_xu_huong": 0.253,
+   "do_manh_mua_vu": 0.723,
+   "acf_lag1": 0.32,
+   "acf_lag4": 0.102,
+   "acf_lag13": 0.233,
+   "acf_lag26": -0.059,
+   "acf_lag52": 0.06
+  },
+  {
+   "chuoi_tong": "45 nhà còn lại",
+   "so_chuoi": 14123,
+   "do_manh_xu_huong": 0.956,
+   "do_manh_mua_vu": 0.943,
+   "acf_lag1": 0.884,
+   "acf_lag4": 0.605,
+   "acf_lag13": 0.371,
+   "acf_lag26": 0.293,
+   "acf_lag52": 0.455
+  },
+  {
+   "chuoi_tong": "Nhóm smooth",
+   "so_chuoi": 2077,
+   "do_manh_xu_huong": 0.949,
+   "do_manh_mua_vu": 0.776,
+   "acf_lag1": 0.864,
+   "acf_lag4": 0.776,
+   "acf_lag13": 0.68,
+   "acf_lag26": 0.486,
+   "acf_lag52": 0.177
+  },
+  {
+   "chuoi_tong": "Nhóm erratic",
+   "so_chuoi": 1821,
+   "do_manh_xu_huong": 0.637,
+   "do_manh_mua_vu": 0.909,
+   "acf_lag1": 0.693,
+   "acf_lag4": 0.273,
+   "acf_lag13": 0.007,
+   "acf_lag26": -0.106,
+   "acf_lag52": 0.574
+  },
+  {
+   "chuoi_tong": "Nhóm intermittent",
+   "so_chuoi": 3650,
+   "do_manh_xu_huong": 0.946,
+   "do_manh_mua_vu": 0.801,
+   "acf_lag1": 0.908,
+   "acf_lag4": 0.762,
+   "acf_lag13": 0.636,
+   "acf_lag26": 0.445,
+   "acf_lag52": 0.101
+  },
+  {
+   "chuoi_tong": "Nhóm lumpy",
+   "so_chuoi": 2222,
+   "do_manh_xu_huong": 0.531,
+   "do_manh_mua_vu": 0.919,
+   "acf_lag1": 0.806,
+   "acf_lag4": 0.228,
+   "acf_lag13": -0.002,
+   "acf_lag26": -0.034,
+   "acf_lag52": 0.616
+  }
+ ],
+ "cap_chuoi": {
+  "so_chuoi": 3893,
+  "so_tuan": 156,
+  "nguong_y_nghia": 0.15692559072898538,
+  "theo_do_tre": {
+   "lag1": {
+    "trung_vi": 0.46344503742365184,
+    "pct_chuoi_vuot_nguong": 76.95864371949654
+   },
+   "lag4": {
+    "trung_vi": 0.2192399970851902,
+    "pct_chuoi_vuot_nguong": 60.698689956331876
+   },
+   "lag13": {
+    "trung_vi": 0.03822775365888629,
+    "pct_chuoi_vuot_nguong": 25.558695093758026
+   },
+   "lag26": {
+    "trung_vi": -0.006925352813342804,
+    "pct_chuoi_vuot_nguong": 11.893141536090418
+   },
+   "lag52": {
+    "trung_vi": -0.0021505376344086126,
+    "pct_chuoi_vuot_nguong": 15.746211148214744
+   }
+  }
+ }
+}

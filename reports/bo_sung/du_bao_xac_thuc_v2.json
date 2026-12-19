@@ -1,0 +1,23 @@
+{
+ "ty_le_tron": {
+  "smooth": {
+   "moi": 1.0
+  },
+  "erratic": {
+   "moi": 1.0
+  },
+  "intermittent": {
+   "moi": 0.5,
+   "tsb_a0.2": 0.5
+  },
+  "lumpy": {
+   "moi": 0.75,
+   "naive": 0.25
+  },
+  "new": {
+   "moi": 0.75,
+   "naive": 0.25
+  }
+ },
+ "diem_vn1_tron": 0.6447491836428737
+}

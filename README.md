@@ -16,7 +16,7 @@ Trên bài toán số lượng của chính cuộc thi VN1 (Phase 2), phương p
 
 ## Dữ liệu
 
-Không kèm trong kho này. Tải về bằng Kaggle CLI vào thư mục `raw/`:
+Không kèm trong kho này. Tải về bằng Kaggle CLI vào thư mục `raw/` (hoặc đặt biến môi trường `VN1_DATA_DIR` trỏ tới thư mục chứa 5 file CSV; trong repo nhóm, script tự tìm `../data/raw/vn1-forecasting/`):
 
 ```
 python -m kaggle datasets download santoshkumarpuvvada/vn1-forecasting-competition-data-set -p raw --unzip
@@ -26,7 +26,7 @@ Nguồn: bộ dữ liệu Kaggle `santoshkumarpuvvada/vn1-forecasting-competitio
 
 ## Chạy lại
 
-Cần Python với pandas, numpy, scikit-learn, matplotlib, pyarrow. Chạy theo thứ tự:
+Cần Python với pandas, numpy, scikit-learn, matplotlib, pyarrow. Chạy theo thứ tự (hoặc `python run_all.py` để chạy cả chuỗi và ghi nhật ký vào `reports/nhat_ky_thuc_nghiem.csv`):
 
 | Bước | Lệnh | Kết quả |
 | --- | --- | --- |
@@ -47,3 +47,5 @@ Các file `.parquet` (dữ liệu sạch và dự báo từng chuỗi) không đ
 - `scripts/`: toàn bộ mã nguồn.
 - `notebooks/`: notebook kiểm tra chất lượng dữ liệu (đã chạy, kèm kết quả).
 - `reports/`: hình, số liệu (`results.json`) và các trang báo cáo HTML của từng giai đoạn. `reports/_archive/` là thử nghiệm cũ đã được thay thế.
+- `bo_sung/`, `reports/bo_sung/`: các phân tích bổ sung (từ điển dữ liệu, kiểm tra điền giá ngược, bảng cách ly, phân rã ACF, 5 seed, đánh giá mở rộng, so sánh lần chạy lại). Kết luận ở `reports/bo_sung/README.md`.
+- `reports/chay_lai_2411/`: kết quả chạy lại toàn bộ pipeline ngày 24/11/2026 bằng `run_all.py`, môi trường ghi trong `requirements_khoa_phien_ban.txt`.
