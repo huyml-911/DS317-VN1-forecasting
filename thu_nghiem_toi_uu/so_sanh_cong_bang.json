@@ -1,0 +1,196 @@
+{
+ "tu_history_start": {
+  "thong_ke": {
+   "model": "naive",
+   "vn1_val": 73.67
+  },
+  "cay": {
+   "model": "gbm",
+   "vn1_val": 64.04
+  },
+  "nen_tang": {
+   "model": "C2_co_gia",
+   "vn1_val": 68.64
+  },
+  "tron_toan_cuc": {
+   "naive": 0.05,
+   "gbm": 0.85,
+   "C2_co_gia": 0.1
+  },
+  "tron_theo_nhom": {
+   "smooth": {
+    "naive": 0.15,
+    "tsb_a0.2": 0.05,
+    "gbm": 0.8
+   },
+   "erratic": {
+    "gbm": 0.9,
+    "C2_co_gia": 0.1
+   },
+   "intermittent": {
+    "tsb_a0.2": 0.55,
+    "gbm": 0.45
+   },
+   "lumpy": {
+    "naive": 0.2,
+    "gbm": 0.65,
+    "C2_co_gia": 0.15
+   },
+   "new": {
+    "gbm": 0.7,
+    "C2_co_gia": 0.3
+   }
+  }
+ },
+ "tu_tuan_ban_dau": {
+  "thong_ke": {
+   "model": "naive",
+   "vn1_val": 68.62
+  },
+  "cay": {
+   "model": "gbm",
+   "vn1_val": 58.08
+  },
+  "nen_tang": {
+   "model": "C2",
+   "vn1_val": 63.22
+  },
+  "tron_toan_cuc": {
+   "gbm": 0.8,
+   "C2": 0.2
+  },
+  "tron_theo_nhom": {
+   "smooth": {
+    "gbm": 0.8,
+    "C2": 0.2
+   },
+   "erratic": {
+    "gbm": 0.65,
+    "C2": 0.35
+   },
+   "intermittent": {
+    "tsb_a0.2": 0.55,
+    "gbm": 0.45
+   },
+   "lumpy": {
+    "naive": 0.2,
+    "gbm": 0.65,
+    "C2": 0.15
+   },
+   "new": {
+    "naive": 0.2,
+    "gbm": 0.4,
+    "C2": 0.4
+   }
+  }
+ },
+ "lua_chon_cuoi_moi_ho": {
+  "thong_ke": {
+   "lich_su": "tu_tuan_ban_dau",
+   "model": "naive",
+   "vn1_val": 68.62
+  },
+  "cay": {
+   "lich_su": "tu_tuan_ban_dau",
+   "model": "gbm",
+   "vn1_val": 58.08
+  },
+  "nen_tang": {
+   "lich_su": "tu_tuan_ban_dau",
+   "model": "C2",
+   "vn1_val": 63.22
+  },
+  "to_hop_khong_nhom": {
+   "lich_su": "tu_tuan_ban_dau",
+   "model": "tron_toan_cuc",
+   "vn1_val": 57.77
+  },
+  "to_hop_co_nhom": {
+   "lich_su": "tu_tuan_ban_dau",
+   "model": "tron_theo_nhom",
+   "vn1_val": 58.12
+  }
+ },
+ "bootstrap_test": {
+  "thong_ke_vs_naive": {
+   "chenh_lech": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "ket_luan": "không khác biệt rõ"
+  },
+  "cay_vs_naive": {
+   "chenh_lech": -8.76,
+   "ci95": [
+    -12.77,
+    -6.24
+   ],
+   "ket_luan": "A tốt hơn rõ"
+  },
+  "nen_tang_vs_naive": {
+   "chenh_lech": -10.22,
+   "ci95": [
+    -14.53,
+    -7.23
+   ],
+   "ket_luan": "A tốt hơn rõ"
+  },
+  "to_hop_khong_nhom_vs_naive": {
+   "chenh_lech": -11.71,
+   "ci95": [
+    -15.46,
+    -9.24
+   ],
+   "ket_luan": "A tốt hơn rõ"
+  },
+  "to_hop_co_nhom_vs_naive": {
+   "chenh_lech": -13.24,
+   "ci95": [
+    -16.75,
+    -10.71
+   ],
+   "ket_luan": "A tốt hơn rõ"
+  },
+  "cay_vs_nen_tang": {
+   "chenh_lech": 1.46,
+   "ci95": [
+    -1.76,
+    4.3
+   ],
+   "ket_luan": "không khác biệt rõ"
+  },
+  "tron_co_nhom_vs_khong_nhom_tu_history_start": {
+   "chenh_lech": -0.98,
+   "ci95": [
+    -1.31,
+    -0.6
+   ],
+   "ket_luan": "A tốt hơn rõ"
+  },
+  "nen_tang_vs_cay_cung_lich_su_tu_history_start": {
+   "chenh_lech": -1.96,
+   "ci95": [
+    -5.23,
+    2.16
+   ],
+   "ket_luan": "không khác biệt rõ"
+  },
+  "tron_co_nhom_vs_khong_nhom_tu_tuan_ban_dau": {
+   "chenh_lech": -1.53,
+   "ci95": [
+    -1.94,
+    -0.78
+   ],
+   "ket_luan": "A tốt hơn rõ"
+  },
+  "nen_tang_vs_cay_cung_lich_su_tu_tuan_ban_dau": {
+   "chenh_lech": -1.46,
+   "ci95": [
+    -4.3,
+    1.76
+   ],
+   "ket_luan": "không khác biệt rõ"
+  }
+ }
+}

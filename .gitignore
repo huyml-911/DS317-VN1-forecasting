@@ -8,3 +8,6 @@ clean/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Dự báo của thử nghiệm hồi quy (tạo lại bằng b2_hoi_quy_tuyen_tinh.py)
+thu_nghiem_toi_uu/**/du_bao_*.npy
