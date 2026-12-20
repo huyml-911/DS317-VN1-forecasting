@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VN1 | Trộn dự báo theo nhóm nhu cầu</title>
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: #f8f5ef; color: #172e48; font-family: "Segoe UI", Arial, sans-serif; }
+main { max-width: 1408px; min-width: 0; margin: auto; padding: 24px; }
+.diagram-container { width: 100%; overflow-x: auto; border: 1px solid #c9d9dd; }
+svg { display: block; width: 100%; min-width: 1280px; }
+svg text { font-family: "Segoe UI", Arial, sans-serif; fill: #172e48; }
+.title { font-size: 40px; font-weight: 650; }
+.node-name { font-size: 16px; font-weight: 650; }
+.sub { font-size: 12px; }
+.section { fill: #206477; font-size: 14px; font-weight: 650; }
+.tag { fill: #206477; font-size: 12px; font-weight: 650; letter-spacing: 1.4px; }
+.muted { fill: #496174; }
+.panel { fill: #e9f1f5; stroke: #9cbcc7; stroke-width: 1; }
+.arrow { fill: none; stroke: #206477; stroke-width: 2; marker-end: url(#vn1-arrow); }
+.notes { max-width: 1184px; margin: 32px auto 16px; line-height: 1.65; }
+.notes h1 { font-size: 24px; margin-bottom: 8px; }
+.notes h2 { font-size: 18px; color: #206477; margin-top: 28px; }
+.notes p { margin: 8px 0; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border-bottom: 1px solid #c9d9dd; padding: 10px 12px; text-align: left; vertical-align: top; }
+th { background: #e9f1f5; }
+code { font-size: 12px; overflow-wrap: anywhere; }
+@media print { main { padding: 0; } .diagram-container { overflow-x: visible; border: 0; } svg { min-width: 0; } .notes { break-before: page; } }
+</style>
+</head>
+<body>
+<main>
+<div class="diagram-container" tabindex="0" aria-label="Sơ đồ có thể cuộn ngang trên màn hình nhỏ">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" role="img" aria-labelledby="overview-title overview-desc">
+<title id="overview-title">VN1: Trộn dự báo theo nhóm nhu cầu</title>
+<desc id="overview-desc">Lịch sử trước mốc dự báo tạo nhóm nhu cầu và dự báo thành phần, bộ trọng số theo nhóm trộn từng chuỗi trong 13 tuần rồi ghép thành dự báo toàn bộ VN1.</desc>
+<defs>
+<marker id="vn1-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 1 1 L 9 5 L 1 9" fill="none" stroke="#206477" stroke-width="1.5"/></marker>
+</defs>
+<rect width="1280" height="720" fill="#f8f5ef"/>
+<text x="48" y="40" class="tag">VN1 / TỔNG QUAN GIẢI PHÁP</text>
+<text x="48" y="92" class="title">Trộn dự báo theo nhóm nhu cầu</text>
+<text x="48" y="124" class="node-name muted">Cùng kho mô hình, bộ trọng số riêng cho từng kiểu nhu cầu.</text>
+<text x="1232" y="40" text-anchor="end" class="sub muted">01 / LUỒNG DỰ BÁO ĐIỂM</text>
+
+<path d="M 540 204 H 584" class="arrow"/>
+<path d="M 292 252 V 292" class="arrow"/>
+<path d="M 292 444 V 484" class="arrow"/>
+<path d="M 908 444 V 484" class="arrow"/>
+<path d="M 640 572 V 612" class="arrow"/>
+
+<rect x="48" y="152" width="492" height="100" rx="6" class="panel"/>
+<text x="72" y="180" class="section">01 / LỊCH SỬ TRƯỚC MỐC DỰ BÁO</text>
+<text x="72" y="208" class="node-name">Chuỗi = khách hàng × kho × sản phẩm</text>
+<text x="72" y="232" class="sub muted">Doanh thu, lượng bán, giá và đặc trưng theo tuần.</text>
+
+<rect x="48" y="292" width="492" height="152" rx="6" class="panel"/>
+<text x="72" y="320" class="section">02 / XÁC ĐỊNH NHÓM TẠI MỖI MỐC</text>
+<text x="72" y="348" class="node-name">Đều đặn · Biến động · Gián đoạn · Thất thường</text>
+<text x="72" y="372" class="sub muted">Syntetos-Boylan: ADI = 1,32 và CV² = 0,49 là hai ngưỡng.</text>
+<text x="72" y="400" class="node-name">Chuỗi mới: tuổi &lt; 26 tuần</text>
+<text x="72" y="424" class="sub muted">Ngủ đông / thiếu giá / chưa ra mắt: dùng trọng số chung.</text>
+
+<rect x="584" y="152" width="648" height="292" rx="6" class="panel"/>
+<text x="608" y="180" class="section">03 / KHO DỰ BÁO THÀNH PHẦN</text>
+<text x="608" y="216" class="node-name">GBM toàn cục</text>
+<text x="608" y="240" class="sub muted">HistGradientBoosting học từ đặc trưng; nhánh dự báo trung bình.</text>
+<line x1="608" y1="256" x2="1208" y2="256" stroke="#bdd1db"/>
+<text x="608" y="284" class="node-name">Chronos-2</text>
+<text x="608" y="308" class="sub muted">Zero-shot từ lịch sử doanh thu; lấy trung vị P50 để trộn.</text>
+<line x1="608" y1="324" x2="1208" y2="324" stroke="#bdd1db"/>
+<text x="608" y="352" class="node-name">Naive · TSB · Trung bình 13 tuần</text>
+<text x="608" y="376" class="sub muted">Naive giữ tuần cuối; TSB làm trơn xác suất có bán và lượng bán.</text>
+<text x="608" y="400" class="sub muted">mean13 là thành phần có sẵn trong mã trộn.</text>
+<text x="608" y="424" class="sub muted">Thành phần thực sự tham gia phụ thuộc cấu hình trọng số.</text>
+
+<rect x="48" y="484" width="1184" height="88" rx="6" fill="#f4d5b9" stroke="#bd8b5e"/>
+<text x="72" y="512" class="section">04 / TRỘN THEO NHÓM</text>
+<text x="72" y="540" class="node-name">Nhóm g chọn bộ trọng số w(g, m)</text>
+<line x1="468" y1="500" x2="468" y2="556" stroke="#c79a74"/>
+<text x="492" y="516" class="node-name">ŷ(i, h) = Σₘ w(g(i), m) × ŷₘ(i, h)</text>
+<text x="492" y="544" class="sub">Trộn trên từng chuỗi i, từng tuần h = 1…13; áp dụng bộ riêng cho 5 nhóm chính.</text>
+
+<rect x="48" y="612" width="1184" height="64" rx="6" fill="#e9f1f5" stroke="#206477" stroke-width="1.5"/>
+<text x="72" y="640" class="section">05 / DỰ BÁO TOÀN BỘ VN1</text>
+<text x="72" y="660" class="sub">Ghép các chuỗi về đúng vị trí trong ma trận chuỗi × 13 tuần.</text>
+<text x="704" y="640" class="node-name">Tổng doanh thu tuần h = Σᵢ ŷ(i, h)</text>
+<text x="704" y="660" class="sub muted">Cộng dự báo khi tổng hợp; không cộng điểm VN1 của các nhóm.</text>
+<text x="48" y="704" class="sub muted">Nguồn: mã Python trong results/goi_demo_VN1.zip · 06_forecast / 14_luu_mo_hinh / 15_du_bao_demo</text>
+<text x="1232" y="704" class="sub muted" text-anchor="end">Mũi tên: luồng thông tin</text>
+</svg>
+</div>
+<section class="notes" aria-label="Căn cứ và giới hạn của sơ đồ">
+<h1>Căn cứ triển khai</h1>
+<p>Sơ đồ mô tả dự báo điểm của bản trộn nhóm trong gói demo, không mô tả các biến thể thử nghiệm.</p>
+<p>Mỗi nhóm chia sẻ bộ trọng số nhưng dự báo vẫn ở cấp chuỗi và tuần; hệ thống không huấn luyện một mô hình riêng cho mỗi nhóm trong bước trộn này.</p>
+<h2>Quy tắc định tuyến đã xác minh</h2>
+<p>Hàm <code>series_state</code> ưu tiên lần lượt: chưa ra mắt → tuổi dưới 26 tuần → không bán ít nhất 26 tuần → thiếu giá hợp lệ trong lịch sử có bán → phân nhóm Syntetos-Boylan.</p>
+<table>
+<thead><tr><th>Nhóm trong mã</th><th>Diễn giải</th><th>Điều kiện khi đi tới bước Syntetos-Boylan</th></tr></thead>
+<tbody>
+<tr><td>smooth</td><td>Đều đặn</td><td>ADI &lt; 1,32 và CV² &lt; 0,49</td></tr>
+<tr><td>erratic</td><td>Biến động</td><td>ADI &lt; 1,32 và CV² ≥ 0,49</td></tr>
+<tr><td>intermittent</td><td>Gián đoạn</td><td>ADI ≥ 1,32 và CV² &lt; 0,49</td></tr>
+<tr><td>lumpy</td><td>Thất thường</td><td>ADI ≥ 1,32 và CV² ≥ 0,49</td></tr>
+<tr><td>new</td><td>Chuỗi mới</td><td>Đã ra mắt và tuổi &lt; 26 tuần; xét trước bốn nhóm trên.</td></tr>
+</tbody>
+</table>
+<p>ADI là tuổi chuỗi chia số tuần có bán; CV² là phương sai chia bình phương trung bình lượng bán ở các tuần có bán.</p>
+<p>Bộ trọng số chung được áp dụng trước, sau đó bị thay thế trên các hàng thuộc từng nhóm chính.</p>
+<p>Sơ đồ không khẳng định tỷ lệ cụ thể hoặc thành phần có trọng số dương ở từng nhóm vì tác vụ này không đọc tệp trọng số.</p>
+<h2>Đối chiếu nguồn</h2>
+<p>Các đường dẫn dưới đây nằm bên trong <code>results/goi_demo_VN1.zip</code>; chỉ mã nguồn được đọc, không chạy pipeline.</p>
+<table>
+<thead><tr><th>Nội dung</th><th>Nguồn và dòng</th></tr></thead>
+<tbody>
+<tr><td>Nhóm, ngưỡng, thứ tự ưu tiên</td><td><code>VN1/scripts/06_forecast.py:63-80</code></td></tr>
+<tr><td>TSB; Naive và mean13</td><td><code>VN1/scripts/06_forecast.py:101-126,185-198</code></td></tr>
+<tr><td>GBM toàn cục; Chronos-2 và các phân vị</td><td><code>VN1/scripts/14_luu_mo_hinh.py:8-14,98-107,129-136</code></td></tr>
+<tr><td>Dự báo GBM, kho thành phần và trộn theo nhóm</td><td><code>VN1/scripts/15_du_bao_demo.py:84-98,118-136</code></td></tr>
+<tr><td>Ghép dự báo theo chuỗi và tuần; tổng hợp doanh thu</td><td><code>VN1/scripts/15_du_bao_demo.py:188-189,238-258,263-264</code></td></tr>
+</tbody>
+</table>
+<h2>Phạm vi và thiết kế</h2>
+<p>Chỉ giải thích cơ chế; không đọc dữ liệu, nhãn, dự báo hoặc sai số confirmation/2023 test, không chạy đánh giá và không đưa điểm thực nghiệm vào hình.</p>
+<p>Không đưa khoảng dự báo, hiệu chỉnh độ phủ và quyết định nhập hàng vào sơ đồ tổng quan này.</p>
+<p>Phong cách tùy chỉnh theo ảnh slide đã gửi: nền trắng ngà, chữ navy, tiêu đề và đường nối xanh teal, vùng xanh nhạt, hàng trộn cam nhạt.</p>
+<p>Tệp slide gốc chưa có trong ngữ cảnh truy cập được; màu và bố cục là diễn giải từ mô tả, không phải bản sao đã đối chiếu từng pixel.</p>
+<p>Dùng phông hệ thống Segoe UI hoặc Arial để hỗ trợ tiếng Việt và hoạt động ngoại tuyến; không sửa tệp skill đã cài.</p>
+</section>
+</main>
+</body>
+</html>

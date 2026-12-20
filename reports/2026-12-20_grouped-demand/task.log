@@ -1,0 +1,26 @@
+Tác vụ: sơ đồ tổng quan trộn theo nhóm nhu cầu, 2026-12-20
+Thực hiện trực tiếp theo yêu cầu; không ủy quyền, không chạy pipeline.
+Python: 3.12.9
+Thiết kế: kiến trúc 1280 × 720, màu và kiểu chữ suy ra từ ảnh slide người dùng gửi.
+Phông hệ thống: Segoe UI, Arial; không cần mạng khi xem.
+Phạm vi nguồn: chỉ đọc các tệp .py được liệt kê; không đọc cấu hình trọng số hoặc dữ liệu.
+Nguồn SHA256: VN1/scripts/06_forecast.py acfe0c42485aa0eaf4def8f6e43161b1fab2bd52e0e2a292a2f2de4212cf186b
+Nguồn SHA256: VN1/scripts/07_forecast_v2.py 0605fd7b41183d6ed9734abfc74341a437d6ed87b40d7858262235d079d41dc6
+Nguồn SHA256: VN1/scripts/14_luu_mo_hinh.py 6fef01ecbf1ecfa852ae7988ddad23479925b1249bc35d03a318cacf54afe49d
+Nguồn SHA256: VN1/scripts/15_du_bao_demo.py fa3abd376bec9ef2c8b9485e65206f178dea9df91071e1464ccff601f6cdc654
+self_check.py OK D:\DS317-VN1-forecasting\reports\2026-12-20_grouped-demand\overview.html
+export_svg.py D:\DS317-VN1-forecasting\reports\2026-12-20_grouped-demand\overview.svg
+Trình duyệt: 159.0.4402.72
+Kiểm tra chữ: không tràn khung, không chồng lấn; phông: "Segoe UI", Arial, sans-serif
+Màn hình 390px: trang không tràn ngang, sơ đồ cuộn cục bộ được.
+Bản in: bỏ chiều rộng tối thiểu để hiển thị toàn sơ đồ.
+SVG độc lập: XML hợp lệ, giữ nguyên 31 nhãn; không lỗi trình duyệt, không yêu cầu mạng.
+Đầu ra SHA256: overview.html 8283356af0ab4f177f7f546108302fadb7690a05c59cfc7597bb0184f21d48ef
+Đầu ra SHA256: overview.svg 6fa17b8249b79a055107e88b42dc661ac8da2b84bc4d189de3f7f8d988315302
+Đầu ra SHA256: preview.png 140e989a3fea5a1a2f27aea5d7b4f2a8818ce7371a1fac335674ba23625beeeb
+Đầu ra SHA256: preview-svg.png abaecca53a1070f2d3b1c73efc21975b21da003ee55e0e4438802c486f69a45d
+Kiểm tra tự động: ĐẠT. Ảnh render được giữ lại để kiểm tra trực quan.
+Đối chiếu bổ sung: scripts/31_baseline_tron_nhom.py, hàm blend; chỉ đọc mã, không chạy.
+Lần kiểm tra đầu: sửa kiểm tra đếm nhãn cố định thành so sánh toàn bộ nhãn HTML với SVG; giữ log lần đầu.
+Kiểm tra trực quan: đã mở preview.png và preview-svg.png; dấu tiếng Việt rõ, không cắt chữ, đường nối đúng, hàng trộn cam nổi bật.
+Không truy cập nhãn, dự báo hoặc sai số confirmation/2023 test. Không sửa skill đã cài.
