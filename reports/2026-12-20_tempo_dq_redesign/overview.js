@@ -63,13 +63,12 @@ txt('Ba câu hỏi từ slide nguồn - giữ nguyên giá trị gốc khi chỉ
   0.58, 1.48, 11.9, 0.34, 15.5, C.muted);
 
 const a = card(0.58, 'MỨC 1', 'Dữ liệu có điểm đáng ngờ?');
-txt('Kiểm tra 6 khía cạnh', a.x + 0.25, 3.80, 3.43, 0.31, 16.5, C.ink, true);
-txt('Độ chính xác 0,9723.', a.x + 0.25, 4.19, 3.43, 0.29, 15.1);
-txt('AUC từ 1,0 xuống 0,50 sau khi điền giá.', a.x + 0.25, 4.59, 3.43, 0.51, 14.4, C.ink, false, { valign: 'top' });
-txt('2,54% doanh số nằm trong các đoạn giá lặp.', a.x + 0.25, 5.20, 3.43, 0.50, 14.4, C.ink, false, { valign: 'top' });
-slide.addShape(sh.roundRect, { x: a.x + 0.24, y: 5.90, w: 3.45, h: 0.48,
+txt('Tìm dấu hiệu bất thường', a.x + 0.25, 3.80, 3.43, 0.31, 16.5, C.ink, true);
+txt('Tìm ô giá trống và đoạn giá lặp dài.', a.x + 0.25, 4.19, 3.43, 0.40, 14.2);
+txt('2,54% doanh số thuộc các đoạn có giá lặp lại.', a.x + 0.25, 4.78, 3.43, 0.50, 14.4, C.ink, false, { valign: 'top' });
+slide.addShape(sh.roundRect, { x: a.x + 0.24, y: 5.55, w: 3.45, h: 0.48,
   rectRadius: 0.07, fill: { color: C.tealPale }, line: { color: C.tealPale, transparency: 100 } });
-txt('Gắn cờ để xem lại; vẫn giữ giá trị gốc.', a.x + 0.38, 5.98, 3.16, 0.30, 12.5, C.teal, true);
+txt('Đánh dấu để xem lại; giữ nguyên giá gốc.', a.x + 0.38, 5.63, 3.16, 0.30, 12.5, C.teal, true);
 
 const b = card(4.70, 'MỨC 2', 'Nếu thiếu giá, cách điền nào dùng được?');
 txt('Ẩn 10% giá đã biết để thử 6 cách điền.', b.x + 0.25, 3.80, 3.43, 0.53, 14.8, C.ink, false, { valign: 'top' });
@@ -84,15 +83,15 @@ txt('Cần giá tuần sau - chưa có khi dự báo.', b.x + 0.38, 5.85, 3.16, 
 
 const c = card(8.82, 'MỨC 3', 'Sửa dữ liệu có làm dự báo tốt hơn?');
 txt('Chỉ đổi 1 bước tiền xử lý; giữ nguyên mô hình.', c.x + 0.25, 3.80, 3.43, 0.52, 14.2, C.ink, false, { valign: 'top' });
-txt('Bỏ đoạn giá phẳng', c.x + 0.25, 4.48, 2.55, 0.27, 13.8, C.ink, true);
-txt('kém 5,84 điểm', c.x + 0.25, 4.79, 3.43, 0.29, 14.1, C.amber);
+txt('Bỏ đoạn giá lặp dài', c.x + 0.25, 4.48, 2.55, 0.27, 13.8, C.ink, true);
+txt('chênh 5,84 điểm dự báo VN1', c.x + 0.25, 4.79, 3.43, 0.29, 14.1, C.amber);
 rule(c.x + 0.25, 5.17, 3.43);
-txt('Sửa ngoại lệ', c.x + 0.25, 5.30, 1.26, 0.27, 13.2, C.ink, true);
-txt('kém 0,28-0,45 điểm', c.x + 1.63, 5.30, 2.05, 0.27, 13.0, C.amber);
-txt('Đổi cách điền giá', c.x + 0.25, 5.73, 1.58, 0.27, 12.7, C.ink, true);
-txt('đổi ≤0,43 điểm', c.x + 1.99, 5.73, 1.69, 0.27, 12.7, C.muted);
-txt('Đo bằng VN1 (điểm dự báo) và AccTEMPO (độ chính xác TEMPO).',
-  c.x + 0.25, 6.10, 3.43, 0.40, 10.3, C.muted, false, { valign: 'top' });
+txt('Sửa giá bất thường', c.x + 0.25, 5.27, 3.43, 0.25, 13.0, C.ink, true);
+txt('chênh 0,28-0,45 điểm', c.x + 0.25, 5.53, 3.43, 0.25, 12.8, C.amber);
+txt('Đổi cách điền giá', c.x + 0.25, 5.88, 1.58, 0.27, 12.7, C.ink, true);
+txt('thay đổi ≤0,43 điểm', c.x + 1.99, 5.88, 1.69, 0.27, 12.7, C.muted);
+txt('So sánh điểm dự báo VN1 giữa các cách xử lý.',
+  c.x + 0.25, 6.23, 3.43, 0.25, 10.3, C.muted, false, { valign: 'top' });
 
 // Footer aligns with the slide grid; these elements intentionally sit below the cards.
 txt('Đánh dấu để xem lại. Chỉ sửa khi kiểm tra cho thấy dự báo tốt hơn.',
