@@ -1,0 +1,265 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c674fa2aaf925f76b22c",
+  "position": {
+    "x": 16,
+    "y": 158,
+    "z": 9000,
+    "height": 330,
+    "width": 840,
+    "tabOrder": 9000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "thu_hang"
+                }
+              },
+              "queryRef": "uu_tien_nhap.thu_hang",
+              "nativeQueryRef": "thu_hang"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "ma_chuoi"
+                }
+              },
+              "queryRef": "uu_tien_nhap.ma_chuoi",
+              "nativeQueryRef": "ma_chuoi"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_nha_ban_hang"
+                    }
+                  },
+                  "Property": "nha_ban_hang"
+                }
+              },
+              "queryRef": "dim_nha_ban_hang.nha_ban_hang",
+              "nativeQueryRef": "nha_ban_hang"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dim_kieu_ban"
+                    }
+                  },
+                  "Property": "kieu_ban"
+                }
+              },
+              "queryRef": "dim_kieu_ban.kieu_ban",
+              "nativeQueryRef": "kieu_ban"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "doanh_so_13_tuan_truoc"
+                }
+              },
+              "queryRef": "uu_tien_nhap.doanh_so_13_tuan_truoc",
+              "nativeQueryRef": "doanh_so_13_tuan_truoc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "du_bao_doanh_so"
+                }
+              },
+              "queryRef": "uu_tien_nhap.du_bao_doanh_so",
+              "nativeQueryRef": "du_bao_doanh_so"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "de_xuat_nhap"
+                }
+              },
+              "queryRef": "uu_tien_nhap.de_xuat_nhap",
+              "nativeQueryRef": "de_xuat_nhap"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "chenh_lech_so_voi_quy_truoc"
+                }
+              },
+              "queryRef": "uu_tien_nhap.chenh_lech_so_voi_quy_truoc",
+              "nativeQueryRef": "chenh_lech_so_voi_quy_truoc"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "hanh_dong"
+                }
+              },
+              "queryRef": "uu_tien_nhap.hanh_dong",
+              "nativeQueryRef": "hanh_dong"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "uu_tien_nhap"
+                    }
+                  },
+                  "Property": "ly_do"
+                }
+              },
+              "queryRef": "uu_tien_nhap.ly_do",
+              "nativeQueryRef": "ly_do"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "uu_tien_nhap"
+                  }
+                },
+                "Property": "thu_hang"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Danh sách ưu tiên: xếp theo doanh thu dự báo cộng phần tăng so với quý trước'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

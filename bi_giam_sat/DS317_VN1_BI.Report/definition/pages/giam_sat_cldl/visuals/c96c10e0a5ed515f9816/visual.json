@@ -1,0 +1,47 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c96c10e0a5ed515f9816",
+  "position": {
+    "x": 16,
+    "y": 2,
+    "z": 0,
+    "height": 64,
+    "width": 690,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Giám sát chất lượng dữ liệu đầu vào VN1",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "15pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "6 khía cạnh theo tuần, mức ô chuỗi × tuần. Xanh ≥ 0,99 · cam 0,95 đến 0,99 · đỏ < 0,95 (chặn nạp, xử lý lại).",
+                    "textStyle": {
+                      "fontSize": "9pt"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

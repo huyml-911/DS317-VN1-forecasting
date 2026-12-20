@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "69334b73da47532eb22d",
+  "position": {
+    "x": 784,
+    "y": 470,
+    "z": 11000,
+    "height": 242,
+    "width": 480,
+    "tabOrder": 11000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Đọc kết quả",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Sperf: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "trung bình nhân của 1 − MAE%, 1 − |Bias%|, 1 − VN1 vĩ mô theo 5 nhóm và (kỹ năng so với naive + 1)/2.",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Ssan+: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "trung bình nhân 6 chỉ số sức khoẻ: dự báo hữu hạn, JSD phân phối, độ phân tán, trôi dữ liệu (PSI), độ phủ, rò rỉ (AUC cờ giá trống).",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Kết luận: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "V2 giữ toàn bộ lịch sử có M1 cao hơn V1 ở cả 2022 và 2023, cùng chiều với điểm VN1. Sức khoẻ mọi cấu hình đều trên 0,92 nên khác biệt nằm ở hiệu năng. Dùng giá thô còn ô trống làm đặc trưng sẽ cho s_ro_ri = 0 và M3 = 0.",
+                    "textStyle": {}
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

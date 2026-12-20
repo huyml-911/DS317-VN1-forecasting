@@ -1,0 +1,71 @@
+table fact_cldl
+	lineageTag: 53a1bd0f-bac4-54b3-be8e-b927390d14f1
+
+	column ma_tuan
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: 2c81c27c-4eff-5fd1-8822-91980d22bd83
+		summarizeBy: none
+		sourceColumn: ma_tuan
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ma_nha_ban_hang
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: b0f981f8-298e-5beb-bf26-3157678e6d3f
+		summarizeBy: none
+		sourceColumn: ma_nha_ban_hang
+
+		annotation SummarizationSetBy = User
+
+	column phien_ban
+		dataType: string
+		isHidden
+		lineageTag: ccb7f1a3-fd20-56c0-b8ac-a91d5cfd506a
+		summarizeBy: none
+		sourceColumn: phien_ban
+
+		annotation SummarizationSetBy = User
+
+	column ma_khia_canh
+		dataType: string
+		isHidden
+		lineageTag: 59cadc75-8fa5-5660-aecf-47e2b3b3aabc
+		summarizeBy: none
+		sourceColumn: ma_khia_canh
+
+		annotation SummarizationSetBy = User
+
+	column dat
+		dataType: int64
+		formatString: 0
+		lineageTag: a0423a1c-a085-5d95-a04d-494cbd7f8529
+		summarizeBy: sum
+		sourceColumn: dat
+
+		annotation SummarizationSetBy = User
+
+	column tong
+		dataType: int64
+		formatString: 0
+		lineageTag: 051719a4-6ae8-51d7-8e9f-4a73c8e61cdd
+		summarizeBy: sum
+		sourceColumn: tong
+
+		annotation SummarizationSetBy = User
+
+	partition fact_cldl = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "fact_cldl.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,253 @@
+table acctempo
+	lineageTag: 7e959958-be17-547a-bd62-a4362b2cb837
+
+	column phien_ban
+		dataType: string
+		lineageTag: c86bc55b-fb09-58b2-86c4-33e683ae4613
+		summarizeBy: none
+		sourceColumn: phien_ban
+
+		annotation SummarizationSetBy = User
+
+	column mo_hinh
+		dataType: string
+		lineageTag: b7eacdfe-3aed-54b4-996d-75ec27a653be
+		summarizeBy: none
+		sourceColumn: mo_hinh
+		sortByColumn: thu_tu_mo_hinh
+
+		annotation SummarizationSetBy = User
+
+	column tap
+		dataType: string
+		lineageTag: bc8e2811-f563-5be2-af85-497ca9756faa
+		summarizeBy: none
+		sourceColumn: tap
+
+		annotation SummarizationSetBy = User
+
+	column pha
+		dataType: string
+		lineageTag: efbf8005-095f-5b35-ada6-b090d9841f0f
+		summarizeBy: none
+		sourceColumn: pha
+
+		annotation SummarizationSetBy = User
+
+	column wp
+		dataType: double
+		formatString: 0.000
+		lineageTag: 22403fba-6ea4-5f94-9768-cc5b2d37f7a9
+		summarizeBy: none
+		sourceColumn: wp
+
+		annotation SummarizationSetBy = User
+
+	column moc
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: e8a3ac14-d493-570a-a433-2a38f3a48c4e
+		summarizeBy: none
+		sourceColumn: moc
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column vn1
+		dataType: double
+		formatString: 0.000
+		lineageTag: 381ab248-18e8-52a9-b782-cfc4d4216808
+		summarizeBy: none
+		sourceColumn: vn1
+
+		annotation SummarizationSetBy = User
+
+	column mae_pt
+		dataType: double
+		formatString: 0.000
+		lineageTag: 80b200ef-f562-57aa-a56f-6c9d30b4dd2e
+		summarizeBy: none
+		sourceColumn: mae_pt
+
+		annotation SummarizationSetBy = User
+
+	column bias_pt
+		dataType: double
+		formatString: 0.000
+		lineageTag: 11ab385a-ae7a-56a7-9c8d-f4b4f0d24e2c
+		summarizeBy: none
+		sourceColumn: bias_pt
+
+		annotation SummarizationSetBy = User
+
+	column s_mae
+		dataType: double
+		formatString: 0.000
+		lineageTag: 73eaf677-b0e2-54e2-a022-321f4eb917c6
+		summarizeBy: none
+		sourceColumn: s_mae
+
+		annotation SummarizationSetBy = User
+
+	column s_bias
+		dataType: double
+		formatString: 0.000
+		lineageTag: 9b78fab5-89cf-589c-9667-e922c6eacffe
+		summarizeBy: none
+		sourceColumn: s_bias
+
+		annotation SummarizationSetBy = User
+
+	column s_vi_mo_nhom
+		dataType: double
+		formatString: 0.000
+		lineageTag: 02e14dec-458c-5cc3-9bef-48c61391d1ea
+		summarizeBy: none
+		sourceColumn: s_vi_mo_nhom
+
+		annotation SummarizationSetBy = User
+
+	column s_vuot_naive
+		dataType: double
+		formatString: 0.000
+		lineageTag: 282b9d44-ac5a-521f-9d99-0139b59344cd
+		summarizeBy: none
+		sourceColumn: s_vuot_naive
+
+		annotation SummarizationSetBy = User
+
+	column s_nan
+		dataType: double
+		formatString: 0.000
+		lineageTag: 38c9bcd5-3fdd-5100-a685-6b315fe0729f
+		summarizeBy: none
+		sourceColumn: s_nan
+
+		annotation SummarizationSetBy = User
+
+	column s_jsd
+		dataType: double
+		formatString: 0.000
+		lineageTag: f9d35e9a-47f9-5344-9901-d5ce226ef306
+		summarizeBy: none
+		sourceColumn: s_jsd
+
+		annotation SummarizationSetBy = User
+
+	column s_phan_tan
+		dataType: double
+		formatString: 0.000
+		lineageTag: 035c4a19-b311-5830-ab32-785cf9a37cd1
+		summarizeBy: none
+		sourceColumn: s_phan_tan
+
+		annotation SummarizationSetBy = User
+
+	column s_troi
+		dataType: double
+		formatString: 0.000
+		lineageTag: dba60a04-bfbf-574d-9a6a-57269ed7b974
+		summarizeBy: none
+		sourceColumn: s_troi
+
+		annotation SummarizationSetBy = User
+
+	column s_phu
+		dataType: double
+		formatString: 0.000
+		lineageTag: 6f7f08fe-d31c-5b24-8990-8750c70e64e8
+		summarizeBy: none
+		sourceColumn: s_phu
+
+		annotation SummarizationSetBy = User
+
+	column s_ro_ri
+		dataType: double
+		formatString: 0.000
+		lineageTag: 25dc76b7-59d6-5a6a-b073-d48d0d9666ab
+		summarizeBy: none
+		sourceColumn: s_ro_ri
+
+		annotation SummarizationSetBy = User
+
+	column sperf
+		dataType: double
+		formatString: 0.000
+		lineageTag: ea45fd97-7091-5856-9f99-1a24933ac79b
+		summarizeBy: none
+		sourceColumn: sperf
+
+		annotation SummarizationSetBy = User
+
+	column ssan
+		dataType: double
+		formatString: 0.000
+		lineageTag: 5e4ddc7b-175a-587f-8160-260486edcc34
+		summarizeBy: none
+		sourceColumn: ssan
+
+		annotation SummarizationSetBy = User
+
+	column m3
+		dataType: double
+		formatString: 0.000
+		lineageTag: 44302acb-1a12-5137-b28a-9df07a088b29
+		summarizeBy: none
+		sourceColumn: m3
+
+		annotation SummarizationSetBy = User
+
+	column vung
+		dataType: string
+		lineageTag: 260c273b-b605-5112-b937-0579b461f1ff
+		summarizeBy: none
+		sourceColumn: vung
+
+		annotation SummarizationSetBy = User
+
+	column x0
+		dataType: double
+		formatString: 0.000
+		lineageTag: 6196c12f-498c-5e72-b680-db5b348ab627
+		summarizeBy: none
+		sourceColumn: x0
+
+		annotation SummarizationSetBy = User
+
+	column y0
+		dataType: double
+		formatString: 0.000
+		lineageTag: 6f60dd56-6d9f-59fd-a3d6-1152d243dcd2
+		summarizeBy: none
+		sourceColumn: y0
+
+		annotation SummarizationSetBy = User
+
+	column cau_hinh
+		dataType: string
+		lineageTag: abc34560-5b78-541a-846c-fbd7397e806d
+		summarizeBy: none
+		sourceColumn: cau_hinh
+
+		annotation SummarizationSetBy = User
+
+	column thu_tu_mo_hinh
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f868c70-f25b-54d4-a719-897d8e8081ef
+		summarizeBy: none
+		sourceColumn: thu_tu_mo_hinh
+
+		annotation SummarizationSetBy = User
+
+	partition acctempo = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "acctempo.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

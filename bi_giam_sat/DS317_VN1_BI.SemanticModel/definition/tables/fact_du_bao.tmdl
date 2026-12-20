@@ -1,0 +1,182 @@
+table fact_du_bao
+	lineageTag: 576431f8-3a64-5057-84f0-2e081823244b
+
+	column ma_chuoi
+		dataType: string
+		lineageTag: 4dc716cb-4261-51d2-ac97-d50044561aa4
+		summarizeBy: none
+		sourceColumn: ma_chuoi
+
+		annotation SummarizationSetBy = User
+
+	column ma_tuan
+		dataType: dateTime
+		isHidden
+		formatString: dd/mm/yyyy
+		lineageTag: c41109a3-f208-5a91-920c-bc4b967eee10
+		summarizeBy: none
+		sourceColumn: ma_tuan
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column moc
+		dataType: dateTime
+		formatString: dd/mm/yyyy
+		lineageTag: f11192a2-c651-589a-9192-84e36a482aa9
+		summarizeBy: none
+		sourceColumn: moc
+
+		annotation SummarizationSetBy = User
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column ky_du_bao
+		dataType: string
+		lineageTag: 8a33c753-0675-58cc-92c8-183bc4d08330
+		summarizeBy: none
+		sourceColumn: ky_du_bao
+
+		annotation SummarizationSetBy = User
+
+	column tam_du_bao
+		dataType: int64
+		formatString: 0
+		lineageTag: 3171cd32-5232-588c-b0c2-87b6ebb25357
+		summarizeBy: none
+		sourceColumn: tam_du_bao
+
+		annotation SummarizationSetBy = User
+
+	column ma_kieu_ban
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 7b02f4c1-2c54-5a9b-a9e5-5d3251b6c880
+		summarizeBy: none
+		sourceColumn: ma_kieu_ban
+
+		annotation SummarizationSetBy = User
+
+	column du_bao
+		dataType: double
+		formatString: 0.000
+		lineageTag: ef4e6b29-d013-52eb-925e-5a976a98105b
+		summarizeBy: sum
+		sourceColumn: du_bao
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_p10
+		dataType: double
+		formatString: 0.000
+		lineageTag: 74b9d607-f5dc-502d-83f2-49e18c7ae5fa
+		summarizeBy: sum
+		sourceColumn: du_bao_p10
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_p90
+		dataType: double
+		formatString: 0.000
+		lineageTag: 4cbdc3e4-4cd1-54d7-b48c-9896b6086ea8
+		summarizeBy: sum
+		sourceColumn: du_bao_p90
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_naive
+		dataType: double
+		formatString: 0.000
+		lineageTag: 83c8b236-93af-5bb1-8ee2-c3781e15fd21
+		summarizeBy: sum
+		sourceColumn: du_bao_naive
+
+		annotation SummarizationSetBy = User
+
+	column doanh_thu_thuc
+		dataType: double
+		formatString: 0.000
+		lineageTag: 811cac97-dc72-543f-86b6-a76b9e8762e4
+		summarizeBy: sum
+		sourceColumn: doanh_thu_thuc
+
+		annotation SummarizationSetBy = User
+
+	column o_cham
+		dataType: int64
+		formatString: 0
+		lineageTag: 2255a346-ee70-55e0-a743-69bf32843a3a
+		summarizeBy: none
+		sourceColumn: o_cham
+
+		annotation SummarizationSetBy = User
+
+	column la_quy_toi
+		dataType: int64
+		formatString: 0
+		lineageTag: 276523d6-f429-5e4b-9474-905b08130d0c
+		summarizeBy: none
+		sourceColumn: la_quy_toi
+
+		annotation SummarizationSetBy = User
+
+	column ma_nha_ban_hang
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 2e279b43-2644-5753-955f-b59ffa26d9b8
+		summarizeBy: none
+		sourceColumn: ma_nha_ban_hang
+
+		annotation SummarizationSetBy = User
+
+	column ma_kho
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 68315ce6-ac9f-5ae4-93cc-36b2a3990586
+		summarizeBy: none
+		sourceColumn: ma_kho
+
+		annotation SummarizationSetBy = User
+
+	column ma_san_pham
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: f802d01d-9d96-5186-b16a-b8f387cbba44
+		summarizeBy: none
+		sourceColumn: ma_san_pham
+
+		annotation SummarizationSetBy = User
+
+	column phuong_sai
+		dataType: double
+		formatString: 0.000
+		lineageTag: 764f3e3a-6479-5929-b64d-d52655671b75
+		summarizeBy: none
+		sourceColumn: phuong_sai
+
+		annotation SummarizationSetBy = User
+
+	column he_so_chung
+		dataType: double
+		formatString: 0.000
+		lineageTag: 383e274c-4b29-5658-8f0e-0251904e6157
+		summarizeBy: none
+		sourceColumn: he_so_chung
+
+		annotation SummarizationSetBy = User
+
+	partition fact_du_bao = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "fact_du_bao.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,223 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "fca946bd66ae562ba6a8",
+  "position": {
+    "x": 16,
+    "y": 418,
+    "z": 5000,
+    "height": 294,
+    "width": 1248,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "ma_luat"
+                }
+              },
+              "queryRef": "cldl_luat.ma_luat",
+              "nativeQueryRef": "ma_luat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "luat"
+                }
+              },
+              "queryRef": "cldl_luat.luat",
+              "nativeQueryRef": "luat"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "nhom"
+                }
+              },
+              "queryRef": "cldl_luat.nhom",
+              "nativeQueryRef": "nhom"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "vi_pham"
+                }
+              },
+              "queryRef": "cldl_luat.vi_pham",
+              "nativeQueryRef": "vi_pham"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "tong_kiem_tra"
+                }
+              },
+              "queryRef": "cldl_luat.tong_kiem_tra",
+              "nativeQueryRef": "tong_kiem_tra"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "ty_le_vi_pham"
+                }
+              },
+              "queryRef": "cldl_luat.ty_le_vi_pham",
+              "nativeQueryRef": "ty_le_vi_pham"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "cldl_luat"
+                    }
+                  },
+                  "Property": "ghi_chu"
+                }
+              },
+              "queryRef": "cldl_luat.ghi_chu",
+              "nativeQueryRef": "ghi_chu"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "cldl_luat"
+                  }
+                },
+                "Property": "thu_tu_luat"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'14 luật kiểm tra trên toàn bộ dữ liệu (notebook 04_chat_luong_du_lieu)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

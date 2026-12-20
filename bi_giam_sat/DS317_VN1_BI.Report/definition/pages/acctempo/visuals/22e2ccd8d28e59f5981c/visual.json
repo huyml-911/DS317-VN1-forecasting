@@ -1,0 +1,169 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.14.0/schema.json",
+  "name": "22e2ccd8d28e59f5981c",
+  "position": {
+    "x": 16,
+    "y": 470,
+    "z": 10000,
+    "height": 242,
+    "width": 760,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Columns": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "acctempo"
+                    }
+                  },
+                  "Property": "phien_ban"
+                }
+              },
+              "queryRef": "acctempo.phien_ban",
+              "nativeQueryRef": "phien_ban",
+              "active": true
+            }
+          ]
+        },
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "acctempo"
+                    }
+                  },
+                  "Property": "mo_hinh"
+                }
+              },
+              "queryRef": "acctempo.mo_hinh",
+              "nativeQueryRef": "mo_hinh",
+              "active": true
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measure"
+                    }
+                  },
+                  "Property": "VN1 cấu hình"
+                }
+              },
+              "queryRef": "_Measure.VN1 cấu hình",
+              "nativeQueryRef": "VN1 cấu hình"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measure"
+                    }
+                  },
+                  "Property": "Sperf"
+                }
+              },
+              "queryRef": "_Measure.Sperf",
+              "nativeQueryRef": "Sperf"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measure"
+                    }
+                  },
+                  "Property": "Ssan"
+                }
+              },
+              "queryRef": "_Measure.Ssan",
+              "nativeQueryRef": "Ssan"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "_Measure"
+                    }
+                  },
+                  "Property": "M2"
+                }
+              },
+              "queryRef": "_Measure.M2",
+              "nativeQueryRef": "M2"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "subTotals": [
+        {
+          "properties": {
+            "rowSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "columnSubtotals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Theo mô hình và phiên bản (trung bình 4 mốc của năm đã chọn)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

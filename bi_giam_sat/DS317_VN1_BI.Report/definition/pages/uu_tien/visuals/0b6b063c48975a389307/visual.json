@@ -1,0 +1,79 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "0b6b063c48975a389307",
+  "position": {
+    "x": 972,
+    "y": 496,
+    "z": 13000,
+    "height": 216,
+    "width": 292,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "textbox",
+    "objects": {
+      "general": [
+        {
+          "properties": {
+            "paragraphs": [
+              {
+                "textRuns": [
+                  {
+                    "value": "Đọc kết quả",
+                    "textStyle": {
+                      "fontWeight": "bold",
+                      "fontSize": "12pt"
+                    }
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Thứ tự: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "doanh thu dự báo quý tới cộng phần tăng so với 13 tuần trước. Hành động theo mức thay đổi ±15%.",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Đề xuất nhập: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "dự báo + a × (P90 − dự báo), a chọn sao cho ở 4 kỳ 2023 các chuỗi đủ hàng chiếm 90% doanh thu. Chưa trừ tồn kho.",
+                    "textStyle": {}
+                  }
+                ]
+              },
+              {
+                "textRuns": [
+                  {
+                    "value": "Giải thích: ",
+                    "textStyle": {
+                      "fontWeight": "bold"
+                    }
+                  },
+                  {
+                    "value": "mức quan trọng tính cho GBM, thành phần nặng nhất của bản trộn: quy mô và mức bán trong năm qua quyết định nhiều nhất; Chronos-2 là mô hình nền tảng zero-shot, chỉ nhìn chuỗi doanh thu.",
+                    "textStyle": {}
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,82 @@
+table cldl_luat
+	lineageTag: 2a6374c6-5431-561e-81ad-f63f80ad6230
+
+	column ma_luat
+		dataType: string
+		lineageTag: 0d87a979-18b5-5d78-b4fb-5cb2b112d11e
+		summarizeBy: none
+		sourceColumn: ma_luat
+		sortByColumn: thu_tu_luat
+
+		annotation SummarizationSetBy = User
+
+	column thu_tu_luat
+		dataType: int64
+		formatString: 0
+		lineageTag: e8785c88-2e9a-5b61-a10b-ac6d71991dd1
+		summarizeBy: none
+		sourceColumn: thu_tu_luat
+
+		annotation SummarizationSetBy = User
+
+	column luat
+		dataType: string
+		lineageTag: 2ee421c3-f81b-5db2-9445-b47084d90cd9
+		summarizeBy: none
+		sourceColumn: luat
+
+		annotation SummarizationSetBy = User
+
+	column nhom
+		dataType: string
+		lineageTag: 5d8197e0-cfe2-556c-9fe2-383d32dd9ece
+		summarizeBy: none
+		sourceColumn: nhom
+
+		annotation SummarizationSetBy = User
+
+	column vi_pham
+		dataType: int64
+		formatString: #,0
+		lineageTag: df370227-fdd4-51fe-9f58-cea79aa81d86
+		summarizeBy: none
+		sourceColumn: vi_pham
+
+		annotation SummarizationSetBy = User
+
+	column tong_kiem_tra
+		dataType: int64
+		formatString: #,0
+		lineageTag: 0fe35104-4a90-55db-a075-81b81a1baf29
+		summarizeBy: none
+		sourceColumn: tong_kiem_tra
+
+		annotation SummarizationSetBy = User
+
+	column ty_le_vi_pham
+		dataType: double
+		formatString: 0.00%
+		lineageTag: 502ad99c-3e21-5843-b573-d7ac3c846b7f
+		summarizeBy: none
+		sourceColumn: ty_le_vi_pham
+
+		annotation SummarizationSetBy = User
+
+	column ghi_chu
+		dataType: string
+		lineageTag: 604c2cb4-9b36-5ebe-ab33-f834e81b54a3
+		summarizeBy: none
+		sourceColumn: ghi_chu
+
+		annotation SummarizationSetBy = User
+
+	partition cldl_luat = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "cldl_luat.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

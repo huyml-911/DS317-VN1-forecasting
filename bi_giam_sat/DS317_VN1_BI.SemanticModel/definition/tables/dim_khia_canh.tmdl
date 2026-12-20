@@ -1,0 +1,55 @@
+table dim_khia_canh
+	lineageTag: e7b351e4-9342-5c86-a22e-71295a6e8531
+
+	column ma_khia_canh
+		dataType: string
+		lineageTag: 435e5c12-4823-5f55-8d7c-dd64b9549316
+		summarizeBy: none
+		sourceColumn: ma_khia_canh
+
+		annotation SummarizationSetBy = User
+
+	column khia_canh
+		dataType: string
+		lineageTag: 6f73132c-4835-5a04-acb5-791c61e84aeb
+		summarizeBy: none
+		sourceColumn: khia_canh
+		sortByColumn: thu_tu
+
+		annotation SummarizationSetBy = User
+
+	column ten_tieng_anh
+		dataType: string
+		lineageTag: a01f8f71-ef88-574b-b6ad-15c63ce2505e
+		summarizeBy: none
+		sourceColumn: ten_tieng_anh
+
+		annotation SummarizationSetBy = User
+
+	column thu_tu
+		dataType: int64
+		formatString: 0
+		lineageTag: c968c4d0-4980-51c4-a902-6f9a68358282
+		summarizeBy: none
+		sourceColumn: thu_tu
+
+		annotation SummarizationSetBy = User
+
+	column quy_tac
+		dataType: string
+		lineageTag: f59d5a62-6118-5abe-878e-b5ea90861c3b
+		summarizeBy: none
+		sourceColumn: quy_tac
+
+		annotation SummarizationSetBy = User
+
+	partition dim_khia_canh = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "dim_khia_canh.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

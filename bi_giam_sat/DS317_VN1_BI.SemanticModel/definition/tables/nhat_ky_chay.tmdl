@@ -1,0 +1,82 @@
+table nhat_ky_chay
+	lineageTag: 761d24fa-f318-55ee-a1a1-bab162d60604
+
+	column thu_tu
+		dataType: int64
+		formatString: 0
+		lineageTag: e13569b0-856e-5cf6-8a2b-f4115f18ef8b
+		summarizeBy: none
+		sourceColumn: thu_tu
+
+		annotation SummarizationSetBy = User
+
+	column buoc
+		dataType: string
+		lineageTag: 701f39cc-40b3-5db8-81a9-75f1d8c37095
+		summarizeBy: none
+		sourceColumn: buoc
+		sortByColumn: thu_tu
+
+		annotation SummarizationSetBy = User
+
+	column giay
+		dataType: double
+		formatString: 0.0
+		lineageTag: 09951ed1-945d-58a0-a965-e2176dee3132
+		summarizeBy: none
+		sourceColumn: giay
+
+		annotation SummarizationSetBy = User
+
+	column ghi_chu
+		dataType: string
+		lineageTag: bfd71d5f-5942-5b56-afd2-f22f7e184232
+		summarizeBy: none
+		sourceColumn: ghi_chu
+
+		annotation SummarizationSetBy = User
+
+	column thoi_diem_chay
+		dataType: string
+		lineageTag: 89fb58f9-d8f0-555b-87d7-82a02106dd6a
+		summarizeBy: none
+		sourceColumn: thoi_diem_chay
+
+		annotation SummarizationSetBy = User
+
+	column tong_giay
+		dataType: double
+		formatString: 0.000
+		lineageTag: ed0679ef-6dd6-5120-a5ac-d49bc5f94ebf
+		summarizeBy: none
+		sourceColumn: tong_giay
+
+		annotation SummarizationSetBy = User
+
+	column mo_hinh
+		dataType: string
+		lineageTag: d55155b9-d611-5d90-9e75-792050de2a4e
+		summarizeBy: none
+		sourceColumn: mo_hinh
+
+		annotation SummarizationSetBy = User
+
+	column dat_3_phut
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cabc8f5-45e2-5ea2-8024-3c2f338b4e2e
+		summarizeBy: none
+		sourceColumn: dat_3_phut
+
+		annotation SummarizationSetBy = User
+
+	partition nhat_ky_chay = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "nhat_ky_chay.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

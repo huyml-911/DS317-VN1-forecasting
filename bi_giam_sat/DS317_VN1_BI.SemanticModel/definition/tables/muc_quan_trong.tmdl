@@ -1,0 +1,48 @@
+table muc_quan_trong
+	lineageTag: 63eeb8d9-835e-5f58-8f86-dd50b2a95ab6
+
+	column dac_trung
+		dataType: string
+		lineageTag: 5d5f707b-215e-5f15-a9be-a486b70a5d10
+		summarizeBy: none
+		sourceColumn: dac_trung
+
+		annotation SummarizationSetBy = User
+
+	column muc_tang_sai_so
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 8b7d9165-0003-5ac9-bf93-3650c8a910ff
+		summarizeBy: none
+		sourceColumn: muc_tang_sai_so
+
+		annotation SummarizationSetBy = User
+
+	column ten_dac_trung
+		dataType: string
+		lineageTag: e4c5ff04-1cee-50d6-b343-4ad918606975
+		summarizeBy: none
+		sourceColumn: ten_dac_trung
+		sortByColumn: thu_hang
+
+		annotation SummarizationSetBy = User
+
+	column thu_hang
+		dataType: int64
+		formatString: 0
+		lineageTag: 381a3444-9e5c-59a0-9226-8054a7434d78
+		summarizeBy: none
+		sourceColumn: thu_hang
+
+		annotation SummarizationSetBy = User
+
+	partition muc_quan_trong = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "muc_quan_trong.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

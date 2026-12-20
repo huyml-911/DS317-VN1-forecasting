@@ -1,0 +1,34 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 0
+
+annotation PBI_QueryOrder = ["ThuMucDuLieu", "fact_doanh_thu", "fact_cldl", "dim_thoi_gian", "dim_san_pham", "dim_kho", "dim_nha_ban_hang", "dim_kieu_ban", "dim_khia_canh", "dim_phien_ban", "cldl_luat", "acctempo", "giam_sat_kieu_hong", "cldl_cot", "fact_du_bao", "uu_tien_nhap", "danh_gia_du_bao", "muc_quan_trong", "nhat_ky_chay", "_Measure"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table fact_doanh_thu
+ref table fact_cldl
+ref table dim_thoi_gian
+ref table dim_san_pham
+ref table dim_kho
+ref table dim_nha_ban_hang
+ref table dim_kieu_ban
+ref table dim_khia_canh
+ref table dim_phien_ban
+ref table cldl_luat
+ref table acctempo
+ref table giam_sat_kieu_hong
+ref table cldl_cot
+ref table fact_du_bao
+ref table uu_tien_nhap
+ref table danh_gia_du_bao
+ref table muc_quan_trong
+ref table nhat_ky_chay
+ref table _Measure
+

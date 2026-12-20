@@ -1,0 +1,480 @@
+table _Measure
+	lineageTag: 928acbf2-0749-524f-b933-fcda87c1791b
+
+	measure 'Điểm CLDL' = DIVIDE(SUM(fact_cldl[dat]), SUM(fact_cldl[tong]))
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 91da61c4-c997-5990-9523-8dfbd450c83d
+
+	measure 'Số ô không đạt' = SUM(fact_cldl[tong]) - SUM(fact_cldl[dat])
+		formatString: #,0
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 21e40f34-7b87-5ea9-b0cb-08c52dcc5ef2
+
+	measure 'Ngưỡng cảnh báo' = 0.95
+		formatString: 0.00
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: d916d9de-5a1a-55b9-9bcc-b8367fa5554a
+
+	measure 'Mục tiêu CLDL' = 0.99
+		formatString: 0.00
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: e9de5f31-e982-5bd7-94fb-3c3ca6fd3e3a
+
+	measure 'Đầy đủ' = CALCULATE([Điểm CLDL], dim_khia_canh[ma_khia_canh] = "DD")
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: bda42df3-e463-5998-a2de-8ddeaabd7dc9
+
+	measure 'Duy nhất' = CALCULATE([Điểm CLDL], dim_khia_canh[ma_khia_canh] = "DN")
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 82d5ccda-46de-5786-afb1-52e95e5e0d59
+
+	measure 'Hợp lệ' = CALCULATE([Điểm CLDL], dim_khia_canh[ma_khia_canh] = "HL")
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 5ff2ff22-31e3-5f61-9de7-4d657a2f7412
+
+	measure 'Nhất quán' = CALCULATE([Điểm CLDL], dim_khia_canh[ma_khia_canh] = "NQ")
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 2cbab6db-e7ac-57fb-9450-38ebcd7fd5d8
+
+	measure 'Kịp thời' = CALCULATE([Điểm CLDL], dim_khia_canh[ma_khia_canh] = "KT")
+		formatString: 0.0000
+		displayFolder: 3. KPI doanh thu
+		lineageTag: b6bc4b6c-8f1a-5e9a-ad59-90b9e00cc879
+
+	measure 'Chính xác' = CALCULATE([Điểm CLDL], dim_khia_canh[ma_khia_canh] = "CX")
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 992504f6-df9d-59de-8b1b-7cea96211fdd
+
+	measure 'Điểm CLDL trung bình' = AVERAGEX(ALL(dim_khia_canh[ma_khia_canh]), [Điểm CLDL])
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 3ffdfb41-231f-5e78-bb6c-e11ba8decf70
+
+	measure 'Số tuần dưới ngưỡng' = COUNTROWS(FILTER(VALUES(dim_thoi_gian[ma_tuan]), [Điểm CLDL] < [Ngưỡng cảnh báo]))
+		formatString: #,0
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 586c457e-6f0c-5662-9ebf-eefeeafca0c8
+
+	measure 'Màu ô CLDL' =
+			VAR x = [Điểm CLDL]
+			RETURN SWITCH(TRUE(), ISBLANK(x), BLANK(), x >= [Mục tiêu CLDL], "#D7EFDF", x >= [Ngưỡng cảnh báo], "#FBE7C3", "#F6CDC8")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 141bd1a4-4d97-521d-abc5-42d764511f45
+
+	measure 'Màu Đầy đủ' =
+			VAR x = [Đầy đủ]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: ff008e43-1b15-5f29-9704-8d03fb791574
+
+	measure 'Màu Duy nhất' =
+			VAR x = [Duy nhất]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 1ba47d83-21d9-5522-b34a-0370dcb40eb5
+
+	measure 'Màu Hợp lệ' =
+			VAR x = [Hợp lệ]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: e6ac06cd-5927-55ed-9423-703989d1fb61
+
+	measure 'Màu Nhất quán' =
+			VAR x = [Nhất quán]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 0a9ceffd-0cb0-5aaf-bf10-0f68c91682e2
+
+	measure 'Màu Kịp thời' =
+			VAR x = [Kịp thời]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 672d053d-98e2-5f1e-b0d1-99db35ef01a7
+
+	measure 'Màu Chính xác' =
+			VAR x = [Chính xác]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: d8710c3f-c3b2-55ff-a1c1-e06b8b8c1f4e
+
+	measure 'Màu Điểm CLDL trung bình' =
+			VAR x = [Điểm CLDL trung bình]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= [Mục tiêu CLDL], "#1E7B45", x >= [Ngưỡng cảnh báo], "#B86E00", "#B42318")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 270c68c4-7f1b-5156-ba54-018f7b0e4e3f
+
+	measure 'Điểm CLDL theo cột' = DIVIDE(SUM(cldl_cot[dat]), SUM(cldl_cot[tong]))
+		formatString: 0.0000
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 2d500dd6-a0f0-50df-b895-a1f6406ee81a
+
+	measure 'Số ô không đạt theo cột' = SUM(cldl_cot[tong]) - SUM(cldl_cot[dat])
+		formatString: #,0
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: a4647a17-cf41-5483-ad6d-ad23cc8c1d54
+
+	measure 'Màu ô theo cột' =
+			VAR x = [Điểm CLDL theo cột]
+			RETURN SWITCH(TRUE(), ISBLANK(x), BLANK(), x >= 0.99, "#D8EFDF", x >= 0.95, "#FBE7C2", "#F6CFCB")
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: bf355a60-8075-5d1f-b222-75c92855a3a0
+
+	measure M2 = AVERAGE(acctempo[m3])
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: 59197781-2ee5-5a3b-a09a-5526214d4cde
+
+	measure M1 =
+			DIVIDE(
+			    SUMX(VALUES(acctempo[pha]), CALCULATE(MAX(acctempo[wp])) * CALCULATE(AVERAGE(acctempo[m3]))),
+			    SUMX(VALUES(acctempo[pha]), CALCULATE(MAX(acctempo[wp])))
+			)
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: 05c5e951-0c77-593d-9afc-e94a1e6d617d
+
+	measure 'M1 V1' = CALCULATE([M1], acctempo[phien_ban] = "V1 cắt giai đoạn phẳng")
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: a8c6a365-e460-5ed4-b742-e82da90e594b
+
+	measure 'M1 V2' = CALCULATE([M1], acctempo[phien_ban] = "V2 giữ toàn bộ lịch sử")
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: c95d9037-eb22-538b-95e7-14f3e43df195
+
+	measure 'Chênh lệch M1 V2 - V1' = [M1 V2] - [M1 V1]
+		formatString: +0.000;-0.000;0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: 0d97cc27-ef09-5528-a5b6-4f54c0e94614
+
+	measure Sperf = AVERAGE(acctempo[sperf])
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: 45371353-d2f7-53d5-83d2-b89e9f78f026
+
+	measure Ssan = AVERAGE(acctempo[ssan])
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: a5e6e3da-dcba-5ab5-803f-de6a79a82a23
+
+	measure 'VN1 cấu hình' = AVERAGE(acctempo[vn1])
+		formatString: 0.0
+		displayFolder: 2. AccTEMPO
+		lineageTag: 37958a44-5052-556f-8004-d49fc0399d96
+
+	measure 'Trôi dữ liệu s_troi' = AVERAGE(acctempo[s_troi])
+		formatString: 0.000
+		displayFolder: 2. AccTEMPO
+		lineageTag: 1961bb37-fae0-5db6-bf40-55c3fb5d82cc
+
+	measure 'Doanh thu' = SUM(fact_doanh_thu[doanh_thu])
+		formatString: #,0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: b141185b-a496-57ac-9290-0f524d9d5faf
+
+	measure 'Doanh thu cùng kỳ năm trước' =
+			VAR q = SELECTCOLUMNS(VALUES(dim_thoi_gian[quy]), "quy", dim_thoi_gian[quy] - 10)
+			RETURN CALCULATE([Doanh thu], REMOVEFILTERS(dim_thoi_gian), TREATAS(q, dim_thoi_gian[quy]))
+		formatString: #,0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: b5e51aec-055e-5c95-8286-ca46d6abc6df
+
+	measure 'K1 Tăng trưởng cùng kỳ' = DIVIDE([Doanh thu] - [Doanh thu cùng kỳ năm trước], [Doanh thu cùng kỳ năm trước])
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 0b3939a5-b905-56e3-b7f4-c24e9b74be09
+
+	measure 'K2 Tỷ trọng sản phẩm mới' = DIVIDE(CALCULATE([Doanh thu], fact_doanh_thu[la_san_pham_moi] = 1), [Doanh thu])
+		formatString: 0.0%
+		displayFolder: 3. KPI doanh thu
+		lineageTag: ef919f0b-e221-5a90-a817-1fc5575b46aa
+
+	measure 'K3 Tỷ lệ chuỗi ngủ đông' =
+			AVERAGEX(
+			    VALUES(dim_thoi_gian[quy]),
+			    DIVIDE(
+			        CALCULATE(DISTINCTCOUNT(fact_doanh_thu[ma_chuoi]), fact_doanh_thu[ma_kieu_ban] = 5),
+			        CALCULATE(DISTINCTCOUNT(fact_doanh_thu[ma_chuoi]))
+			    )
+			)
+		formatString: 0.0%
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 4e708cee-b15f-5eab-a4df-4a1f1b12faf3
+
+	measure 'Doanh thu dự báo' = SUM(fact_du_bao[du_bao])
+		formatString: #,0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: b51e67fe-0d1f-5368-becd-9fe86ef5fc95
+
+	measure 'Cận dưới 80%' =
+			VAR f = [Doanh thu dự báo]
+			VAR c = MAX(fact_du_bao[he_so_chung])
+			RETURN IF(ISBLANK(f), BLANK(), MAX(0, f - 1.2816 * SQRT(SUM(fact_du_bao[phuong_sai]) + (c * f) ^ 2)))
+		formatString: #,0
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: d8b1b044-e5d6-51cc-8615-7272676fb303
+
+	measure 'Cận trên 80%' =
+			VAR f = [Doanh thu dự báo]
+			VAR c = MAX(fact_du_bao[he_so_chung])
+			RETURN IF(ISBLANK(f), BLANK(), f + 1.2816 * SQRT(SUM(fact_du_bao[phuong_sai]) + (c * f) ^ 2))
+		formatString: #,0
+		displayFolder: 1. Chất lượng dữ liệu
+		lineageTag: 7a6ac762-13e1-5630-94e4-d94900c112cd
+
+	measure 'Doanh thu dự báo naive' = SUM(fact_du_bao[du_bao_naive])
+		formatString: #,0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 5322726b-be94-5f45-99cf-002e57df31e5
+
+	measure 'Doanh thu thực tế kỳ dự báo' = CALCULATE(SUM(fact_du_bao[doanh_thu_thuc]), fact_du_bao[o_cham] = 1)
+		formatString: #,0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: cda219bd-7b23-53a1-a126-d2b93be55abf
+
+	measure 'Điểm VN1 một kỳ' =
+			VAR a = [Doanh thu thực tế kỳ dự báo]
+			VAR f = CALCULATE([Doanh thu dự báo], fact_du_bao[o_cham] = 1)
+			VAR ae = SUMX(FILTER(fact_du_bao, fact_du_bao[o_cham] = 1), ABS(fact_du_bao[du_bao] - fact_du_bao[doanh_thu_thuc]))
+			RETURN DIVIDE(ae, a) + ABS(DIVIDE(f - a, a))
+		formatString: 0.000
+		displayFolder: 3. KPI doanh thu
+		lineageTag: fec83c95-3c76-5f4f-a116-ebccb7aa0c4c
+
+	measure 'Điểm VN1 naive một kỳ' =
+			VAR a = [Doanh thu thực tế kỳ dự báo]
+			VAR f = CALCULATE([Doanh thu dự báo naive], fact_du_bao[o_cham] = 1)
+			VAR ae = SUMX(FILTER(fact_du_bao, fact_du_bao[o_cham] = 1), ABS(fact_du_bao[du_bao_naive] - fact_du_bao[doanh_thu_thuc]))
+			RETURN DIVIDE(ae, a) + ABS(DIVIDE(f - a, a))
+		formatString: 0.000
+		displayFolder: 3. KPI doanh thu
+		lineageTag: bb557c25-8b01-529e-8ce9-388963eb32a8
+
+	measure 'Điểm VN1 bản trộn một kỳ' =
+			VAR x = FILTER(fact_doanh_thu, NOT ISBLANK(fact_doanh_thu[du_bao_doanh_thu]) && fact_doanh_thu[la_giai_doan_phang] = 0)
+			VAR a = SUMX(x, fact_doanh_thu[doanh_thu])
+			VAR f = SUMX(x, fact_doanh_thu[du_bao_doanh_thu])
+			VAR ae = SUMX(x, ABS(fact_doanh_thu[du_bao_doanh_thu] - fact_doanh_thu[doanh_thu]))
+			RETURN DIVIDE(ae, a) + ABS(DIVIDE(f - a, a))
+		formatString: 0.000
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 9268e91a-531e-5cd7-95bd-cb51d8878c55
+
+	measure 'K4 Điểm VN1 dự báo' =
+			VAR k = FILTER(VALUES(dim_thoi_gian[ky_du_bao]), dim_thoi_gian[ky_du_bao] <> "")
+			RETURN 100 * AVERAGEX(k, VAR kv = dim_thoi_gian[ky_du_bao] RETURN CALCULATE([Điểm VN1 một kỳ], REMOVEFILTERS(dim_thoi_gian), dim_thoi_gian[ky_du_bao] = kv))
+		formatString: 0.0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 36f24d4b-1282-53ea-b427-1aa0fe218e3a
+
+	measure 'Điểm VN1 naive' =
+			VAR k = FILTER(VALUES(dim_thoi_gian[ky_du_bao]), dim_thoi_gian[ky_du_bao] <> "")
+			RETURN 100 * AVERAGEX(k, VAR kv = dim_thoi_gian[ky_du_bao] RETURN CALCULATE([Điểm VN1 naive một kỳ], REMOVEFILTERS(dim_thoi_gian), dim_thoi_gian[ky_du_bao] = kv))
+		formatString: 0.0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 2a415b86-478c-54b1-bf4e-dea8728dd948
+
+	measure 'Điểm VN1 bản trộn' =
+			VAR k = FILTER(VALUES(dim_thoi_gian[ky_du_bao]), dim_thoi_gian[ky_du_bao] <> "")
+			RETURN 100 * AVERAGEX(k, VAR kv = dim_thoi_gian[ky_du_bao] RETURN CALCULATE([Điểm VN1 bản trộn một kỳ], REMOVEFILTERS(dim_thoi_gian), dim_thoi_gian[ky_du_bao] = kv))
+		formatString: 0.0
+		displayFolder: 3. KPI doanh thu
+		lineageTag: dc2fb61a-4f41-55be-8202-e07da05247ea
+
+	measure 'K5 Bias% dự báo' =
+			VAR k = FILTER(VALUES(dim_thoi_gian[ky_du_bao]), dim_thoi_gian[ky_du_bao] <> "")
+			RETURN AVERAGEX(k, VAR kv = dim_thoi_gian[ky_du_bao] RETURN CALCULATE(DIVIDE(CALCULATE([Doanh thu dự báo], fact_du_bao[o_cham] = 1) - [Doanh thu thực tế kỳ dự báo], [Doanh thu thực tế kỳ dự báo]), REMOVEFILTERS(dim_thoi_gian), dim_thoi_gian[ky_du_bao] = kv))
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 1bf5505a-d1b7-5cb8-a6f5-273292b07e73
+
+	measure 'K1 Màu' =
+			VAR x = [K1 Tăng trưởng cùng kỳ]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= 0.10, "#1E7B45", x >= 0, "#B86E00", "#B42318")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: c9cb4569-571e-5712-9dde-d19f167f5b99
+
+	measure 'K2 Màu' =
+			VAR x = [K2 Tỷ trọng sản phẩm mới]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x >= 0.10, "#1E7B45", x >= 0.08, "#B86E00", "#B42318")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 14ab970f-2e0a-5723-ab8e-ad9dc4204e4b
+
+	measure 'K3 Màu' =
+			VAR x = [K3 Tỷ lệ chuỗi ngủ đông]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x <= 0.15, "#1E7B45", x <= 0.20, "#B86E00", "#B42318")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 67d7c725-4a1f-5a26-9322-4e4d28415d6c
+
+	measure 'K4 Màu' =
+			VAR x = [K4 Điểm VN1 dự báo]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", x <= 55 && x < [Điểm VN1 naive], "#1E7B45", x < [Điểm VN1 naive], "#B86E00", "#B42318")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 0299a836-6c69-50d5-b094-34426e952035
+
+	measure 'K5 Màu' =
+			VAR x = [K5 Bias% dự báo]
+			RETURN SWITCH(TRUE(), ISBLANK(x), "#8C8C8C", ABS(x) <= 0.05, "#1E7B45", ABS(x) <= 0.10, "#B86E00", "#B42318")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 28f90d18-adfb-53b9-b58b-f749ef47100e
+
+	measure 'K1 Trạng thái' =
+			VAR x = [K1 Tăng trưởng cùng kỳ]
+			RETURN IF(ISBLANK(x), "Chưa có cùng kỳ năm trước", IF(x >= 0.10, "Đạt", "Chưa đạt") & " | mục tiêu ≥ +10% | cùng kỳ: " & FORMAT([Doanh thu cùng kỳ năm trước] / 1000000, "#,0.0") & " triệu")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: f4e6881f-3e15-5e2e-bcd1-a06130e4c661
+
+	measure 'K2 Trạng thái' =
+			VAR x = [K2 Tỷ trọng sản phẩm mới]
+			RETURN IF(ISBLANK(x), "Không có dữ liệu", IF(x >= 0.10, "Đạt", "Chưa đạt") & " | mục tiêu ≥ 10% | doanh thu kỳ: " & FORMAT([Doanh thu] / 1000000, "#,0.0") & " triệu")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 5b81a241-4049-5c84-adce-9d68675d46e2
+
+	measure 'K3 Trạng thái' =
+			VAR x = [K3 Tỷ lệ chuỗi ngủ đông]
+			RETURN IF(ISBLANK(x), "Không có dữ liệu", IF(x <= 0.15, "Đạt", "Chưa đạt") & " | mục tiêu ≤ 15% | " & FORMAT(DISTINCTCOUNT(fact_doanh_thu[ma_chuoi]), "#,0") & " chuỗi")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 76123f8c-eea7-52b1-ae0d-d0c8539a3cb2
+
+	measure 'K4 Trạng thái' =
+			VAR x = [K4 Điểm VN1 dự báo]
+			RETURN IF(ISBLANK(x), "Kỳ này chưa có số thật", IF(x <= 55 && x < [Điểm VN1 naive], "Đạt", "Chưa đạt") & " | mục tiêu ≤ 55 | naive " & FORMAT([Điểm VN1 naive], "0.0") & " | bản đã báo cáo " & FORMAT([Điểm VN1 bản trộn], "0.0"))
+		displayFolder: 3. KPI doanh thu
+		lineageTag: 19194ce6-68e7-5611-9860-ded8c37fa4e6
+
+	measure 'K5 Trạng thái' =
+			VAR x = [K5 Bias% dự báo]
+			RETURN IF(ISBLANK(x), "Kỳ này chưa có số thật", IF(ABS(x) <= 0.05, "Đạt", "Chưa đạt") & " | mục tiêu trong ±5% | tính riêng từng kỳ 13 tuần")
+		displayFolder: 3. KPI doanh thu
+		lineageTag: c65fcc2a-9723-596b-84df-a1b6535a965a
+
+	measure 'Giá trị chỉ số' = MAX(giam_sat_kieu_hong[gia_tri])
+		formatString: 0.0000
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: b1772af8-e852-5b45-920e-86538ead5e7e
+
+	measure 'Màu kiểu hỏng' =
+			VAR d = MIN(giam_sat_kieu_hong[dat])
+			RETURN IF(ISBLANK(d), BLANK(), IF(d = 1 || MAX(giam_sat_kieu_hong[tham_chieu]) = 1, "#D7EFDF", "#F6CDC8"))
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: bcda5532-ccfa-56eb-9420-266bf91d14bf
+
+	measure 'Số lần vượt ngưỡng' = CALCULATE(COUNTROWS(giam_sat_kieu_hong), giam_sat_kieu_hong[dat] = 0, giam_sat_kieu_hong[tham_chieu] = 0)
+		formatString: 0
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: 0a08139c-5316-5f06-ab95-5b0b845b3721
+
+	measure 'Vượt ngưỡng ở mốc gần nhất' =
+			VAR m = CALCULATE(MAX(giam_sat_kieu_hong[moc]), ALL(giam_sat_kieu_hong))
+			RETURN CALCULATE([Số lần vượt ngưỡng], giam_sat_kieu_hong[moc] = m) + 0
+		formatString: 0
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: 852c77b3-1f7c-5dfa-a94e-392aae2b25bc
+
+	measure 'F1 lần vượt' = CALCULATE([Số lần vượt ngưỡng], giam_sat_kieu_hong[ma_kieu_hong] = "F1") + 0
+		formatString: 0
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: b7ac4cf2-5259-5883-9338-2d7c05654f57
+
+	measure 'F2 lần vượt' = CALCULATE([Số lần vượt ngưỡng], giam_sat_kieu_hong[ma_kieu_hong] = "F2") + 0
+		formatString: 0
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: dadf6fa0-73cd-563e-aaa2-26422307904d
+
+	measure 'F3 lần vượt' = CALCULATE([Số lần vượt ngưỡng], giam_sat_kieu_hong[ma_kieu_hong] = "F3") + 0
+		formatString: 0
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: 6ac1f3ba-542f-56bb-9902-4958f10c8ecc
+
+	measure 'F4 lần vượt' = CALCULATE([Số lần vượt ngưỡng], giam_sat_kieu_hong[ma_kieu_hong] = "F4") + 0
+		formatString: 0
+		displayFolder: 4. Bốn kiểu hỏng
+		lineageTag: 3066d4eb-dd8d-5fbe-8252-14a6feab8cb3
+
+	measure 'Số chuỗi cần nhập thêm' = CALCULATE(COUNTROWS(uu_tien_nhap), uu_tien_nhap[hanh_dong] IN {"Nhập thêm", "Nhập mới"})
+		formatString: #,0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: c161da1c-234e-5818-bc66-0eeba82a609f
+
+	measure 'Tổng đề xuất nhập' = SUM(uu_tien_nhap[de_xuat_nhap])
+		formatString: #,0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: 86d8e54c-db4d-52bb-9eaf-4fc2b50ba812
+
+	measure 'Doanh thu dự báo quý tới' = SUM(uu_tien_nhap[du_bao_doanh_thu])
+		formatString: #,0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: 132907bc-8771-5df6-b948-7550a3ad44ec
+
+	measure 'Tăng trưởng dự báo quý tới' = DIVIDE(SUM(uu_tien_nhap[du_bao_doanh_thu]), SUM(uu_tien_nhap[doanh_thu_13_tuan_truoc])) - 1
+		formatString: +0.0%;-0.0%;0.0%
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: b22e53f8-7110-5cc8-8cde-fefb23894724
+
+	measure 'Điểm ưu tiên' = SUM(uu_tien_nhap[diem_uu_tien])
+		formatString: #,0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: 7e60c89f-af58-58d6-b8a2-e6fd8acfe106
+
+	measure 'Mức quan trọng' = SUM(muc_quan_trong[muc_tang_sai_so])
+		formatString: 0.0%
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: 269350af-2ab2-575f-8b50-07d1a3d4915c
+
+	measure 'Thời gian chạy (giây)' = MAX(nhat_ky_chay[tong_giay])
+		formatString: 0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: 8c31088b-b274-509a-8137-7f3c20f6e146
+
+	measure 'Lần chạy gần nhất' =
+			VAR g = [Thời gian chạy (giây)]
+			RETURN MAX(nhat_ky_chay[thoi_diem_chay]) & " | " & FORMAT(g, "0") & " giây | " & IF(g <= 180, "đạt mốc 3 phút", "vượt mốc 3 phút")
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: bb42824c-075d-596c-9f45-105319b4c053
+
+	measure 'Màu thời gian chạy' = IF([Thời gian chạy (giây)] <= 180, "#1E7B45", "#B42318")
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: c5ffaa7d-5fe2-53a2-9b7a-6f88e53a0e82
+
+	measure 'VN1 mô hình 4 kỳ' = CALCULATE(MAX(danh_gia_du_bao[vn1_mo_hinh]), danh_gia_du_bao[thu_tu_ky] = 5)
+		formatString: 0.0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: db6eb17f-d66d-5525-8095-c96ab334f05f
+
+	measure 'VN1 naive 4 kỳ' = CALCULATE(MAX(danh_gia_du_bao[vn1_naive]), danh_gia_du_bao[thu_tu_ky] = 5)
+		formatString: 0.0
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: 26571120-fef0-514e-b19d-569e1ebd154c
+
+	measure 'Độ phủ khoảng 80%' = CALCULATE(MAX(danh_gia_du_bao[do_phu_80_nbh_tuan]), danh_gia_du_bao[thu_tu_ky] = 5)
+		formatString: 0%
+		displayFolder: 5. Dự báo và ưu tiên nhập
+		lineageTag: b75c2329-f993-522f-a02b-feed07489f28
+
+	column An
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 4354ce67-3259-5578-b732-74d65cebaa93
+		summarizeBy: none
+		sourceColumn: An
+
+		annotation SummarizationSetBy = User
+
+	partition _Measure = m
+		mode: import
+		source =
+				let
+				    Nguon = #table(type table [An = Int64.Type], {})
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

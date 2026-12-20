@@ -1,0 +1,112 @@
+table danh_gia_du_bao
+	lineageTag: 57b13be4-447c-5676-9365-b78d11d3ae43
+
+	column thu_tu_ky
+		dataType: int64
+		formatString: 0
+		lineageTag: 406e5783-e3c9-537f-906e-38c3e0e713b7
+		summarizeBy: none
+		sourceColumn: thu_tu_ky
+
+		annotation SummarizationSetBy = User
+
+	column ky
+		dataType: string
+		lineageTag: 12465ef5-e9fa-551e-9f3a-a566634f1609
+		summarizeBy: none
+		sourceColumn: ky
+		sortByColumn: thu_tu_ky
+
+		annotation SummarizationSetBy = User
+
+	column vn1_mo_hinh
+		dataType: double
+		formatString: 0.0
+		lineageTag: 1ee19106-82a4-56a1-94e1-04ba251a4294
+		summarizeBy: none
+		sourceColumn: vn1_mo_hinh
+
+		annotation SummarizationSetBy = User
+
+	column vn1_naive
+		dataType: double
+		formatString: 0.0
+		lineageTag: e9f40b4a-c6ad-575c-9e4e-88121e710bf9
+		summarizeBy: none
+		sourceColumn: vn1_naive
+
+		annotation SummarizationSetBy = User
+
+	column vn1_gbm
+		dataType: double
+		formatString: 0.0
+		lineageTag: 366123ed-ef46-55a7-a07b-6eedd44e37ab
+		summarizeBy: none
+		sourceColumn: vn1_gbm
+
+		annotation SummarizationSetBy = User
+
+	column vn1_chronos2
+		dataType: double
+		formatString: 0.0
+		lineageTag: 8e8807a4-213d-50fa-99f0-918f77697d43
+		summarizeBy: none
+		sourceColumn: vn1_chronos2
+
+		annotation SummarizationSetBy = User
+
+	column mae_pct
+		dataType: double
+		formatString: 0.0
+		lineageTag: e1bec941-07da-5c7b-add8-75b2258ca58a
+		summarizeBy: none
+		sourceColumn: mae_pct
+
+		annotation SummarizationSetBy = User
+
+	column bias_pct
+		dataType: double
+		formatString: +0.0;-0.0;0.0
+		lineageTag: d980b054-875f-5750-9724-dc5e3ed4dc16
+		summarizeBy: none
+		sourceColumn: bias_pct
+
+		annotation SummarizationSetBy = User
+
+	column do_phu_khoang_80
+		dataType: double
+		formatString: 0%
+		lineageTag: bda89584-7e31-5ec3-bf72-5a3659525b61
+		summarizeBy: none
+		sourceColumn: do_phu_khoang_80
+
+		annotation SummarizationSetBy = User
+
+	column ty_le_vuot_p90
+		dataType: double
+		formatString: 0.0%
+		lineageTag: 06744bd7-f528-5c37-bc0e-6c191a15f636
+		summarizeBy: none
+		sourceColumn: ty_le_vuot_p90
+
+		annotation SummarizationSetBy = User
+
+	column do_phu_80_nbh_tuan
+		dataType: double
+		formatString: 0%
+		lineageTag: 79bc3a4c-5d94-58af-a87f-998519bbd266
+		summarizeBy: none
+		sourceColumn: do_phu_80_nbh_tuan
+
+		annotation SummarizationSetBy = User
+
+	partition danh_gia_du_bao = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "danh_gia_du_bao.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,212 @@
+table uu_tien_nhap
+	lineageTag: 82fc8459-6019-588d-b1a5-69c53745a34e
+
+	column ma_chuoi
+		dataType: string
+		lineageTag: 625ef79d-92b9-54a3-bdf5-3fbc89452116
+		summarizeBy: none
+		sourceColumn: ma_chuoi
+
+		annotation SummarizationSetBy = User
+
+	column ma_nha_ban_hang
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 3041b834-8090-5d54-bb67-ca8b6c2a83e8
+		summarizeBy: none
+		sourceColumn: ma_nha_ban_hang
+
+		annotation SummarizationSetBy = User
+
+	column ma_kho
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: de3d96c3-dcb1-5ec2-a04c-df51a9b3b91f
+		summarizeBy: none
+		sourceColumn: ma_kho
+
+		annotation SummarizationSetBy = User
+
+	column ma_san_pham
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: aa6723c3-d416-5f3a-9b20-d0e5b013230b
+		summarizeBy: none
+		sourceColumn: ma_san_pham
+
+		annotation SummarizationSetBy = User
+
+	column ma_kieu_ban
+		dataType: int64
+		isHidden
+		formatString: 0
+		lineageTag: 745ee350-53ac-5d12-9862-3e51cffe66ed
+		summarizeBy: none
+		sourceColumn: ma_kieu_ban
+
+		annotation SummarizationSetBy = User
+
+	column doanh_thu_13_tuan_truoc
+		dataType: double
+		formatString: #,0
+		lineageTag: 0d743020-8642-5a7f-9901-c5d85914e93e
+		summarizeBy: sum
+		sourceColumn: doanh_thu_13_tuan_truoc
+
+		annotation SummarizationSetBy = User
+
+	column doanh_so_13_tuan_truoc
+		dataType: double
+		formatString: #,0
+		lineageTag: 84a4ffa6-f256-528a-a512-408ef7c940c6
+		summarizeBy: sum
+		sourceColumn: doanh_so_13_tuan_truoc
+
+		annotation SummarizationSetBy = User
+
+	column doanh_thu_cung_quy_nam_truoc
+		dataType: double
+		formatString: 0.000
+		lineageTag: df4485d4-ed50-5dfd-a9ff-7c56a0cb7201
+		summarizeBy: none
+		sourceColumn: doanh_thu_cung_quy_nam_truoc
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_doanh_thu
+		dataType: double
+		formatString: #,0
+		lineageTag: 186d870e-c91f-5d40-8ad4-658b4ae66137
+		summarizeBy: sum
+		sourceColumn: du_bao_doanh_thu
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_p10
+		dataType: double
+		formatString: 0.000
+		lineageTag: 1b8131e8-0676-5c38-9d57-e9d893aa2b78
+		summarizeBy: none
+		sourceColumn: du_bao_p10
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_p90
+		dataType: double
+		formatString: 0.000
+		lineageTag: a37e00e0-c47f-5495-b578-1b751a5beab9
+		summarizeBy: none
+		sourceColumn: du_bao_p90
+
+		annotation SummarizationSetBy = User
+
+	column gia_gan_nhat
+		dataType: double
+		formatString: #,0.00
+		lineageTag: 684fb836-b15c-56dc-a304-a9e30ab91994
+		summarizeBy: none
+		sourceColumn: gia_gan_nhat
+
+		annotation SummarizationSetBy = User
+
+	column du_bao_doanh_so
+		dataType: double
+		formatString: #,0
+		lineageTag: 3d2512fd-1b44-568f-8f89-6a0edc3a24f9
+		summarizeBy: none
+		sourceColumn: du_bao_doanh_so
+
+		annotation SummarizationSetBy = User
+
+	column de_xuat_nhap
+		dataType: int64
+		formatString: #,0
+		lineageTag: 3764631a-836d-5d26-bccd-71742238abf9
+		summarizeBy: sum
+		sourceColumn: de_xuat_nhap
+
+		annotation SummarizationSetBy = User
+
+	column chenh_lech_so_voi_quy_truoc
+		dataType: int64
+		formatString: +#,0;-#,0;0
+		lineageTag: cc2d5aee-3752-5a5c-877b-f22c74786dde
+		summarizeBy: sum
+		sourceColumn: chenh_lech_so_voi_quy_truoc
+
+		annotation SummarizationSetBy = User
+
+	column tang_truong
+		dataType: double
+		formatString: +0%;-0%;0%
+		lineageTag: 786ec15e-b38b-502d-9111-de1e15f1a9a2
+		summarizeBy: none
+		sourceColumn: tang_truong
+
+		annotation SummarizationSetBy = User
+
+	column do_bat_dinh
+		dataType: double
+		formatString: 0.000
+		lineageTag: 46c0dda6-ab3c-5b75-8946-6ae27397514e
+		summarizeBy: none
+		sourceColumn: do_bat_dinh
+
+		annotation SummarizationSetBy = User
+
+	column hanh_dong
+		dataType: string
+		lineageTag: 6d06bd09-2c42-519e-b0f5-dda856f9192f
+		summarizeBy: none
+		sourceColumn: hanh_dong
+
+		annotation SummarizationSetBy = User
+
+	column diem_uu_tien
+		dataType: double
+		formatString: 0.000
+		lineageTag: 65da9698-1c99-5a9c-8e3b-70d6b6c7a51d
+		summarizeBy: none
+		sourceColumn: diem_uu_tien
+
+		annotation SummarizationSetBy = User
+
+	column thu_hang
+		dataType: int64
+		formatString: 0
+		lineageTag: cd3ce54d-72a7-5d33-aab0-9dea6290a096
+		summarizeBy: none
+		sourceColumn: thu_hang
+
+		annotation SummarizationSetBy = User
+
+	column ty_trong_luy_ke
+		dataType: double
+		formatString: 0.000
+		lineageTag: 2434a3d2-0b2b-5fc9-80c8-b30d47c41d86
+		summarizeBy: none
+		sourceColumn: ty_trong_luy_ke
+
+		annotation SummarizationSetBy = User
+
+	column ly_do
+		dataType: string
+		lineageTag: 7706d8a4-046a-5692-be04-1643c32e385c
+		summarizeBy: none
+		sourceColumn: ly_do
+
+		annotation SummarizationSetBy = User
+
+	partition uu_tien_nhap = m
+		mode: import
+		source =
+				let
+				    Nguon = Parquet.Document(File.Contents(ThuMucDuLieu & "uu_tien_nhap.parquet"))
+				in
+				    Nguon
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,15 @@
+# Thư viện cho toàn bộ mã nguồn đồ án DS317 (VN1). Python 3.11–3.14.
+# Giữ đúng scikit-learn 1.8.0: mô hình trong mo_hinh/ được lưu bằng bản này, bản khác cho số khác (1.9.1 cho GBM 58,98 thay vì 56,62).
+scikit-learn==1.8.0
+numpy>=2.0
+pandas>=2.2
+pyarrow>=15
+joblib>=1.3
+matplotlib>=3.8
+# Mô hình nền tảng Chronos-2 (demo và so sánh công bằng); torch cài theo máy (bản CUDA nếu có card NVIDIA)
+chronos-forecasting==2.3.2
+huggingface_hub
+torch
+# Dashboard web (dashboard_web/)
+streamlit==1.68.0
+plotly==6.7.0

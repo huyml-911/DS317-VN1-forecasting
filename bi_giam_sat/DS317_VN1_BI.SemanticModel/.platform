@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "DS317_VN1_BI"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "64855bdc-80b2-55eb-9e03-41cc16de5980"
+  }
+}

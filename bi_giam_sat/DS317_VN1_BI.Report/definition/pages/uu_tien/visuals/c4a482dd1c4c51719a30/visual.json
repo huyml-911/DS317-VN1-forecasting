@@ -1,0 +1,223 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.7.0/schema.json",
+  "name": "c4a482dd1c4c51719a30",
+  "position": {
+    "x": 544,
+    "y": 496,
+    "z": 12000,
+    "height": 216,
+    "width": 420,
+    "tabOrder": 12000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "ky"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.ky",
+              "nativeQueryRef": "ky"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "vn1_mo_hinh"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.vn1_mo_hinh",
+              "nativeQueryRef": "vn1_mo_hinh"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "vn1_gbm"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.vn1_gbm",
+              "nativeQueryRef": "vn1_gbm"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "vn1_chronos2"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.vn1_chronos2",
+              "nativeQueryRef": "vn1_chronos2"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "vn1_naive"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.vn1_naive",
+              "nativeQueryRef": "vn1_naive"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "bias_pct"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.bias_pct",
+              "nativeQueryRef": "bias_pct"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "danh_gia_du_bao"
+                    }
+                  },
+                  "Property": "do_phu_80_nbh_tuan"
+                }
+              },
+              "queryRef": "danh_gia_du_bao.do_phu_80_nbh_tuan",
+              "nativeQueryRef": "do_phu_80_nbh_tuan"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "danh_gia_du_bao"
+                  }
+                },
+                "Property": "thu_tu_ky"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "columnHeaders": [
+        {
+          "properties": {
+            "wordWrap": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "total": [
+        {
+          "properties": {
+            "totals": {
+              "expr": {
+                "Literal": {
+                  "Value": "false"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Kiểm tra 4 kỳ 2023: VN1 bản trộn và từng thành phần, Bias%, độ phủ khoảng 80% (NBH × tuần)'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "11D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
