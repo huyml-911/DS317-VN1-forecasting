@@ -1,0 +1,55 @@
+﻿dac_trung,muc_tang_sai_so,ten_dac_trung,thu_hang
+m52,0.08645240648534866,Trung bình 52 tuần,1
+last,0.0797766845941641,Doanh thu tuần gần nhất,2
+max52,0.07623098571570963,Đỉnh 52 tuần,3
+log_scale,0.06983071186482068,Quy mô doanh thu 13 tuần (log),4
+nz52,0.06640885924804799,"Tỷ lệ tuần có bán, 52 tuần",5
+prod_log13,0.060125758557693774,Quy mô 13 tuần của sản phẩm,6
+wh_share,0.05537727239943267,Tỷ trọng của chuỗi trong kho,7
+wh_log13,0.024849357390657995,Quy mô 13 tuần của kho,8
+nz13,0.022204917092484625,"Tỷ lệ tuần có bán, 13 tuần",9
+season_client,0.019515467953914588,Hệ số mùa vụ của nhà bán hàng,10
+nz26,0.01933936066935939,"Tỷ lệ tuần có bán, 26 tuần",11
+client_log13,0.019165203589405107,Quy mô 13 tuần của nhà bán hàng,12
+max13,0.017866836794445,Đỉnh 13 tuần,13
+std13,0.01612811694702077,Độ dao động 13 tuần,14
+prod_sibling_level,0.015472911529509383,Mức bán của cùng sản phẩm ở kho khác,15
+season_own,0.01222169861710027,Mùa vụ của chính chuỗi (cùng kỳ năm trước),16
+woy,0.012180472452048372,Tuần trong năm,17
+prod_mom_13_52,0.012151208885081075,Đà 13/52 tuần của sản phẩm,18
+lag4,0.011831261392610693,Doanh thu trễ 4 tuần,19
+lag3,0.010830827689369032,Doanh thu trễ 3 tuần,20
+m4,0.010798073666920326,Trung bình 4 tuần,21
+trend_4_13,0.009466738547824287,Xu hướng 4 so với 13 tuần,22
+age,0.008843659512147205,Tuổi chuỗi (số tuần từ lần bán đầu),23
+m8,0.008835931286525552,Trung bình 8 tuần,24
+m26,0.00879901179657057,Trung bình 26 tuần,25
+wh_mom_4_13,0.008379324617524591,Đà 4/13 tuần của kho,26
+prod_share,0.006750992622593375,Tỷ trọng của chuỗi trong sản phẩm,27
+season_global_2y,0.006497069397758799,Hệ số mùa vụ trung bình hai năm,28
+lag2,0.005915256318592238,Doanh thu trễ 2 tuần,29
+trend_13_52,0.005380088122618265,Xu hướng 13 so với 52 tuần,30
+zero_run,0.005149821842061333,Số tuần liên tiếp không bán gần nhất,31
+season_global,0.0043374536967807666,Hệ số mùa vụ toàn thị trường,32
+adi,0.003850713105411712,Khoảng cách trung bình giữa hai lần bán (ADI),33
+price_rel,0.003601344913413692,Giá so với trung vị giá,34
+client_mom_13_52,0.0027180930881336223,Đà 13/52 tuần của nhà bán hàng,35
+wh_n,0.0026096708240708625,Số chuỗi đang bán của kho,36
+cv2,0.0024803431485508473,Độ biến động lượng bán (CV²),37
+q4_share,0.002333643511977687,Tỷ trọng doanh thu quý 4,38
+season_own_h13,0.0021319131929461877,"Mùa vụ của chính chuỗi, cả 13 tuần",39
+prod_mom_4_13,0.0018020583002056694,Đà 4/13 tuần của sản phẩm,40
+nz4,0.001590523168055658,"Tỷ lệ tuần có bán, 4 tuần",41
+client_share,0.0014728722361782185,Tỷ trọng của chuỗi trong nhà bán hàng,42
+price_chg,0.0009753834723367064,Thay đổi giá so với 13 tuần,43
+group,0.0008648909841255284,Nhóm kiểu nhu cầu,44
+m13,0.0,Trung bình 13 tuần,45
+flag_q4,0.0,Cờ chuỗi mùa vụ quý 4,46
+is_bf,-0.00014538233057812108,Tuần Black Friday (47-48),47
+wh_mom_13_52,-0.0011454620432810644,Đà 13/52 tuần của kho,48
+h,-0.0016722711975671216,Tầm dự báo (tuần thứ mấy),49
+prod_n,-0.002198240601076331,Số chuỗi đang bán của sản phẩm,50
+log_price,-0.0022663176161334835,Giá gần nhất (log),51
+client_mom_4_13,-0.002659445491609015,Đà 4/13 tuần của nhà bán hàng,52
+client,-0.0030033190876212926,Nhà bán hàng,53
+client_n,-0.003109029299074084,Số chuỗi đang bán của nhà bán hàng,54

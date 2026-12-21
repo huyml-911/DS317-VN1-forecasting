@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VN1 · Dự báo doanh thu và kế hoạch nhập hàng · Nhóm 8 DS317</title>
+<link rel="stylesheet" href="app.css">
+<script src="plotly.min.js"></script>
+</head>
+<body>
+<header class="dau">
+  <div class="dau-trai">
+    <div class="ten-app">VN1 · Dự báo doanh thu &amp; kế hoạch nhập hàng</div>
+    <div class="phu">15.053 chuỗi (nhà bán hàng × kho × sản phẩm) · dự báo 13 tuần · DS317 Nhóm 8</div>
+  </div>
+  <div class="loc-chung">
+    <label for="chon-nbh">Nhà bán hàng</label>
+    <select id="chon-nbh"><option value="tat_ca">Tất cả</option></select>
+    <span class="chip" id="chip-dang-xem">Đang xem: Tất cả</span>
+    <span class="chip nguon" id="chip-nguon" title="">…</span>
+  </div>
+  <div class="dau-phai">
+    <button class="nut" id="nut-tai-len" title="Tải 5 tệp CSV gốc mới, tiền xử lý như lúc huấn luyện và dự báo lại">⇪ Tải dữ liệu mới</button>
+    <button class="nut chinh" id="nut-chay" title="Chạy luồng dự báo của nhóm bằng mô hình đã huấn luyện">▶ Chạy dự báo</button>
+  </div>
+</header>
+
+<nav class="tabs" role="tablist" aria-label="Các trang của dashboard">
+  <button role="tab" id="tab-tong-quan" aria-controls="p-tong-quan" data-tab="tong-quan">1 · Tổng quan</button>
+  <button role="tab" id="tab-de-xuat" aria-controls="p-de-xuat" data-tab="de-xuat">2 · Đề xuất nhập hàng</button>
+  <button role="tab" id="tab-du-bao" aria-controls="p-du-bao" data-tab="du-bao">3 · Dự báo &amp; đánh giá</button>
+  <button role="tab" id="tab-khai-pha" aria-controls="p-khai-pha" data-tab="khai-pha">4 · Khai phá dữ liệu</button>
+  <button role="tab" id="tab-chat-luong" aria-controls="p-chat-luong" data-tab="chat-luong">5 · Chất lượng dữ liệu</button>
+  <button role="tab" id="tab-giam-sat" aria-controls="p-giam-sat" data-tab="giam-sat">6 · Giám sát mô hình</button>
+  <button role="tab" id="tab-phuong-phap" aria-controls="p-phuong-phap" data-tab="phuong-phap">7 · Phương pháp</button>
+</nav>
+
+<div id="bang-xem-truoc" class="bang-xem-truoc" hidden></div>
+
+<main>
+  <section role="tabpanel" id="p-tong-quan" aria-labelledby="tab-tong-quan" hidden></section>
+  <section role="tabpanel" id="p-de-xuat" aria-labelledby="tab-de-xuat" hidden></section>
+  <section role="tabpanel" id="p-du-bao" aria-labelledby="tab-du-bao" hidden></section>
+  <section role="tabpanel" id="p-khai-pha" aria-labelledby="tab-khai-pha" hidden></section>
+  <section role="tabpanel" id="p-chat-luong" aria-labelledby="tab-chat-luong" hidden></section>
+  <section role="tabpanel" id="p-giam-sat" aria-labelledby="tab-giam-sat" hidden></section>
+  <section role="tabpanel" id="p-phuong-phap" aria-labelledby="tab-phuong-phap" hidden></section>
+</main>
+
+<footer class="chan" id="chan"></footer>
+
+<!-- ngăn kéo chi tiết một chuỗi -->
+<aside class="ngan-keo" id="ngan-keo" hidden aria-modal="true" role="dialog" aria-labelledby="nk-tieu-de">
+  <div class="nk-dau"><h3 id="nk-tieu-de">Chi tiết</h3><button class="nut" id="nk-dong" aria-label="Đóng">✕</button></div>
+  <div id="nk-than"></div>
+</aside>
+
+<!-- hộp chạy dự báo / tải dữ liệu -->
+<div class="hop-nen" id="hop" hidden>
+  <div class="hop" role="dialog" aria-modal="true" aria-labelledby="hop-tieu-de">
+    <div class="nk-dau"><h3 id="hop-tieu-de">Chạy dự báo</h3><button class="nut" id="hop-dong" aria-label="Đóng">✕</button></div>
+    <div id="hop-than"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

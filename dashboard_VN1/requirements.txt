@@ -1,0 +1,4 @@
+pandas>=2.2
+numpy>=2.0
+pyarrow>=15
+# Gói demo của nhóm (scripts/15_du_bao_demo.py) cần thêm: scikit-learn==1.8.0, joblib, torch, chronos-forecasting==2.3.2
