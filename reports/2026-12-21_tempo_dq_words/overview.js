@@ -1,4 +1,4 @@
-const pptxgen = require('../2026-12-20_tempo_dq_redesign/node_modules/pptxgenjs');
+const pptxgen = require('pptxgenjs');
 const { autoFontSize } = require('./pptxgenjs_helpers/text');
 const {
   warnIfSlideHasOverlaps,
@@ -58,19 +58,19 @@ const cards = [
   {
     x: 0.56,
     label: 'MỨC 1 · KIỂM TRA DỮ LIỆU',
-    body: 'Rà soát giá trống, giá lặp và những đoạn giá bất thường trong dữ liệu.',
+    body: 'Kiểm tra giá còn trống, các đoạn dữ liệu lặp và sự khác biệt giữa hai giai đoạn.',
   },
   {
     x: 4.69,
     label: 'MỨC 2 · CHE VÀ ĐIỀN GIÁ',
-    body: 'Che 10% giá đã biết, thử 6 cách điền và so sánh sai số trên phần giá bị che.',
-    note: 'Nội suy có thể dùng giá tuần sau, nên không phù hợp với dự báo thực tế.',
+    body: 'Che 10% giá đã biết, thử 6 cách điền rồi so sánh sai số doanh thu ở các ô bị che.',
+    note: 'Nội suy cho sai số thấp nhất nhưng cần giá của tuần sau.',
   },
   {
     x: 8.82,
     label: 'MỨC 3 · ĐO TRÊN MÔ HÌNH',
-    body: 'Giữ nguyên mô hình, chỉ đổi một bước xử lý dữ liệu.',
-    detail: 'So sánh điểm dự báo để xem riêng thay đổi đó ảnh hưởng thế nào.',
+    body: 'Cố định mô hình, thay đổi đúng một bước xử lý dữ liệu.',
+    detail: 'So sánh điểm dự báo để đo tác động của riêng bước đó.',
   },
 ];
 
@@ -98,7 +98,13 @@ for (const [index, item] of cards.entries()) {
   }
 }
 
-slide.addNotes(`Hãy xem slide này như quy trình đi từ kiểm tra dữ liệu đến đo tác động lên dự báo.\n\nỞ mức 1, ta rà soát giá bị thiếu, giá lặp và những đoạn giá bất thường. Mục tiêu là nhận diện vấn đề trong dữ liệu đầu vào. Chỉ nhìn thấy bất thường thì chưa thể biết cách xử lý nào tốt hơn.\n\nSang mức 2, ta che 10% mức giá đã biết, thử sáu cách điền, rồi so sánh giá điền với phần đã che. Như vậy, ta kiểm tra sai khác trên dữ liệu có đáp án. Tuy nhiên, nội suy có thể cần giá tuần sau. Khi dự báo thật, giá tương lai chưa có, nên cách này không phù hợp.\n\nCuối cùng, ở mức 3, giữ nguyên mô hình và chỉ đổi một bước xử lý dữ liệu. Sau đó, so sánh điểm dự báo. Vì chỉ đổi một bước, kết quả cho biết thay đổi xử lý đó tác động thế nào trong mô hình đang dùng. Ba mức lần lượt giúp ta phát hiện vấn đề, kiểm tra cách điền và đo tác động lên dự báo.`);
+slide.addNotes(`Ta kiểm tra chất lượng dữ liệu theo ba mức nối tiếp nhau. Mức đầu tiên nhìn vào dữ liệu, mức thứ hai thử cách điền trên phần đã biết đáp án, và mức cuối cùng xem việc xử lý dữ liệu có làm thay đổi điểm dự báo trong mô hình hay không.
+
+Ở mức 1, ta kiểm tra giá còn trống, các đoạn dữ liệu lặp và sự khác biệt giữa hai giai đoạn. Đây là bước rà soát để chỉ ra những chỗ cần lưu ý. Nó chưa đánh giá cách điền nào hiệu quả, mà giúp xác định phần dữ liệu cần được kiểm tra kỹ hơn.
+
+Sang mức 2, ta tạm che 10% giá vốn đã biết, sau đó thử sáu cách điền. Vì các giá trị ban đầu vẫn được giữ làm đáp án, ta có thể so sánh kết quả điền với giá thật ở chính những ô bị che. Chỉ số trong slide là sai số doanh thu, nên điều cần so sánh là mức chênh lệch doanh thu sau mỗi cách điền. Trong phép thử này, nội suy cho sai số thấp nhất. Nội suy là ước tính giá bị thiếu từ các mức giá ở hai phía. Trong phép thử này, cách tính ấy cần giá của tuần sau. Vì vậy, kết quả này cần được hiểu trong điều kiện đó, khi giá của tuần sau đã có.
+
+Cuối cùng, ở mức 3, ta cố định mô hình và thay đổi đúng một bước xử lý dữ liệu. Sau đó, so sánh điểm dự báo. Khi mô hình không đổi và chỉ thay một bước, ta có thể nhìn vào ảnh hưởng riêng của bước xử lý đó trên mô hình đang dùng. Như vậy, ta đi từ rà soát dữ liệu, sang kiểm tra cách điền, rồi đến đo tác động trên dự báo. Đó là ba mức được nối thành một quy trình.`);
 
 warnIfSlideHasOverlaps(slide, pptx);
 warnIfSlideElementsOutOfBounds(slide, pptx);
