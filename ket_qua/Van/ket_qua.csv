@@ -1,0 +1,12 @@
+ho,nhanh,model,vn1_val,vn1_test,mae_test,bias_test,vn1_smooth,vn1_erratic,vn1_intermittent,vn1_lumpy,thoi_gian_phut,phan_cung
+thong_ke,moc,Naive,73.67,65.38,55.68,-0.39,55.47,80.53,88.41,93.65,0.00,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,moc,SeasonalNaive,87.76,86.04,76.75,9.29,67.45,108.36,132.37,153.50,0.00,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,moc,WindowAverage13,82.10,70.12,59.69,5.63,50.14,97.01,92.59,106.97,0.00,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,lam_tron_mu,SES,73.95,64.82,55.44,2.84,48.06,88.65,83.08,92.46,0.05,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,lam_tron_mu,AutoETS,78.61,71.53,59.65,8.12,52.28,101.83,84.51,104.23,2.24,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,arima,AutoARIMA,79.82,75.18,62.07,11.82,53.55,109.28,86.59,112.74,96.62,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,gian_doan,CrostonSBA,89.27,83.85,70.48,12.26,48.54,97.13,282.16,252.40,0.06,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,gian_doan,TSB_d0.05_p0.3,79.33,70.35,63.16,3.33,49.54,100.13,97.72,113.70,1.12,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,gian_doan,ADIDA,82.29,69.94,58.24,5.29,48.96,99.49,89.57,104.92,0.07,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,gian_doan,IMAPA,82.14,69.80,58.02,5.39,48.96,99.49,87.93,103.08,0.09,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
+thong_ke,chon_theo_nhom,ThongKe_chon_theo_nhom,73.30,65.16,55.61,0.32,55.47,80.53,83.08,92.46,0.05,"CPU 2 nhân (máy ảo đám mây Linux, 7 GB RAM), không GPU"
